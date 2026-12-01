@@ -1,0 +1,42 @@
+{
+  "migration_date": "2026-12-01",
+  "canonical_workspace": "zuizui0223/island-B",
+  "status": "author_review_only",
+  "source_pr": 376,
+  "source_repository": "zuizui0223/island",
+  "source_commit": "961eed3cf8624010f7d76d22c29c30b2340a7a4f",
+  "source_parent_si_commit": "148f425f8e7dfd2ac59577402e217c305b3a6c4f",
+  "exact_copies": [
+    {
+      "source_path": "research/floral_repertoire_paper_20261201/MANUSCRIPT_AUTHOR_REVIEW.md",
+      "source_blob": "f15c6c4b9019373aae539f8501d2b96e8df855ad",
+      "destination_path": "manuscript/MANUSCRIPT_AUTHOR_REVIEW.md"
+    },
+    {
+      "source_path": "research/floral_repertoire_paper_20261201/CLAIM_ALLOCATION_AND_FIGURES.md",
+      "source_blob": "e9b34d9244038b884b2d2b3d7aa0fa140a9c814e",
+      "destination_path": "docs/CLAIM_ALLOCATION_AND_FIGURES.md"
+    }
+  ],
+  "source_excerpt": {
+    "source_path": "submission/prsb_current/plant_assembly/SUPPLEMENTARY_INFORMATION_PLANT_ASSEMBLY_AUTHOR_EDITING.md",
+    "source_blob": "536d58c8b1aab8c569e3aef87f467efb6eeebde5",
+    "source_ref": "148f425f8e7dfd2ac59577402e217c305b3a6c4f",
+    "sections": [
+      "S10",
+      "S11",
+      "S12.1",
+      "S12.2"
+    ],
+    "destination_path": "evidence/PRSB_SOURCE_EXCERPT_S10_S12_2.md",
+    "status": "verbatim_selected_sections_with_provenance_header; not final article SI"
+  },
+  "exclusions": [
+    "raw biological records",
+    "protected cohort identifiers",
+    "source credentials",
+    "unreleased input files",
+    "unrelated article A or FD results"
+  ],
+  "policy": "island retains protected data custody and protected execution; island-B owns manuscript development for Article B. No new rights, biological fit, or submission. Original PR #376 preserved as history; publication overlap with A's current SI must be resolved before release."
+}

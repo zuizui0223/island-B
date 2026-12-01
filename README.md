@@ -1,1 +1,35 @@
-# island-B
+# Island-B — floral functional repertoires in island floras
+
+**Canonical workspace for Article B, migrated 1 December 2026.** This is a distinct plant-side study, not an additional FD visitor-morphology paper.
+
+Working title: *Taxonomic composition and the representation of rare floral trait combinations in island floras*.
+
+## Scientific question
+
+How do the representation of rare floral trait combinations and functional repertoires depend on the number and identity of taxa, reference pools, and recorded floral composition? Distinguish nominal diversity from profile coverage and turnover. No universal contraction, historical loss, evolutionary mechanism, or causal pollinator effect is established.
+
+## Start here
+
+- [Author-review manuscript](manuscript/MANUSCRIPT_AUTHOR_REVIEW.md) — exact original draft from [island #376](https://github.com/zuizui0223/island/pull/376).
+- [Claim allocation, five-figure plan and prospective validation](docs/CLAIM_ALLOCATION_AND_FIGURES.md) — exact original plan; no rendered figures or new fit.
+- [Pinned historical evidence: S10–S12.2](evidence/PRSB_SOURCE_EXCERPT_S10_S12_2.md) — selected aggregate excerpts for traceability, **not** the final publication SI.
+- [Migration receipt](provenance/MIGRATION_RECEIPT.json) — immutable source commits and blob IDs.
+
+## Relationship to the other repositories
+
+- [island](https://github.com/zuizui0223/island): Article A, reproductive and floral assembly along isolation gradients; original own-flora data custody, source rights and protected computation. Article B analyses that require these inputs execute within island's authorized protected runner and only approved aggregate results may be transferred.
+- **island-B:** Article B manuscript, rare-profile representation, taxonomic composition and repertoire mismatch, its distinct prediction and validation designs, aggregate evidence and future figures.
+- [fd](https://github.com/zuizui0223/fd): separately sourced visitor morphology and interaction reassembly. No transfer of own-flora-selected data or duplicate claims.
+
+Source-first ancestry remains controlling for data ownership. Migration does not authorize copying protected raw rows, cohort keys, credentials, or third-party material whose redistribution rights have not been established. Do not infer independent replication merely because repositories are separate. The current A manuscript still includes B-related results in its SI; allocate publication claims uniquely and resolve overlap before submission. Maintain all adverse and insufficient-support results. SI should explain article claims rather than house independent discoveries.
+
+## Next steps
+
+1. Reconcile the 926 donor-eligible versus 928 regional-count discrepancy and audit the original concentration index definition.
+2. Replay original estimates and run the prespecified same-island, same-k genus-identity bridge in the approved protected environment, if exact inputs and permissions are available.
+3. Generate the five planned figures and verify their source values; keep support thresholds and all failures visible.
+4. Complete the literature/novelty and source-specific rights review; revise both publication packages to avoid duplication and obtain author approval. Journal of Biogeography is a working candidate, not a confirmed destination.
+
+The migrated manuscript and plan preserve the original wording exactly. Bibliographic details have not been independently reverified during migration; the working references and novelty claims require review. No new biological analysis, plot, paper submission, source release or permission change has occurred.
+
+Original draft frozen at `961eed3cf8624010f7d76d22c29c30b2340a7a4f`. Further Article B writing and figure preparation belong here rather than the old draft branch.
