@@ -17,3 +17,7 @@ No new primary claim. Existing original data preservation and source rights limi
 ## Execution
 
 Protocol frozen at c738b94558e4b9bf0e8e225258b7093b0b41af35; implementation b694b7b1c75bd5549401b9662a67f1283f89dc17 in island draft PR #379; [run 46880375714](https://github.com/zuizui0223/island/actions/runs/46880375714) started. The Smithsonian job replays all 76 gap counts then targets form 49; the DCSR job is public-only. Browser uses the documented user interface, rejects hidden/unverified selected state and unverifiable completeness. The private source review packet is ephemeral in source custody, not a durable private evidence store or a promoted ledger. No new trait or origin count asserted before successful authenticated readback.
+
+## Initial result and diagnosis
+
+Both initial jobs completed and both anonymous receipts were authenticated. No new form candidates (41 detail identity failures, eight no exact index match) and no verified DCSR CSVs (all four timeouts). [Full receipt](HAWAII_FORM_DCSR_EXPORT_RESULT_20261202.md). Public-only layout diagnosis [run 46881101601](https://github.com/zuizui0223/island/actions/runs/46881101601) launched at de127f04910d6ba5e5dd6e9752a28ed5e75c9dda; no new result asserted yet.
