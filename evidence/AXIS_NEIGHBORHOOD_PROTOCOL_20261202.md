@@ -8,4 +8,4 @@ Preserve raw rare/common contributions and island/donor sides. For each radius1-
 
 ## Execution receipt
 
-Protocol frozen at 5fb2ae1e49403c1b051b4507fd343cacf9dcd527 before source implementation e62450ca3bb067d4cc49262c0b2c88cf672723c7. [Run 46820771418](https://github.com/zuizui0223/island/actions/runs/46820771418) launched; requires 480 raw endpoint replay checks and all 14 historical support panels. No new axis estimate asserted before authenticated successful result.
+Protocol frozen at 5fb2ae1e49403c1b051b4507fd343cacf9dcd527 before source implementation e62450ca3bb067d4cc49262c0b2c88cf672723c7. [Run 46820771418](https://github.com/zuizui0223/island/actions/runs/46820771418) completed successfully; 480 raw endpoint replay checks and all 14 historical support panels verified. [Authenticated results](AXIS_NEIGHBORHOOD_RESULT_20261202.md).
