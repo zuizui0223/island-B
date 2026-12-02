@@ -10,3 +10,7 @@ The scope-aware Hawaii join found no new strict native labels, even though 33 ne
 ## Execution receipt
 
 Protocol frozen at 68f4af2a752ff0f8e21798a8b6ed52c6d3bcd9f6, source implementation 93c61b1d6a34a712f9f4c5ea98d03ba3f82508; [run 46866395050](https://github.com/zuizui0223/island/actions/runs/46866395050) launched with separate protected carrier and public DCSR schema jobs. No new carrier or DCSR result asserted until verified artifacts are received.
+
+### DCSR bounded API result
+
+Public schema job succeeded, artifact 15594449992, verified ZIP SHA256 bdb836179e258cee5f385bfcdaa000d7f12eaffe2d9122538c14d8be9615fc15 and CRC; inner JSON SHA256 ec60e640290abc3e740c72446a1c77089f7f1bd6091ba5280aa4cdf0e9696c7d. Query HTTP 200, totalSize 2197 DCSR Plantae records, 20 parsed; metadata HTTP 200, separate count HTTP 406 with the requested JSON Accept. TaxonRank and accepted-name components in all 20; occurrenceStatusVerbatim in seven (three indigenous exact status to be determined, three introduced exact status to be determined, one incidental import with no reproduction). No explicit per-island status field observed in the 20-record sample. This does not prove all 2197 lack such attributes. No status promotion. Next inspect full source-wide query (under documented 10,000 cap) and provider-supported island-status filtered exports; do not assign generic occurrenceStatusVerbatim to a physical island. No email sent.
