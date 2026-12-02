@@ -78,3 +78,5 @@ This protocol was frozen before the new run. Original replay and the primary com
 5. Complete prior-art review, source-specific rights, reviewer access and author approvals. Working venue recommendation: Journal of Biogeography (or Global Ecology and Biogeography if broad robust validation warrants it), not a prediction of acceptance.
 
 No active PRSB/FD scientific selector, manuscript, source, data, permissions or biological model has changed. No external submission.
+
+Supplementary Figure S1 displays the failed five-genus primary, the common-cohort eight-genus donor comparison and raw donor components, and post-result regional contrasts. The main historical figures retain their original endpoints. Rarity/geometry sensitivity protocol fixed in evidence/RARITY_GEOMETRY_PROTOCOL_20261202.md before its source run; do not treat alternate definitions as primary replacements.

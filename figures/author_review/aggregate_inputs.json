@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "source": "evidence/PRSB_SOURCE_EXCERPT_S10_S12_2.md and docs/CLAIM_ALLOCATION_AND_FIGURES.md; original scope and intervals retained",
+  "source": "evidence/PRSB_SOURCE_EXCERPT_S10_S12_2.md and docs/CLAIM_ALLOCATION_AND_FIGURES.md; original scope and intervals retained; evidence/SAME_K_GENUS_IDENTITY_20261202.md and evidence/ALTERNATIVE_DONOR_RESULT_20261202.md for Figure S1",
   "source_revision": "52ba23c549904631bfb8607f7461f1d0ecf20423",
-  "status": "author-review aggregate graphics; no protected replay, raw rows or new inference",
+  "status": "author-review aggregate graphics; five historical main figures and S1 from authenticated new anonymous aggregates; no raw rows or new inference by rendering",
   "figures": [
     {
       "n": 1,
@@ -675,6 +675,193 @@
           ],
           "note": "Endpoint change and ordered components",
           "digits": 6
+        }
+      ]
+    },
+    {
+      "n": "S1",
+      "title": "Shared-genus sampling frame and mainland-reference sensitivity",
+      "notes": [
+        "All estimates in percentage points; conditional 95% intervals; same source data, not independent biological replications.",
+        "Primary five-genus family: 0/2 passed. Eight-genus and regional contrasts are post-result diagnostics."
+      ],
+      "panels": [
+        {
+          "letter": "A",
+          "title": "Prespecified five-genus primary",
+          "sub": "Broad recorded flora | matched minus unrestricted",
+          "source": "Same-k run 46810006361",
+          "min": -4,
+          "max": 6,
+          "ticks": [
+            -4,
+            -2,
+            0,
+            2,
+            4,
+            6
+          ],
+          "rows": [
+            {
+              "label": "North · block (733)",
+              "v": -0.0736,
+              "lo": -1.4976,
+              "hi": 1.303
+            },
+            {
+              "label": "North · source (733)",
+              "v": -0.1358,
+              "lo": -1.3887,
+              "hi": 1.0832
+            },
+            {
+              "label": "Tropics · block (81)",
+              "v": 2.0562,
+              "lo": -0.2948,
+              "hi": 4.2423
+            },
+            {
+              "label": "Tropics · source (81)",
+              "v": 2.5391,
+              "lo": -0.3472,
+              "hi": 4.9424
+            }
+          ],
+          "note": "Holm: north .5725; tropics .064",
+          "digits": 3
+        },
+        {
+          "letter": "B",
+          "title": "Alternative donor robustness",
+          "sub": "Same 46 tropical islands | eight genera",
+          "source": "Alternative donor run 46814463832",
+          "min": -2,
+          "max": 10,
+          "ticks": [
+            -2,
+            0,
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "rows": [
+            {
+              "label": "Pooled 5 · block",
+              "v": 3.965,
+              "lo": 0.798,
+              "hi": 7.247
+            },
+            {
+              "label": "Ranks 2–5 · block",
+              "v": 4.053,
+              "lo": 0.865,
+              "hi": 7.315
+            },
+            {
+              "label": "Pooled 5 · source",
+              "v": 4.573,
+              "lo": 0.506,
+              "hi": 8.206
+            },
+            {
+              "label": "Ranks 2–5 · source",
+              "v": 4.797,
+              "lo": 0.535,
+              "hi": 8.546
+            }
+          ],
+          "note": "Nearest-only: seven islands; not estimable",
+          "digits": 3
+        },
+        {
+          "letter": "C",
+          "title": "Donor-side absolute coverage",
+          "sub": "Same 46 tropical islands | eight genera, block",
+          "source": "Exact raw expectation",
+          "min": -8,
+          "max": 8,
+          "ticks": [
+            -8,
+            -4,
+            0,
+            4,
+            8
+          ],
+          "rows": [
+            {
+              "label": "Rare · pooled 5",
+              "v": -3.308,
+              "lo": -5.629,
+              "hi": -1.095
+            },
+            {
+              "label": "Rare · ranks 2–5",
+              "v": -3.883,
+              "lo": -6.022,
+              "hi": -1.741
+            },
+            {
+              "label": "Common · pooled 5",
+              "v": 2.979,
+              "lo": 0.508,
+              "hi": 5.619
+            },
+            {
+              "label": "Common · ranks 2–5",
+              "v": 2.92,
+              "lo": 0.313,
+              "hi": 5.63
+            }
+          ],
+          "note": "Shared frame minus unrestricted donor frame",
+          "digits": 3
+        },
+        {
+          "letter": "D",
+          "title": "Regional contrast",
+          "sub": "Tropical minus north | broad rosters, eight genera",
+          "source": "Joint cluster resampling",
+          "min": -2,
+          "max": 10,
+          "ticks": [
+            -2,
+            0,
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "rows": [
+            {
+              "label": "Pooled full · block",
+              "v": 4.672,
+              "lo": 1.13,
+              "hi": 8.295
+            },
+            {
+              "label": "Pooled full · source",
+              "v": 4.873,
+              "lo": 0.669,
+              "hi": 9.1
+            },
+            {
+              "label": "Ranks 2–5 · block",
+              "v": 4.69,
+              "lo": 0.901,
+              "hi": 8.364
+            },
+            {
+              "label": "Ranks 2–5 · source",
+              "v": 5.116,
+              "lo": 0.654,
+              "hi": 9.231
+            }
+          ],
+          "note": "Post-result; not a new confirmatory interaction",
+          "digits": 3
         }
       ]
     }
