@@ -67,13 +67,13 @@ Primary directional contrast: G_M − G_U > 0 (a less negative source-relative r
 
 Use a bootstrap that resamples geographic blocks or source signatures separately, not islands as independent histories. Reuse of reference profiles across islands and overlapping source groups remains a dependence limitation. No claim of equivalence from an interval spanning zero. Where shared genera are rare, note selection of eligible islands and compare their unrestricted-five-genus gap with the parent; no extrapolation to excluded islands. No raw plant, island, donor or genus identity exports. Output aggregate counts, effect estimates, uncertainty and seed/source/code receipts only.
 
-This protocol is a proposed pre-outcome follow-up specification; no protected input or computation has been executed here. The thresholds are new design choices motivated by source structure, not the earlier n15 gate; they must be recorded before execution, and cannot be weakened after outcomes. No new external-source validation dataset is asserted. A later external held-source analysis would require rights/source/measurement compatibility and a separate protocol.
+This protocol was frozen before the new run. Original replay and the primary comparison have now completed; see [complete result and receipt](../evidence/SAME_K_GENUS_IDENTITY_20261202.md). Neither primary passed, and the eight-genus and literal-native sensitivities remain secondary. The thresholds are new design choices motivated by source structure, not the earlier n15 gate; they must be recorded before execution, and cannot be weakened after outcomes. No new external-source validation dataset is asserted. A later external held-source analysis would require rights/source/measurement compatibility and a separate protocol.
 
 ## Next editorial gates
 
 1. Denominator and concentration definition verified against original aggregate and archived manifest/summary. Continue verification of the remaining original numeric tables and protected replay inputs.
-2. Run the same-k common-cohort bridge if the protected source chain is available; preserve failed support.
-3. Completed review SVG rendering and numerical read-back against reported aggregate inputs; final visual proof, source-specific rights and original-source replay remain open.
+2. Completed same-k common-cohort bridge in the protected runner; preserve failed primary tests. Add a separate post-result sample-size/cohort and side-specific sampling-frame diagnostic.
+3. Completed review SVG rendering and numerical read-back against reported aggregate inputs; final visual proof, inclusion of the new validation figure/panel and source-specific rights remain open.
 4. Review publication overlap at the article/figure/table level and create revised A and B submission candidates only after a unique allocation decision. SI is explanatory, not a second publication venue.
 5. Complete prior-art review, source-specific rights, reviewer access and author approvals. Working venue recommendation: Journal of Biogeography (or Global Ecology and Biogeography if broad robust validation warrants it), not a prediction of acceptance.
 
