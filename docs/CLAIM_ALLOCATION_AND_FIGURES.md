@@ -27,7 +27,7 @@ Historical allocation against PR375: that immutable A archive contains B-related
 | 1 | D: median species/profile overlap | .0350 species; .2845 profiles; .2124 profiles after shared taxa removed | Descriptive recurrence, not a significance test |
 | 2 | A: rare−common gap, tropical 15 genera | −.03669 [−.05308,−.01896] | Deficit at equal species/genus number |
 | 2 | A: northern 15 genera | −.02694 [−.04257,−.01153] | Separate regional pattern |
-| 2 | B: tropical same-five/same-eight genus identities | +.00261 [−.01579,.01982]; +.00914 [−.01475,.03532] | Different cohorts; do not draw a paired-effect arrow or compute a causal attenuation |
+| 2 | B: tropical same-five/same-eight genus identities | +.00261 [−.01579,.01982]; +.00914 [−.01475,.03532] | Raw gap (unlike adjusted n15); different cohorts and genus count; no attenuation estimate |
 | 2 | C: literal-native northern/tropical 15 genera | +.01276 [−.01511,.03674]; −.00865 [−.04995,.02809] | Origin support limit |
 | 2 | D: WCVP paired same-island gap change | +.02256 [.01186,.03462] | Direct scope sensitivity, not introduced-species causal effect |
 | 3 | A: tropical rare-only total/shared/one-sided | −.02970 [−.04803,−.00990]; +.00945 [−.00907,.02756]; −.03914 [−.06488,−.01214] | Shapley accounting, not Fig. 2's rare−common metric |
@@ -57,7 +57,7 @@ Show actual sample counts and source-specific intervals on panels. Do not pool a
 
 ## Frozen-before-outcome proposal: common-cohort genus-identity bridge
 
-**Purpose:** the equal-15-genus deficit and same-five/eight-genus non-support use different cohorts and k. Test identity matching as a distinct comparison, not a retrospective declaration that genus turnover caused the deficit.
+**Purpose:** the equal-15-genus deficit and same-five/eight-genus non-support use different cohorts, genus counts and endpoints: the historical n15/n10 gap adjusts for the number of distinct profile centres, whereas same-five/eight reports the raw gap. The new paired primary endpoint is the uniformly exact-profile-k-adjusted gap in both arms. See [protected implementation and replay gate](https://github.com/zuizui0223/island/pull/379). Test identity matching as a distinct comparison, not a retrospective declaration that genus turnover caused the deficit.
 
 Use the exact original triple-complete species evidence, original focal-name-excluded geographic candidate donor pools and original rare/common profile reference. In island's approved protected runner, first replay the archived equal-15, equal-10 and same-5/8-genus aggregate estimates on their own original cohorts. Do not proceed on mismatch. Do not substitute the current H1 roster for the historical parent.
 
