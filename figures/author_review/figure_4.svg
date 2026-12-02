@@ -5,15 +5,15 @@
 <text x="32" y="120" class="panel" text-anchor="start">A  Balanced mismatch, tropical − north</text>
 <text x="32" y="145" class="sub" text-anchor="start">k = 5 disjoint | primary Holm .102 / .088</text>
 <line x1="301.09090909090907" y1="163" x2="301.09090909090907" y2="413" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="301.09090909090907" y="432" class="tick" text-anchor="middle">0.00</text>
+<text x="301.09090909090907" y="432" class="tick" text-anchor="middle">0</text>
 <line x1="361.3181818181818" y1="163" x2="361.3181818181818" y2="413" stroke="#dce4e6" stroke-width="1" />
 <text x="361.3181818181818" y="432" class="tick" text-anchor="middle">0.05</text>
 <line x1="421.54545454545456" y1="163" x2="421.54545454545456" y2="413" stroke="#dce4e6" stroke-width="1" />
-<text x="421.54545454545456" y="432" class="tick" text-anchor="middle">0.10</text>
+<text x="421.54545454545456" y="432" class="tick" text-anchor="middle">0.1</text>
 <line x1="481.77272727272725" y1="163" x2="481.77272727272725" y2="413" stroke="#dce4e6" stroke-width="1" />
 <text x="481.77272727272725" y="432" class="tick" text-anchor="middle">0.15</text>
 <line x1="542" y1="163" x2="542" y2="413" stroke="#dce4e6" stroke-width="1" />
-<text x="542" y="432" class="tick" text-anchor="middle">0.20</text>
+<text x="542" y="432" class="tick" text-anchor="middle">0.2</text>
 <line x1="277" y1="413" x2="542" y2="413" stroke="#6a7d82" stroke-width="1" />
 <text x="35" y="260.5" class="body" text-anchor="start">Colour × form</text>
 <text x="678" y="260.5" class="value" text-anchor="end">0.134580</text>
@@ -34,7 +34,7 @@
 <text x="706" y="120" class="panel" text-anchor="start">B  Systematic symmetry–depth distance</text>
 <text x="706" y="145" class="sub" text-anchor="start">1,579 north / 670 tropical islands</text>
 <line x1="984.125" y1="163" x2="984.125" y2="413" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="984.125" y="432" class="tick" text-anchor="middle">0.00</text>
+<text x="984.125" y="432" class="tick" text-anchor="middle">0</text>
 <line x1="1050.375" y1="163" x2="1050.375" y2="413" stroke="#dce4e6" stroke-width="1" />
 <text x="1050.375" y="432" class="tick" text-anchor="middle">0.02</text>
 <line x1="1116.625" y1="163" x2="1116.625" y2="413" stroke="#dce4e6" stroke-width="1" />
@@ -64,7 +64,7 @@
 <text x="32" y="505" class="panel" text-anchor="start">C  Systematic contrast partition</text>
 <text x="32" y="530" class="sub" text-anchor="start">Tropical − north | geographic-block weighting</text>
 <line x1="277" y1="548" x2="277" y2="798" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="277" y="817" class="tick" text-anchor="middle">0.00</text>
+<text x="277" y="817" class="tick" text-anchor="middle">0</text>
 <line x1="330" y1="548" x2="330" y2="798" stroke="#dce4e6" stroke-width="1" />
 <text x="330" y="817" class="tick" text-anchor="middle">0.01</text>
 <line x1="383" y1="548" x2="383" y2="798" stroke="#dce4e6" stroke-width="1" />
@@ -94,7 +94,7 @@
 <line x1="967.060606060606" y1="548" x2="967.060606060606" y2="798" stroke="#dce4e6" stroke-width="1" />
 <text x="967.060606060606" y="817" class="tick" text-anchor="middle">−1</text>
 <line x1="1047.3636363636363" y1="548" x2="1047.3636363636363" y2="798" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="1047.3636363636363" y="817" class="tick" text-anchor="middle">0.00</text>
+<text x="1047.3636363636363" y="817" class="tick" text-anchor="middle">0</text>
 <line x1="1127.6666666666667" y1="548" x2="1127.6666666666667" y2="798" stroke="#dce4e6" stroke-width="1" />
 <text x="1127.6666666666667" y="817" class="tick" text-anchor="middle">1</text>
 <line x1="1207.969696969697" y1="548" x2="1207.969696969697" y2="798" stroke="#dce4e6" stroke-width="1" />
