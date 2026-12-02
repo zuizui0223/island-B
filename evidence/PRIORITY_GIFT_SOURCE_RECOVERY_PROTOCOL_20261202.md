@@ -12,3 +12,7 @@ DCSR correction has been closed after zero usable records; no new attempts or em
 ## Execution receipt
 
 Local source restore this turn: original archive SHA256 b7d7f357d9d4d93062abc4671f27434725f6e0da07c48c1c574c2b601c64f999, all 364 members CRC verified, all five input SHA256s verified. Independent Python enumeration confirmed the two solutions, with 53 vs 43 existing-source quota capacities; all 239 previously sourced priority rows in preferred B are one-row unresolved GIFT_origin+WCVP_endemism, no original reference/list identifier remains in canonical flora. Archived run 32555972362 no longer has artifacts, private Drive exact-name searches for gift-floristic-status and gift_floristic_status found no backups; cannot recover original detailed provenance from the preserved ZIP alone. Public GIFT API direct web/container access unavailable in this environment. The fixed-scope official R-package source route and repository budget replay implemented at be9fa89f0146f5d9505b712bcea511d43d95f511 and started in [run 46895741962](https://github.com/zuizui0223/island/actions/runs/46895741962). Results pending authenticated readback. No actual status labels acquired or promoted; source-use review, original primary and frozen reference unchanged.
+
+## Completed
+
+[Verified final result](PRIORITY_GIFT_SOURCE_RECOVERY_RESULT_20261203.md): 239/239 previously sourced priority pairs recovered and unresolved; zero new candidates, 1085 known-label source rows agree. Do not repeat GIFT-only acquisition.
