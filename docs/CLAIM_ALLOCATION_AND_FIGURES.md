@@ -15,9 +15,9 @@ Author-review only, 1 December 2026. Parent: island #375 `148f425f8e7dfd2ac59577
 | S12.4/S14/S15 source lineage, original methods, secondary narrative | Common provenance and article-specific methods | Do not duplicate evidence as replication; inspect S15 paragraphs for numerical duplication when splitting. |
 | FD #93 morphology alignment, taxonomic visitor allocation and finite webs | FD, unchanged | No own-flora input or FD numerical estimates in B. |
 
-This proposed allocation is not a modification of the active A selector, manuscript, SI or figure files. A currently contains B-related numerical details in its SI; this is an acknowledged unresolved publication-overlap issue, not a claim that the two ready packages are already non-overlapping. The draft is deliberately stacked on #375 to keep the exact comparison visible.
+Historical allocation against PR375: that immutable A archive contains B-related details. The separated Article A candidate in island #377 removes the B-specific sections and tables; see the current PUBLICATION_BOUNDARY_20261202.md. Neither package is author-approved, and the active scientific selector remains unchanged.
 
-## Main figure plan (verified reported aggregates; not rendered figures)
+## Main figure plan and review rendering (reported aggregates)
 
 | Fig. | Panel / comparison | Reported estimate and uncertainty | Claim |
 |---|---|---|---|
@@ -41,7 +41,7 @@ This proposed allocation is not a modification of the active A selector, manuscr
 | 5 | C: conditional forecast score | north 54.6/51.2%; tropics 53.0/49.5% MSE reduction | Two seeds, not independent replicates |
 | 5 | D: carrier selection | +.122974 to −.086662, with ordered components −.048012,−.103593,−.058031 | Documentation sensitivity; not evolution |
 
-Show actual sample counts and source-specific intervals on panels. Do not pool across cohorts. Retain zero lines; do not label panels with unsupported inference as confirmed. Main text gives substantive results, SI can include full regional tables, exact coverage algorithms, rarefaction draws, source/status sensitivity and all negative or nonestimable panels. No plots have been generated here.
+Show actual sample counts and source-specific intervals on panels. Do not pool across cohorts. Retain zero lines; do not label panels with unsupported inference as confirmed. Main text gives substantive results, SI can include full regional tables, exact coverage algorithms, rarefaction draws, source/status sensitivity and all negative or nonestimable panels. The five SVG review figures, input JSON and deterministic renderer are now committed; see manuscript/FIGURE_CAPTIONS.md for the read-back receipt. Final visual proof and source replay remain open.
 
 ## Source verification ledger
 
@@ -73,7 +73,7 @@ This protocol is a proposed pre-outcome follow-up specification; no protected in
 
 1. Denominator and concentration definition verified against original aggregate and archived manifest/summary. Continue verification of the remaining original numeric tables and protected replay inputs.
 2. Run the same-k common-cohort bridge if the protected source chain is available; preserve failed support.
-3. Render main figures from pinned aggregates, with full uncertainty and cohort labels; verify plotting values.
+3. Completed review SVG rendering and numerical read-back against reported aggregate inputs; final visual proof, source-specific rights and original-source replay remain open.
 4. Review publication overlap at the article/figure/table level and create revised A and B submission candidates only after a unique allocation decision. SI is explanatory, not a second publication venue.
 5. Complete prior-art review, source-specific rights, reviewer access and author approvals. Working venue recommendation: Journal of Biogeography (or Global Ecology and Biogeography if broad robust validation warrants it), not a prediction of acceptance.
 
