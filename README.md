@@ -25,11 +25,11 @@ Source-first ancestry remains controlling for data ownership. Migration does not
 
 ## Next steps
 
-1. Reconcile the 926 donor-eligible versus 928 regional-count discrepancy and audit the original concentration index definition.
+1. Completed aggregate audit: 928 island-eligible versus 926 source-comparable floras; the concentration statistic is a distinct colour–form profile-richness ratio. See [cohort and concentration audit](evidence/COHORT_AND_CONCENTRATION_AUDIT_20261202.md).
 2. Replay original estimates and run the prespecified same-island, same-k genus-identity bridge in the approved protected environment, if exact inputs and permissions are available.
 3. Generate the five planned figures and verify their source values; keep support thresholds and all failures visible.
 4. Complete the literature/novelty and source-specific rights review; revise both publication packages to avoid duplication and obtain author approval. Journal of Biogeography is a working candidate, not a confirmed destination.
 
-The migrated manuscript and plan preserve the original wording exactly. Bibliographic details have not been independently reverified during migration; the working references and novelty claims require review. No new biological analysis, plot, paper submission, source release or permission change has occurred.
+The migrated source wording is preserved in the pinned history and evidence excerpt. This review branch corrects the denominator description and defines the concentration endpoint from original archived results. Bibliographic details have not been independently reverified during migration; the working references and novelty claims require review. No new biological analysis, plot, paper submission, source release or permission change has occurred.
 
 Original draft frozen at `961eed3cf8624010f7d76d22c29c30b2340a7a4f`. Further Article B writing and figure preparation belong here rather than the old draft branch.

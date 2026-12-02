@@ -46,12 +46,12 @@ Show actual sample counts and source-specific intervals on panels. Do not pool a
 ## Source verification ledger
 
 - Parent [SI](https://github.com/zuizui0223/island/blob/148f425f8e7dfd2ac59577402e217c305b3a6c4f/submission/prsb_current/plant_assembly/SUPPLEMENTARY_INFORMATION_PLANT_ASSEMBLY_AUTHOR_EDITING.md), blob `536d58c8b1aab8c569e3aef87f467efb6eeebde5`; S10, S11, S12.1–2 compared against current A main text. All figure-plan values above are transcribed from these sections or the pinned original reports below; they are not new statistical estimates.
-- [Original floral FD report](https://github.com/zuizui0223/fd/blob/4b94fcc8239a31540b66f4f7ccf59290a8a1bfcf/results/20261113_pollinator_impact_functional_diversity/README.md), run 43339791418. Original report has the same 926-source-eligible/928 regional-count discrepancy as current SI: do not silently repair or claim a single denominator. Determine whether the displayed counts refer to the original parent, eligible sources, or another roster from the exact aggregate and code.
+- [Original floral FD report](https://github.com/zuizui0223/fd/blob/4b94fcc8239a31540b66f4f7ccf59290a8a1bfcf/results/20261113_pollinator_impact_functional_diversity/README.md), run 43339791418. Actual aggregate ZIP 13998858022 verifies 928 island-eligible and 926 source-comparable floras: southern extratropical 26/24, other regional counts unchanged. Distinguish eligibility counts in figures and text; see the cohort audit. No new fit.
 - [Genus richness control](https://github.com/zuizui0223/fd/blob/819b8138a8c577754c81ee40a618d058b23aabd2/results/20261113_discrete_categorical_hypervolume/GENUS_RICHNESS_15_PROFILE_CONTROL.md), run 43387213850. Same 15 species and 15 genera, exact-k reference, focal-name exclusion, separate same-genus cohorts.
 - [Shapley accounting](https://github.com/zuizui0223/fd/blob/819b8138a8c577754c81ee40a618d058b23aabd2/results/20261113_discrete_categorical_hypervolume/GENUS_SHAPLEY_MACRO_928.md), original 43385444722 and alternate code replay 43386044096; original report records identical aggregate SHA256. Different rare-only estimand and 919 strict donor-eligible islands.
 - [Regional native sensitivity](https://github.com/zuizui0223/fd/blob/819b8138a8c577754c81ee40a618d058b23aabd2/results/20261114_native_provenance/WCVP_REGIONAL_NATIVE_EXACT_FLORAL_VOLUME.md), run 43530200679.
 - [Corrected-isolation associations](https://github.com/zuizui0223/island/actions/runs/45542455705) and [older prediction](https://github.com/zuizui0223/island/actions/runs/45546558379); source-first registry at parent head. Repertoire panels from S11d–f parent archives, not independently downloaded/recomputed in this turn.
-- Check exact single-state concentration endpoint definition in original PR321 before final interpretation. The parent SI wording gives a reported −11.4% result but not a sufficient full definition for a stand-alone figure.
+- Original PR321 report, permutation manifest and summary verify the concentration endpoint: regional median of observed colour–form profile count / fixed analytic genus-conditioned expected count. Direct single-state north-mid 669 islands, 0.88543858 vs null median 0.99980559, 999 draws, two-sided p=.002, BH q=.016; null range [.94999478,1.04760034], not an effect CI. Keep distinct from triple-profile coverage and Q.
 - Simple arithmetic checks (rounding tolerated): tropical rare-only +.00945−.03914=−.02969 vs reported −.02970; northern +.09867−.12582=−.02715; systematic +.025879+.012962=.038841 vs .038840; directional +.016069+.022771=.038840; carrier components sum −.209636 and +.122974−.209636=−.086662. No new uncertainty calculation.
 - This verification is an editorial source-report check, not protected-input replay, artifact-byte authentication or proof of source permissions.
 
@@ -71,7 +71,7 @@ This protocol is a proposed pre-outcome follow-up specification; no protected in
 
 ## Next editorial gates
 
-1. Reconcile exact original triple-complete denominator and concentration definition; verify all original numeric tables against protected aggregate outputs.
+1. Denominator and concentration definition verified against original aggregate and archived manifest/summary. Continue verification of the remaining original numeric tables and protected replay inputs.
 2. Run the same-k common-cohort bridge if the protected source chain is available; preserve failed support.
 3. Render main figures from pinned aggregates, with full uncertainty and cohort labels; verify plotting values.
 4. Review publication overlap at the article/figure/table level and create revised A and B submission candidates only after a unique allocation decision. SI is explanatory, not a second publication venue.
