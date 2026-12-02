@@ -18,3 +18,5 @@ Run 46897886850 at 58bff2cdd217dc6109ed4653e73c8a9cfd8e5aea completed. Artifact 
 ## Authenticated font diagnosis
 
 Run 46898296274 SUCCESS; artifact 15615421499 ZIP SHA256 40c3aaa653b895011375b4725c61c846cffbcccd261d97071fba2197bcfe6038, CRC verified; inner JSON SHA256 0fc50e71d31bd6bf712fc82cc734edf88751290207e38ffcd3ed305f738f9499. Source PDF hash unchanged. 979 scanned-in-digital-text pages / 5,411,330 extracted characters. All three fixed public example accepted binomial headings start with actual Sabon-BoldItalic (flags 22), not bold nonitalic. Ordinary Sabon-Italic flags 6 occurs in synonyms and other text; do not accept it. Correct only the accepted-name style predicate to observed Sabon-BoldItalic, pin exact PDF bytes, retain example/layout, rank, geographic and status gates. No new labels asserted before verification.
+
+Corrected implementation 46cbdd492048120a5ea29b7bb660f9f894db8dd7; [run 46898660524](https://github.com/zuizui0223/island/actions/runs/46898660524) started. All three source example checks still required before candidate counts. Prior 38-label geographic screen is not a verified count of recoverable labels.
