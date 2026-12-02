@@ -2,9 +2,23 @@
 
 Author-review draft, 1 December 2026. Article B in the plant-side programme; distinct from the active PRSB reproductive/isolation manuscript and the external-only FD visitor-morphology manuscript. This is a retrospective synthesis of previously executed aggregate analyses, not a new empirical fit or submission-ready paper. The primary source is the complete SI of island #375 at `148f425f8e7dfd2ac59577402e217c305b3a6c4f` (S10–S12.2), supplemented by the original source reports cited below. The companion allocation and verification document is authoritative for evidence overlap and open issues.
 
+**Running title:** Rare floral repertoires on islands
+
 ## Abstract
 
-Island floras are taxonomically disharmonic relative to mainland reference pools, but changes in taxonomic composition need not translate into uniform changes in the repertoire of floral traits. We distinguish marginal and joint diversity, representation of rare recorded trait combinations, and differences in the composition of repertoires. We synthesize source-relative comparisons of recorded floral assemblages using 2,234 species with unambiguous colour, form and symmetry states and 928 eligible island floras (926 source-comparable), alongside endpoint-specific expanded datasets. Northern midlatitude floras showed lower marginal and joint diversity than candidate mainland pools, but the direction was not universal or confirmed in the native-qualified subset. At equal samples of 15 distinct genera and species, rare relative to common profile coverage was lower in tropical (−0.03669) and northern midlatitude (−0.02694) assemblages. In tropical comparisons, an exact partition of rare-profile coverage attributed a negative component to genera recorded on only one side and a positive, uncertain component to shared genera. Comparisons restricted to identical genera did not retain the deficit, although their eligible cohorts differed. Symmetry–depth repertoire mismatch was greater in tropical than northern assemblages; a post-result partition isolated a small systematic residual beyond a genus-and-evidence-grade reference, sensitive to origin scope. These observations show why total diversity, rare-profile representation and taxonomic structure must be distinguished. They do not establish historical loss, within-lineage evolution or a mechanism involving pollinators.
+**Aim:** Island floras are taxonomically disharmonic relative to mainland reference pools, but changes in taxonomic composition need not translate into uniform changes in the repertoire of floral traits. We distinguish marginal and joint diversity, representation of rare recorded trait combinations, and differences in the composition of repertoires.
+
+**Location:** Recorded island floras worldwide and candidate mainland reference pools.
+
+**Taxon:** Angiosperms with documented categorical floral traits.
+
+**Methods:** We synthesize source-relative comparisons of recorded floral assemblages using 2,234 species with unambiguous colour, form and symmetry states and 928 eligible island floras (926 source-comparable), alongside endpoint-specific expanded datasets.
+
+**Results:** Northern midlatitude floras showed lower marginal and joint diversity than candidate mainland pools, but the direction was not universal or confirmed in the native-qualified subset. At equal samples of 15 distinct genera and species, rare relative to common profile coverage was lower in tropical (−0.03669) and northern midlatitude (−0.02694) assemblages. In tropical comparisons, an exact partition of rare-profile coverage attributed a negative component to genera recorded on only one side and a positive, uncertain component to shared genera. Comparisons restricted to identical genera did not retain the deficit, although their eligible cohorts differed. Symmetry–depth repertoire mismatch was greater in tropical than northern assemblages; a post-result partition isolated a small systematic residual beyond a genus-and-evidence-grade reference, sensitive to origin scope.
+
+**Main conclusions:** These observations show why total diversity, rare-profile representation and taxonomic structure must be distinguished. They do not establish historical loss, within-lineage evolution or a mechanism involving pollinators.
+
+**Keywords:** island biogeography; floral traits; categorical trait profiles; functional diversity; source pools; taxonomic composition; trait coverage
 
 ## Introduction
 
@@ -44,11 +58,15 @@ Use the archived corrected-isolation replay, retaining the observed parent flora
 
 ### 1. Regional diversity contrasts do not define a universal floral contraction
 
+See [Figure 1](../figures/author_review/figure_1.svg).
+
 On the reported northern midlatitude sample (743 islands, 53 blocks), island-minus-source marginal Q was −0.02571 [−0.03707, −0.01508], joint Q −0.01420 [−0.02189, −0.00687] and open-radial share +0.04582 [0.02357, 0.06756]. The source-signature-equal estimates retained these directions (−0.01746, −0.00985 and +0.02904). Northern high-latitude estimates were more negative, but only three donor signatures were represented; tropical Q intervals included zero and southern broad estimates were positive with limited sample support (24 source-comparable islands of 26 island-eligible). On the same 67 northern islands eligible under strict native status, marginal Q median differences were positive in both broad and strict-native rosters (+0.01304 and +0.01546); the paired native-minus-all block interval included zero. Thus native cohort selection and trait coverage, not simply introduced species, limit inference from the broad northern contrast.
 
 Repertoire identity and diversity were not interchangeable. Across 2,000 sampled island pairs the median species Jaccard was 0.0350 and profile Jaccard 0.2845 (0.2124 after shared taxa were removed). Across 2,324 colour–form floras, mean frequency overlap was 0.386901, or 0.247183 after shared species and 0.214879 after shared genera were excluded in their respective designs. These descriptive comparisons do not establish adaptive convergence. An earlier, distinct two-trait colour–form analysis used the median across islands of observed profile richness divided by its fixed analytic genus-conditioned expectation. For Direct single-state northern-midlatitude records (669 islands with at least 50 complete names), the observed ratio was 0.88544 versus a permutation median of 0.99981 (11.4% lower; 999 coherent within-genus permutations, two-sided p=0.002, BH q=0.016 across 16 slots). The 95% null range was 0.94999–1.04760, not a confidence interval for the effect. Multistate-inclusive comparisons did not pass BH. This is conditional richness of recorded colour–form combinations, not a triple-profile Q estimate or proof of convergence. Profile differentiation met 12/16 fixed-binary-margin BY criteria but none of the 16 stricter genus-fixed shared-name-exclusive criteria. Positive excess MI occurred in 909/928 triple-complete floras, but regional medians are not a formal regional contrast.
 
 ### 2. Rare-profile representation differs at equal genus richness
+
+See [Figures 2](../figures/author_review/figure_2.svg) and [3](../figures/author_review/figure_3.svg).
 
 At equal samples of 15 distinct genera and species, tropical island floras showed a rare-minus-common coverage gap relative to focal-name-excluded sources of −0.03669 [−0.05308, −0.01896] (106 islands, 42 blocks, 36 source signatures). Northern midlatitude floras showed −0.02694 [−0.04257, −0.01153] (742 islands, 52 blocks, 65 sources). First-source-equal estimates were −0.03972 and −0.02227 respectively. The 10-genus design retained the negative directions. Neither southern nor literal-native panels established a general deficit.
 
@@ -60,6 +78,8 @@ Origin filtering is another substantive result. The northern all-recorded rare g
 
 ### 3. Repertoire differences are not simply directional depletion
 
+See [Figure 4](../figures/author_review/figure_4.svg).
+
 For equal k=5 draws, tropical-minus-northern balanced mismatch was +0.134580 [0.099908, 0.169181] for colour–form and +0.129073 [0.106249, 0.150335] for symmetry–depth. The original genus-grade adjusted comparisons did not pass Holm (0.102 and 0.088); signed deficits were also unsupported. The repeated pointwise direction does not count as independent replication.
 
 The later symmetry–depth systematic-distance partition retained a positive residual: the tropical-minus-northern contrast +0.038840 [0.021211, 0.058194] comprised a genus-grade expectation of +0.025879 and a residual +0.012962 [0.007163, 0.018836] (post-result coherent p=0.014, Holm=0.028 across two endpoints; 1,579 northern and 670 tropical islands). The first-source residual was +0.010536 [0.004859, 0.016865]. Radial-state categories contributed 93.4% of the net block residual, an arithmetic share rather than cellwise significance. The observed systematic contrast itself comprised +0.016069 directional mean difference and +0.022771 heterogeneity. The colour–form residual was unsupported; High-only, reference and native sensitivities restrict interpretation and the native residual reversed on inadequate support. Thus the observation is conditional evidence of nonuniform repertoire differences, not general loss of specialised flowers.
@@ -67,6 +87,8 @@ The later symmetry–depth systematic-distance partition retained a positive res
 Scale and sampling alter the conclusion. In a broad northern hierarchical cohort, raw alpha was −8.133 percentage points relative to the source, with positive within-group (+2.244) and between-group (+4.025) beta components. Matching size changed these to −2.630, −0.869 and +1.659. Tropical raw alpha −5.302 became +0.647 after size matching; both raw positive beta terms became negative. On the same islands and common sample sizes, changing pooled to first-ranked sources changed gamma by +1.424 [0.939, 1.900] points in the north and −0.608 [−0.924, −0.266] in the tropics. These comparisons quantify reference dependence and do not establish ecological beta compensation. On a separate conditional-common climate-disjoint cohort, joint symmetry–depth Q deltas were +0.02483285 north and +0.01738004 tropics; broad n≥5 results were −0.03111390 and +0.00651876 respectively. The northern conditional direction survived both grouping genus sensitivities, but eligibility changes explain much of the contrast shift.
 
 ### 4. Taxonomic prediction and trait coverage constrain interpretation
+
+See [Figure 5](../figures/author_review/figure_5.svg).
 
 Coverage-adjusted isolation slopes were positive for northern excess MI (+0.02003 [0.00825, 0.03180], BY q=0.02353) and negative for tropical marginal Q (−0.01108 [−0.01661, −0.00555], BY q=0.00850). Same-roster reproductive adjustment retained the directions (+0.01770 and −0.01087, BY q=0.03109 and 0.01846). However neither unadjusted baseline passed BY, neither residual passed the coherent genus-null focal Holm criterion (0.10), and literal-native support was inadequate. These are conditional assemblage associations rather than within-lineage evolution or a generally declining FD gradient.
 
@@ -87,6 +109,10 @@ Conditional taxonomy-based prediction can reproduce aspects of profile compositi
 ## Conclusion
 
 Observed floral repertoires in island floras exhibit conditional deficits and differences that cannot be described by a universal reduction in functional diversity. Rare-profile representation depends on the taxonomic and source frame, and the amount of diversity, the identity of represented combinations and conditional taxonomic predictability supply different information. This is a proposed synthesis of existing observational findings and their boundary conditions. Additional common-cohort and source-robust validation, verification of original estimands and final literature/rights review are necessary before submission.
+
+## Figure legends
+
+See [author-review figure legends](FIGURE_CAPTIONS.md) and the deterministic plotting inputs. The figures are retrospective aggregate illustrations, not new fits.
 
 ## References for author review
 
