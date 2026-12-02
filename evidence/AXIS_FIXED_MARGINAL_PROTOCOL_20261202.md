@@ -9,4 +9,4 @@ Aim: distinguish regional and rare-versus-common specificity of the observed axi
 
 ## Execution receipt
 
-Protocol frozen at 680fbd412cdb0bc2c5032796e3cd4a717a60d9a2 before source implementation 443b4b0a980b100c889bef108064ecdff6a0a8ea. [Run 46829723606](https://github.com/zuizui0223/island/actions/runs/46829723606) launched; requires exact replay of all 2,880 previously reported axis point estimates (including the prior raw endpoints), 14 historical panels and synthetic probability checks. No new effect asserted before authenticated aggregate success.
+Protocol frozen at 680fbd412cdb0bc2c5032796e3cd4a717a60d9a2 before source implementation 443b4b0a980b100c889bef108064ecdff6a0a8ea. [Run 46829723606](https://github.com/zuizui0223/island/actions/runs/46829723606) completed successfully; 2,880 prior point estimates and 14 panels verified. [Results](AXIS_FIXED_MARGINAL_RESULT_20261202.md).
