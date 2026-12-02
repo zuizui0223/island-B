@@ -18,7 +18,7 @@ out.push(text(32,30,`ARTICLE B   /   FIGURE ${f.n}   /   AUTHOR REVIEW`,"kicker"
 f.panels.forEach((p,i)=>{let x=32+(i%2)*674,y=103+Math.floor(i/2)*PH;
 out.push(`<g id="panel-${p.letter}">`,text(x,y+17,`${p.letter}  ${p.title}`,"panel"),text(x,y+42,p.sub,"sub"));
 let X1=x+245,X2=x+510,axisY=y+310,top=y+60,sc=v=>X1+(v-p.min)/(p.max-p.min)*(X2-X1);
-for(let t of p.ticks){let xx=sc(t);out.push(line(xx,top,xx,axisY,t===0?"#516970":"#dce4e6",t===0?1.6:1,t===0?"5 4":""),text(xx,axisY+19,fmt(t,Math.abs(t)>=1||p.max>=10?0:2),"tick","middle"));}
+for(let t of p.ticks){let xx=sc(t);out.push(line(xx,top,xx,axisY,t===0?"#516970":"#dce4e6",t===0?1.6:1,t===0?"5 4":""),text(xx,axisY+19,String(t).replace(/^-/, "−"),"tick","middle"));}
 out.push(line(X1,axisY,X2,axisY,"#6a7d82"));
 let spacing=Math.min(61,222/Math.max(1,p.rows.length)),start=y+72+(222-spacing*p.rows.length)/2+spacing/2;
 p.rows.forEach((r,j)=>{let yy=start+j*spacing,xx=sc(r.v);out.push(text(x+3,yy+5,r.label,"body"),text(x+PW-4,yy+5,fmt(r.v,p.digits),"value","end"));
