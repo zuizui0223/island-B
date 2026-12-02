@@ -72,7 +72,7 @@ This protocol was frozen before the new run. Original replay and the primary com
 ## Next editorial gates
 
 1. Denominator and concentration definition verified against original aggregate and archived manifest/summary. Continue verification of the remaining original numeric tables and protected replay inputs.
-2. Completed same-k common-cohort bridge in the protected runner; preserve failed primary tests. Add a separate post-result sample-size/cohort and side-specific sampling-frame diagnostic.
+2. Completed same-k common-cohort bridge in the protected runner; preserve failed primary tests. Completed post-result sample-size/cohort and side-specific sampling-frame diagnostics ([report](../evidence/EXACT_NESTED_FRAME_20261202.md)); next test alternative donor pools on identical eligible cohorts, without promoting the failed primary.
 3. Completed review SVG rendering and numerical read-back against reported aggregate inputs; final visual proof, inclusion of the new validation figure/panel and source-specific rights remain open.
 4. Review publication overlap at the article/figure/table level and create revised A and B submission candidates only after a unique allocation decision. SI is explanatory, not a second publication venue.
 5. Complete prior-art review, source-specific rights, reviewer access and author approvals. Working venue recommendation: Journal of Biogeography (or Global Ecology and Biogeography if broad robust validation warrants it), not a prediction of acceptance.
