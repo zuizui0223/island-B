@@ -23,3 +23,5 @@ Protocol frozen at c738b94558e4b9bf0e8e225258b7093b0b41af35; implementation b694
 Both initial jobs completed and both anonymous receipts were authenticated. No new form candidates (41 detail identity failures, eight no exact index match) and no verified DCSR CSVs (all four timeouts). [Full receipt](HAWAII_FORM_DCSR_EXPORT_RESULT_20261202.md). Public-only layout diagnosis [run 46881101601](https://github.com/zuizui0223/island/actions/runs/46881101601) launched at de127f04910d6ba5e5dd6e9752a28ed5e75c9dda; no new result asserted yet.
 
 Layout diagnosis complete; new repair c44adfc917fceb45d73f5dc92fd2ab364606689d, [run 46881928953](https://github.com/zuizui0223/island/actions/runs/46881928953). Smithsonian public examples had names but no morphology; DCSR filters hidden; Bishop detail links and checkbox interface observed. See [authenticated repair receipt](HAWAII_FORM_DCSR_EXPORT_RESULT_20261202.md). No new candidate or label yet.
+
+Repair completed with zero accepted traits and four unvalidated DCSR downloads. [Next frozen verification](DCSR_EXPORT_HILLEBRAND_PROTOCOL_20261202.md).
