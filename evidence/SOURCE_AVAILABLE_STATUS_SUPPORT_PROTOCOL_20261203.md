@@ -9,3 +9,7 @@ Once GloNAF validated, repeat the same frozen support diagnostic with an explici
 ## Execution
 
 Catalogue-only all-eligible source support implemented at island commit 6a940eaa2c46db6a4fd4e38970a828451cdd2252, [run 46998553493](https://github.com/zuizui0223/island/actions/runs/46998553493) submitted. Retains all previously eligible islands, original 42/36 native-genus counts, 99/35 catalogue replay, both 50/75% thresholds and introduced-only sensitivity. MILP minimizes remaining external label requirement, secondarily total new label cost. No GloNAF union yet; separate integrity repair run 46998197598. No new labels, candidate-supported cohort count or effect asserted until authenticated result.
+
+## Completed
+
+[Verified result](SOURCE_AVAILABLE_STATUS_SUPPORT_RESULT_20261203.md): 171 review candidates in n10 eligible set; n15/50% minimum external labels 14 with 54 catalogue quota and total 68, hypothetically 27/10/10 before extra acquisition, same introduced-only result. No promoted labels.
