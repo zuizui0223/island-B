@@ -10,15 +10,16 @@ How do the representation of rare floral trait combinations and functional reper
 
 ## Start here
 
-- [Author-review manuscript](manuscript/MANUSCRIPT_AUTHOR_REVIEW.md) — exact original draft from [island #376](https://github.com/zuizui0223/island/pull/376).
-- [Claim allocation, five-figure plan and prospective validation](docs/CLAIM_ALLOCATION_AND_FIGURES.md) — exact original plan; no rendered figures or new fit.
+- [Author-review manuscript](manuscript/MANUSCRIPT_AUTHOR_REVIEW.md) — current author-review derivative of [island #376](https://github.com/zuizui0223/island/pull/376).
+- [Claim allocation, five-figure plan and prospective validation](docs/CLAIM_ALLOCATION_AND_FIGURES.md) — original plan and current five-figure review surface; no new fit.
+- [Five rendered review figures and inputs](figures/author_review/) — [captions and validation receipt](manuscript/FIGURE_CAPTIONS.md).
 - [Pinned historical evidence: S10–S12.2](evidence/PRSB_SOURCE_EXCERPT_S10_S12_2.md) — selected aggregate excerpts for traceability, **not** the final publication SI.
 - [Migration receipt](provenance/MIGRATION_RECEIPT.json) — immutable source commits and blob IDs.
 
 ## Relationship to the other repositories
 
 - [island](https://github.com/zuizui0223/island): Article A, reproductive and floral assembly along isolation gradients; original own-flora data custody, source rights and protected computation. Article B analyses that require these inputs execute within island's authorized protected runner and only approved aggregate results may be transferred.
-- **island-B:** Article B manuscript, rare-profile representation, taxonomic composition and repertoire mismatch, its distinct prediction and validation designs, aggregate evidence and future figures.
+- **island-B:** Article B manuscript, rare-profile representation, taxonomic composition and repertoire mismatch, its distinct prediction and validation designs, aggregate evidence and rendered review figures.
 - [fd](https://github.com/zuizui0223/fd): separately sourced visitor morphology and interaction reassembly. No transfer of own-flora-selected data or duplicate claims.
 
 Source-first ancestry remains controlling for data ownership. Migration does not authorize copying protected raw rows, cohort keys, credentials, or third-party material whose redistribution rights have not been established. Do not infer independent replication merely because repositories are separate. The prior A manuscript includes B-related results in its SI and remains an immutable historical review. A separate publication-allocation candidate ([island #377](https://github.com/zuizui0223/island/pull/377)) removes the B-specific numerical sections and tables from A's review surface. The [updated boundary receipt](docs/PUBLICATION_BOUNDARY_20261202.md) records the mapping. Final author-approved allocation, reviewer access and B's own SI/replay remain pending. Maintain all adverse and insufficient-support results. SI should explain article claims rather than house independent discoveries.
@@ -27,9 +28,9 @@ Source-first ancestry remains controlling for data ownership. Migration does not
 
 1. Completed aggregate audit: 928 island-eligible versus 926 source-comparable floras; the concentration statistic is a distinct colour–form profile-richness ratio. See [cohort and concentration audit](evidence/COHORT_AND_CONCENTRATION_AUDIT_20261202.md).
 2. Replay original estimates and run the prespecified same-island, same-k genus-identity bridge in the approved protected environment, if exact inputs and permissions are available.
-3. Generate the five planned figures and verify their source values; keep support thresholds and all failures visible.
+3. Five review SVGs generated from the reported aggregates; 50 point labels, 25 plotted intervals and 72 tick labels verified against inputs. Final visual proof and original-source replay remain open.
 4. Complete the literature/novelty and source-specific rights review; revise both publication packages to avoid duplication and obtain author approval. Journal of Biogeography is a working candidate, not a confirmed destination.
 
-The migrated source wording is preserved in the pinned history and evidence excerpt. This review branch corrects the denominator description and defines the concentration endpoint from original archived results. Bibliographic details have not been independently reverified during migration; the working references and novelty claims require review. No new biological analysis, plot, paper submission, source release or permission change has occurred.
+The migrated source wording is preserved in the pinned history and evidence excerpt. This review branch corrects the denominator description and defines the concentration endpoint from original archived results. Bibliographic details have not been independently reverified during migration; the working references and novelty claims require review. No new biological analysis, paper submission, protected source release or permission change has occurred. The original migrated plot plan now has a deterministic aggregate review rendering.
 
 Original draft frozen at `961eed3cf8624010f7d76d22c29c30b2340a7a4f`. Further Article B writing and figure preparation belong here rather than the old draft branch.
