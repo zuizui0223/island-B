@@ -7,9 +7,9 @@
 <line x1="277" y1="163" x2="277" y2="413" stroke="#dce4e6" stroke-width="1" />
 <text x="277" y="432" class="tick" text-anchor="middle">−0.05</text>
 <line x1="387.41666666666663" y1="163" x2="387.41666666666663" y2="413" stroke="#dce4e6" stroke-width="1" />
-<text x="387.41666666666663" y="432" class="tick" text-anchor="middle">−0.03</text>
+<text x="387.41666666666663" y="432" class="tick" text-anchor="middle">−0.025</text>
 <line x1="497.8333333333333" y1="163" x2="497.8333333333333" y2="413" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="497.8333333333333" y="432" class="tick" text-anchor="middle">0.00</text>
+<text x="497.8333333333333" y="432" class="tick" text-anchor="middle">0</text>
 <line x1="277" y1="413" x2="542" y2="413" stroke="#6a7d82" stroke-width="1" />
 <text x="35" y="260.5" class="body" text-anchor="start">Block-equal</text>
 <text x="678" y="260.5" class="value" text-anchor="end">−0.02571</text>
@@ -29,9 +29,9 @@
 <line x1="951" y1="163" x2="951" y2="413" stroke="#dce4e6" stroke-width="1" />
 <text x="951" y="432" class="tick" text-anchor="middle">−0.05</text>
 <line x1="1061.4166666666667" y1="163" x2="1061.4166666666667" y2="413" stroke="#dce4e6" stroke-width="1" />
-<text x="1061.4166666666667" y="432" class="tick" text-anchor="middle">−0.03</text>
+<text x="1061.4166666666667" y="432" class="tick" text-anchor="middle">−0.025</text>
 <line x1="1171.8333333333333" y1="163" x2="1171.8333333333333" y2="413" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="1171.8333333333333" y="432" class="tick" text-anchor="middle">0.00</text>
+<text x="1171.8333333333333" y="432" class="tick" text-anchor="middle">0</text>
 <line x1="951" y1="413" x2="1216" y2="413" stroke="#6a7d82" stroke-width="1" />
 <text x="709" y="260.5" class="body" text-anchor="start">Block-equal</text>
 <text x="1352" y="260.5" class="value" text-anchor="end">−0.01420</text>
@@ -49,7 +49,7 @@
 <text x="32" y="505" class="panel" text-anchor="start">C  Open-radial flower share</text>
 <text x="32" y="530" class="sub" text-anchor="start">North midlatitude | same reported cohort</text>
 <line x1="306.44444444444446" y1="548" x2="306.44444444444446" y2="798" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="306.44444444444446" y="817" class="tick" text-anchor="middle">0.00</text>
+<text x="306.44444444444446" y="817" class="tick" text-anchor="middle">0</text>
 <line x1="424.22222222222223" y1="548" x2="424.22222222222223" y2="798" stroke="#dce4e6" stroke-width="1" />
 <text x="424.22222222222223" y="817" class="tick" text-anchor="middle">0.04</text>
 <line x1="542" y1="548" x2="542" y2="798" stroke="#dce4e6" stroke-width="1" />
@@ -71,11 +71,11 @@
 <text x="706" y="505" class="panel" text-anchor="start">D  Pairwise repertoire recurrence</text>
 <text x="706" y="530" class="sub" text-anchor="start">2,000 sampled island pairs | descriptive medians</text>
 <line x1="951" y1="548" x2="951" y2="798" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="951" y="817" class="tick" text-anchor="middle">0.00</text>
+<text x="951" y="817" class="tick" text-anchor="middle">0</text>
 <line x1="1064.5714285714287" y1="548" x2="1064.5714285714287" y2="798" stroke="#dce4e6" stroke-width="1" />
 <text x="1064.5714285714287" y="817" class="tick" text-anchor="middle">0.15</text>
 <line x1="1178.142857142857" y1="548" x2="1178.142857142857" y2="798" stroke="#dce4e6" stroke-width="1" />
-<text x="1178.142857142857" y="817" class="tick" text-anchor="middle">0.30</text>
+<text x="1178.142857142857" y="817" class="tick" text-anchor="middle">0.3</text>
 <line x1="951" y1="798" x2="1216" y2="798" stroke="#6a7d82" stroke-width="1" />
 <text x="709" y="615" class="body" text-anchor="start">Species Jaccard</text>
 <text x="1352" y="615" class="value" text-anchor="end">0.0350</text>
