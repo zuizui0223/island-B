@@ -9,7 +9,7 @@
 <line x1="354.2916666666667" y1="163" x2="354.2916666666667" y2="413" stroke="#dce4e6" stroke-width="1" />
 <text x="354.2916666666667" y="432" class="tick" text-anchor="middle">−0.03</text>
 <line x1="420.5416666666667" y1="163" x2="420.5416666666667" y2="413" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="420.5416666666667" y="432" class="tick" text-anchor="middle">0.00</text>
+<text x="420.5416666666667" y="432" class="tick" text-anchor="middle">0</text>
 <line x1="486.7916666666667" y1="163" x2="486.7916666666667" y2="413" stroke="#dce4e6" stroke-width="1" />
 <text x="486.7916666666667" y="432" class="tick" text-anchor="middle">0.03</text>
 <line x1="277" y1="413" x2="542" y2="413" stroke="#6a7d82" stroke-width="1" />
@@ -42,7 +42,7 @@
 <line x1="1028.2916666666667" y1="163" x2="1028.2916666666667" y2="413" stroke="#dce4e6" stroke-width="1" />
 <text x="1028.2916666666667" y="432" class="tick" text-anchor="middle">−0.03</text>
 <line x1="1094.5416666666667" y1="163" x2="1094.5416666666667" y2="413" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="1094.5416666666667" y="432" class="tick" text-anchor="middle">0.00</text>
+<text x="1094.5416666666667" y="432" class="tick" text-anchor="middle">0</text>
 <line x1="1160.7916666666667" y1="163" x2="1160.7916666666667" y2="413" stroke="#dce4e6" stroke-width="1" />
 <text x="1160.7916666666667" y="432" class="tick" text-anchor="middle">0.03</text>
 <line x1="951" y1="413" x2="1216" y2="413" stroke="#6a7d82" stroke-width="1" />
@@ -69,7 +69,7 @@
 <line x1="354.2916666666667" y1="548" x2="354.2916666666667" y2="798" stroke="#dce4e6" stroke-width="1" />
 <text x="354.2916666666667" y="817" class="tick" text-anchor="middle">−0.03</text>
 <line x1="420.5416666666667" y1="548" x2="420.5416666666667" y2="798" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="420.5416666666667" y="817" class="tick" text-anchor="middle">0.00</text>
+<text x="420.5416666666667" y="817" class="tick" text-anchor="middle">0</text>
 <line x1="486.7916666666667" y1="548" x2="486.7916666666667" y2="798" stroke="#dce4e6" stroke-width="1" />
 <text x="486.7916666666667" y="817" class="tick" text-anchor="middle">0.03</text>
 <line x1="277" y1="798" x2="542" y2="798" stroke="#6a7d82" stroke-width="1" />
@@ -96,7 +96,7 @@
 <line x1="1028.2916666666667" y1="548" x2="1028.2916666666667" y2="798" stroke="#dce4e6" stroke-width="1" />
 <text x="1028.2916666666667" y="817" class="tick" text-anchor="middle">−0.03</text>
 <line x1="1094.5416666666667" y1="548" x2="1094.5416666666667" y2="798" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="1094.5416666666667" y="817" class="tick" text-anchor="middle">0.00</text>
+<text x="1094.5416666666667" y="817" class="tick" text-anchor="middle">0</text>
 <line x1="1160.7916666666667" y1="548" x2="1160.7916666666667" y2="798" stroke="#dce4e6" stroke-width="1" />
 <text x="1160.7916666666667" y="817" class="tick" text-anchor="middle">0.03</text>
 <line x1="951" y1="798" x2="1216" y2="798" stroke="#6a7d82" stroke-width="1" />
