@@ -10,4 +10,4 @@ The completed exact shared-frame diagnostic showed that the tropical relative ga
 
 ## Execution receipt
 
-Frozen protocol commit 8f0902e50eebb9e9aa27a6d15f3de0fefdbf7d7e preceded source implementation ee3bffbc08ac3fe5e3f1f998b002fdc08d247eab. [Run 46814463832](https://github.com/zuizui0223/island/actions/runs/46814463832) submitted; no empirical estimate asserted until successful aggregate retrieval and verification.
+Frozen protocol commit 8f0902e50eebb9e9aa27a6d15f3de0fefdbf7d7e preceded source implementation ee3bffbc08ac3fe5e3f1f998b002fdc08d247eab. [Run 46814463832](https://github.com/zuizui0223/island/actions/runs/46814463832) completed successfully. The authenticated ZIP and exact replay were verified; see [all results and limitations](ALTERNATIVE_DONOR_RESULT_20261202.md).
