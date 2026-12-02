@@ -10,4 +10,4 @@ The original broad equal-15-genus deficits used a global recorded-species rarity
 
 ## Execution receipt
 
-Protocol frozen at b20662a042b440c9aa4227021b22b0bd0bc677ca, before implementation 481971f4b8175dbacef8d619e301383cf01299e1. [Run 46818813057](https://github.com/zuizui0223/island/actions/runs/46818813057) launched; no estimates asserted before successful authenticated aggregate read-back.
+Protocol frozen at b20662a042b440c9aa4227021b22b0bd0bc677ca, before implementation 481971f4b8175dbacef8d619e301383cf01299e1. [Run 46818813057](https://github.com/zuizui0223/island/actions/runs/46818813057) completed successfully. Authenticated archive and historical replay verified; [result](RARITY_GEOMETRY_RESULT_20261202.md).

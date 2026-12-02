@@ -80,3 +80,5 @@ This protocol was frozen before the new run. Original replay and the primary com
 No active PRSB/FD scientific selector, manuscript, source, data, permissions or biological model has changed. No external submission.
 
 Supplementary Figure S1 displays the failed five-genus primary, the common-cohort eight-genus donor comparison and raw donor components, and post-result regional contrasts. The main historical figures retain their original endpoints. Rarity/geometry sensitivity protocol fixed in evidence/RARITY_GEOMETRY_PROTOCOL_20261202.md before its source run; do not treat alternate definitions as primary replacements.
+
+Rarity × geometry diagnostic completed ([result](../evidence/RARITY_GEOMETRY_RESULT_20261202.md)): both recorded rarity conventions support broad radius-one rare deficits; paired species-rarity radius1−radius0 deficits locate the difference in incremental neighborhood support. Exact rare coverage not consistently lower. Tropical genus-defined exact relative gap driven by common coverage; preserve native and southern limits. Next post-result axis decomposition frozen before execution, not a new primary.
