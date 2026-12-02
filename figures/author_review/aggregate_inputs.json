@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "source": "evidence/PRSB_SOURCE_EXCERPT_S10_S12_2.md and docs/CLAIM_ALLOCATION_AND_FIGURES.md; original scope and intervals retained; evidence/SAME_K_GENUS_IDENTITY_20261202.md and evidence/ALTERNATIVE_DONOR_RESULT_20261202.md for Figure S1",
+  "source": "evidence/PRSB_SOURCE_EXCERPT_S10_S12_2.md and docs/CLAIM_ALLOCATION_AND_FIGURES.md; original scope and intervals retained; evidence/SAME_K_GENUS_IDENTITY_20261202.md and evidence/ALTERNATIVE_DONOR_RESULT_20261202.md for Figure S1; evidence/NATIVE_STATUS_FRAME_RESULT_20261202.md for Figure S2",
   "source_revision": "52ba23c549904631bfb8607f7461f1d0ecf20423",
-  "status": "author-review aggregate graphics; five historical main figures and S1 from authenticated new anonymous aggregates; no raw rows or new inference by rendering",
+  "status": "author-review aggregate graphics; five historical main figures and S1–S2 from authenticated new anonymous aggregates; no raw rows or inference by rendering",
   "figures": [
     {
       "n": 1,
@@ -861,6 +861,193 @@
             }
           ],
           "note": "Post-result; not a new confirmatory interaction",
+          "digits": 3
+        }
+      ]
+    },
+    {
+      "n": "S2",
+      "title": "Documented native genus frame and regional differences",
+      "notes": [
+        "All effects are percentage points; same eligible island and donor within each four-frame comparison.",
+        "Conditional, post-result comparisons; status ascertainment is incomplete. Not causal native filtering."
+      ],
+      "panels": [
+        {
+          "letter": "A",
+          "title": "Northern midlatitude",
+          "sub": "82 islands | 15 genera | species rarity",
+          "source": "Native status-frame run 46842429800",
+          "min": -6,
+          "max": 4,
+          "ticks": [
+            -6,
+            -4,
+            -2,
+            0,
+            2,
+            4
+          ],
+          "rows": [
+            {
+              "label": "B  All recorded",
+              "v": -1.035,
+              "lo": -2.827,
+              "hi": 0.761
+            },
+            {
+              "label": "E  Known introduced excluded",
+              "v": -0.622,
+              "lo": -2.465,
+              "hi": 1.206
+            },
+            {
+              "label": "G  Documented-native genera",
+              "v": 0.524,
+              "lo": -1.58,
+              "hi": 2.663
+            },
+            {
+              "label": "N  Documented native",
+              "v": 0.759,
+              "lo": -1.495,
+              "hi": 3.126
+            }
+          ],
+          "note": "Absolute rare neighbor-only support",
+          "digits": 3
+        },
+        {
+          "letter": "B",
+          "title": "Tropical",
+          "sub": "36 islands | 15 genera | species rarity",
+          "source": "Native status-frame run 46842429800",
+          "min": -8,
+          "max": 4,
+          "ticks": [
+            -8,
+            -6,
+            -4,
+            -2,
+            0,
+            2,
+            4
+          ],
+          "rows": [
+            {
+              "label": "B  All recorded",
+              "v": -1.574,
+              "lo": -4.311,
+              "hi": 1.174
+            },
+            {
+              "label": "E  Known introduced excluded",
+              "v": -1.731,
+              "lo": -4.325,
+              "hi": 0.999
+            },
+            {
+              "label": "G  Documented-native genera",
+              "v": -3.344,
+              "lo": -5.978,
+              "hi": -0.783
+            },
+            {
+              "label": "N  Documented native",
+              "v": -3.257,
+              "lo": -5.927,
+              "hi": -0.62
+            }
+          ],
+          "note": "Absolute rare neighbor-only support",
+          "digits": 3
+        },
+        {
+          "letter": "C",
+          "title": "Direct regional difference in N",
+          "sub": "Tropical minus north | block-equal",
+          "source": "Joint cluster intervals",
+          "min": -10,
+          "max": 2,
+          "ticks": [
+            -10,
+            -8,
+            -6,
+            -4,
+            -2,
+            0,
+            2
+          ],
+          "rows": [
+            {
+              "label": "15 · species rarity",
+              "v": -4.016,
+              "lo": -7.727,
+              "hi": -0.494
+            },
+            {
+              "label": "15 · genus rarity",
+              "v": -4.082,
+              "lo": -7.908,
+              "hi": -0.463
+            },
+            {
+              "label": "10 · species rarity",
+              "v": -4.609,
+              "lo": -8.403,
+              "hi": -0.713
+            },
+            {
+              "label": "10 · genus rarity",
+              "v": -5.27,
+              "lo": -8.819,
+              "hi": -1.756
+            }
+          ],
+          "note": "Both source-equal intervals also negative",
+          "digits": 3
+        },
+        {
+          "letter": "D",
+          "title": "Regional difference in G − E",
+          "sub": "Tropical minus north | 15 genera",
+          "source": "Both weighting schemes",
+          "min": -6,
+          "max": 2,
+          "ticks": [
+            -6,
+            -4,
+            -2,
+            0,
+            2
+          ],
+          "rows": [
+            {
+              "label": "Species · block",
+              "v": -2.758,
+              "lo": -4.817,
+              "hi": -0.71
+            },
+            {
+              "label": "Species · source",
+              "v": -2.523,
+              "lo": -4.426,
+              "hi": -0.757
+            },
+            {
+              "label": "Genus · block",
+              "v": -2.723,
+              "lo": -4.712,
+              "hi": -0.692
+            },
+            {
+              "label": "Genus · source",
+              "v": -2.472,
+              "lo": -4.704,
+              "hi": -0.618
+            }
+          ],
+          "note": "Genus-frame association, not causal selection",
           "digits": 3
         }
       ]
