@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 594" width="1360" height="594" role="img"><title>Rare coverage accounting: shared and one-sided genera</title><desc>Author-review figure from frozen aggregate reports; no new biological analysis.</desc><style>text{font-family:Arial,Helvetica,sans-serif;fill:#18272d}.title{font-size:29px;font-weight:700}.kicker{font-size:15px;font-weight:700;letter-spacing:1px;fill:#47636b}.panel{font-size:20px;font-weight:700}.sub{font-size:14px;fill:#53646b}.body{font-size:15px}.value{font-size:14px;font-variant-numeric:tabular-nums}.tick{font-size:13px;fill:#53646b}.note{font-size:14px;fill:#53646b}</style><rect width="1360" height="594" fill="white"/>
+<text x="32" y="30" class="kicker" text-anchor="start">ARTICLE B   /   FIGURE 3   /   AUTHOR REVIEW</text>
+<text x="32" y="68" class="title" text-anchor="start">Rare coverage accounting: shared and one-sided genera</text>
+<g id="panel-A">
+<text x="32" y="120" class="panel" text-anchor="start">A  Tropical comparisons</text>
+<text x="32" y="145" class="sub" text-anchor="start">106 islands | species-count-matched partition</text>
+<line x1="285.8333333333333" y1="163" x2="285.8333333333333" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="285.8333333333333" y="432" class="tick" text-anchor="middle">−0.15</text>
+<line x1="352.0833333333333" y1="163" x2="352.0833333333333" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="352.0833333333333" y="432" class="tick" text-anchor="middle">−0.07</text>
+<line x1="418.3333333333333" y1="163" x2="418.3333333333333" y2="413" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="418.3333333333333" y="432" class="tick" text-anchor="middle">0.00</text>
+<line x1="484.5833333333333" y1="163" x2="484.5833333333333" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="484.5833333333333" y="432" class="tick" text-anchor="middle">0.07</text>
+<line x1="542" y1="163" x2="542" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="542" y="432" class="tick" text-anchor="middle">0.14</text>
+<line x1="277" y1="413" x2="542" y2="413" stroke="#6a7d82" stroke-width="1" />
+<text x="35" y="230" class="body" text-anchor="start">Total</text>
+<text x="678" y="230" class="value" text-anchor="end">−0.02970</text>
+<line x1="375.90683333333334" y1="225" x2="409.5883333333333" y2="225" stroke="#245d69" stroke-width="2.6" />
+<line x1="375.90683333333334" y1="220" x2="375.90683333333334" y2="230" stroke="#245d69" stroke-width="1.7" />
+<line x1="409.5883333333333" y1="220" x2="409.5883333333333" y2="230" stroke="#245d69" stroke-width="1.7" />
+<circle cx="392.09833333333336" cy="225" r="5.5" fill="#245d69"/>
+<text x="35" y="291" class="body" text-anchor="start">Shared genera</text>
+<text x="678" y="291" class="value" text-anchor="end">0.00945</text>
+<line x1="410.3215" y1="286" x2="442.678" y2="286" stroke="#245d69" stroke-width="2.6" />
+<line x1="410.3215" y1="281" x2="410.3215" y2="291" stroke="#245d69" stroke-width="1.7" />
+<line x1="442.678" y1="281" x2="442.678" y2="291" stroke="#245d69" stroke-width="1.7" />
+<circle cx="426.6808333333333" cy="286" r="5.5" fill="#245d69"/>
+<text x="35" y="352" class="body" text-anchor="start">One-sided genera</text>
+<text x="678" y="352" class="value" text-anchor="end">−0.03914</text>
+<line x1="361.0226666666667" y1="347" x2="407.6096666666666" y2="347" stroke="#245d69" stroke-width="2.6" />
+<line x1="361.0226666666667" y1="342" x2="361.0226666666667" y2="352" stroke="#245d69" stroke-width="1.7" />
+<line x1="407.6096666666666" y1="342" x2="407.6096666666666" y2="352" stroke="#245d69" stroke-width="1.7" />
+<circle cx="383.75966666666665" cy="347" r="5.5" fill="#245d69"/>
+<text x="32" y="451" class="note" text-anchor="start">Island minus source rare support</text>
+<text x="678" y="471" class="sub" text-anchor="end">S10.2 / GENUS_SHAPLEY_MACRO_928</text>
+</g>
+<g id="panel-B">
+<text x="706" y="120" class="panel" text-anchor="start">B  Northern midlatitude comparisons</text>
+<text x="706" y="145" class="sub" text-anchor="start">736 islands | strict donor-eligible partition</text>
+<line x1="959.8333333333334" y1="163" x2="959.8333333333334" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="959.8333333333334" y="432" class="tick" text-anchor="middle">−0.15</text>
+<line x1="1026.0833333333333" y1="163" x2="1026.0833333333333" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="1026.0833333333333" y="432" class="tick" text-anchor="middle">−0.07</text>
+<line x1="1092.3333333333333" y1="163" x2="1092.3333333333333" y2="413" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="1092.3333333333333" y="432" class="tick" text-anchor="middle">0.00</text>
+<line x1="1158.5833333333333" y1="163" x2="1158.5833333333333" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="1158.5833333333333" y="432" class="tick" text-anchor="middle">0.07</text>
+<line x1="1216" y1="163" x2="1216" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="1216" y="432" class="tick" text-anchor="middle">0.14</text>
+<line x1="951" y1="413" x2="1216" y2="413" stroke="#6a7d82" stroke-width="1" />
+<text x="709" y="230" class="body" text-anchor="start">Total</text>
+<text x="1352" y="230" class="value" text-anchor="end">−0.02715</text>
+<line x1="1049.6065" y1="225" x2="1086.9096666666667" y2="225" stroke="#245d69" stroke-width="2.6" />
+<line x1="1049.6065" y1="220" x2="1049.6065" y2="230" stroke="#245d69" stroke-width="1.7" />
+<line x1="1086.9096666666667" y1="220" x2="1086.9096666666667" y2="230" stroke="#245d69" stroke-width="1.7" />
+<circle cx="1068.3508333333334" cy="225" r="5.5" fill="#245d69"/>
+<text x="709" y="291" class="body" text-anchor="start">Shared genera</text>
+<text x="1352" y="291" class="value" text-anchor="end">0.09867</text>
+<line x1="1158.5833333333333" y1="286" x2="1201.7518333333333" y2="286" stroke="#245d69" stroke-width="2.6" />
+<line x1="1158.5833333333333" y1="281" x2="1158.5833333333333" y2="291" stroke="#245d69" stroke-width="1.7" />
+<line x1="1201.7518333333333" y1="281" x2="1201.7518333333333" y2="291" stroke="#245d69" stroke-width="1.7" />
+<circle cx="1179.4918333333333" cy="286" r="5.5" fill="#245d69"/>
+<text x="709" y="352" class="body" text-anchor="start">One-sided genera</text>
+<text x="1352" y="352" class="value" text-anchor="end">−0.12582</text>
+<line x1="962.3685" y1="347" x2="1000.5461666666666" y2="347" stroke="#245d69" stroke-width="2.6" />
+<line x1="962.3685" y1="342" x2="962.3685" y2="352" stroke="#245d69" stroke-width="1.7" />
+<line x1="1000.5461666666666" y1="342" x2="1000.5461666666666" y2="352" stroke="#245d69" stroke-width="1.7" />
+<circle cx="981.1923333333333" cy="347" r="5.5" fill="#245d69"/>
+<text x="706" y="451" class="note" text-anchor="start">Arithmetic attribution, not causal mediation</text>
+<text x="1352" y="471" class="sub" text-anchor="end">S10.2 / GENUS_SHAPLEY_MACRO_928</text>
+</g>
+<line x1="32" y1="481" x2="1328" y2="481" stroke="#c8d3d5" stroke-width="1" />
+<text x="32" y="511" class="note" text-anchor="start">Rare coverage alone, not the rare-minus-common endpoint of Figure 2. Shapley terms sum to the total (rounding).</text>
+<text x="32" y="534" class="note" text-anchor="start">Reported conditional block intervals; shared / one-sided classification uses the full recorded rosters.</text>
+</svg>
