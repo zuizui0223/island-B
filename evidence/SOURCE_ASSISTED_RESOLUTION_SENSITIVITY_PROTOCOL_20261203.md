@@ -10,3 +10,7 @@ The GloNAF/catologue union offers sufficient *candidate* status support under br
 ## Execution
 
 Source implementation 29040dab61f4adec717e2eae9d2dcb7e1fc293a9, [run 47000775375](https://github.com/zuizui0223/island/actions/runs/47000775375) submitted. Provider files, original source archive member hashes, prior GloNAF and status-frame aggregate digests pinned. Replays 4,608 original point estimates and actual previous GloNAF union support before computing any new conditional estimates. Includes all candidate-supported tropical islands, not only the acquisition-optimal 30; no original roster/status changes. No estimate or adoption asserted until readback.
+
+## Execution repair and independent selection boundary
+
+Run 47000775375 failed before analysis, missing historical `gift_floristic_status_match`. Corrected version c7e1518 pins matcher blob and checks helper AST, but run 47001844495 preflight failed for missing `fitz` (installation order). Fixed a91af5b; run 47002316812 passes preflight and authenticated input stages, computation pending at check. Separate [exhaustive original-roster selection envelope](NATIVE_N15_SELECTION_ENVELOPE_RESULT_20261203.md) completed with 48 baseline points replayed, all 43,658 feasible n15 selection-only rare neighbor contrasts negative. It does not cover label errors or substitute for the candidate-assisted bootstrap. No labels changed.
