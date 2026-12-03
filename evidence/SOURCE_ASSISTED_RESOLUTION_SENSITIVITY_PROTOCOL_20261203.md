@@ -14,3 +14,7 @@ Source implementation 29040dab61f4adec717e2eae9d2dcb7e1fc293a9, [run 47000775375
 ## Execution repair and independent selection boundary
 
 Run 47000775375 failed before analysis, missing historical `gift_floristic_status_match`. Corrected version c7e1518 pins matcher blob and checks helper AST, but run 47001844495 preflight failed for missing `fitz` (installation order). Fixed a91af5b; run 47002316812 passes preflight and authenticated input stages, computation pending at check. Separate [exhaustive original-roster selection envelope](NATIVE_N15_SELECTION_ENVELOPE_RESULT_20261203.md) completed with 48 baseline points replayed, all 43,658 feasible n15 selection-only rare neighbor contrasts negative. It does not cover label errors or substitute for the candidate-assisted bootstrap. No labels changed.
+
+## Completed
+
+Corrected run 47002316812 SUCCESS, artifact 15669458402 authenticated. All 4,608 historical points and source support replayed. [Result](SOURCE_ASSISTED_RESOLUTION_SENSITIVITY_RESULT_20261203.md): broad candidate-only selection, 31 islands n15, rare-neighborhood regional N and N−B intervals negative both rarity/grouping definitions; stricter scopes and disputed-native removal below support. No new labels accepted.
