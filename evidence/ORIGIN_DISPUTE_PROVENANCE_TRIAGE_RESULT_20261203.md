@@ -1,6 +1,6 @@
 # Origin-dispute provenance triage and conflict-aware acquisition budget — 3 December 2026
 
-Frozen protocol at 7dd13de94a9597e8cff9f90d189f35d711c01284. First-stage output of [run 47025832791](https://github.com/zuizui0223/island/actions/runs/47025832791), source commit 5cf55b9296dca050f1c0f747f292c003de6d0724. Artifact 15682276366 downloaded, ZIP SHA256 99177358d6bc07db44e26900cd443bec7de97ea336dc570c408fedb8fcb608db, CRC passed. Inner JSON SHA256 814cc9ef05f6623769d387d21f4deb5bf5d53279caa08cff8c8544007b050739. Source union counts and previous sensitivity receipt reproduced exactly. The GIFT source recovery stage is separate and has not yet returned an authenticated output.
+Frozen protocol at 7dd13de94a9597e8cff9f90d189f35d711c01284. First-stage output of [run 47025832791](https://github.com/zuizui0223/island/actions/runs/47025832791), source commit 5cf55b9296dca050f1c0f747f292c003de6d0724. Artifact 15682276366 downloaded, ZIP SHA256 99177358d6bc07db44e26900cd443bec7de97ea336dc570c408fedb8fcb608db, CRC passed. Inner JSON SHA256 814cc9ef05f6623769d387d21f4deb5bf5d53279caa08cff8c8544007b050739. Source union counts and previous sensitivity receipt reproduced exactly. The separate GIFT stage completed and reproduced every triage field; [verified provenance result](ORIGIN_DISPUTE_GIFT_RECOVERY_RESULT_20261203.md).
 
 ## Positive introduced evidence versus documented native
 

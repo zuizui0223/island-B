@@ -17,3 +17,7 @@ Original owner-only source archive reconstructed locally, exact 105740636 bytes 
 ## First-stage result
 
 [Verified provenance triage and conflict-aware budget](ORIGIN_DISPUTE_PROVENANCE_TRIAGE_RESULT_20261203.md), artifact 15682276366. All 100 original disputes reproduced, 48 strongest+catalogue pairs; all-dispute n15/50% minimum external labels 9 after review of 151 currently available candidate labels, total 160. No actual adjudication or origin promotion. GIFT stage remains separate.
+
+## Completed
+
+Both source-replay stages of run 47025832791 succeeded. [Triage and conditional 9-label residual budget](ORIGIN_DISPUTE_PROVENANCE_TRIAGE_RESULT_20261203.md), [GIFT provenance recovery](ORIGIN_DISPUTE_GIFT_RECOVERY_RESULT_20261203.md). All 66 disputes in the fixed public Caribbean acquisition scope matched and retained native-only status under the original source classifier; 34 outside scope not recovered; 47 pairs have a GIFT catalogue citation. No biological origin adjudicated.
