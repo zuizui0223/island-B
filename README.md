@@ -30,6 +30,8 @@ Source-first ancestry remains controlling for data ownership. Migration does not
 - The 18 catalogue-opposed old-native pairs trace to three GIFT native reference IDs; 153 of 154 unresolved catalogue-exotic pairs have fully parsed numeric lists with 58 distinct references. These are evidence-review leads, not verified primary-source assertions or revised biological status.
 - The primary well-resolved tropical native gate is still unmet (15/8/9 after withholding disputed labels; conditional full-candidate support 27/13/13). The conditional native repertoire result remains unchanged. Next: trace bibliography and actual source text, then adjudicate individual statuses inside the authorized source environment.
 
+- [Conflict-resolution capacity audit](evidence/CONFLICT_RESOLUTION_CAPACITY_RESULT_20261204.md): all 24 source-review frames and 48 allocation extrema certified. Conditional n15/50% gate is attainable at 30/13/13 without new external candidate determinations if 165 existing review leads are successfully adjudicated (12–45 disputed, 120–153 previously unresolved). The strongest 48-dispute frame still needs one external determination. No label was adopted; actual support remains 15/8/9 after disputed records are withheld. Prioritize adjudication and label-membership sensitivity rather than further budget expansion.
+
 ## Next steps
 
 1. Completed aggregate audit: 928 island-eligible versus 926 source-comparable floras; the concentration statistic is a distinct colour–form profile-richness ratio. See [cohort and concentration audit](evidence/COHORT_AND_CONCENTRATION_AUDIT_20261202.md).
