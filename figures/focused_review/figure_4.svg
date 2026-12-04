@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="880" viewBox="0 0 1440 880" role="img"><title>Exact disputed-native membership and island-selection envelopes</title><desc>Deterministic minima and maxima, not confidence intervals. All regional rare neighbor-only bounds negative under both rarity definitions and weighting schemes.</desc><style>text{font-family:Arial,Helvetica,sans-serif;fill:#18272d}.kicker{font-size:15px;font-weight:700;letter-spacing:1px;fill:#47636b}.title{font-size:29px;font-weight:700}.sub{font-size:16px;fill:#42565e}.panel{font-size:19px;font-weight:700}.body{font-size:15px}.range{font-size:14px;font-variant-numeric:tabular-nums}.tick{font-size:13px;fill:#53646b}.note{font-size:15px;fill:#42565e}.em{font-size:15px;font-weight:700;fill:#245d69}</style><rect width="1440" height="880" fill="white"/>
+<text x="32" y="32" class="kicker" text-anchor="start">ARTICLE B  /  FIGURE 4  /  AUTHOR REVIEW</text>
+<text x="32" y="69" class="title" text-anchor="start">Regional contrast under disputed native membership and island selection</text>
+<text x="32" y="98" class="sub" text-anchor="start">Tropical minus northern midlatitude (68 originally ≥50% resolved islands); 15 genera</text>
+<text x="32" y="123" class="sub" text-anchor="start">94 disputed records · 35 core-eligible tropical islands · 3,348 island-local configurations · 21,682 admissible island subsets</text>
+<g id="panel-A">
+<text x="32" y="160" class="panel" text-anchor="start">A  Rare neighborhood-only: island minus donor (N)</text>
+<text x="32" y="185" class="sub" text-anchor="start">One-axis increment above exact coverage</text>
+<line x1="252.3" y1="202" x2="252.3" y2="367" stroke="#e0e6e8" stroke-width="1"/>
+<text x="252.3" y="387" class="tick" text-anchor="middle">−8</text>
+<line x1="312.9" y1="202" x2="312.9" y2="367" stroke="#e0e6e8" stroke-width="1"/>
+<text x="312.9" y="387" class="tick" text-anchor="middle">−6</text>
+<line x1="373.5" y1="202" x2="373.5" y2="367" stroke="#e0e6e8" stroke-width="1"/>
+<text x="373.5" y="387" class="tick" text-anchor="middle">−4</text>
+<line x1="434.1" y1="202" x2="434.1" y2="367" stroke="#e0e6e8" stroke-width="1"/>
+<text x="434.1" y="387" class="tick" text-anchor="middle">−2</text>
+<line x1="494.7" y1="202" x2="494.7" y2="367" stroke="#516970" stroke-width="1.7" stroke-dasharray="5 4"/>
+<text x="494.7" y="387" class="tick" text-anchor="middle">0</text>
+<line x1="222" y1="367" x2="525" y2="367" stroke="#849398" stroke-width="1"/>
+<text x="32" y="230" class="body" text-anchor="start">Species rarity · block</text>
+<line x1="273.5618" y1="225" x2="420.008" y2="225" stroke="#245d69" stroke-width="5"/>
+<line x1="273.5618" y1="220" x2="273.5618" y2="230" stroke="#245d69" stroke-width="1.8"/>
+<line x1="420.008" y1="220" x2="420.008" y2="230" stroke="#245d69" stroke-width="1.8"/>
+<text x="719" y="230" class="range" text-anchor="end">−7.30 to −2.47</text>
+<text x="32" y="266" class="body" text-anchor="start">Species rarity · source</text>
+<line x1="267.5017" y1="261" x2="385.469" y2="261" stroke="#245d69" stroke-width="5"/>
+<line x1="267.5017" y1="256" x2="267.5017" y2="266" stroke="#245d69" stroke-width="1.8"/>
+<line x1="385.469" y1="256" x2="385.469" y2="266" stroke="#245d69" stroke-width="1.8"/>
+<text x="719" y="266" class="range" text-anchor="end">−7.50 to −3.60</text>
+<text x="32" y="302" class="body" text-anchor="start">Genus rarity · block</text>
+<line x1="258.7489" y1="297" x2="415.2112" y2="297" stroke="#245d69" stroke-width="5"/>
+<line x1="258.7489" y1="292" x2="258.7489" y2="302" stroke="#245d69" stroke-width="1.8"/>
+<line x1="415.2112" y1="292" x2="415.2112" y2="302" stroke="#245d69" stroke-width="1.8"/>
+<text x="719" y="302" class="range" text-anchor="end">−7.79 to −2.62</text>
+<text x="32" y="338" class="body" text-anchor="start">Genus rarity · source</text>
+<line x1="247.3136" y1="333" x2="371.5541" y2="333" stroke="#245d69" stroke-width="5"/>
+<line x1="247.3136" y1="328" x2="247.3136" y2="338" stroke="#245d69" stroke-width="1.8"/>
+<line x1="371.5541" y1="328" x2="371.5541" y2="338" stroke="#245d69" stroke-width="1.8"/>
+<text x="719" y="338" class="range" text-anchor="end">−8.16 to −4.06</text>
+<text x="373.5" y="411" class="tick" text-anchor="middle">Regional difference (percentage points)</text>
+<text x="32" y="437" class="em" text-anchor="start">All 21,682 subset-specific ranges negative</text>
+</g>
+<g id="panel-B">
+<text x="752" y="160" class="panel" text-anchor="start">B  Rare neighborhood-only: native minus broad (N − B)</text>
+<text x="752" y="185" class="sub" text-anchor="start">One-axis increment above exact coverage</text>
+<line x1="972.3" y1="202" x2="972.3" y2="367" stroke="#e0e6e8" stroke-width="1"/>
+<text x="972.3" y="387" class="tick" text-anchor="middle">−8</text>
+<line x1="1032.9" y1="202" x2="1032.9" y2="367" stroke="#e0e6e8" stroke-width="1"/>
+<text x="1032.9" y="387" class="tick" text-anchor="middle">−6</text>
+<line x1="1093.5" y1="202" x2="1093.5" y2="367" stroke="#e0e6e8" stroke-width="1"/>
+<text x="1093.5" y="387" class="tick" text-anchor="middle">−4</text>
+<line x1="1154.1" y1="202" x2="1154.1" y2="367" stroke="#e0e6e8" stroke-width="1"/>
+<text x="1154.1" y="387" class="tick" text-anchor="middle">−2</text>
+<line x1="1214.7" y1="202" x2="1214.7" y2="367" stroke="#516970" stroke-width="1.7" stroke-dasharray="5 4"/>
+<text x="1214.7" y="387" class="tick" text-anchor="middle">0</text>
+<line x1="942" y1="367" x2="1245" y2="367" stroke="#849398" stroke-width="1"/>
+<text x="752" y="230" class="body" text-anchor="start">Species rarity · block</text>
+<line x1="1071.2029" y1="225" x2="1169.3958" y2="225" stroke="#245d69" stroke-width="5"/>
+<line x1="1071.2029" y1="220" x2="1071.2029" y2="230" stroke="#245d69" stroke-width="1.8"/>
+<line x1="1169.3958" y1="220" x2="1169.3958" y2="230" stroke="#245d69" stroke-width="1.8"/>
+<text x="1439" y="230" class="range" text-anchor="end">−4.74 to −1.50</text>
+<text x="752" y="266" class="body" text-anchor="start">Species rarity · source</text>
+<line x1="1074.6273" y1="261" x2="1162.9783" y2="261" stroke="#245d69" stroke-width="5"/>
+<line x1="1074.6273" y1="256" x2="1074.6273" y2="266" stroke="#245d69" stroke-width="1.8"/>
+<line x1="1162.9783" y1="256" x2="1162.9783" y2="266" stroke="#245d69" stroke-width="1.8"/>
+<text x="1439" y="266" class="range" text-anchor="end">−4.62 to −1.71</text>
+<text x="752" y="302" class="body" text-anchor="start">Genus rarity · block</text>
+<line x1="1074.4656" y1="297" x2="1172.9258" y2="297" stroke="#245d69" stroke-width="5"/>
+<line x1="1074.4656" y1="292" x2="1074.4656" y2="302" stroke="#245d69" stroke-width="1.8"/>
+<line x1="1172.9258" y1="292" x2="1172.9258" y2="302" stroke="#245d69" stroke-width="1.8"/>
+<text x="1439" y="302" class="range" text-anchor="end">−4.63 to −1.38</text>
+<text x="752" y="338" class="body" text-anchor="start">Genus rarity · source</text>
+<line x1="1079.0918" y1="333" x2="1164.321" y2="333" stroke="#245d69" stroke-width="5"/>
+<line x1="1079.0918" y1="328" x2="1079.0918" y2="338" stroke="#245d69" stroke-width="1.8"/>
+<line x1="1164.321" y1="328" x2="1164.321" y2="338" stroke="#245d69" stroke-width="1.8"/>
+<text x="1439" y="338" class="range" text-anchor="end">−4.48 to −1.66</text>
+<text x="1093.5" y="411" class="tick" text-anchor="middle">Regional difference (percentage points)</text>
+<text x="752" y="437" class="em" text-anchor="start">All 21,682 subset-specific ranges negative</text>
+</g>
+<g id="panel-C">
+<text x="32" y="460" class="panel" text-anchor="start">C  Rare exact: island minus donor (N)</text>
+<text x="32" y="485" class="sub" text-anchor="start">Exact profile coverage; expanded horizontal scale</text>
+<line x1="277.0909" y1="502" x2="277.0909" y2="667" stroke="#e0e6e8" stroke-width="1"/>
+<text x="277.0909" y="687" class="tick" text-anchor="middle">−1</text>
+<line x1="345.9545" y1="502" x2="345.9545" y2="667" stroke="#e0e6e8" stroke-width="1"/>
+<text x="345.9545" y="687" class="tick" text-anchor="middle">−0.5</text>
+<line x1="414.8182" y1="502" x2="414.8182" y2="667" stroke="#516970" stroke-width="1.7" stroke-dasharray="5 4"/>
+<text x="414.8182" y="687" class="tick" text-anchor="middle">0</text>
+<line x1="483.6818" y1="502" x2="483.6818" y2="667" stroke="#e0e6e8" stroke-width="1"/>
+<text x="483.6818" y="687" class="tick" text-anchor="middle">0.5</text>
+<line x1="222" y1="667" x2="525" y2="667" stroke="#849398" stroke-width="1"/>
+<text x="32" y="530" class="body" text-anchor="start">Species rarity · block</text>
+<line x1="254.3731" y1="525" x2="371.4391" y2="525" stroke="#7b8790" stroke-width="5"/>
+<line x1="254.3731" y1="520" x2="254.3731" y2="530" stroke="#7b8790" stroke-width="1.8"/>
+<line x1="371.4391" y1="520" x2="371.4391" y2="530" stroke="#7b8790" stroke-width="1.8"/>
+<text x="719" y="530" class="range" text-anchor="end">−1.16 to −0.31</text>
+<text x="32" y="566" class="body" text-anchor="start">Species rarity · source</text>
+<line x1="283.884" y1="561" x2="369.02" y2="561" stroke="#7b8790" stroke-width="5"/>
+<line x1="283.884" y1="556" x2="283.884" y2="566" stroke="#7b8790" stroke-width="1.8"/>
+<line x1="369.02" y1="556" x2="369.02" y2="566" stroke="#7b8790" stroke-width="1.8"/>
+<text x="719" y="566" class="range" text-anchor="end">−0.95 to −0.33</text>
+<text x="32" y="602" class="body" text-anchor="start">Genus rarity · block</text>
+<line x1="286.2528" y1="597" x2="389.9858" y2="597" stroke="#7b8790" stroke-width="5"/>
+<line x1="286.2528" y1="592" x2="286.2528" y2="602" stroke="#7b8790" stroke-width="1.8"/>
+<line x1="389.9858" y1="592" x2="389.9858" y2="602" stroke="#7b8790" stroke-width="1.8"/>
+<text x="719" y="602" class="range" text-anchor="end">−0.93 to −0.18</text>
+<text x="32" y="638" class="body" text-anchor="start">Genus rarity · source</text>
+<line x1="307.1088" y1="633" x2="377.821" y2="633" stroke="#7b8790" stroke-width="5"/>
+<line x1="307.1088" y1="628" x2="307.1088" y2="638" stroke="#7b8790" stroke-width="1.8"/>
+<line x1="377.821" y1="628" x2="377.821" y2="638" stroke="#7b8790" stroke-width="1.8"/>
+<text x="719" y="638" class="range" text-anchor="end">−0.78 to −0.27</text>
+<text x="373.5" y="711" class="tick" text-anchor="middle">Regional difference (percentage points)</text>
+<text x="32" y="737" class="note" text-anchor="start">All 21,682 ranges negative; smaller magnitudes</text>
+</g>
+<g id="panel-D">
+<text x="752" y="460" class="panel" text-anchor="start">D  Rare exact: native minus broad (N − B)</text>
+<text x="752" y="485" class="sub" text-anchor="start">Exact profile coverage; expanded horizontal scale</text>
+<line x1="997.0909" y1="502" x2="997.0909" y2="667" stroke="#e0e6e8" stroke-width="1"/>
+<text x="997.0909" y="687" class="tick" text-anchor="middle">−1</text>
+<line x1="1065.9545" y1="502" x2="1065.9545" y2="667" stroke="#e0e6e8" stroke-width="1"/>
+<text x="1065.9545" y="687" class="tick" text-anchor="middle">−0.5</text>
+<line x1="1134.8182" y1="502" x2="1134.8182" y2="667" stroke="#516970" stroke-width="1.7" stroke-dasharray="5 4"/>
+<text x="1134.8182" y="687" class="tick" text-anchor="middle">0</text>
+<line x1="1203.6818" y1="502" x2="1203.6818" y2="667" stroke="#e0e6e8" stroke-width="1"/>
+<text x="1203.6818" y="687" class="tick" text-anchor="middle">0.5</text>
+<line x1="942" y1="667" x2="1245" y2="667" stroke="#849398" stroke-width="1"/>
+<text x="752" y="530" class="body" text-anchor="start">Species rarity · block</text>
+<line x1="1115.8056" y1="525" x2="1201.1781" y2="525" stroke="#7b8790" stroke-width="5"/>
+<line x1="1115.8056" y1="520" x2="1115.8056" y2="530" stroke="#7b8790" stroke-width="1.8"/>
+<line x1="1201.1781" y1="520" x2="1201.1781" y2="530" stroke="#7b8790" stroke-width="1.8"/>
+<text x="1439" y="530" class="range" text-anchor="end">−0.14 to 0.48</text>
+<text x="752" y="566" class="body" text-anchor="start">Species rarity · source</text>
+<line x1="1137.3116" y1="561" x2="1211.0924" y2="561" stroke="#7b8790" stroke-width="5"/>
+<line x1="1137.3116" y1="556" x2="1137.3116" y2="566" stroke="#7b8790" stroke-width="1.8"/>
+<line x1="1211.0924" y1="556" x2="1211.0924" y2="566" stroke="#7b8790" stroke-width="1.8"/>
+<text x="1439" y="566" class="range" text-anchor="end">0.02 to 0.55</text>
+<text x="752" y="602" class="body" text-anchor="start">Genus rarity · block</text>
+<line x1="1091.8922" y1="597" x2="1193.7874" y2="597" stroke="#7b8790" stroke-width="5"/>
+<line x1="1091.8922" y1="592" x2="1091.8922" y2="602" stroke="#7b8790" stroke-width="1.8"/>
+<line x1="1193.7874" y1="592" x2="1193.7874" y2="602" stroke="#7b8790" stroke-width="1.8"/>
+<text x="1439" y="602" class="range" text-anchor="end">−0.31 to 0.43</text>
+<text x="752" y="638" class="body" text-anchor="start">Genus rarity · source</text>
+<line x1="1094.4007" y1="633" x2="1174.43" y2="633" stroke="#7b8790" stroke-width="5"/>
+<line x1="1094.4007" y1="628" x2="1094.4007" y2="638" stroke="#7b8790" stroke-width="1.8"/>
+<line x1="1174.43" y1="628" x2="1174.43" y2="638" stroke="#7b8790" stroke-width="1.8"/>
+<text x="1439" y="638" class="range" text-anchor="end">−0.29 to 0.29</text>
+<text x="1093.5" y="711" class="tick" text-anchor="middle">Regional difference (percentage points)</text>
+<text x="752" y="737" class="note" text-anchor="start">Paired exact response is not uniformly negative</text>
+</g>
+<line x1="32" y1="774" x2="1408" y2="774" stroke="#c8d3d5" stroke-width="1"/>
+<text x="32" y="802" class="note" text-anchor="start">Lines are exact endpoint-specific minimum–maximum envelopes, not confidence intervals or independent replicates.</text>
+<text x="32" y="825" class="note" text-anchor="start">N: documented-native roster relative to fixed donor; N − B: paired difference from all-recorded roster. North held fixed.</text>
+<text x="32" y="848" class="note" text-anchor="start">Actual tropical ≥50% resolution support is only 15 islands / 8 blocks / 9 sources; the 30/10/10 inference gate remains unmet.</text>
+</svg>
