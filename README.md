@@ -24,6 +24,12 @@ How do the representation of rare floral trait combinations and functional reper
 
 Source-first ancestry remains controlling for data ownership. Migration does not authorize copying protected raw rows, cohort keys, credentials, or third-party material whose redistribution rights have not been established. Do not infer independent replication merely because repositories are separate. The prior A manuscript includes B-related results in its SI and remains an immutable historical review. A separate publication-allocation candidate ([island #377](https://github.com/zuizui0223/island/pull/377)) removes the B-specific numerical sections and tables from A's review surface. The [updated boundary receipt](docs/PUBLICATION_BOUNDARY_20261202.md) records the mapping. Final author-approved allocation, reviewer access and B's own complete SI and final source-robust checks remain pending. Maintain all adverse and insufficient-support results. SI should explain article claims rather than house independent discoveries.
 
+## Current validation state (4 December 2026)
+
+- [Authenticated 24-slot source review workload](evidence/SOURCE_REVIEW_WORKLOAD_RESULT_20261204.md): exact GIFT table-byte replay, 20/20 cross-stage slot equality, 24 certified optima. The full union needs 151 reviewable candidate determinations plus nine external determinations to meet the fixed 30-island/10-block/10-source n15/50% gate after withholding 100 disputed native labels. The alternative minimum-total-label plan requires 107 determinations; the objective and selected islands differ.
+- The 18 catalogue-opposed old-native pairs trace to three GIFT native reference IDs; 153 of 154 unresolved catalogue-exotic pairs have fully parsed numeric lists with 58 distinct references. These are evidence-review leads, not verified primary-source assertions or revised biological status.
+- The primary well-resolved tropical native gate is still unmet (15/8/9 after withholding disputed labels; conditional full-candidate support 27/13/13). The conditional native repertoire result remains unchanged. Next: trace bibliography and actual source text, then adjudicate individual statuses inside the authorized source environment.
+
 ## Next steps
 
 1. Completed aggregate audit: 928 island-eligible versus 926 source-comparable floras; the concentration statistic is a distinct colour–form profile-richness ratio. See [cohort and concentration audit](evidence/COHORT_AND_CONCENTRATION_AUDIT_20261202.md).
