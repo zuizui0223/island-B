@@ -34,6 +34,10 @@ Source-first ancestry remains controlling for data ownership. Migration does not
 
 - **[Exact disputed-native membership sensitivity](evidence/NATIVE_DISPUTED_MEMBERSHIP_ENVELOPE_RESULT_20261204.md):** all 35 core-eligible tropical islands computed exactly; 3,348 island-local membership configurations for 94 of the audited records and all 21,682 group-qualified island subsets. Regional rare neighborhood-only differences (N and N−B) remain negative for both rarity definitions and both weights against either northern reference cohort. This is endpoint-specific deterministic partial identification, not a confidence interval or native-status validation. The actual resolution-qualified primary remains nonestimable. This is the latest biological result; it supersedes further acquisition-budget exploration as the immediate manuscript priority.
 
+- [Catalogue-only linkage](evidence/CATALOGUE_ONLY_LINKAGE_RESULT_20261204.md): 34/34 and 58/58 distinct catalogue numbers linked to verified nonempty bibliography entries; 171 of 172 target treatments have complete numeric reference lists. The separate exact GIFT citation-identity check and individual origin adjudication remain incomplete.
+
+- [Figure S3](figures/author_review/figure_S3.svg) displays 16 authenticated exact sensitivity ranges, separately from inferential cluster intervals. Main scientific conclusion is unchanged; final visual proof remains open.
+
 ## Next steps
 
 1. Completed aggregate audit: 928 island-eligible versus 926 source-comparable floras; the concentration statistic is a distinct colour–form profile-richness ratio. See [cohort and concentration audit](evidence/COHORT_AND_CONCENTRATION_AUDIT_20261202.md).
