@@ -53,6 +53,8 @@ Source-first ancestry remains controlling for data ownership. Migration does not
 
 - [Atomic SC source-recovery audit](evidence/ATOMIC_SC_SOURCE_RECOVERY_RESULT_20261206.md) (6 December): full historical workbook and four previous source packets verified. 23 distinct review leads (not adopted); hypothetical 759→782 SC/SI species, 8→9 species-rare centers, 10→11 genus-rare centers. All 32 prior support panels replayed; no new panel passes the gate even if all leads validate. Stop repeated acquisition of these sources and keep the A–B bridge closed pending materially new evidence.
 
+- [Original experiment source-screen result](evidence/ORIGINAL_EXPERIMENT_SOURCE_SCREEN_RESULT_20261206.md): five screened original studies / eight publicly named candidates yielded zero exact B matches. Gran Sabana supplement unavailable; Paraguaná text contains one missing-atomic name mention, not a validated experimental state. No new panel reaches the original gate even optimistically. Broad source-first discovery closed; pursue target-led evidence only when justified. No new fit or adopted label.
+
 ## Next steps
 
 1. Focused author-review manuscript, methods, discussion and four main figures are prepared. Review the scientific wording and figure visual proof; historical panels and detailed results remain in the appendix.
