@@ -1,0 +1,454 @@
+{
+  "status": "publisher_or_institutional_metadata_checked_author_review_not_final_submission",
+  "checked_on": "2026-12-05",
+  "source_manuscript_commit": "f97815bdca284f7d5524072f0bd0d3969c37cc74",
+  "original_contextual_doi_count": 16,
+  "additional_source_citation_count": 6,
+  "records": [
+    {
+      "doi": "10.1111/brv.12782",
+      "authors": [
+        "Schrader, J.",
+        "Wright, I. J.",
+        "Kreft, H.",
+        "Westoby, M."
+      ],
+      "year": 2021,
+      "title": "A roadmap to plant functional island biogeography",
+      "journal": "Biological Reviews",
+      "volume": "96",
+      "pages": "2851–2870",
+      "citation": "Schrader, Wright, Kreft & Westoby",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/34423523/",
+      "citation_year": "2021"
+    },
+    {
+      "doi": "10.1038/s41586-023-06305-z",
+      "authors": [
+        "Barajas Barbosa, M. P.",
+        "Craven, D.",
+        "Weigelt, P.",
+        "Denelle, P.",
+        "Otto, R.",
+        "Díaz, S.",
+        "Price, J.",
+        "Fernández-Palacios, J. M.",
+        "Kreft, H."
+      ],
+      "year": 2023,
+      "title": "Assembly of functional diversity in an oceanic island flora",
+      "journal": "Nature",
+      "volume": "619",
+      "pages": "545–550",
+      "citation": "Barajas Barbosa et al.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37438518/",
+      "citation_year": "2023"
+    },
+    {
+      "doi": "10.1111/ecog.05174",
+      "authors": [
+        "König, C.",
+        "Weigelt, P.",
+        "Taylor, A.",
+        "Stein, A.",
+        "Dawson, W.",
+        "Essl, F.",
+        "Pergl, J.",
+        "Pyšek, P.",
+        "van Kleunen, M.",
+        "Winter, M.",
+        "Chatelain, C.",
+        "Wieringa, J. J.",
+        "Krestov, P.",
+        "Kreft, H."
+      ],
+      "year": 2021,
+      "title": "Source pools and disharmony of the world's island floras",
+      "journal": "Ecography",
+      "volume": "44",
+      "pages": "44–55",
+      "citation": "König et al.",
+      "source": "https://nsojournals.onlinelibrary.wiley.com/doi/full/10.1111/ecog.05174",
+      "citation_year": "2021"
+    },
+    {
+      "doi": "10.1111/jbi.14703",
+      "authors": [
+        "Schrader, J.",
+        "Wright, I. J.",
+        "Kreft, H.",
+        "Dixon, K.",
+        "Gallagher, R. V.",
+        "Andrew, S. C.",
+        "Weigelt, P.",
+        "Westoby, M."
+      ],
+      "year": 2024,
+      "title": "Trait filtering in island floras: A conceptual framework",
+      "journal": "Journal of Biogeography",
+      "volume": "51",
+      "pages": "1596–1606",
+      "citation": "Schrader et al.",
+      "source": "https://onlinelibrary.wiley.com/doi/full/10.1111/jbi.14703",
+      "citation_year": "2024"
+    },
+    {
+      "doi": "10.1111/nph.15776",
+      "authors": [
+        "Taylor, A.",
+        "Weigelt, P.",
+        "König, C.",
+        "Zotz, G.",
+        "Kreft, H."
+      ],
+      "year": 2019,
+      "title": "Island disharmony revisited using orchids as a model group",
+      "journal": "New Phytologist",
+      "volume": "223",
+      "pages": "597–606",
+      "citation": "Taylor, Weigelt, König, Zotz & Kreft",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/30848492/",
+      "citation_year": "2019"
+    },
+    {
+      "doi": "10.1111/jbi.14751",
+      "authors": [
+        "Trethowan, L. A.",
+        "Jennings, L.",
+        "Bramley, G.",
+        "Briggs, M.",
+        "Clark, R.",
+        "Dawson, S.",
+        "Fontaine, M.",
+        "Heatubun, C.",
+        "Lewis, G.",
+        "Lucas, E.",
+        "Moore, A.",
+        "Pearce, L.",
+        "Puglisi, C.",
+        "Utteridge, T. M. A.",
+        "Wanma, J.",
+        "Rustiami, H."
+      ],
+      "year": 2024,
+      "title": "Island area, isolation and climate effects upon flower traits in a megadiverse archipelago",
+      "journal": "Journal of Biogeography",
+      "volume": "51",
+      "pages": "1659–1669",
+      "citation": "Trethowan et al.",
+      "source": "https://doi.org/10.1111/jbi.14751",
+      "citation_year": "2024"
+    },
+    {
+      "doi": "10.1111/nph.20234",
+      "authors": [
+        "Zell, A. N.",
+        "Miranda, C. H.",
+        "Grady, E. L.",
+        "Grossenbacher, D. L.",
+        "Igić, B."
+      ],
+      "year": 2025,
+      "title": "Island colonization in flowering plants is determined by the interplay of breeding system, lifespan, floral symmetry, and arrival opportunity",
+      "journal": "New Phytologist",
+      "volume": "245",
+      "pages": "420–432",
+      "citation": "Zell, Miranda, Grady, Grossenbacher & Igić",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/39517112/",
+      "citation_year": "2025"
+    },
+    {
+      "doi": "10.1111/geb.13507",
+      "authors": [
+        "Hanz, D. M.",
+        "Cutts, V.",
+        "Barajas-Barbosa, M. P.",
+        "Algar, A. C.",
+        "Beierkuhnlein, C.",
+        "Fernández-Palacios, J.-M.",
+        "Field, R.",
+        "Kreft, H.",
+        "Steinbauer, M. J.",
+        "Weigelt, P.",
+        "Irl, S. D. H."
+      ],
+      "year": 2022,
+      "title": "Climatic and biogeographical drivers of functional diversity in the flora of the Canary Islands",
+      "journal": "Global Ecology and Biogeography",
+      "volume": "31",
+      "pages": "1313–1331",
+      "citation": "Hanz et al.",
+      "source": "https://onlinelibrary.wiley.com/doi/full/10.1111/geb.13507",
+      "citation_year": "2022"
+    },
+    {
+      "doi": "10.1111/nph.70551",
+      "authors": [
+        "Schrader, J."
+      ],
+      "year": 2026,
+      "title": "Trait-based island biogeography as a tool for studying future ecological communities",
+      "journal": "New Phytologist",
+      "volume": "249",
+      "pages": "751–757",
+      "citation": "Schrader",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40908507/",
+      "citation_year": "2026"
+    },
+    {
+      "doi": "10.1111/ele.70223",
+      "authors": [
+        "Schrader, J.",
+        "Coleman, D.",
+        "Zelený, D.",
+        "Kreft, H.",
+        "Westoby, M."
+      ],
+      "year": 2025,
+      "title": "Resurveyed island vegetation reveals that species colonisation and extinction probabilities are linked to traits",
+      "journal": "Ecology Letters",
+      "volume": "28",
+      "pages": "e70223",
+      "citation": "Schrader, Coleman, Zelený, Kreft & Westoby",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41086352/",
+      "citation_year": "2025"
+    },
+    {
+      "doi": "10.1111/nph.19389",
+      "authors": [
+        "López-Martínez, A. M.",
+        "Magallón, S.",
+        "von Balthazar, M.",
+        "Schönenberger, J.",
+        "Sauquet, H.",
+        "Chartier, M."
+      ],
+      "year": 2024,
+      "title": "Angiosperm flowers reached their highest morphological diversity early in their evolutionary history",
+      "journal": "New Phytologist",
+      "volume": "241",
+      "pages": "1348–1360",
+      "citation": "López-Martínez et al.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/38029781/",
+      "citation_year": "2024"
+    },
+    {
+      "doi": "10.1111/1365-2435.14340",
+      "authors": [
+        "Lanuza, J. B.",
+        "Rader, R.",
+        "Stavert, J.",
+        "Kendall, L. K.",
+        "Saunders, M. E.",
+        "Bartomeus, I."
+      ],
+      "year": 2023,
+      "title": "Covariation among reproductive traits in flowering plants shapes their interactions with pollinators",
+      "journal": "Functional Ecology",
+      "volume": "37",
+      "pages": "2072–2084",
+      "citation": "Lanuza et al.",
+      "source": "https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2435.14340",
+      "citation_year": "2023"
+    },
+    {
+      "doi": "10.1038/s41477-026-02358-w",
+      "authors": [
+        "Zhang, C.",
+        "Zhang, Q.",
+        "Sun, X.",
+        "Wang, R.",
+        "Wang, H.",
+        "Zheng, P."
+      ],
+      "year": 2026,
+      "title": "Biogeographical variation of angiosperm taxonomic traits exhibits a globally consistent structure",
+      "journal": "Nature Plants",
+      "volume": "12",
+      "pages": "1707–1724",
+      "citation": "Zhang et al.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42618802/",
+      "citation_year": "2026"
+    },
+    {
+      "doi": "10.1073/pnas.1317625111",
+      "authors": [
+        "Mouillot, D.",
+        "Villéger, S.",
+        "Parravicini, V.",
+        "Kulbicki, M.",
+        "Arias-González, J. E.",
+        "Bender, M.",
+        "Chabanet, P.",
+        "Floeter, S. R.",
+        "Friedlander, A.",
+        "Vigliola, L.",
+        "Bellwood, D. R."
+      ],
+      "year": 2014,
+      "title": "Functional over-redundancy and high functional vulnerability in global fish faunas on tropical reefs",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "volume": "111",
+      "pages": "13757–13762",
+      "citation": "Mouillot et al.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/25225388/",
+      "citation_year": "2014"
+    },
+    {
+      "doi": "10.1016/j.tree.2017.02.002",
+      "authors": [
+        "Violle, C.",
+        "Thuiller, W.",
+        "Mouquet, N.",
+        "Munoz, F.",
+        "Kraft, N. J. B.",
+        "Cadotte, M. W.",
+        "Livingstone, S. W.",
+        "Mouillot, D."
+      ],
+      "year": 2017,
+      "title": "Functional rarity: The ecology of outliers",
+      "journal": "Trends in Ecology & Evolution",
+      "volume": "32",
+      "pages": "356–367",
+      "citation": "Violle et al.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/28389103/",
+      "citation_year": "2017"
+    },
+    {
+      "doi": "10.1111/geb.70131",
+      "authors": [
+        "Grenié, M.",
+        "Bruelheide, H.",
+        "Dawson, W.",
+        "Essl, F.",
+        "van Kleunen, M.",
+        "Kühn, I.",
+        "Kreft, H.",
+        "Pyšek, P.",
+        "Weigelt, P.",
+        "Winter, M."
+      ],
+      "year": 2025,
+      "title": "Gaps in global alien plant trait data and how to fill them",
+      "journal": "Global Ecology and Biogeography",
+      "volume": "34",
+      "pages": "e70131",
+      "citation": "Grenié et al.",
+      "source": "https://ucrisportal.univie.ac.at/en/publications/gaps-in-global-alien-plant-trait-data-and-how-to-fill-them/",
+      "citation_year": "2025"
+    },
+    {
+      "doi": "10.1111/jbi.13623",
+      "authors": [
+        "Weigelt, P.",
+        "König, C.",
+        "Kreft, H."
+      ],
+      "year": 2020,
+      "title": "GIFT – A Global Inventory of Floras and Traits for macroecology and biogeography",
+      "journal": "Journal of Biogeography",
+      "volume": "47",
+      "pages": "16–43",
+      "citation": "Weigelt, König & Kreft",
+      "source": "https://gift.uni-goettingen.de/",
+      "citation_year": "2020"
+    },
+    {
+      "doi": "10.1111/2041-210x.14213",
+      "authors": [
+        "Denelle, P.",
+        "Weigelt, P.",
+        "Kreft, H."
+      ],
+      "year": 2023,
+      "title": "GIFT—An R package to access the Global Inventory of Floras and Traits",
+      "journal": "Methods in Ecology and Evolution",
+      "volume": "14",
+      "pages": "2738–2748",
+      "citation": "Denelle, Weigelt & Kreft",
+      "source": "https://biogeomacro.github.io/GIFT/",
+      "citation_year": "2023"
+    },
+    {
+      "doi": "10.1002/ecy.70245",
+      "authors": [
+        "Davis, A. J. S.",
+        "Dawson, W.",
+        "Essl, F.",
+        "Kreft, H.",
+        "Lenzner, B.",
+        "Pergl, J.",
+        "Pyšek, P.",
+        "Weigelt, P.",
+        "Winter, M.",
+        "van Kleunen, M."
+      ],
+      "year": 2025,
+      "title": "The updated Global Naturalized Alien Flora (GloNAF 2.0) database",
+      "journal": "Ecology",
+      "volume": "106",
+      "pages": "e70245",
+      "citation": "Davis et al.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41195458/",
+      "citation_year": "2025b"
+    },
+    {
+      "doi": "10.5281/zenodo.17105725",
+      "authors": [
+        "Davis, A. J. S.",
+        "Dawson, W.",
+        "Essl, F.",
+        "Kreft, H.",
+        "Pergl, J.",
+        "Pyšek, P.",
+        "Weigelt, P.",
+        "Winter, M.",
+        "van Kleunen, M."
+      ],
+      "year": 2025,
+      "title": "Global Naturalized Alien Flora (GloNAF). Open access data to support research on understanding global plant invasions",
+      "journal": "Zenodo",
+      "volume": "version 2.02",
+      "pages": "dataset v3",
+      "citation": "Davis et al.",
+      "source": "https://zenodo.org/records/17105725",
+      "citation_year": "2025a"
+    },
+    {
+      "doi": "10.5479/si.0081024X.98.1",
+      "authors": [
+        "Acevedo-Rodríguez, P.",
+        "Strong, M. T."
+      ],
+      "year": 2012,
+      "title": "Catalogue of Seed Plants of the West Indies (eds.)",
+      "journal": "Smithsonian Contributions to Botany",
+      "volume": "98",
+      "pages": "",
+      "citation": "Acevedo-Rodríguez & Strong",
+      "source": "https://repository.si.edu/items/37dbc0f4-4836-4303-841b-b0c149022462",
+      "citation_year": "2012"
+    },
+    {
+      "doi": "10.34885/egs6-cp24",
+      "authors": [
+        "Govaerts, R."
+      ],
+      "year": 2026,
+      "title": "World Checklist of Vascular Plants (WCVP) – v16 4th June 2026",
+      "journal": "Royal Botanic Gardens, Kew",
+      "volume": "v16",
+      "pages": "dataset",
+      "citation": "Govaerts",
+      "source": "https://kew.iro.bl.uk/entities/product/998399a0-4b87-4a93-8303-6abc8a2de281",
+      "citation_year": "2026"
+    }
+  ],
+  "limits": [
+    "Metadata check, not full-text critical appraisal or copyright clearance.",
+    "Original GBIF download scope and individual GIFT primary references, exact historical GIFT donor version, trait-source bibliography and rights must still be reconciled.",
+    "WCVP v16 is cited for the reconstructed sensitivity only; no assignment of that version to the missing historical ledger.",
+    "Davis et al. 2025a is dataset, 2025b data paper; dataset and paper authors differ."
+  ]
+}

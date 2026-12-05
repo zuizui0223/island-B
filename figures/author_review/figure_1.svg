@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 979" width="1360" height="979" role="img"><title>Nominal diversity and profile recurrence</title><desc>Author-review figure from frozen aggregate reports; no new biological analysis.</desc><style>text{font-family:Arial,Helvetica,sans-serif;fill:#18272d}.title{font-size:29px;font-weight:700}.kicker{font-size:15px;font-weight:700;letter-spacing:1px;fill:#47636b}.panel{font-size:20px;font-weight:700}.sub{font-size:14px;fill:#53646b}.body{font-size:15px}.value{font-size:14px;font-variant-numeric:tabular-nums}.tick{font-size:13px;fill:#53646b}.note{font-size:14px;fill:#53646b}</style><rect width="1360" height="979" fill="white"/>
+<text x="32" y="30" class="kicker" text-anchor="start">ARTICLE B   /   FIGURE 1   /   AUTHOR REVIEW</text>
+<text x="32" y="68" class="title" text-anchor="start">Nominal diversity and profile recurrence</text>
+<g id="panel-A">
+<text x="32" y="120" class="panel" text-anchor="start">A  Marginal nominal Q</text>
+<text x="32" y="145" class="sub" text-anchor="start">North midlatitude | 743 islands / 53 blocks</text>
+<line x1="277" y1="163" x2="277" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="277" y="432" class="tick" text-anchor="middle">−0.05</text>
+<line x1="387.41666666666663" y1="163" x2="387.41666666666663" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="387.41666666666663" y="432" class="tick" text-anchor="middle">−0.025</text>
+<line x1="497.8333333333333" y1="163" x2="497.8333333333333" y2="413" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="497.8333333333333" y="432" class="tick" text-anchor="middle">0</text>
+<line x1="277" y1="413" x2="542" y2="413" stroke="#6a7d82" stroke-width="1" />
+<text x="35" y="260.5" class="body" text-anchor="start">Block-equal</text>
+<text x="678" y="260.5" class="value" text-anchor="end">−0.02571</text>
+<line x1="334.1075" y1="255.5" x2="431.23" y2="255.5" stroke="#245d69" stroke-width="2.6" />
+<line x1="334.1075" y1="250.5" x2="334.1075" y2="260.5" stroke="#245d69" stroke-width="1.7" />
+<line x1="431.23" y1="250.5" x2="431.23" y2="260.5" stroke="#245d69" stroke-width="1.7" />
+<circle cx="384.28083333333336" cy="255.5" r="5.5" fill="#245d69"/>
+<text x="35" y="321.5" class="body" text-anchor="start">First-source-equal</text>
+<text x="678" y="321.5" class="value" text-anchor="end">−0.01746</text>
+<circle cx="420.71833333333336" cy="316.5" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="32" y="451" class="note" text-anchor="start">Island minus candidate source</text>
+<text x="678" y="471" class="sub" text-anchor="end">S10a</text>
+</g>
+<g id="panel-B">
+<text x="706" y="120" class="panel" text-anchor="start">B  Joint nominal Q</text>
+<text x="706" y="145" class="sub" text-anchor="start">North midlatitude | same reported cohort</text>
+<line x1="951" y1="163" x2="951" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="951" y="432" class="tick" text-anchor="middle">−0.05</text>
+<line x1="1061.4166666666667" y1="163" x2="1061.4166666666667" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="1061.4166666666667" y="432" class="tick" text-anchor="middle">−0.025</text>
+<line x1="1171.8333333333333" y1="163" x2="1171.8333333333333" y2="413" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="1171.8333333333333" y="432" class="tick" text-anchor="middle">0</text>
+<line x1="951" y1="413" x2="1216" y2="413" stroke="#6a7d82" stroke-width="1" />
+<text x="709" y="260.5" class="body" text-anchor="start">Block-equal</text>
+<text x="1352" y="260.5" class="value" text-anchor="end">−0.01420</text>
+<line x1="1075.1525" y1="255.5" x2="1141.4908333333333" y2="255.5" stroke="#245d69" stroke-width="2.6" />
+<line x1="1075.1525" y1="250.5" x2="1075.1525" y2="260.5" stroke="#245d69" stroke-width="1.7" />
+<line x1="1141.4908333333333" y1="250.5" x2="1141.4908333333333" y2="260.5" stroke="#245d69" stroke-width="1.7" />
+<circle cx="1109.1166666666666" cy="255.5" r="5.5" fill="#245d69"/>
+<text x="709" y="321.5" class="body" text-anchor="start">First-source-equal</text>
+<text x="1352" y="321.5" class="value" text-anchor="end">−0.00985</text>
+<circle cx="1128.3291666666667" cy="316.5" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="706" y="451" class="note" text-anchor="start">Island minus candidate source</text>
+<text x="1352" y="471" class="sub" text-anchor="end">S10a</text>
+</g>
+<g id="panel-C">
+<text x="32" y="505" class="panel" text-anchor="start">C  Open-radial flower share</text>
+<text x="32" y="530" class="sub" text-anchor="start">North midlatitude | same reported cohort</text>
+<line x1="306.44444444444446" y1="548" x2="306.44444444444446" y2="798" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="306.44444444444446" y="817" class="tick" text-anchor="middle">0</text>
+<line x1="424.22222222222223" y1="548" x2="424.22222222222223" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="424.22222222222223" y="817" class="tick" text-anchor="middle">0.04</text>
+<line x1="542" y1="548" x2="542" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="542" y="817" class="tick" text-anchor="middle">0.08</text>
+<line x1="277" y1="798" x2="542" y2="798" stroke="#6a7d82" stroke-width="1" />
+<text x="35" y="645.5" class="body" text-anchor="start">Block-equal</text>
+<text x="678" y="645.5" class="value" text-anchor="end">0.04582</text>
+<line x1="375.845" y1="640.5" x2="505.3711111111111" y2="640.5" stroke="#245d69" stroke-width="2.6" />
+<line x1="375.845" y1="635.5" x2="375.845" y2="645.5" stroke="#245d69" stroke-width="1.7" />
+<line x1="505.3711111111111" y1="635.5" x2="505.3711111111111" y2="645.5" stroke="#245d69" stroke-width="1.7" />
+<circle cx="441.3588888888889" cy="640.5" r="5.5" fill="#245d69"/>
+<text x="35" y="706.5" class="body" text-anchor="start">First-source-equal</text>
+<text x="678" y="706.5" class="value" text-anchor="end">0.02904</text>
+<circle cx="391.9511111111111" cy="701.5" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="32" y="836" class="note" text-anchor="start">Island minus candidate source</text>
+<text x="678" y="856" class="sub" text-anchor="end">S10a</text>
+</g>
+<g id="panel-D">
+<text x="706" y="505" class="panel" text-anchor="start">D  Pairwise repertoire recurrence</text>
+<text x="706" y="530" class="sub" text-anchor="start">2,000 sampled island pairs | descriptive medians</text>
+<line x1="951" y1="548" x2="951" y2="798" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="951" y="817" class="tick" text-anchor="middle">0</text>
+<line x1="1064.5714285714287" y1="548" x2="1064.5714285714287" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="1064.5714285714287" y="817" class="tick" text-anchor="middle">0.15</text>
+<line x1="1178.142857142857" y1="548" x2="1178.142857142857" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="1178.142857142857" y="817" class="tick" text-anchor="middle">0.3</text>
+<line x1="951" y1="798" x2="1216" y2="798" stroke="#6a7d82" stroke-width="1" />
+<text x="709" y="615" class="body" text-anchor="start">Species Jaccard</text>
+<text x="1352" y="615" class="value" text-anchor="end">0.0350</text>
+<circle cx="977.5" cy="610" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="709" y="676" class="body" text-anchor="start">Profile Jaccard</text>
+<text x="1352" y="676" class="value" text-anchor="end">0.2845</text>
+<circle cx="1166.4071428571428" cy="671" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="709" y="737" class="body" text-anchor="start">Profiles: shared taxa removed</text>
+<text x="1352" y="737" class="value" text-anchor="end">0.2124</text>
+<circle cx="1111.817142857143" cy="732" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="706" y="836" class="note" text-anchor="start">Distinct from a convergence test</text>
+<text x="1352" y="856" class="sub" text-anchor="end">S10.1</text>
+</g>
+<line x1="32" y1="866" x2="1328" y2="866" stroke="#c8d3d5" stroke-width="1" />
+<text x="32" y="896" class="note" text-anchor="start">Recorded colour, form and symmetry; candidate source pools, not known ancestors.</text>
+<text x="32" y="919" class="note" text-anchor="start">Filled points: reported conditional intervals. Open points: reported point estimates only.</text>
+</svg>

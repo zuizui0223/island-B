@@ -1,0 +1,1056 @@
+{
+  "schema_version": 1,
+  "source": "evidence/PRSB_SOURCE_EXCERPT_S10_S12_2.md and docs/CLAIM_ALLOCATION_AND_FIGURES.md; original scope and intervals retained; evidence/SAME_K_GENUS_IDENTITY_20261202.md and evidence/ALTERNATIVE_DONOR_RESULT_20261202.md for Figure S1; evidence/NATIVE_STATUS_FRAME_RESULT_20261202.md for Figure S2",
+  "source_revision": "52ba23c549904631bfb8607f7461f1d0ecf20423",
+  "status": "author-review aggregate graphics; five historical main figures and S1–S2 from authenticated new anonymous aggregates; no raw rows or inference by rendering",
+  "figures": [
+    {
+      "n": 1,
+      "title": "Nominal diversity and profile recurrence",
+      "notes": [
+        "Recorded colour, form and symmetry; candidate source pools, not known ancestors.",
+        "Filled points: reported conditional intervals. Open points: reported point estimates only."
+      ],
+      "panels": [
+        {
+          "letter": "A",
+          "title": "Marginal nominal Q",
+          "sub": "North midlatitude | 743 islands / 53 blocks",
+          "source": "S10a",
+          "min": -0.05,
+          "max": 0.01,
+          "ticks": [
+            -0.05,
+            -0.025,
+            0
+          ],
+          "rows": [
+            {
+              "label": "Block-equal",
+              "v": -0.02571,
+              "lo": -0.03707,
+              "hi": -0.01508
+            },
+            {
+              "label": "First-source-equal",
+              "v": -0.01746,
+              "lo": null,
+              "hi": null
+            }
+          ],
+          "note": "Island minus candidate source",
+          "digits": 5
+        },
+        {
+          "letter": "B",
+          "title": "Joint nominal Q",
+          "sub": "North midlatitude | same reported cohort",
+          "source": "S10a",
+          "min": -0.05,
+          "max": 0.01,
+          "ticks": [
+            -0.05,
+            -0.025,
+            0
+          ],
+          "rows": [
+            {
+              "label": "Block-equal",
+              "v": -0.0142,
+              "lo": -0.02189,
+              "hi": -0.00687
+            },
+            {
+              "label": "First-source-equal",
+              "v": -0.00985,
+              "lo": null,
+              "hi": null
+            }
+          ],
+          "note": "Island minus candidate source",
+          "digits": 5
+        },
+        {
+          "letter": "C",
+          "title": "Open-radial flower share",
+          "sub": "North midlatitude | same reported cohort",
+          "source": "S10a",
+          "min": -0.01,
+          "max": 0.08,
+          "ticks": [
+            0,
+            0.04,
+            0.08
+          ],
+          "rows": [
+            {
+              "label": "Block-equal",
+              "v": 0.04582,
+              "lo": 0.02357,
+              "hi": 0.06756
+            },
+            {
+              "label": "First-source-equal",
+              "v": 0.02904,
+              "lo": null,
+              "hi": null
+            }
+          ],
+          "note": "Island minus candidate source",
+          "digits": 5
+        },
+        {
+          "letter": "D",
+          "title": "Pairwise repertoire recurrence",
+          "sub": "2,000 sampled island pairs | descriptive medians",
+          "source": "S10.1",
+          "min": 0,
+          "max": 0.35,
+          "ticks": [
+            0,
+            0.15,
+            0.3
+          ],
+          "rows": [
+            {
+              "label": "Species Jaccard",
+              "v": 0.035,
+              "lo": null,
+              "hi": null
+            },
+            {
+              "label": "Profile Jaccard",
+              "v": 0.2845,
+              "lo": null,
+              "hi": null
+            },
+            {
+              "label": "Profiles: shared taxa removed",
+              "v": 0.2124,
+              "lo": null,
+              "hi": null
+            }
+          ],
+          "note": "Distinct from a convergence test",
+          "digits": 4
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Rare-minus-common coverage depends on the comparison frame",
+      "notes": [
+        "Different cohorts and k in A–C: do not interpret their differences as paired attenuation or equivalence.",
+        "Intervals are the reported conditional block intervals; panel D is a paired scope sensitivity."
+      ],
+      "panels": [
+        {
+          "letter": "A",
+          "title": "Equal 15 genera and species",
+          "sub": "Focal-name-excluded candidate sources",
+          "source": "S10b",
+          "min": -0.065,
+          "max": 0.055,
+          "ticks": [
+            -0.06,
+            -0.03,
+            0,
+            0.03
+          ],
+          "rows": [
+            {
+              "label": "Tropical (106)",
+              "v": -0.03669,
+              "lo": -0.05308,
+              "hi": -0.01896
+            },
+            {
+              "label": "North midlatitude (742)",
+              "v": -0.02694,
+              "lo": -0.04257,
+              "hi": -0.01153
+            },
+            {
+              "label": "Southern (26)",
+              "v": -0.00879,
+              "lo": -0.03587,
+              "hi": 0.01868
+            }
+          ],
+          "note": "Rare-minus-common gap",
+          "digits": 5
+        },
+        {
+          "letter": "B",
+          "title": "Identical genus identities",
+          "sub": "Tropical only | distinct conditional cohorts",
+          "source": "S10b",
+          "min": -0.065,
+          "max": 0.055,
+          "ticks": [
+            -0.06,
+            -0.03,
+            0,
+            0.03
+          ],
+          "rows": [
+            {
+              "label": "Same five genera (81)",
+              "v": 0.00261,
+              "lo": -0.01579,
+              "hi": 0.01982
+            },
+            {
+              "label": "Same eight genera (50)",
+              "v": 0.00914,
+              "lo": -0.01475,
+              "hi": 0.03532
+            }
+          ],
+          "note": "Not the proposed paired same-k test",
+          "digits": 5
+        },
+        {
+          "letter": "C",
+          "title": "Literal-native scope",
+          "sub": "15 genera and species | reduced support",
+          "source": "S10b",
+          "min": -0.065,
+          "max": 0.055,
+          "ticks": [
+            -0.06,
+            -0.03,
+            0,
+            0.03
+          ],
+          "rows": [
+            {
+              "label": "North midlatitude (67)",
+              "v": 0.01276,
+              "lo": -0.01511,
+              "hi": 0.03674
+            },
+            {
+              "label": "Tropical (17)",
+              "v": -0.00865,
+              "lo": -0.04995,
+              "hi": 0.02809
+            }
+          ],
+          "note": "No general native deficit established",
+          "digits": 5
+        },
+        {
+          "letter": "D",
+          "title": "Regional-native compatibility",
+          "sub": "Northern paired same-island change",
+          "source": "S10.2 / WCVP audit",
+          "min": -0.065,
+          "max": 0.055,
+          "ticks": [
+            -0.06,
+            -0.03,
+            0,
+            0.03
+          ],
+          "rows": [
+            {
+              "label": "WCVP minus all",
+              "v": 0.02256,
+              "lo": 0.01186,
+              "hi": 0.03462
+            }
+          ],
+          "note": "Scope sensitivity, not introduction effect",
+          "digits": 5
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Rare coverage accounting: shared and one-sided genera",
+      "notes": [
+        "Rare coverage alone, not the rare-minus-common endpoint of Figure 2. Shapley terms sum to the total (rounding).",
+        "Reported conditional block intervals; shared / one-sided classification uses the full recorded rosters."
+      ],
+      "panels": [
+        {
+          "letter": "A",
+          "title": "Tropical comparisons",
+          "sub": "106 islands | species-count-matched partition",
+          "source": "S10.2 / GENUS_SHAPLEY_MACRO_928",
+          "min": -0.16,
+          "max": 0.14,
+          "ticks": [
+            -0.15,
+            -0.075,
+            0,
+            0.075,
+            0.14
+          ],
+          "rows": [
+            {
+              "label": "Total",
+              "v": -0.0297,
+              "lo": -0.04803,
+              "hi": -0.0099
+            },
+            {
+              "label": "Shared genera",
+              "v": 0.00945,
+              "lo": -0.00907,
+              "hi": 0.02756
+            },
+            {
+              "label": "One-sided genera",
+              "v": -0.03914,
+              "lo": -0.06488,
+              "hi": -0.01214
+            }
+          ],
+          "note": "Island minus source rare support",
+          "digits": 5
+        },
+        {
+          "letter": "B",
+          "title": "Northern midlatitude comparisons",
+          "sub": "736 islands | strict donor-eligible partition",
+          "source": "S10.2 / GENUS_SHAPLEY_MACRO_928",
+          "min": -0.16,
+          "max": 0.14,
+          "ticks": [
+            -0.15,
+            -0.075,
+            0,
+            0.075,
+            0.14
+          ],
+          "rows": [
+            {
+              "label": "Total",
+              "v": -0.02715,
+              "lo": -0.04837,
+              "hi": -0.00614
+            },
+            {
+              "label": "Shared genera",
+              "v": 0.09867,
+              "lo": 0.075,
+              "hi": 0.12387
+            },
+            {
+              "label": "One-sided genera",
+              "v": -0.12582,
+              "lo": -0.14713,
+              "hi": -0.10391
+            }
+          ],
+          "note": "Arithmetic attribution, not causal mediation",
+          "digits": 5
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Repertoire mismatch, systematic distance and reference dependence",
+      "notes": [
+        "Panel A: pointwise intervals; neither primary genus-grade Holm test passed. Panel B: post-result residual (Holm .028).",
+        "Panel C: exact accounting without separate component intervals. Panel D: percentage-point scale."
+      ],
+      "panels": [
+        {
+          "letter": "A",
+          "title": "Balanced mismatch, tropical − north",
+          "sub": "k = 5 disjoint | primary Holm .102 / .088",
+          "source": "S11a",
+          "min": -0.02,
+          "max": 0.2,
+          "ticks": [
+            0,
+            0.05,
+            0.1,
+            0.15,
+            0.2
+          ],
+          "rows": [
+            {
+              "label": "Colour × form",
+              "v": 0.13458,
+              "lo": 0.099908,
+              "hi": 0.169181
+            },
+            {
+              "label": "Symmetry × depth",
+              "v": 0.129073,
+              "lo": 0.106249,
+              "hi": 0.150335
+            }
+          ],
+          "note": "Not a directional depletion measure",
+          "digits": 6
+        },
+        {
+          "letter": "B",
+          "title": "Systematic symmetry–depth distance",
+          "sub": "1,579 north / 670 tropical islands",
+          "source": "S11b",
+          "min": -0.01,
+          "max": 0.07,
+          "ticks": [
+            0,
+            0.02,
+            0.04,
+            0.06
+          ],
+          "rows": [
+            {
+              "label": "Observed contrast",
+              "v": 0.03884,
+              "lo": 0.021211,
+              "hi": 0.058194
+            },
+            {
+              "label": "Genus-grade expectation",
+              "v": 0.025879,
+              "lo": null,
+              "hi": null
+            },
+            {
+              "label": "Residual",
+              "v": 0.012962,
+              "lo": 0.007163,
+              "hi": 0.018836
+            }
+          ],
+          "note": "Post-result; origin/grade sensitive",
+          "digits": 6
+        },
+        {
+          "letter": "C",
+          "title": "Systematic contrast partition",
+          "sub": "Tropical − north | geographic-block weighting",
+          "source": "S11.2",
+          "min": 0,
+          "max": 0.05,
+          "ticks": [
+            0,
+            0.01,
+            0.02,
+            0.03,
+            0.04,
+            0.05
+          ],
+          "rows": [
+            {
+              "label": "Directional mean",
+              "v": 0.016069,
+              "lo": null,
+              "hi": null
+            },
+            {
+              "label": "Among-island heterogeneity",
+              "v": 0.022771,
+              "lo": null,
+              "hi": null
+            },
+            {
+              "label": "Sum (observed)",
+              "v": 0.03884,
+              "lo": null,
+              "hi": null
+            }
+          ],
+          "note": "Accounting, not separately tested",
+          "digits": 6
+        },
+        {
+          "letter": "D",
+          "title": "First-ranked − pooled source gamma",
+          "sub": "Same islands and matched sample sizes",
+          "source": "S11c",
+          "min": -1.2,
+          "max": 2.1,
+          "ticks": [
+            -1,
+            0,
+            1,
+            2
+          ],
+          "rows": [
+            {
+              "label": "North",
+              "v": 1.424,
+              "lo": 0.939,
+              "hi": 1.9
+            },
+            {
+              "label": "Tropical",
+              "v": -0.608,
+              "lo": -0.924,
+              "hi": -0.266
+            }
+          ],
+          "note": "Gamma diversity difference (pp)",
+          "digits": 3
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Conditional prediction and carrier completeness",
+      "notes": [
+        "Prediction uses known genera, not an oracle-free assembly forecast. Seeds are not independent replications.",
+        "Panel D is a descriptive ordered accounting; all four-axis primary residual tests failed."
+      ],
+      "panels": [
+        {
+          "letter": "A",
+          "title": "Coverage-adjusted isolation slopes",
+          "sub": "North MI (742); tropical marginal Q (105)",
+          "source": "S10c",
+          "min": -0.025,
+          "max": 0.04,
+          "ticks": [
+            -0.02,
+            0,
+            0.02,
+            0.04
+          ],
+          "rows": [
+            {
+              "label": "North excess MI",
+              "v": 0.02003,
+              "lo": 0.00825,
+              "hi": 0.0318
+            },
+            {
+              "label": "Tropical marginal Q",
+              "v": -0.01108,
+              "lo": -0.01661,
+              "hi": -0.00555
+            }
+          ],
+          "note": "Different metrics; BY .02353 / .00850",
+          "digits": 5
+        },
+        {
+          "letter": "B",
+          "title": "Observed and predicted slopes",
+          "sub": "Earlier held-out-species analysis; known genera",
+          "source": "S12a",
+          "min": -0.025,
+          "max": 0.04,
+          "ticks": [
+            -0.02,
+            0,
+            0.02,
+            0.04
+          ],
+          "rows": [
+            {
+              "label": "North: observed",
+              "v": 0.02003,
+              "lo": null,
+              "hi": null
+            },
+            {
+              "label": "North: seed 1",
+              "v": 0.00979,
+              "lo": null,
+              "hi": null
+            },
+            {
+              "label": "North: seed 2",
+              "v": 0.00862,
+              "lo": null,
+              "hi": null
+            },
+            {
+              "label": "Tropics: observed",
+              "v": -0.01108,
+              "lo": null,
+              "hi": null
+            },
+            {
+              "label": "Tropics: seed 1",
+              "v": -0.00444,
+              "lo": null,
+              "hi": null
+            },
+            {
+              "label": "Tropics: seed 2",
+              "v": -0.00399,
+              "lo": null,
+              "hi": null
+            }
+          ],
+          "note": "Point values; tropical forecast range spans 0",
+          "digits": 5
+        },
+        {
+          "letter": "C",
+          "title": "MSE reduction versus baseline",
+          "sub": "Earlier held-out-species analysis",
+          "source": "S12a",
+          "min": 0,
+          "max": 65,
+          "ticks": [
+            0,
+            20,
+            40,
+            60
+          ],
+          "rows": [
+            {
+              "label": "North: seed 1",
+              "v": 54.6,
+              "lo": null,
+              "hi": null
+            },
+            {
+              "label": "North: seed 2",
+              "v": 51.2,
+              "lo": null,
+              "hi": null
+            },
+            {
+              "label": "Tropics: seed 1",
+              "v": 53,
+              "lo": null,
+              "hi": null
+            },
+            {
+              "label": "Tropics: seed 2",
+              "v": 49.5,
+              "lo": null,
+              "hi": null
+            }
+          ],
+          "note": "Percent reduction; no interval reported",
+          "digits": 1
+        },
+        {
+          "letter": "D",
+          "title": "Four-axis carrier restriction",
+          "sub": "Tropical radial-minus-bilateral deep contrast",
+          "source": "S10.4",
+          "min": -0.14,
+          "max": 0.15,
+          "ticks": [
+            -0.1,
+            0,
+            0.1
+          ],
+          "rows": [
+            {
+              "label": "Broad contrast",
+              "v": 0.122974,
+              "lo": null,
+              "hi": null
+            },
+            {
+              "label": "Island eligibility component",
+              "v": -0.048012,
+              "lo": null,
+              "hi": null
+            },
+            {
+              "label": "Target-carrier component",
+              "v": -0.103593,
+              "lo": null,
+              "hi": null
+            },
+            {
+              "label": "Donor-carrier component",
+              "v": -0.058031,
+              "lo": null,
+              "hi": null
+            },
+            {
+              "label": "Complete-carrier contrast",
+              "v": -0.086662,
+              "lo": null,
+              "hi": null
+            }
+          ],
+          "note": "Endpoint change and ordered components",
+          "digits": 6
+        }
+      ]
+    },
+    {
+      "n": "S1",
+      "title": "Shared-genus sampling frame and mainland-reference sensitivity",
+      "notes": [
+        "All estimates in percentage points; conditional 95% intervals; same source data, not independent biological replications.",
+        "Primary five-genus family: 0/2 passed. Eight-genus and regional contrasts are post-result diagnostics."
+      ],
+      "panels": [
+        {
+          "letter": "A",
+          "title": "Prespecified five-genus primary",
+          "sub": "Broad recorded flora | matched minus unrestricted",
+          "source": "Same-k run 46810006361",
+          "min": -4,
+          "max": 6,
+          "ticks": [
+            -4,
+            -2,
+            0,
+            2,
+            4,
+            6
+          ],
+          "rows": [
+            {
+              "label": "North · block (733)",
+              "v": -0.0736,
+              "lo": -1.4976,
+              "hi": 1.303
+            },
+            {
+              "label": "North · source (733)",
+              "v": -0.1358,
+              "lo": -1.3887,
+              "hi": 1.0832
+            },
+            {
+              "label": "Tropics · block (81)",
+              "v": 2.0562,
+              "lo": -0.2948,
+              "hi": 4.2423
+            },
+            {
+              "label": "Tropics · source (81)",
+              "v": 2.5391,
+              "lo": -0.3472,
+              "hi": 4.9424
+            }
+          ],
+          "note": "Holm: north .5725; tropics .064",
+          "digits": 3
+        },
+        {
+          "letter": "B",
+          "title": "Alternative donor robustness",
+          "sub": "Same 46 tropical islands | eight genera",
+          "source": "Alternative donor run 46814463832",
+          "min": -2,
+          "max": 10,
+          "ticks": [
+            -2,
+            0,
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "rows": [
+            {
+              "label": "Pooled 5 · block",
+              "v": 3.965,
+              "lo": 0.798,
+              "hi": 7.247
+            },
+            {
+              "label": "Ranks 2–5 · block",
+              "v": 4.053,
+              "lo": 0.865,
+              "hi": 7.315
+            },
+            {
+              "label": "Pooled 5 · source",
+              "v": 4.573,
+              "lo": 0.506,
+              "hi": 8.206
+            },
+            {
+              "label": "Ranks 2–5 · source",
+              "v": 4.797,
+              "lo": 0.535,
+              "hi": 8.546
+            }
+          ],
+          "note": "Nearest-only: seven islands; not estimable",
+          "digits": 3
+        },
+        {
+          "letter": "C",
+          "title": "Donor-side absolute coverage",
+          "sub": "Same 46 tropical islands | eight genera, block",
+          "source": "Exact raw expectation",
+          "min": -8,
+          "max": 8,
+          "ticks": [
+            -8,
+            -4,
+            0,
+            4,
+            8
+          ],
+          "rows": [
+            {
+              "label": "Rare · pooled 5",
+              "v": -3.308,
+              "lo": -5.629,
+              "hi": -1.095
+            },
+            {
+              "label": "Rare · ranks 2–5",
+              "v": -3.883,
+              "lo": -6.022,
+              "hi": -1.741
+            },
+            {
+              "label": "Common · pooled 5",
+              "v": 2.979,
+              "lo": 0.508,
+              "hi": 5.619
+            },
+            {
+              "label": "Common · ranks 2–5",
+              "v": 2.92,
+              "lo": 0.313,
+              "hi": 5.63
+            }
+          ],
+          "note": "Shared frame minus unrestricted donor frame",
+          "digits": 3
+        },
+        {
+          "letter": "D",
+          "title": "Regional contrast",
+          "sub": "Tropical minus north | broad rosters, eight genera",
+          "source": "Joint cluster resampling",
+          "min": -2,
+          "max": 10,
+          "ticks": [
+            -2,
+            0,
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "rows": [
+            {
+              "label": "Pooled full · block",
+              "v": 4.672,
+              "lo": 1.13,
+              "hi": 8.295
+            },
+            {
+              "label": "Pooled full · source",
+              "v": 4.873,
+              "lo": 0.669,
+              "hi": 9.1
+            },
+            {
+              "label": "Ranks 2–5 · block",
+              "v": 4.69,
+              "lo": 0.901,
+              "hi": 8.364
+            },
+            {
+              "label": "Ranks 2–5 · source",
+              "v": 5.116,
+              "lo": 0.654,
+              "hi": 9.231
+            }
+          ],
+          "note": "Post-result; not a new confirmatory interaction",
+          "digits": 3
+        }
+      ]
+    },
+    {
+      "n": "S2",
+      "title": "Documented native genus frame and regional differences",
+      "notes": [
+        "All effects are percentage points; same eligible island and donor within each four-frame comparison.",
+        "Conditional, post-result comparisons; status ascertainment is incomplete. Not causal native filtering."
+      ],
+      "panels": [
+        {
+          "letter": "A",
+          "title": "Northern midlatitude",
+          "sub": "82 islands | 15 genera | species rarity",
+          "source": "Native status-frame run 46842429800",
+          "min": -6,
+          "max": 4,
+          "ticks": [
+            -6,
+            -4,
+            -2,
+            0,
+            2,
+            4
+          ],
+          "rows": [
+            {
+              "label": "B  All recorded",
+              "v": -1.035,
+              "lo": -2.827,
+              "hi": 0.761
+            },
+            {
+              "label": "E  Known introduced excluded",
+              "v": -0.622,
+              "lo": -2.465,
+              "hi": 1.206
+            },
+            {
+              "label": "G  Documented-native genera",
+              "v": 0.524,
+              "lo": -1.58,
+              "hi": 2.663
+            },
+            {
+              "label": "N  Documented native",
+              "v": 0.759,
+              "lo": -1.495,
+              "hi": 3.126
+            }
+          ],
+          "note": "Absolute rare neighbor-only support",
+          "digits": 3
+        },
+        {
+          "letter": "B",
+          "title": "Tropical",
+          "sub": "36 islands | 15 genera | species rarity",
+          "source": "Native status-frame run 46842429800",
+          "min": -8,
+          "max": 4,
+          "ticks": [
+            -8,
+            -6,
+            -4,
+            -2,
+            0,
+            2,
+            4
+          ],
+          "rows": [
+            {
+              "label": "B  All recorded",
+              "v": -1.574,
+              "lo": -4.311,
+              "hi": 1.174
+            },
+            {
+              "label": "E  Known introduced excluded",
+              "v": -1.731,
+              "lo": -4.325,
+              "hi": 0.999
+            },
+            {
+              "label": "G  Documented-native genera",
+              "v": -3.344,
+              "lo": -5.978,
+              "hi": -0.783
+            },
+            {
+              "label": "N  Documented native",
+              "v": -3.257,
+              "lo": -5.927,
+              "hi": -0.62
+            }
+          ],
+          "note": "Absolute rare neighbor-only support",
+          "digits": 3
+        },
+        {
+          "letter": "C",
+          "title": "Direct regional difference in N",
+          "sub": "Tropical minus north | block-equal",
+          "source": "Joint cluster intervals",
+          "min": -10,
+          "max": 2,
+          "ticks": [
+            -10,
+            -8,
+            -6,
+            -4,
+            -2,
+            0,
+            2
+          ],
+          "rows": [
+            {
+              "label": "15 · species rarity",
+              "v": -4.016,
+              "lo": -7.727,
+              "hi": -0.494
+            },
+            {
+              "label": "15 · genus rarity",
+              "v": -4.082,
+              "lo": -7.908,
+              "hi": -0.463
+            },
+            {
+              "label": "10 · species rarity",
+              "v": -4.609,
+              "lo": -8.403,
+              "hi": -0.713
+            },
+            {
+              "label": "10 · genus rarity",
+              "v": -5.27,
+              "lo": -8.819,
+              "hi": -1.756
+            }
+          ],
+          "note": "Both source-equal intervals also negative",
+          "digits": 3
+        },
+        {
+          "letter": "D",
+          "title": "Regional difference in G − E",
+          "sub": "Tropical minus north | 15 genera",
+          "source": "Both weighting schemes",
+          "min": -6,
+          "max": 2,
+          "ticks": [
+            -6,
+            -4,
+            -2,
+            0,
+            2
+          ],
+          "rows": [
+            {
+              "label": "Species · block",
+              "v": -2.758,
+              "lo": -4.817,
+              "hi": -0.71
+            },
+            {
+              "label": "Species · source",
+              "v": -2.523,
+              "lo": -4.426,
+              "hi": -0.757
+            },
+            {
+              "label": "Genus · block",
+              "v": -2.723,
+              "lo": -4.712,
+              "hi": -0.692
+            },
+            {
+              "label": "Genus · source",
+              "v": -2.472,
+              "lo": -4.704,
+              "hi": -0.618
+            }
+          ],
+          "note": "Genus-frame association, not causal selection",
+          "digits": 3
+        }
+      ]
+    }
+  ]
+}

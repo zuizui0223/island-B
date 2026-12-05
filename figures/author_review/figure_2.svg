@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 979" width="1360" height="979" role="img"><title>Rare-minus-common coverage depends on the comparison frame</title><desc>Author-review figure from frozen aggregate reports; no new biological analysis.</desc><style>text{font-family:Arial,Helvetica,sans-serif;fill:#18272d}.title{font-size:29px;font-weight:700}.kicker{font-size:15px;font-weight:700;letter-spacing:1px;fill:#47636b}.panel{font-size:20px;font-weight:700}.sub{font-size:14px;fill:#53646b}.body{font-size:15px}.value{font-size:14px;font-variant-numeric:tabular-nums}.tick{font-size:13px;fill:#53646b}.note{font-size:14px;fill:#53646b}</style><rect width="1360" height="979" fill="white"/>
+<text x="32" y="30" class="kicker" text-anchor="start">ARTICLE B   /   FIGURE 2   /   AUTHOR REVIEW</text>
+<text x="32" y="68" class="title" text-anchor="start">Rare-minus-common coverage depends on the comparison frame</text>
+<g id="panel-A">
+<text x="32" y="120" class="panel" text-anchor="start">A  Equal 15 genera and species</text>
+<text x="32" y="145" class="sub" text-anchor="start">Focal-name-excluded candidate sources</text>
+<line x1="288.0416666666667" y1="163" x2="288.0416666666667" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="288.0416666666667" y="432" class="tick" text-anchor="middle">−0.06</text>
+<line x1="354.2916666666667" y1="163" x2="354.2916666666667" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="354.2916666666667" y="432" class="tick" text-anchor="middle">−0.03</text>
+<line x1="420.5416666666667" y1="163" x2="420.5416666666667" y2="413" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="420.5416666666667" y="432" class="tick" text-anchor="middle">0</text>
+<line x1="486.7916666666667" y1="163" x2="486.7916666666667" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="486.7916666666667" y="432" class="tick" text-anchor="middle">0.03</text>
+<line x1="277" y1="413" x2="542" y2="413" stroke="#6a7d82" stroke-width="1" />
+<text x="35" y="230" class="body" text-anchor="start">Tropical (106)</text>
+<text x="678" y="230" class="value" text-anchor="end">−0.03669</text>
+<line x1="303.3233333333333" y1="225" x2="378.6716666666667" y2="225" stroke="#245d69" stroke-width="2.6" />
+<line x1="303.3233333333333" y1="220" x2="303.3233333333333" y2="230" stroke="#245d69" stroke-width="1.7" />
+<line x1="378.6716666666667" y1="220" x2="378.6716666666667" y2="230" stroke="#245d69" stroke-width="1.7" />
+<circle cx="339.5179166666667" cy="225" r="5.5" fill="#245d69"/>
+<text x="35" y="291" class="body" text-anchor="start">North midlatitude (742)</text>
+<text x="678" y="291" class="value" text-anchor="end">−0.02694</text>
+<line x1="326.53291666666667" y1="286" x2="395.07958333333335" y2="286" stroke="#245d69" stroke-width="2.6" />
+<line x1="326.53291666666667" y1="281" x2="326.53291666666667" y2="291" stroke="#245d69" stroke-width="1.7" />
+<line x1="395.07958333333335" y1="281" x2="395.07958333333335" y2="291" stroke="#245d69" stroke-width="1.7" />
+<circle cx="361.0491666666667" cy="286" r="5.5" fill="#245d69"/>
+<text x="35" y="352" class="body" text-anchor="start">Southern (26)</text>
+<text x="678" y="352" class="value" text-anchor="end">−0.00879</text>
+<line x1="341.32875" y1="347" x2="461.79333333333335" y2="347" stroke="#245d69" stroke-width="2.6" />
+<line x1="341.32875" y1="342" x2="341.32875" y2="352" stroke="#245d69" stroke-width="1.7" />
+<line x1="461.79333333333335" y1="342" x2="461.79333333333335" y2="352" stroke="#245d69" stroke-width="1.7" />
+<circle cx="401.1304166666667" cy="347" r="5.5" fill="#245d69"/>
+<text x="32" y="451" class="note" text-anchor="start">Rare-minus-common gap</text>
+<text x="678" y="471" class="sub" text-anchor="end">S10b</text>
+</g>
+<g id="panel-B">
+<text x="706" y="120" class="panel" text-anchor="start">B  Identical genus identities</text>
+<text x="706" y="145" class="sub" text-anchor="start">Tropical only | distinct conditional cohorts</text>
+<line x1="962.0416666666666" y1="163" x2="962.0416666666666" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="962.0416666666666" y="432" class="tick" text-anchor="middle">−0.06</text>
+<line x1="1028.2916666666667" y1="163" x2="1028.2916666666667" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="1028.2916666666667" y="432" class="tick" text-anchor="middle">−0.03</text>
+<line x1="1094.5416666666667" y1="163" x2="1094.5416666666667" y2="413" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="1094.5416666666667" y="432" class="tick" text-anchor="middle">0</text>
+<line x1="1160.7916666666667" y1="163" x2="1160.7916666666667" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="1160.7916666666667" y="432" class="tick" text-anchor="middle">0.03</text>
+<line x1="951" y1="413" x2="1216" y2="413" stroke="#6a7d82" stroke-width="1" />
+<text x="709" y="260.5" class="body" text-anchor="start">Same five genera (81)</text>
+<text x="1352" y="260.5" class="value" text-anchor="end">0.00261</text>
+<line x1="1059.6720833333334" y1="255.5" x2="1138.3108333333334" y2="255.5" stroke="#245d69" stroke-width="2.6" />
+<line x1="1059.6720833333334" y1="250.5" x2="1059.6720833333334" y2="260.5" stroke="#245d69" stroke-width="1.7" />
+<line x1="1138.3108333333334" y1="250.5" x2="1138.3108333333334" y2="260.5" stroke="#245d69" stroke-width="1.7" />
+<circle cx="1100.3054166666666" cy="255.5" r="5.5" fill="#245d69"/>
+<text x="709" y="321.5" class="body" text-anchor="start">Same eight genera (50)</text>
+<text x="1352" y="321.5" class="value" text-anchor="end">0.00914</text>
+<line x1="1061.96875" y1="316.5" x2="1172.54" y2="316.5" stroke="#245d69" stroke-width="2.6" />
+<line x1="1061.96875" y1="311.5" x2="1061.96875" y2="321.5" stroke="#245d69" stroke-width="1.7" />
+<line x1="1172.54" y1="311.5" x2="1172.54" y2="321.5" stroke="#245d69" stroke-width="1.7" />
+<circle cx="1114.7258333333334" cy="316.5" r="5.5" fill="#245d69"/>
+<text x="706" y="451" class="note" text-anchor="start">Not the proposed paired same-k test</text>
+<text x="1352" y="471" class="sub" text-anchor="end">S10b</text>
+</g>
+<g id="panel-C">
+<text x="32" y="505" class="panel" text-anchor="start">C  Literal-native scope</text>
+<text x="32" y="530" class="sub" text-anchor="start">15 genera and species | reduced support</text>
+<line x1="288.0416666666667" y1="548" x2="288.0416666666667" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="288.0416666666667" y="817" class="tick" text-anchor="middle">−0.06</text>
+<line x1="354.2916666666667" y1="548" x2="354.2916666666667" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="354.2916666666667" y="817" class="tick" text-anchor="middle">−0.03</text>
+<line x1="420.5416666666667" y1="548" x2="420.5416666666667" y2="798" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="420.5416666666667" y="817" class="tick" text-anchor="middle">0</text>
+<line x1="486.7916666666667" y1="548" x2="486.7916666666667" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="486.7916666666667" y="817" class="tick" text-anchor="middle">0.03</text>
+<line x1="277" y1="798" x2="542" y2="798" stroke="#6a7d82" stroke-width="1" />
+<text x="35" y="645.5" class="body" text-anchor="start">North midlatitude (67)</text>
+<text x="678" y="645.5" class="value" text-anchor="end">0.01276</text>
+<line x1="387.17375000000004" y1="640.5" x2="501.67583333333334" y2="640.5" stroke="#245d69" stroke-width="2.6" />
+<line x1="387.17375000000004" y1="635.5" x2="387.17375000000004" y2="645.5" stroke="#245d69" stroke-width="1.7" />
+<line x1="501.67583333333334" y1="635.5" x2="501.67583333333334" y2="645.5" stroke="#245d69" stroke-width="1.7" />
+<circle cx="448.72" cy="640.5" r="5.5" fill="#245d69"/>
+<text x="35" y="706.5" class="body" text-anchor="start">Tropical (17)</text>
+<text x="678" y="706.5" class="value" text-anchor="end">−0.00865</text>
+<line x1="310.23541666666665" y1="701.5" x2="482.57375" y2="701.5" stroke="#245d69" stroke-width="2.6" />
+<line x1="310.23541666666665" y1="696.5" x2="310.23541666666665" y2="706.5" stroke="#245d69" stroke-width="1.7" />
+<line x1="482.57375" y1="696.5" x2="482.57375" y2="706.5" stroke="#245d69" stroke-width="1.7" />
+<circle cx="401.43958333333336" cy="701.5" r="5.5" fill="#245d69"/>
+<text x="32" y="836" class="note" text-anchor="start">No general native deficit established</text>
+<text x="678" y="856" class="sub" text-anchor="end">S10b</text>
+</g>
+<g id="panel-D">
+<text x="706" y="505" class="panel" text-anchor="start">D  Regional-native compatibility</text>
+<text x="706" y="530" class="sub" text-anchor="start">Northern paired same-island change</text>
+<line x1="962.0416666666666" y1="548" x2="962.0416666666666" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="962.0416666666666" y="817" class="tick" text-anchor="middle">−0.06</text>
+<line x1="1028.2916666666667" y1="548" x2="1028.2916666666667" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="1028.2916666666667" y="817" class="tick" text-anchor="middle">−0.03</text>
+<line x1="1094.5416666666667" y1="548" x2="1094.5416666666667" y2="798" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="1094.5416666666667" y="817" class="tick" text-anchor="middle">0</text>
+<line x1="1160.7916666666667" y1="548" x2="1160.7916666666667" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="1160.7916666666667" y="817" class="tick" text-anchor="middle">0.03</text>
+<line x1="951" y1="798" x2="1216" y2="798" stroke="#6a7d82" stroke-width="1" />
+<text x="709" y="676" class="body" text-anchor="start">WCVP minus all</text>
+<text x="1352" y="676" class="value" text-anchor="end">0.02256</text>
+<line x1="1120.7325" y1="671" x2="1170.9941666666666" y2="671" stroke="#245d69" stroke-width="2.6" />
+<line x1="1120.7325" y1="666" x2="1120.7325" y2="676" stroke="#245d69" stroke-width="1.7" />
+<line x1="1170.9941666666666" y1="666" x2="1170.9941666666666" y2="676" stroke="#245d69" stroke-width="1.7" />
+<circle cx="1144.3616666666667" cy="671" r="5.5" fill="#245d69"/>
+<text x="706" y="836" class="note" text-anchor="start">Scope sensitivity, not introduction effect</text>
+<text x="1352" y="856" class="sub" text-anchor="end">S10.2 / WCVP audit</text>
+</g>
+<line x1="32" y1="866" x2="1328" y2="866" stroke="#c8d3d5" stroke-width="1" />
+<text x="32" y="896" class="note" text-anchor="start">Different cohorts and k in A–C: do not interpret their differences as paired attenuation or equivalence.</text>
+<text x="32" y="919" class="note" text-anchor="start">Intervals are the reported conditional block intervals; panel D is a paired scope sensitivity.</text>
+</svg>
