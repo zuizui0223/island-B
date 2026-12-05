@@ -356,3 +356,7 @@ Reproduce the focused SVGs with `node scripts/render_focused_review_figures.mjs 
 ## Editorial table verification (5 December 2026)
 
 All 20 numbered table blocks (157 body rows) were fetched back from the committed supplement and compared character-for-character with the corresponding tables at the fixed source commit. All 20 matched, including uncertainty limits, unsupported panels and original headings. The separate four-row figure index is not a numerical source table. See [table provenance](../provenance/FOCUSED_SI_TABLE_MAP_20261205.json). The Shapley paragraph above is a separately checked transcription of the archived detailed results, not a 21st table or new fit.
+
+## Data source and release boundary
+
+See the [source and accessibility register](../docs/B_DATA_ACCESSIBILITY_GATE_20261205.md) and [publisher metadata ledger](../provenance/B_REFERENCE_METADATA_20261205.json). The 20 numbered source tables remain unchanged. GIFT's database and package references do not replace the required primary checklist references; exact donor version/reference recovery, GBIF attribution and selected trait-source rights remain open.
