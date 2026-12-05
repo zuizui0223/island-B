@@ -57,6 +57,8 @@ Source-first ancestry remains controlling for data ownership. Migration does not
 
 - [Target-led atomic SC acquisition](evidence/TARGET_LED_ATOMIC_SC_ACQUISITION_RESULT_20261206.md): unique-species MILP minima certified at 3/11 (n10 focal/both) and 14/31 (n15 focal/both); all plans meet 30/10/10 assuming successful determinations. No state adopted, private queue not generated. Prior 23 leads not subtracted. Check actual source overlap before acquisition.
 
+- [Target-aware source feasibility](evidence/TARGET_SC_SOURCE_FEASIBILITY_RESULT_20261206.md): full Ferrer workbook verified, 23 archived leads reduced to 14 after conflicting/partial evidence review screen, none newly added. Four useful leads in either n15 frame; certified focal plan 1 review + 13 additional species, both-side 2 + 29. No state adopted, no private queue generated.
+
 ## Next steps
 
 1. Focused author-review manuscript, methods, discussion and four main figures are prepared. Review the scientific wording and figure visual proof; historical panels and detailed results remain in the appendix.
