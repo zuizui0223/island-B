@@ -11,6 +11,8 @@ How do the representation of rare floral trait combinations and functional reper
 ## Start here
 
 - [Author-review manuscript](manuscript/MANUSCRIPT_AUTHOR_REVIEW.md) — current author-review derivative of [island #376](https://github.com/zuizui0223/island/pull/376).
+- [Supporting information, 11 notes and 20 source-verified tables](manuscript/SUPPLEMENTARY_INFORMATION_AUTHOR_REVIEW.md) — [table provenance](provenance/FOCUSED_SI_TABLE_MAP_20261205.json).
+- [Literature and novelty audit](docs/LITERATURE_NOVELTY_AUDIT_20261205.md) — targeted comparison with 17 prior studies/reviews, including the 2026 global trait-spectrum study.
 - [Four focused main figures](figures/focused_review/) — [focused captions and reproduction](manuscript/FOCUSED_FIGURE_CAPTIONS.md).
 - [Detailed evidence appendix](manuscript/DETAILED_RESULTS_EVIDENCE_APPENDIX.md) and [historical figures](figures/author_review/) — all original estimates, adverse results and earlier figure renderings retained.
 - [Claim allocation and prospective validation](docs/CLAIM_ALLOCATION_AND_FIGURES.md) — historical evidence ledger, with the latest four-figure allocation appended.
@@ -44,8 +46,8 @@ Source-first ancestry remains controlling for data ownership. Migration does not
 1. Focused author-review manuscript, methods, discussion and four main figures are prepared. Review the scientific wording and figure visual proof; historical panels and detailed results remain in the appendix.
 2. Preserve the failed original five-genus test and actual 15/8/9 post-withholding status gate. No further acquisition-budget variants without new adjudicated evidence.
 3. Perform owner-only review of original status evidence. Catalogue-only linkage succeeded, but GIFT citation identity and individual determinations remain incomplete; do not export protected pair records.
-4. Complete the independent literature/novelty and source-specific rights checks, final SI, Article A/B allocation and author review. Journal of Biogeography remains a working candidate; no submission or author approval.
+4. Targeted literature/novelty review and structured SI are prepared (20/20 table blocks and 157/157 rows exactly matched to source reports). Complete the full bibliography, SI visual/typesetting proof, source-specific rights checks, Article A/B allocation and author review. Journal of Biogeography Research Article remains a working candidate; no submission or author approval.
 
-The migrated source wording is preserved in the pinned history and evidence excerpt. This review branch corrects the denominator description and defines the concentration endpoint from original archived results. Bibliographic details have not been independently reverified during migration; the working references and novelty claims require review. The prospective conditional genus-frame analysis ran in island; no submission, protected source release or permission change occurred. The original migrated plot plan now has a deterministic aggregate review rendering.
+The migrated source wording is preserved in the pinned history and evidence excerpt. This review branch corrects the denominator description and defines the concentration endpoint from original archived results. The 5 December targeted literature audit checked publisher/index records; final bibliographic formatting, complete critical review and source rights remain open. The prospective conditional genus-frame analysis ran in island; no submission, protected source release or permission change occurred. The original migrated plot plan now has a deterministic aggregate review rendering.
 
 Original draft frozen at `961eed3cf8624010f7d76d22c29c30b2340a7a4f`. Further Article B writing and figure preparation belong here rather than the old draft branch.

@@ -102,5 +102,13 @@
       "rows": 2
     }
   ],
-  "scope": "verbatim table blocks from verified reports; not new fits"
+  "scope": "verbatim table blocks from verified reports; not new fits",
+  "verification": {
+    "verified_on": "2026-12-05",
+    "verified_supplement_blob": "baf051f3d41be32b633546352b54dbd31ef54667",
+    "table_blocks_exactly_matched": 20,
+    "body_rows": 157,
+    "excluded_editorial_figure_index": true,
+    "method": "Read-back comparison of complete table text to corresponding report blocks at source_commit; no re-estimation."
+  }
 }

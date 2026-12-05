@@ -4,7 +4,7 @@ Companion to *Taxonomic composition and the representation of rare floral trait 
 
 ## Reading guide and conventions
 
-Main Figures 1–4 use the geometry, prospective same-genus, documented-native frame and disputed-membership analyses respectively. Supplementary Notes S1–S10 provide definitions and supporting tables. Intervals in the source reports are conditional cluster-resampling intervals; they are not simultaneous bounds unless explicitly identified as deterministic membership envelopes. Different cohorts, endpoint units and rarity definitions cannot be pooled. Source groups and geographic blocks are alternative weighting/grouping schemes, not independent biological replicates. The original same-five-genus family failed both planned slots. The actual ≥50% tropical resolved-status gate remains unmet (17/8/9 on the original frame; 15/8/9 after withholding disputes). The 30/10/10 rule is an analysis eligibility criterion, not a test of biological nativeness.
+Main Figures 1–4 use the geometry, prospective same-genus, documented-native frame and disputed-membership analyses respectively. Supplementary Notes S1–S10 provide definitions and 20 supporting tables; Note S11 retains additional archived diagnostics and adverse outcomes. Intervals in the source reports are conditional cluster-resampling intervals; they are not simultaneous bounds unless explicitly identified as deterministic membership envelopes. Different cohorts, endpoint units and rarity definitions cannot be pooled. Source groups and geographic blocks are alternative weighting/grouping schemes, not independent biological replicates. The original same-five-genus family failed both planned slots. The actual ≥50% tropical resolved-status gate remains unmet (17/8/9 on the original frame; 15/8/9 after withholding disputes). The 30/10/10 rule is an analysis eligibility criterion, not a test of biological nativeness.
 
 ## Note S1. Original carrier and source eligibility
 
@@ -337,6 +337,10 @@ The [full detailed evidence appendix](DETAILED_RESULTS_EVIDENCE_APPENDIX.md) pre
 - [WCVP regional-compatible reconstruction](../evidence/WCVP_V16_RECONSTRUCTION_RESULT_20261202.md): regional range compatibility is not literal focal-island nativeness; old restricted resolved ledger not recovered.
 - [Historical source excerpt](../evidence/PRSB_SOURCE_EXCERPT_S10_S12_2.md): older mismatch, diversity, prediction and four-axis analyses, including the failed families. The separate Article A and FD publication boundaries remain as specified in [allocation](../docs/PUBLICATION_BOUNDARY_20261202.md).
 
+### Distinct rare-only Shapley accounting
+
+The historical 30-species-per-side rare-only partition (not the rare-minus-common or same-k bridge endpoint) gave total/shared/one-sided contrasts of −0.02970 [−0.04803,−0.00990], +0.00945 [−0.00907,0.02756], and −0.03914 [−0.06488,−0.01214] in the tropical cohort. In northern midlatitude (736 islands), the corresponding values were −0.02715 [−0.04837,−0.00614], +0.09867 [0.07500,0.12387], and −0.12582 [−0.14713,−0.10391]. These are original fractional coverage units and block intervals; source-equal estimates retain the reported component signs. Shared genera offset part of the one-sided deficit in the observed partition; the tropical shared contribution is uncertain. The values reproduce the earlier [detailed results](DETAILED_RESULTS_EVIDENCE_APPENDIX.md), [historical Figure 3](../figures/author_review/figure_3.svg) and [source allocation ledger](../docs/CLAIM_ALLOCATION_AND_FIGURES.md). This partition cannot rescue the prospective same-five-genus test or identify the causal loss of genera.
+
 ## Figure and reproducibility index
 
 | Main figure | Support | Reproducibility |
@@ -348,3 +352,7 @@ The [full detailed evidence appendix](DETAILED_RESULTS_EVIDENCE_APPENDIX.md) pre
 
 Reproduce the focused SVGs with `node scripts/render_focused_review_figures.mjs --check`. The [focused captions](FOCUSED_FIGURE_CAPTIONS.md) define the figure estimands. [Historical figures and captions](FIGURE_CAPTIONS.md) remain available for author review; those files are not yet the final journal supplementary figure numbering. Source code, aggregate artifact digests and protected replay receipts are linked in the source reports. This document is an editorial extraction of previously reported aggregates, not an independent rerun of protected input data. The original records must remain in the authorized source environment until their specific release permissions are established.
 
+
+## Editorial table verification (5 December 2026)
+
+All 20 numbered table blocks (157 body rows) were fetched back from the committed supplement and compared character-for-character with the corresponding tables at the fixed source commit. All 20 matched, including uncertainty limits, unsupported panels and original headings. The separate four-row figure index is not a numerical source table. See [table provenance](../provenance/FOCUSED_SI_TABLE_MAP_20261205.json). The Shapley paragraph above is a separately checked transcription of the archived detailed results, not a 21st table or new fit.
