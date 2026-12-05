@@ -51,6 +51,8 @@ Source-first ancestry remains controlling for data ownership. Migration does not
 
 - **[A–B bridge evidence boundary](evidence/ARTICLE_A_B_SC_SIDE_ACCOUNTING_RESULT_20261205.md):** side accounting authenticated; all 288 prior SC coefficients reproduced exactly. The narrow northern species-rare exact association is present in the focal measured-genus and measured-species rosters, not supported in the original unrestricted focal roster. Paired selection changes do not pass the dual-weight sign rule; no corresponding neighborhood association or causal reproductive mediation. Bridge retained once in B's Discussion/SI as exploratory support; targeted sequence closed pending genuinely improved data. Original A/B publication claims unchanged.
 
+- [Atomic SC source-recovery audit](evidence/ATOMIC_SC_SOURCE_RECOVERY_RESULT_20261206.md) (6 December): full historical workbook and four previous source packets verified. 23 distinct review leads (not adopted); hypothetical 759→782 SC/SI species, 8→9 species-rare centers, 10→11 genus-rare centers. All 32 prior support panels replayed; no new panel passes the gate even if all leads validate. Stop repeated acquisition of these sources and keep the A–B bridge closed pending materially new evidence.
+
 ## Next steps
 
 1. Focused author-review manuscript, methods, discussion and four main figures are prepared. Review the scientific wording and figure visual proof; historical panels and detailed results remain in the appendix.
