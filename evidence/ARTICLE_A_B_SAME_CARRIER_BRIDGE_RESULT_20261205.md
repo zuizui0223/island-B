@@ -12,7 +12,7 @@ Each cell is islands/blocks/first-donor groups. Focal = focal triple+SC roster w
 |---|---:|---:|---:|---:|---:|
 | North B | 10 | 742/52/65 | 740/51/64 | 740/51/64 | 80.0% |
 | North B | 15 | 742/52/65 | 731/51/63 | 728/51/63 | 80.2% |
-| North N | 10 | see receipt | 78/18/23 | 78/18/23 | 75.8% |
+| North N | 10 | 88/21/24 | 78/18/23 | 78/18/23 | 75.8% |
 | North N | 15 | 82/18/23 | 74/17/22 | 74/17/22 | 75.8% |
 | Tropical B | 10 | 106/42/36 | 100/40/33 | 77/32/24 | 38.1% |
 | Tropical B | 15 | 106/42/36 | 76/36/29 | 50/20/16 | 40.6% |
@@ -45,3 +45,8 @@ For example, northern broad n15 focal-only SC coefficients for species-rare neig
 A's trait-frequency/isolation and B's categorical repertoire endpoints are related but not interchangeable. The present common-carrier experiment does **not** establish that reproductive assurance mediates a decline in rare-neighborhood representation with isolation. It suggests a limited hypothesis that the compatibility distribution relates to exact rare combinations in northern broad recorded assemblages, while B's neighborhood result is not accounted for by this measured compatibility bridge. This is exploratory, conditional on direct SC documentation, and cannot exclude mating-system, autonomous-selfing, other reproductive pathways, shared taxonomy, or missingness. The SC predictor and floral coverage are constructed from the same rosters; Jaccard conditioning is not a causal taxonomic adjustment. Large regional differences in SC documentation and the failed tropical native gate are substantive limitations. The common-carrier regression is not an independent test of A or B.
 
 Keep this bridge as cross-study evidence, not a new central claim or additional empirical paper. Preserve the two manuscripts' estimands and original support/primary decisions. No new origin labels, causal inference, permissions or manuscript promotion. The anonymous JSON contains all 32 support panels, full intervals, both rarity definitions, all nested model coefficients and matched-roster slope diagnostics.
+
+
+## Readback of matched-carrier selection contrast (5 December)
+
+The authenticated prior JSON also shows that the motivating negative association is conditional on the SC-measured focal roster. On the exact same 731 northern broad n15 islands and fixed donor, the SC slope for the **original all-floral-carrier** species-defined rare exact gap is −0.0275 [−0.2515,+0.1546] percentage points per SD under block weighting and −0.0179 [−0.1779,+0.1460] under source weighting. Restriction to measured SC gives −0.1751 [−0.2844,−0.0509] and −0.2181 [−0.3284,−0.0840], respectively. The paired change is −0.1476 [−0.3305,+0.0851] and −0.2002 [−0.3234,−0.0492]. The change is not sign-supported under both weights. Do not treat the difference in marginal interval significance as a significant change. This raises a measured-carrier ascertainment alternative, but does not prove the negative association is caused by missingness. The [new SC genus decomposition](ARTICLE_A_B_SC_GENUS_DECOMPOSITION_PROTOCOL_20261205.md) preserves that roster and tests the genus-composition and within-genus label components explicitly; no new result claimed here.

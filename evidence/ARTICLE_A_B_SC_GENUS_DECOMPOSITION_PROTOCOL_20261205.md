@@ -12,3 +12,8 @@ Use the exact five B source files, A's corrected geography and the authenticated
 4. For northern broad n15 focal-measured, decompose the exact species-rarity coverage-gap coefficient additively over all 29 rare profile centers (each divided by 29). Report counts of measured rare centers and aggregate contribution concentration (largest absolute share, three largest absolute shares, total remaining contribution), never rare-profile identities or any individual source row. These are descriptive post-result diagnostics, not selected significant effects.
 
 All outputs anonymous aggregate only. All support failures, nulls and sensitivity directions retained. No new origin, source rights or manuscript claim change.
+
+
+## Execution record
+
+Source implementation 3288978391776ff2c627375f4ab4f7c9bc827603, run 47502015165. Static readback identified a variable shadowing defect (global SC label vector reused as local coverage vector). Corrected only that variable name at [3a80b01](https://github.com/zuizui0223/island/commit/3a80b013139ed9c91b08ab501426bd8d8276a93e), corrected [run 47502072097](https://github.com/zuizui0223/island/actions/runs/47502072097). No altered endpoints, thresholds, nulls or selection rules. Neither run's new results are asserted until authenticated. The prior bridge archive was rechecked against the expected outer ZIP and inner JSON SHA256 and CRC in the current session. No protected identifiers exported.
