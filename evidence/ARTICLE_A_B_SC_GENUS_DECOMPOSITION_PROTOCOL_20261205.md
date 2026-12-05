@@ -17,3 +17,7 @@ All outputs anonymous aggregate only. All support failures, nulls and sensitivit
 ## Execution record
 
 Source implementation 3288978391776ff2c627375f4ab4f7c9bc827603, run 47502015165. Static readback identified a variable shadowing defect (global SC label vector reused as local coverage vector). Corrected only that variable name at [3a80b01](https://github.com/zuizui0223/island/commit/3a80b013139ed9c91b08ab501426bd8d8276a93e), corrected [run 47502072097](https://github.com/zuizui0223/island/actions/runs/47502072097). No altered endpoints, thresholds, nulls or selection rules. Neither run's new results are asserted until authenticated. The prior bridge archive was rechecked against the expected outer ZIP and inner JSON SHA256 and CRC in the current session. No protected identifiers exported.
+
+## Completed verified result
+
+[Run 47502072097](https://github.com/zuizui0223/island/actions/runs/47502072097) succeeded after the variable-name-only correction. See [authenticated report](ARTICLE_A_B_SC_GENUS_DECOMPOSITION_RESULT_20261205.md): 288 prior SC coefficients and 32 panels reproduced, north broad exact G/T 70.7–82.4%, 0/48 coherent exchange tests Holm-supported. Sparse measured rare centers and native support remain limiting. The initial stopped run contributed no result.

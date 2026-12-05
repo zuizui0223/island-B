@@ -47,6 +47,8 @@ Source-first ancestry remains controlling for data ownership. Migration does not
 
 - [SC genus decomposition](evidence/ARTICLE_A_B_SC_GENUS_DECOMPOSITION_PROTOCOL_20261205.md): same-roster coefficient accounting, coherent within-genus SC/SI label exchanges, direct paired-genus reference contrasts and anonymous rare-center concentration. The verified prior n15 northern negative SC slope is conditional on measured-carrier restriction; the change relative to the original roster is not supported under both weights. Corrected source run 47502072097 started, outcome not yet verified. No primary/rights/label changes.
 
+- [Verified SC genus decomposition](evidence/ARTICLE_A_B_SC_GENUS_DECOMPOSITION_RESULT_20261205.md): arithmetic genus-composition contribution 70.7–82.4% of the northern broad rare exact SC coefficient; within-genus contributions uncertain and 0/48 coherent exchange tests Holm-supported. Only 8/29 rare species-defined centers have a measured SC/SI carrier. No new primary or native/causal claim. [Next targeted side-accounting protocol](evidence/ARTICLE_A_B_SC_SIDE_ACCOUNTING_PROTOCOL_20261205.md).
+
 ## Next steps
 
 1. Focused author-review manuscript, methods, discussion and four main figures are prepared. Review the scientific wording and figure visual proof; historical panels and detailed results remain in the appendix.
