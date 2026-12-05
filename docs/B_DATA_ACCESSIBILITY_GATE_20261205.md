@@ -27,3 +27,8 @@ The five exact members of the historical source archive have documented SHA256 d
 4. Obtain actual author review, confirm source rights and author declarations, and seek editorial guidance where necessary before any submission. Do not publish raw material or claim granted exceptions without a response.
 
 No access permission, new origin label, author approval, permanent DOI for B, editor correspondence, or submission has occurred.
+
+
+## Exact compact-input metadata check completed
+
+[Authenticated result](../evidence/EXACT_INPUT_METADATA_AVAILABILITY_RESULT_20261205.md), source run 47477665252. All 6,702 selected direct trait values were verified (3,583 high, 3,119 medium), but none retains a nonempty source locator under the fixed audited field allowlist. The compact status file has no tested download/citation/rights fields. The donor carrier file retains 321 distinct list_ID values over 36,689 records before focal-name exclusion, enabling historical upstream metadata investigation. Neither these counts nor the absence of compact-input fields determines whether upstream provenance is recoverable. No rights clearance; no inference that all traits are unlicensed or unrecoverable.

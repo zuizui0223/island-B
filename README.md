@@ -42,6 +42,9 @@ Source-first ancestry remains controlling for data ownership. Migration does not
 
 - [Figure S3](figures/author_review/figure_S3.svg) displays 16 authenticated exact sensitivity ranges, separately from inferential cluster intervals. Main scientific conclusion is unchanged; final visual proof remains open.
 
+- [Exact input metadata audit](evidence/EXACT_INPUT_METADATA_AVAILABILITY_RESULT_20261205.md): five frozen input hashes and 6,702 trait values verified. No tested locator fields in the compact trait/status inputs; 321 donor list IDs survive. This does not resolve upstream provenance or confer redistribution permission.
+- [Article A–B same-carrier bridge](evidence/ARTICLE_A_B_SAME_CARRIER_BRIDGE_PROTOCOL_20261205.md): post-result analysis of corrected isolation, directly observed SC/SI and fixed-reference exact/neighbor coverage on a common species roster. Source run 47499753936 reached computation after exact input restoration and synthetic arithmetic tests. No new ecological result asserted yet; do not replace either original primary or conflate SC with selfing.
+
 ## Next steps
 
 1. Focused author-review manuscript, methods, discussion and four main figures are prepared. Review the scientific wording and figure visual proof; historical panels and detailed results remain in the appendix.
