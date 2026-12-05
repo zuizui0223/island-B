@@ -1,5 +1,7 @@
 # Island-B — floral functional repertoires in island floras
 
+> **Current author-review draft (5 December 2026):** [PR #1](https://github.com/zuizui0223/island-B/pull/1) contains the focused manuscript, four main figures, SI (11 notes / 20 tables) and verified aggregate evidence. [Cross-repository publication routes](https://github.com/zuizui0223/island/blob/main/docs/CURRENT_RESEARCH_ROUTES.md). The main-branch migration text below is historical; the PR remains unmerged, not submission-approved. Protected biological computation stays in [island #379](https://github.com/zuizui0223/island/pull/379).
+
 **Canonical workspace for Article B, migrated 1 December 2026.** This is a distinct plant-side study, not an additional FD visitor-morphology paper.
 
 Working title: *Taxonomic composition and the representation of rare floral trait combinations in island floras*.
