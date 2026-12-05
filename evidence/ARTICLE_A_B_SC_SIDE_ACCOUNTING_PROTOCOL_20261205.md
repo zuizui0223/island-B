@@ -11,3 +11,8 @@ For the motivating northern broad n15 original-donor panel, split the species-ra
 ## Protected implementation
 
 [Source commit 879d752](https://github.com/zuizui0223/island/commit/879d752352ff80189dc8bf92eb4c8cd7a8d10c6d), [run 47506008329](https://github.com/zuizui0223/island/actions/runs/47506008329). Reuses the completed common-carrier implementation and requires both authenticated previous bridge and genus-decomposition receipts. Row, coefficient and paired bootstrap draw additivity assertions included. The 21 globally SC-unmeasured species-rare centers have zero focal exact support by construction. The new run has started; its outcome is not yet verified. No claim about which side drives the gap, or new effect estimate, until the anonymous receipt is authenticated.
+
+
+## Completed authenticated result
+
+[Run 47506008329](https://github.com/zuizui0223/island/actions/runs/47506008329) succeeded; [verified result](ARTICLE_A_B_SC_SIDE_ACCOUNTING_RESULT_20261205.md). The 32 support panels and 288 original coefficients reproduced exactly; focal measured-genus and measured-species slopes retain the northern broad species-exact association, while original focal and donor slopes and paired restriction changes do not meet dual-weight sign support. The eight/21 center partition reproduces the gap. No new main claim; sequence closed pending genuinely improved evidence.
