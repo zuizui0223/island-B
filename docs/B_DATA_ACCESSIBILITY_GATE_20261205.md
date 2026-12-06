@@ -43,3 +43,8 @@ The later v1 direct atomic ledger provides exact species/trait/single-state cand
 ## Version-specific mainland donor bibliography recovery (6 December)
 
 [Verified bibliography receipt](../evidence/DONOR_BIBLIOGRAPHY_RECOVERY_RESULT_20261206.md), run 47615526599. All 74 distinct historical donor reference IDs have unambiguous nonempty bibliography entries in the complete retrieved GIFT 3.2 metadata. All 321 historical donor lists and 36,689 carriers pass the list/entity/reference/taxon ID checks plus type, subset and region-name equality. This completes the same-version donor bibliography linkage; actual historic citation-text bytes were not stored in the original archive, so historical citation-text identity is not certified. No selected bibliography rows were exported, and primary-reference reading, island-origin source identity, GBIF attribution and rights remain unresolved.
+
+
+## Atomic discrepancy and historical normalizer audit (6 December)
+
+[Verified discrepancy report](../evidence/ATOMIC_DISCREPANCY_ACCOUNTING_RESULT_20261206.md), run 47615770327. Of 239 non-exact state values, 141 are different singleton states (132 floral form), 38 are later multistate color sets containing the historical state, and 60 have no later species/trait key. The 460 quality discrepancies persist when using the historical normalizer's selected_quality field. Do not auto-adopt later states or lineage rights. One archived precursor basename candidate was detected; a bounded ancestry/identity check is implemented at island commit 4b0602659c418fa1741a0f13be6d9157aaf18304, run 47615948736. Its outcome is not yet recorded here. The original trait evidence linkage remains unverified.
