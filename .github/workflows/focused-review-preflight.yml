@@ -1,0 +1,26 @@
+name: Focused author-review package
+on:
+  push:
+    branches: [docs/article-a-b-publication-boundary-20261202]
+    paths:
+      - '.github/workflows/focused-review-preflight.yml'
+      - 'README.md'
+      - 'manuscript/**'
+      - 'figures/**'
+      - 'evidence/**'
+      - 'provenance/**'
+      - 'scripts/**'
+permissions:
+  contents: read
+jobs:
+  aggregate-preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Verify exact reported tables and focused figure bytes
+        run: |
+          node --version
+          node scripts/check_focused_review_package.mjs
