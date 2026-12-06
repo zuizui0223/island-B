@@ -4,6 +4,14 @@
 
 Working title: *Taxonomic composition and the representation of rare floral trait combinations in island floras*.
 
+## Latest completed check — 6 December 2026
+
+[Current work state and next input](docs/CURRENT_WORK_STATE.md) | [DoPI candidate source review](evidence/DOPI_CANDIDATE_SOURCE_REVIEW_RESULT_20261206.md).
+
+The 37 DoPI v2 candidate groups were reproduced: 35 direct-observation groups and two pollen-analysis groups. Direct observation plus declared all/all scope retains 23 groups and nine rare-profile carriers, below the fixed 30/10 minima; the concordant frame retains six groups. EuPPollNet shares DOI for nine groups, of which seven have a common event year and a nearest eligible source unit within 100 m, with same-DOI/year shared links. Exact coordinates match none; no match was removed by eligibility filtering. Nearby sites are not automatically admitted or treated as independent evidence.
+
+Both source runs succeeded, anonymous artifacts were independently verified, and the additional key diagnostic exactly preserved the 24 earlier panels. Original candidate-study protocol review remains incomplete; the next substantive step needs an authorized private context for the selected bibliography. These results do not add an ecological effect or a new primary claim.
+
 ## Scientific question
 
 How do the representation of rare floral trait combinations and functional repertoires depend on the number and identity of taxa, reference pools, and recorded floral composition? Distinguish nominal diversity from profile coverage and turnover. No universal contraction, historical loss, evolutionary mechanism, or causal pollinator effect is established.
