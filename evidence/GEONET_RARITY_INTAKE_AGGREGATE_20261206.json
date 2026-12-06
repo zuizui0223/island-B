@@ -1,0 +1,2929 @@
+{
+  "source_run": 47630628351,
+  "source_job": 146022121565,
+  "source_commit": "cdb8f857f05e007a7fc9b3ee14f81fb16d138f74",
+  "artifact": [
+    {
+      "id": 15978529734,
+      "size": 2707,
+      "digest": "sha256:046a8c6b55b8c40cef96521dbc7e4a0f43077b3e6e1e58d1f2c01c601ae9577a"
+    }
+  ],
+  "receipt_method": "Parsed successful stdout; full JSON identical to prior computation before stale key guard stopped upload. No independent ZIP download.",
+  "result": {
+    "article_doi": "10.1111/geb.13643",
+    "candidate_support": {
+      "extratropical_latitude_concordant": {
+        "all": {
+          "components": 17,
+          "genera": 29,
+          "plant_web_rows": 83,
+          "profiles": 16,
+          "species": 40,
+          "studies": 17,
+          "webs": 31
+        },
+        "rare": {
+          "genera": {
+            "components": 2,
+            "genera": 2,
+            "plant_web_rows": 3,
+            "profiles": 2,
+            "species": 2,
+            "studies": 2,
+            "webs": 3
+          },
+          "species": {
+            "components": 2,
+            "genera": 2,
+            "plant_web_rows": 3,
+            "profiles": 2,
+            "species": 2,
+            "studies": 2,
+            "webs": 3
+          }
+        }
+      },
+      "extratropical_latitude_original": {
+        "all": {
+          "components": 19,
+          "genera": 44,
+          "plant_web_rows": 122,
+          "profiles": 24,
+          "species": 57,
+          "studies": 19,
+          "webs": 34
+        },
+        "rare": {
+          "genera": {
+            "components": 2,
+            "genera": 2,
+            "plant_web_rows": 3,
+            "profiles": 2,
+            "species": 2,
+            "studies": 2,
+            "webs": 3
+          },
+          "species": {
+            "components": 2,
+            "genera": 2,
+            "plant_web_rows": 3,
+            "profiles": 2,
+            "species": 2,
+            "studies": 2,
+            "webs": 3
+          }
+        }
+      },
+      "global_concordant": {
+        "all": {
+          "components": 22,
+          "genera": 37,
+          "plant_web_rows": 94,
+          "profiles": 21,
+          "species": 48,
+          "studies": 22,
+          "webs": 39
+        },
+        "rare": {
+          "genera": {
+            "components": 2,
+            "genera": 2,
+            "plant_web_rows": 3,
+            "profiles": 2,
+            "species": 2,
+            "studies": 2,
+            "webs": 3
+          },
+          "species": {
+            "components": 2,
+            "genera": 2,
+            "plant_web_rows": 3,
+            "profiles": 2,
+            "species": 2,
+            "studies": 2,
+            "webs": 3
+          }
+        }
+      },
+      "global_original": {
+        "all": {
+          "components": 24,
+          "genera": 53,
+          "plant_web_rows": 134,
+          "profiles": 27,
+          "species": 66,
+          "studies": 24,
+          "webs": 43
+        },
+        "rare": {
+          "genera": {
+            "components": 2,
+            "genera": 2,
+            "plant_web_rows": 3,
+            "profiles": 2,
+            "species": 2,
+            "studies": 2,
+            "webs": 3
+          },
+          "species": {
+            "components": 2,
+            "genera": 2,
+            "plant_web_rows": 3,
+            "profiles": 2,
+            "species": 2,
+            "studies": 2,
+            "webs": 3
+          }
+        }
+      },
+      "tropical_latitude_concordant": {
+        "all": {
+          "components": 5,
+          "genera": 8,
+          "plant_web_rows": 11,
+          "profiles": 7,
+          "species": 8,
+          "studies": 5,
+          "webs": 8
+        },
+        "rare": {
+          "genera": {
+            "components": 0,
+            "genera": 0,
+            "plant_web_rows": 0,
+            "profiles": 0,
+            "species": 0,
+            "studies": 0,
+            "webs": 0
+          },
+          "species": {
+            "components": 0,
+            "genera": 0,
+            "plant_web_rows": 0,
+            "profiles": 0,
+            "species": 0,
+            "studies": 0,
+            "webs": 0
+          }
+        }
+      },
+      "tropical_latitude_original": {
+        "all": {
+          "components": 5,
+          "genera": 9,
+          "plant_web_rows": 12,
+          "profiles": 7,
+          "species": 9,
+          "studies": 5,
+          "webs": 9
+        },
+        "rare": {
+          "genera": {
+            "components": 0,
+            "genera": 0,
+            "plant_web_rows": 0,
+            "profiles": 0,
+            "species": 0,
+            "studies": 0,
+            "webs": 0
+          },
+          "species": {
+            "components": 0,
+            "genera": 0,
+            "plant_web_rows": 0,
+            "profiles": 0,
+            "species": 0,
+            "studies": 0,
+            "webs": 0
+          }
+        }
+      }
+    },
+    "coordinate_table_sha256": "c42a803d24fceefb51882ffca2cfb120b7c1c0f8ce16aabad12031eb29621a84",
+    "eligible_networks_with_trait_anchor": 43,
+    "excluded_networks_by_reason": {
+      "strict_web_size_below5": 6
+    },
+    "limits": "Geonet published network matrices, not necessarily single-year webs. Reference groups use the leading filename token exactly as the publisher R code; not DOI/ORCID-connected components or certified independent sources. Exact-name and positive species-level links only. Tropical latitude is not climate regime or island origin. Cross-source overlap with European and other compilations unadjudicated; never pool as independent. Graded effects are conditional descriptions if frozen gates pass, not evidence of effective pollination.",
+    "network_matrix_manifest_sha256": "a6a56bc49c84686736b4fa973f54cd5c6d60ad8e19c2cb10e603b81b00399c38",
+    "new_traits_or_origin_labels": 0,
+    "panels": [
+      {
+        "matched_strata": 2,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 2,
+          "genera": 5,
+          "plant_web_rows": 5,
+          "profiles": 5,
+          "species": 5,
+          "studies": 2,
+          "webs": 2
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 2,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 2,
+          "genera": 5,
+          "plant_web_rows": 5,
+          "profiles": 5,
+          "species": 5,
+          "studies": 2,
+          "webs": 2
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 16,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 6,
+          "genera": 23,
+          "plant_web_rows": 42,
+          "profiles": 15,
+          "species": 28,
+          "studies": 6,
+          "webs": 12
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 16,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 6,
+          "genera": 23,
+          "plant_web_rows": 42,
+          "profiles": 15,
+          "species": 28,
+          "studies": 6,
+          "webs": 12
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 2,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 2,
+          "genera": 5,
+          "plant_web_rows": 5,
+          "profiles": 5,
+          "species": 5,
+          "studies": 2,
+          "webs": 2
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 2,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 2,
+          "genera": 5,
+          "plant_web_rows": 5,
+          "profiles": 5,
+          "species": 5,
+          "studies": 2,
+          "webs": 2
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 16,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 6,
+          "genera": 23,
+          "plant_web_rows": 42,
+          "profiles": 15,
+          "species": 28,
+          "studies": 6,
+          "webs": 12
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 16,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 6,
+          "genera": 23,
+          "plant_web_rows": 42,
+          "profiles": 15,
+          "species": 28,
+          "studies": 6,
+          "webs": 12
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 2,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 2,
+          "genera": 4,
+          "plant_web_rows": 4,
+          "profiles": 4,
+          "species": 4,
+          "studies": 2,
+          "webs": 2
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 2,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 2,
+          "genera": 4,
+          "plant_web_rows": 4,
+          "profiles": 4,
+          "species": 4,
+          "studies": 2,
+          "webs": 2
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 10,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 5,
+          "genera": 15,
+          "plant_web_rows": 22,
+          "profiles": 11,
+          "species": 18,
+          "studies": 5,
+          "webs": 9
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 10,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 5,
+          "genera": 15,
+          "plant_web_rows": 22,
+          "profiles": 11,
+          "species": 18,
+          "studies": 5,
+          "webs": 9
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 2,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 2,
+          "genera": 4,
+          "plant_web_rows": 4,
+          "profiles": 4,
+          "species": 4,
+          "studies": 2,
+          "webs": 2
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 2,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 2,
+          "genera": 4,
+          "plant_web_rows": 4,
+          "profiles": 4,
+          "species": 4,
+          "studies": 2,
+          "webs": 2
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 10,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 5,
+          "genera": 15,
+          "plant_web_rows": 22,
+          "profiles": 11,
+          "species": 18,
+          "studies": 5,
+          "webs": 9
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 10,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 5,
+          "genera": 15,
+          "plant_web_rows": 22,
+          "profiles": 11,
+          "species": 18,
+          "studies": 5,
+          "webs": 9
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "global",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 1,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 1,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 1,
+          "webs": 1
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 1,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 1,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 1,
+          "webs": 1
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 1,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 1,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 1,
+          "webs": 1
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 1,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 1,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 1,
+          "webs": 1
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 1,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 1,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 1,
+          "webs": 1
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 1,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 1,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 1,
+          "webs": 1
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 1,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 1,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 1,
+          "webs": 1
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 1,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 1,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 1,
+          "webs": 1
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "tropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 2,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 2,
+          "genera": 5,
+          "plant_web_rows": 5,
+          "profiles": 5,
+          "species": 5,
+          "studies": 2,
+          "webs": 2
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 2,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 2,
+          "genera": 5,
+          "plant_web_rows": 5,
+          "profiles": 5,
+          "species": 5,
+          "studies": 2,
+          "webs": 2
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 15,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 5,
+          "genera": 21,
+          "plant_web_rows": 40,
+          "profiles": 13,
+          "species": 26,
+          "studies": 5,
+          "webs": 11
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 15,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 5,
+          "genera": 21,
+          "plant_web_rows": 40,
+          "profiles": 13,
+          "species": 26,
+          "studies": 5,
+          "webs": 11
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "original",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 2,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 2,
+          "genera": 5,
+          "plant_web_rows": 5,
+          "profiles": 5,
+          "species": 5,
+          "studies": 2,
+          "webs": 2
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 2,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 2,
+          "genera": 5,
+          "plant_web_rows": 5,
+          "profiles": 5,
+          "species": 5,
+          "studies": 2,
+          "webs": 2
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 15,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 5,
+          "genera": 21,
+          "plant_web_rows": 40,
+          "profiles": 13,
+          "species": 26,
+          "studies": 5,
+          "webs": 11
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 15,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 5,
+          "genera": 21,
+          "plant_web_rows": 40,
+          "profiles": 13,
+          "species": 26,
+          "studies": 5,
+          "webs": 11
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "original",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 2,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 2,
+          "genera": 4,
+          "plant_web_rows": 4,
+          "profiles": 4,
+          "species": 4,
+          "studies": 2,
+          "webs": 2
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 2,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 2,
+          "genera": 4,
+          "plant_web_rows": 4,
+          "profiles": 4,
+          "species": 4,
+          "studies": 2,
+          "webs": 2
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 9,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 4,
+          "genera": 13,
+          "plant_web_rows": 20,
+          "profiles": 9,
+          "species": 16,
+          "studies": 4,
+          "webs": 8
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 9,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 4,
+          "genera": 13,
+          "plant_web_rows": 20,
+          "profiles": 9,
+          "species": 16,
+          "studies": 4,
+          "webs": 8
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "species",
+        "roster": "concordant",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 2,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 2,
+          "genera": 4,
+          "plant_web_rows": 4,
+          "profiles": 4,
+          "species": 4,
+          "studies": 2,
+          "webs": 2
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 2,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 2,
+          "genera": 4,
+          "plant_web_rows": 4,
+          "profiles": 4,
+          "species": 4,
+          "studies": 2,
+          "webs": 2
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "rare_binary",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 9,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 4,
+          "genera": 13,
+          "plant_web_rows": 20,
+          "profiles": 9,
+          "species": 16,
+          "studies": 4,
+          "webs": 8
+        },
+        "weight": "equal_plant_web",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "equal_plant_web",
+        "within_genus": true
+      },
+      {
+        "matched_strata": 9,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 2,
+          "genera": 2,
+          "plant_web_rows": 2,
+          "profiles": 2,
+          "species": 2,
+          "studies": 2,
+          "webs": 2
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 4,
+          "genera": 13,
+          "plant_web_rows": 20,
+          "profiles": 9,
+          "species": 16,
+          "studies": 4,
+          "webs": 8
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": false
+      },
+      {
+        "matched_strata": 0,
+        "predictor": "log2_inverse_count",
+        "rare_support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "rarity": "genera",
+        "roster": "concordant",
+        "scope": "extratropical_latitude",
+        "status": "insufficient_support",
+        "support": {
+          "components": 0,
+          "genera": 0,
+          "plant_web_rows": 0,
+          "profiles": 0,
+          "species": 0,
+          "studies": 0,
+          "webs": 0
+        },
+        "weight": "inverse_plant_recurrence",
+        "within_genus": true
+      }
+    ],
+    "protected_identifiers_exported": false,
+    "publisher_commit": "5c4494cd4b05caa596d79a2e77f60bdf1bc7a243",
+    "source_latitude_network_counts": {
+      "extratropical_latitude": 82,
+      "tropical_latitude": 19
+    },
+    "source_networks": 101,
+    "source_reference_groups": 37,
+    "status": "global_geonet_source_support_and_frozen_visitor_rarity_gate",
+    "strict_matrix_intake": {
+      "ambiguous_plant_labels": 0,
+      "ambiguous_visitor_labels": 4,
+      "eligible_networks": 95,
+      "parsed_networks": 101,
+      "raw_positive_links": 15196,
+      "raw_positive_plants": 2347,
+      "raw_positive_visitors": 6041,
+      "strict_plants": 1999,
+      "strict_positive_links": 10888,
+      "strict_visitors": 4084
+    },
+    "trait_reference": {
+      "concordant_species": 2029,
+      "exact_binomial_concordant": 2029,
+      "exact_binomial_traits": 2234,
+      "original_species": 2234
+    }
+  }
+}
