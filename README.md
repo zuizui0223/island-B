@@ -65,6 +65,9 @@ Source-first ancestry remains controlling for data ownership. Migration does not
 
 - [Historical mainland donor and atomic provenance audit](evidence/HISTORICAL_DONOR_AND_ATOMIC_PROVENANCE_RESULT_20261206.md): source run 47614863889 SUCCESS. All 321 original GIFT donor lists recovered with exact region identity and historical reference IDs (74 distinct references; 36,689 carrier rows; archived manifest GIFT 3.2). Later v1 exact atomic state/lineage candidates 6,463/6,702; 6,003 also match quality. Historical primary bibliography, actual trait source identity, GBIF attribution and rights remain open. No new fit or label.
 
+
+- [Historical donor bibliography recovery](evidence/DONOR_BIBLIOGRAPHY_RECOVERY_RESULT_20261206.md): run 47615526599 passed all 321 original list identity checks (list/entity/reference/taxon, type, subset and region name); all 74 historical references linked to unique nonempty bibliography text in GIFT 3.2 current metadata. Historical citation-text bytes and permissions are not established; selected citations remain under source custody.
+
 ## Next steps
 
 1. Focused author-review manuscript, methods, discussion and four main figures are prepared. Review the scientific wording and figure visual proof; historical panels and detailed results remain in the appendix.
