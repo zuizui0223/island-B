@@ -62,6 +62,9 @@ Source-first ancestry remains controlling for data ownership. Migration does not
 
 - [Target-led original-source pointer recovery](evidence/TARGET_SC_ORIGINAL_POINTERS_RESULT_20261206.md): authenticated raw Meyer input (11,249 rows) and historical 43-row review archive; zero new consistent pointer species. n15 focal/both plans remain 1+13 / 2+29 successful determinations. Owner-local review launcher prepared, no real private packet or new trait label generated. Close repeat archived-source checks; actual target-level evidence is required.
 
+
+- [Historical mainland donor and atomic provenance audit](evidence/HISTORICAL_DONOR_AND_ATOMIC_PROVENANCE_RESULT_20261206.md): source run 47614863889 SUCCESS. All 321 original GIFT donor lists recovered with exact region identity and historical reference IDs (74 distinct references; 36,689 carrier rows; archived manifest GIFT 3.2). Later v1 exact atomic state/lineage candidates 6,463/6,702; 6,003 also match quality. Historical primary bibliography, actual trait source identity, GBIF attribution and rights remain open. No new fit or label.
+
 ## Next steps
 
 1. Focused author-review manuscript, methods, discussion and four main figures are prepared. Review the scientific wording and figure visual proof; historical panels and detailed results remain in the appendix.
