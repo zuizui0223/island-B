@@ -6,11 +6,11 @@ Working title: *Taxonomic composition and the representation of rare floral trai
 
 ## Latest completed check — 6 December 2026
 
-[Current work state and next input](docs/CURRENT_WORK_STATE.md) | [DoPI candidate source review](evidence/DOPI_CANDIDATE_SOURCE_REVIEW_RESULT_20261206.md).
+[Current work state and decision](docs/CURRENT_WORK_STATE.md) | [DoPI original-source review](evidence/DOPI_ORIGINAL_SOURCE_REVIEW_RESULT_20261206.md).
 
-The 37 DoPI v2 candidate groups were reproduced: 35 direct-observation groups and two pollen-analysis groups. Direct observation plus declared all/all scope retains 23 groups and nine rare-profile carriers, below the fixed 30/10 minima; the concordant frame retains six groups. EuPPollNet shares DOI for nine groups, of which seven have a common event year and a nearest eligible source unit within 100 m, with same-DOI/year shared links. Exact coordinates match none; no match was removed by eligibility filtering. Nearby sites are not automatically admitted or treated as independent evidence.
+All 20 selected reference keys were screened: original Methods in 15 papers, one official monitoring protocol and one database article; three target articles remain abstract-only. Seven source keys restrict visitor sampling and one constructs pollen-derived links. As each selected key contributes at least one distinct fixed group, the 37-group cohort contains **at most 29 potentially eligible broad-community direct-visitation groups**, below the existing 30-group minimum. This is a conservative upper bound, not 29 retained or validated networks.
 
-Both source runs succeeded, anonymous artifacts were independently verified, and the additional key diagnostic exactly preserved the 24 earlier panels. Original candidate-study protocol review remains incomplete; the next substantive step needs an authorized private context for the selected bibliography. These results do not add an ecological effect or a new primary claim.
+The prior DO plus declared all/all metadata screen remains at 23 groups/nine rare-profile carriers. DOI identifiers do not establish independent studies, and unvisited plants or mixed survey protocols require original-source treatment. The fixed-cohort feasibility branch is closed as insufficient support; no ecological effect was fitted and no candidate unit was newly admitted. The authorized citation-only source extraction succeeded, detailed source reviews remain private, and both review PRs remain draft/unmerged.
 
 ## Scientific question
 

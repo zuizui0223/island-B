@@ -1,29 +1,31 @@
 # Current work state — 6 December 2026
 
-## Main objective
+## Main objective and decision
 
-Determine whether DoPI v2 supplies comparable local visitation networks for an Article B rare-floral-profile test. The source-method and source-key diagnostic stage is now complete; original-study protocol adjudication is the remaining substantive stage.
+The original-source screen is complete for all 20 selected reference keys at the access level available. The fixed 37-group DoPI cohort cannot support the proposed broad-community direct-visitation test at the existing 30-group minimum: seven visitor-restricted source keys plus one pollen-network key imply **at most 29 potentially eligible fixed groups**. This closes the current feasibility branch without fitting an ecological effect.
 
 ## Completed and verified
 
-1. Recovered the unchanged public DoPI v2 CSV through authenticated GloBI raw-source provenance after Zenodo HTTP 504 failures. A public publisher-only cache is available for reuse; original byte count, MD5 and SHA256 remain fixed.
-2. Reproduced the 37 original candidate groups. Methods: 35 DO, two PA. All/all's 25 groups are a verified subset of 37. DO plus all/all gives 23 groups, 11 reference keys, 65 plants, nine rare-profile carriers and seven rare profiles: below the fixed 30-group/10-rare-carrier minima. Concordant DO/all/all gives six groups.
-3. Diagnosed the EuPPollNet empty exact-key join. Nine groups/four references share DOI; seven have the same event year and a nearest eligible unit within 100 m. All seven have some same-DOI/year shared links, and one has containment within a single eligible unit irrespective of location. Numeric coordinates match exactly for none; two lack a common year. No exact-key loss arose through eligibility filtering. This is not independent replication or a verified approximate site match.
-4. Independently verified both anonymous output ZIPs, CRCs, JSON hashes and successful stdout equality. The diagnostic preserved the entire previous result including all 24 panels. Both PRs remain draft/unmerged.
+1. Recovered and pinned the unchanged DoPI v2 publisher CSV; reproduced the fixed 37 groups and 20 reference keys. The prior DO plus declared all/all frame contains 23 groups and nine rare-profile carriers, below the original 30/10 minima.
+2. Received the user's narrow citation/DOI consultation authorization. The dedicated source run succeeded; only the encrypted bibliography envelope and anonymous receipt were public. Protected taxon, coordinate, event-year, membership and trait rows stayed in source custody.
+3. Reviewed Methods in 15 original papers, one official monitoring protocol and one database article. Three target articles remain abstract-only; the database review does not validate its underlying unpublished studies. All 20 keys have a private evidence/access record.
+4. Established and independently reviewed the necessary-condition upper bound: the eight distinct nonempty source keys exclude at least eight disjoint fixed groups, hence <=29. Public source-context checks resolved the compilation ambiguity and confirmed pollen-method consistency.
+5. Retained the adverse exact-join result and all previous panels. Zero new candidate units were admitted and zero ecological effects were estimated. Both PRs remain draft/unmerged.
 
-## Evidence and current code
+## Evidence
 
-- [Result and interpretation](../evidence/DOPI_CANDIDATE_SOURCE_REVIEW_RESULT_20261206.md).
-- [Initial complete aggregate](../evidence/DOPI_CANDIDATE_SOURCE_REVIEW_AGGREGATE_20261206.json) and [complete diagnostic receipt](../evidence/DOPI_EUPPOLLNET_READBACK_DIAGNOSTIC_20261206.json).
-- [Dated protocol and recovery history](../evidence/DOPI_CANDIDATE_SOURCE_REVIEW_PROTOCOL_20261206.md).
-- Current computation: [island commit bb57475](https://github.com/zuizui0223/island/commit/bb57475dedbd1a733c0ba8791fd22fc9d7cc0117); successful [run 47645519680](https://github.com/zuizui0223/island/actions/runs/47645519680). Prior successful methods screen: [47644471035](https://github.com/zuizui0223/island/actions/runs/47644471035).
+- [Original-source result and upper-bound proof](../evidence/DOPI_ORIGINAL_SOURCE_REVIEW_RESULT_20261206.md).
+- [Anonymous review receipt](../evidence/DOPI_ORIGINAL_SOURCE_REVIEW_AGGREGATE_20261206.json).
+- [Authorized citation-only review protocol](../evidence/DOPI_ORIGINAL_SOURCE_REVIEW_PROTOCOL_20261206.md).
+- [Earlier candidate result](../evidence/DOPI_CANDIDATE_SOURCE_REVIEW_RESULT_20261206.md) and [exact-key diagnostic](../evidence/DOPI_EUPPOLLNET_READBACK_DIAGNOSTIC_20261206.json).
+- Successful [bibliography source run 47648636272](https://github.com/zuizui0223/island/actions/runs/47648636272); successful earlier [diagnostic run 47645519680](https://github.com/zuizui0223/island/actions/runs/47645519680).
 
-## Input needed for the next stage
+## Remaining limits and re-entry condition
 
-The 20 selected reference keys remain under the existing source-custody boundary. No private queue or selected bibliography has been exported. Original candidate-study protocols reviewed = zero; complete local webs validated = false; ecological effects estimated = zero.
+The exact eligible-group count, complete local floral backgrounds, unpublished component-study protocols and independent-study count are unresolved. Some original protocols mix sampling methods or omit unvisited plants. Three full texts and most supplements were not obtained. These gaps do not invalidate the conservative <=29 bound, which already gives every residual group the benefit of the doubt.
 
-The narrow next access decision is whether the **authors, year, title and DOI of those 20 selected reference keys** may be used in the private conversation for original-paper review, without exporting taxa, coordinates, candidate membership rows or underlying trait records. An already authorized private review workspace is an alternative. Once an appropriate review context is available, inspect sampling units/periods, taxon scope, plant background, effort and source duplication before deciding admissibility. This document does not grant that access.
+The selected bibliography and detailed review remain private. A DOI is not an independent-study key; nearby source coordinates and overlapping links remain diagnostic leads. Do not restart the same source acquisition or fit variants on this fixed cohort. Re-entry requires a materially expanded eligible source/cohort or a separately specified restricted-taxon design while retaining the present failed screen.
 
-## Later
+## Later project work
 
-The manuscript's prior failed five-genus primary and actual native-support limitations remain unchanged. No further parameter variants or ecological fits are warranted from the present metadata alone. Do not merge either draft PR or publish protected source material.
+Article B's prior failed five-genus primary and actual native-support limitations remain unchanged. Continue manuscript/source-provenance and author-review work under the established A/B boundary. No new primary claim, rights clearance, origin/trait label or publication decision follows from this source review.

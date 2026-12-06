@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "document_type": "anonymous_original_source_method_review_receipt",
+  "review_date_jst": "2026-12-06",
+  "scope": "Necessary-condition review of the fixed 37-group DoPI candidate cohort for broad-community direct-flower-visitation analysis.",
+  "review_coverage": {
+    "selected_reference_keys": 20,
+    "selected_bibliography_variants": 32,
+    "original_paper_methods_in_full_text": 15,
+    "official_monitoring_protocol": 1,
+    "database_wide_methods_only": 1,
+    "target_article_abstract_only": 3,
+    "all_reference_keys_screened": true,
+    "all_underlying_studies_individually_reviewed": false,
+    "all_supplements_fully_validated": false,
+    "partial_supplement_inspection_keys": 1,
+    "reference_key_count_is_independent_study_count": false
+  },
+  "necessary_condition_bound": {
+    "fixed_groups": 37,
+    "selected_reference_keys": 20,
+    "group_key_components": [
+      "reference_key",
+      "coordinate",
+      "event_year"
+    ],
+    "selected_reference_keys_are_projection_of_fixed_groups": true,
+    "each_selected_key_nonempty": true,
+    "groups_disjoint_across_reference_keys": true,
+    "restricted_visitor_sampling_reference_keys": 7,
+    "pollen_derived_reference_keys": 1,
+    "distinct_failed_reference_keys": 8,
+    "minimum_ineligible_groups": 8,
+    "all_other_groups_assumed_eligible": true,
+    "maximum_possible_eligible_groups": 29,
+    "required_minimum_groups": 30,
+    "minimum_group_gate_possible": false,
+    "actual_retained_groups": null,
+    "actual_independent_studies": null,
+    "abstract_only_sources_needed_to_resolve_this_gate": false,
+    "formula": "eligible_groups <= 37 - sum(groups_per_failed_key) <= 37 - 8 = 29 < 30",
+    "proof_independently_reviewed": true
+  },
+  "unchanged_numerical_gates": {
+    "groups_min": 30,
+    "reference_keys_min": 10,
+    "plants_min": 50,
+    "genera_min": 20,
+    "plant_group_rows_min": 100,
+    "rare_profile_carriers_min": 10,
+    "rare_profiles_min": 5,
+    "rare_reference_keys_min": 10
+  },
+  "earlier_metadata_screen": {
+    "frame": "declared direct observation plus all/all source scope",
+    "observed_groups": 23,
+    "observed_rare_profile_carriers": 9,
+    "group_gate_passed": false,
+    "rare_carrier_gate_passed": false,
+    "not_a_successive_retention_step_before_the_29_upper_bound": true
+  },
+  "fixed_input_pins": {
+    "dopi_public_data_doi": "10.5281/zenodo.22876365",
+    "dopi_csv_sha256": "b95d3084399ed2c0978af2485801108a27d14e843b9fed2611934ea582b745c8",
+    "fixed_cohort_digest_sha256": "1a0b36f5aa03a8fff554ed7bcb04bd042724a534d10965fa06e9b16f7cf085e5",
+    "raw_rows": 676900,
+    "strict_rows": 532935,
+    "unique_interactions": 200374
+  },
+  "bibliography_extraction": {
+    "repository": "zuizui0223/island",
+    "commit": "0f670e1c44d0cb3c67028a9567e18da46da94ec5",
+    "run_id": 47648636272,
+    "run_conclusion": "success",
+    "artifact_id": 15987093442,
+    "archive_sha256": "53ff3e8cb6ba7bc48ff1e9aaa333f1ed8900a1c0f6b3cdb7a2eea555f6938c8a",
+    "envelope_sha256": "90f9140c827ce16aa0e18066777107b17758c7aff8541096a4592511731fb5b9",
+    "checksum_crc_authenticated_envelope_and_two_field_schema_verified": true,
+    "fixed_accounting_and_cohort_digest_replayed": true
+  },
+  "public_only_context_checks": {
+    "ambiguous_compilation_records_all_in_original_data_context": true,
+    "pollen_source_imported_method_labels_consistent_with_original_methods": true,
+    "protected_project_inputs_loaded_for_these_checks": false
+  },
+  "private_deliverable_digests": {
+    "method_review_markdown_sha256": "0e2d441eada839862aa8810ec50e6418219029eb56b9619e74ca1f16696c00dc",
+    "review_manifest_json_sha256": "3389c05fa46105e5404916d11c5bb834954db5a463697ee9b31b6fe0ff2488a2"
+  },
+  "boundary": {
+    "selected_source_identities_published": false,
+    "protected_membership_taxa_coordinates_event_years_or_traits_exported": false,
+    "candidate_units_newly_admitted": 0,
+    "approximate_coordinate_matches_admitted": 0,
+    "trait_or_origin_labels_changed": 0,
+    "ecological_effects_fitted": 0,
+    "generalization_to_all_dopi": false,
+    "both_review_prs_remain_draft_and_unmerged": true
+  },
+  "disposition": {
+    "fixed_cohort_broad_community_direct_visitation_branch": "closed_insufficient_support",
+    "reopening_requires": "Materially different eligible source data/cohort, or a separately specified restricted-taxon question.",
+    "gates_weakened": false,
+    "unresolved": [
+      "Three target full texts",
+      "Underlying-study independence and provenance",
+      "Complete floral background",
+      "Exact retained count",
+      "Some observation-effort definitions"
+    ]
+  }
+}
