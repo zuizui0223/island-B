@@ -59,6 +59,8 @@ Source-first ancestry remains controlling for data ownership. Migration does not
 
 - [Target-aware source feasibility](evidence/TARGET_SC_SOURCE_FEASIBILITY_RESULT_20261206.md): full Ferrer workbook verified, 23 archived leads reduced to 14 after conflicting/partial evidence review screen, none newly added. Four useful leads in either n15 frame; certified focal plan 1 review + 13 additional species, both-side 2 + 29. No state adopted, no private queue generated.
 
+- [Target-led original-source pointer recovery](evidence/TARGET_SC_ORIGINAL_POINTERS_RESULT_20261206.md): authenticated raw Meyer input (11,249 rows) and historical 43-row review archive; zero new consistent pointer species. n15 focal/both plans remain 1+13 / 2+29 successful determinations. Owner-local review launcher prepared, no real private packet or new trait label generated. Close repeat archived-source checks; actual target-level evidence is required.
+
 ## Next steps
 
 1. Focused author-review manuscript, methods, discussion and four main figures are prepared. Review the scientific wording and figure visual proof; historical panels and detailed results remain in the appendix.
