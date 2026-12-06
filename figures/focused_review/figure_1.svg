@@ -1,179 +1,181 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 979" width="1360" height="979" role="img"><title>Rare-profile geometry, not uniform trait loss</title><desc>Author-review figure from frozen aggregate reports; no new biological analysis.</desc><style>text{font-family:Arial,Helvetica,sans-serif;fill:#18272d}.title{font-size:29px;font-weight:700}.kicker{font-size:15px;font-weight:700;letter-spacing:1px;fill:#47636b}.panel{font-size:20px;font-weight:700}.sub{font-size:14px;fill:#53646b}.body{font-size:15px}.value{font-size:14px;font-variant-numeric:tabular-nums}.tick{font-size:13px;fill:#53646b}.note{font-size:14px;fill:#53646b}</style><rect width="1360" height="979" fill="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1360" width="180mm" height="272mm" role="img"><title>Rare-profile geometry, not uniform trait loss</title><desc>Author-review figure at 180 mm width from frozen aggregate reports; no new biological analysis.</desc><style>text{font-family:Arial,Helvetica,sans-serif;fill:#18272d}.title{font-size:29px;font-weight:700}.kicker{font-size:15px;font-weight:700;letter-spacing:1px;fill:#47636b}.panel{font-size:20px;font-weight:700}.sub{font-size:14px;fill:#53646b}.body{font-size:15px}.value,.range{font-size:14px;font-variant-numeric:tabular-nums}.tick{font-size:13px;fill:#53646b}.note{font-size:14px;fill:#53646b}.em{font-size:15px;font-weight:700;fill:#245d69}</style><rect width="900" height="1360" fill="white"/>
 <text x="32" y="30" class="kicker" text-anchor="start">ARTICLE B   /   FIGURE 1   /   AUTHOR REVIEW</text>
 <text x="32" y="68" class="title" text-anchor="start">Rare-profile geometry, not uniform trait loss</text>
 <g id="panel-A">
-<text x="32" y="120" class="panel" text-anchor="start">A  Species-count rarity</text>
-<text x="32" y="145" class="sub" text-anchor="start">Absolute rare-profile coverage</text>
-<line x1="277" y1="163" x2="277" y2="413" stroke="#dce4e6" stroke-width="1" />
-<text x="277" y="432" class="tick" text-anchor="middle">−6</text>
-<line x1="343.25" y1="163" x2="343.25" y2="413" stroke="#dce4e6" stroke-width="1" />
-<text x="343.25" y="432" class="tick" text-anchor="middle">−4</text>
-<line x1="409.5" y1="163" x2="409.5" y2="413" stroke="#dce4e6" stroke-width="1" />
-<text x="409.5" y="432" class="tick" text-anchor="middle">−2</text>
-<line x1="475.75" y1="163" x2="475.75" y2="413" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="475.75" y="432" class="tick" text-anchor="middle">0</text>
-<line x1="542" y1="163" x2="542" y2="413" stroke="#dce4e6" stroke-width="1" />
-<text x="542" y="432" class="tick" text-anchor="middle">2</text>
-<line x1="277" y1="413" x2="542" y2="413" stroke="#6a7d82" stroke-width="1" />
-<text x="35" y="207.75" class="body" text-anchor="start">North · exact</text>
-<text x="678" y="207.75" class="value" text-anchor="end">0.208</text>
-<line x1="475.253125" y1="202.75" x2="490.358125" y2="202.75" stroke="#245d69" stroke-width="2.6" />
-<line x1="475.253125" y1="197.75" x2="475.253125" y2="207.75" stroke="#245d69" stroke-width="1.7" />
-<line x1="490.358125" y1="197.75" x2="490.358125" y2="207.75" stroke="#245d69" stroke-width="1.7" />
-<circle cx="482.64" cy="202.75" r="5.5" fill="#245d69"/>
-<text x="35" y="263.25" class="body" text-anchor="start">North · radius one</text>
-<text x="678" y="263.25" class="value" text-anchor="end">−3.273</text>
-<line x1="309.628125" y1="258.25" x2="421.2925" y2="258.25" stroke="#245d69" stroke-width="2.6" />
-<line x1="309.628125" y1="253.25" x2="309.628125" y2="263.25" stroke="#245d69" stroke-width="1.7" />
-<line x1="421.2925" y1="253.25" x2="421.2925" y2="263.25" stroke="#245d69" stroke-width="1.7" />
-<circle cx="367.33187499999997" cy="258.25" r="5.5" fill="#245d69"/>
-<text x="35" y="318.75" class="body" text-anchor="start">Tropical · exact</text>
-<text x="678" y="318.75" class="value" text-anchor="end">−0.309</text>
-<line x1="449.813125" y1="313.75" x2="479.12874999999997" y2="313.75" stroke="#245d69" stroke-width="2.6" />
-<line x1="449.813125" y1="308.75" x2="449.813125" y2="318.75" stroke="#245d69" stroke-width="1.7" />
-<line x1="479.12874999999997" y1="308.75" x2="479.12874999999997" y2="318.75" stroke="#245d69" stroke-width="1.7" />
-<circle cx="465.514375" cy="313.75" r="5.5" fill="#245d69"/>
-<text x="35" y="374.25" class="body" text-anchor="start">Tropical · radius one</text>
-<text x="678" y="374.25" class="value" text-anchor="end">−3.339</text>
-<line x1="310.224375" y1="369.25" x2="418.245" y2="369.25" stroke="#245d69" stroke-width="2.6" />
-<line x1="310.224375" y1="364.25" x2="310.224375" y2="374.25" stroke="#245d69" stroke-width="1.7" />
-<line x1="418.245" y1="364.25" x2="418.245" y2="374.25" stroke="#245d69" stroke-width="1.7" />
-<circle cx="365.145625" cy="369.25" r="5.5" fill="#245d69"/>
-<text x="32" y="451" class="note" text-anchor="start">15 genera | 742 north; 106 tropical | block weights</text>
-<text x="678" y="471" class="sub" text-anchor="end">Rarity geometry run 46818813057</text>
+<text x="32" y="126" class="panel" text-anchor="start">A  Species-count rarity</text>
+<text x="32" y="149" class="sub" text-anchor="start">Absolute rare-profile coverage</text>
+<line x1="310" y1="164" x2="310" y2="316" stroke="#dce4e6" stroke-width="1"/>
+<text x="310" y="335" class="tick" text-anchor="middle">−6</text>
+<line x1="413.75" y1="164" x2="413.75" y2="316" stroke="#dce4e6" stroke-width="1"/>
+<text x="413.75" y="335" class="tick" text-anchor="middle">−4</text>
+<line x1="517.5" y1="164" x2="517.5" y2="316" stroke="#dce4e6" stroke-width="1"/>
+<text x="517.5" y="335" class="tick" text-anchor="middle">−2</text>
+<line x1="621.25" y1="164" x2="621.25" y2="316" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="621.25" y="335" class="tick" text-anchor="middle">0</text>
+<line x1="725" y1="164" x2="725" y2="316" stroke="#dce4e6" stroke-width="1"/>
+<text x="725" y="335" class="tick" text-anchor="middle">2</text>
+<line x1="310" y1="316" x2="725" y2="316" stroke="#6a7d82" stroke-width="1"/>
+<text x="35" y="188" class="body" text-anchor="start">North · exact</text>
+<text x="868" y="188" class="value" text-anchor="end">0.208</text>
+<line x1="620.471875" y1="183" x2="644.1268749999999" y2="183" stroke="#245d69" stroke-width="2.6"/>
+<line x1="620.471875" y1="178" x2="620.471875" y2="188" stroke="#245d69" stroke-width="1.7"/>
+<line x1="644.1268749999999" y1="178" x2="644.1268749999999" y2="188" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="632.04" cy="183" r="5.5" fill="#245d69"/>
+<text x="35" y="227" class="body" text-anchor="start">North · radius one</text>
+<text x="868" y="227" class="value" text-anchor="end">−3.273</text>
+<line x1="361.096875" y1="222" x2="535.9675" y2="222" stroke="#245d69" stroke-width="2.6"/>
+<line x1="361.096875" y1="217" x2="361.096875" y2="227" stroke="#245d69" stroke-width="1.7"/>
+<line x1="535.9675" y1="217" x2="535.9675" y2="227" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="451.463125" cy="222" r="5.5" fill="#245d69"/>
+<text x="35" y="266" class="body" text-anchor="start">Tropical · exact</text>
+<text x="868" y="266" class="value" text-anchor="end">−0.309</text>
+<line x1="580.631875" y1="261" x2="626.54125" y2="261" stroke="#245d69" stroke-width="2.6"/>
+<line x1="580.631875" y1="256" x2="580.631875" y2="266" stroke="#245d69" stroke-width="1.7"/>
+<line x1="626.54125" y1="256" x2="626.54125" y2="266" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="605.2206249999999" cy="261" r="5.5" fill="#245d69"/>
+<text x="35" y="305" class="body" text-anchor="start">Tropical · radius one</text>
+<text x="868" y="305" class="value" text-anchor="end">−3.339</text>
+<line x1="362.030625" y1="300" x2="531.195" y2="300" stroke="#245d69" stroke-width="2.6"/>
+<line x1="362.030625" y1="295" x2="362.030625" y2="305" stroke="#245d69" stroke-width="1.7"/>
+<line x1="531.195" y1="295" x2="531.195" y2="305" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="448.039375" cy="300" r="5.5" fill="#245d69"/>
+<text x="32" y="358" class="note" text-anchor="start">15 genera | 742 north; 106 tropical | block weights</text>
+<text x="868" y="378" class="sub" text-anchor="end">Rarity geometry run 46818813057</text>
 </g>
 <g id="panel-B">
-<text x="706" y="120" class="panel" text-anchor="start">B  Genus-count rarity</text>
-<text x="706" y="145" class="sub" text-anchor="start">Absolute rare-profile coverage</text>
-<line x1="951" y1="163" x2="951" y2="413" stroke="#dce4e6" stroke-width="1" />
-<text x="951" y="432" class="tick" text-anchor="middle">−6</text>
-<line x1="1017.25" y1="163" x2="1017.25" y2="413" stroke="#dce4e6" stroke-width="1" />
-<text x="1017.25" y="432" class="tick" text-anchor="middle">−4</text>
-<line x1="1083.5" y1="163" x2="1083.5" y2="413" stroke="#dce4e6" stroke-width="1" />
-<text x="1083.5" y="432" class="tick" text-anchor="middle">−2</text>
-<line x1="1149.75" y1="163" x2="1149.75" y2="413" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="1149.75" y="432" class="tick" text-anchor="middle">0</text>
-<line x1="1216" y1="163" x2="1216" y2="413" stroke="#dce4e6" stroke-width="1" />
-<text x="1216" y="432" class="tick" text-anchor="middle">2</text>
-<line x1="951" y1="413" x2="1216" y2="413" stroke="#6a7d82" stroke-width="1" />
-<text x="709" y="207.75" class="body" text-anchor="start">North · exact</text>
-<text x="1352" y="207.75" class="value" text-anchor="end">0.456</text>
-<line x1="1158.2962499999999" y1="202.75" x2="1171.94375" y2="202.75" stroke="#245d69" stroke-width="2.6" />
-<line x1="1158.2962499999999" y1="197.75" x2="1158.2962499999999" y2="207.75" stroke="#245d69" stroke-width="1.7" />
-<line x1="1171.94375" y1="197.75" x2="1171.94375" y2="207.75" stroke="#245d69" stroke-width="1.7" />
-<circle cx="1164.855" cy="202.75" r="5.5" fill="#245d69"/>
-<text x="709" y="263.25" class="body" text-anchor="start">North · radius one</text>
-<text x="1352" y="263.25" class="value" text-anchor="end">−3.040</text>
-<line x1="997.83875" y1="258.25" x2="1101.089375" y2="258.25" stroke="#245d69" stroke-width="2.6" />
-<line x1="997.83875" y1="253.25" x2="997.83875" y2="263.25" stroke="#245d69" stroke-width="1.7" />
-<line x1="1101.089375" y1="253.25" x2="1101.089375" y2="263.25" stroke="#245d69" stroke-width="1.7" />
-<circle cx="1049.05" cy="258.25" r="5.5" fill="#245d69"/>
-<text x="709" y="318.75" class="body" text-anchor="start">Tropical · exact</text>
-<text x="1352" y="318.75" class="value" text-anchor="end">0.036</text>
-<line x1="1139.2825" y1="313.75" x2="1162.768125" y2="313.75" stroke="#245d69" stroke-width="2.6" />
-<line x1="1139.2825" y1="308.75" x2="1139.2825" y2="318.75" stroke="#245d69" stroke-width="1.7" />
-<line x1="1162.768125" y1="308.75" x2="1162.768125" y2="318.75" stroke="#245d69" stroke-width="1.7" />
-<circle cx="1150.9425" cy="313.75" r="5.5" fill="#245d69"/>
-<text x="709" y="374.25" class="body" text-anchor="start">Tropical · radius one</text>
-<text x="1352" y="374.25" class="value" text-anchor="end">−3.929</text>
-<line x1="970.01375" y1="369.25" x2="1071.144375" y2="369.25" stroke="#245d69" stroke-width="2.6" />
-<line x1="970.01375" y1="364.25" x2="970.01375" y2="374.25" stroke="#245d69" stroke-width="1.7" />
-<line x1="1071.144375" y1="364.25" x2="1071.144375" y2="374.25" stroke="#245d69" stroke-width="1.7" />
-<circle cx="1019.6018750000001" cy="369.25" r="5.5" fill="#245d69"/>
-<text x="706" y="451" class="note" text-anchor="start">15 genera | 742 north; 106 tropical | block weights</text>
-<text x="1352" y="471" class="sub" text-anchor="end">Rarity geometry run 46818813057</text>
+<text x="32" y="404" class="panel" text-anchor="start">B  Genus-count rarity</text>
+<text x="32" y="427" class="sub" text-anchor="start">Absolute rare-profile coverage</text>
+<line x1="310" y1="442" x2="310" y2="594" stroke="#dce4e6" stroke-width="1"/>
+<text x="310" y="613" class="tick" text-anchor="middle">−6</text>
+<line x1="413.75" y1="442" x2="413.75" y2="594" stroke="#dce4e6" stroke-width="1"/>
+<text x="413.75" y="613" class="tick" text-anchor="middle">−4</text>
+<line x1="517.5" y1="442" x2="517.5" y2="594" stroke="#dce4e6" stroke-width="1"/>
+<text x="517.5" y="613" class="tick" text-anchor="middle">−2</text>
+<line x1="621.25" y1="442" x2="621.25" y2="594" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="621.25" y="613" class="tick" text-anchor="middle">0</text>
+<line x1="725" y1="442" x2="725" y2="594" stroke="#dce4e6" stroke-width="1"/>
+<text x="725" y="613" class="tick" text-anchor="middle">2</text>
+<line x1="310" y1="594" x2="725" y2="594" stroke="#6a7d82" stroke-width="1"/>
+<text x="35" y="466" class="body" text-anchor="start">North · exact</text>
+<text x="868" y="466" class="value" text-anchor="end">0.456</text>
+<line x1="634.63375" y1="461" x2="656.00625" y2="461" stroke="#245d69" stroke-width="2.6"/>
+<line x1="634.63375" y1="456" x2="634.63375" y2="466" stroke="#245d69" stroke-width="1.7"/>
+<line x1="656.00625" y1="456" x2="656.00625" y2="466" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="644.905" cy="461" r="5.5" fill="#245d69"/>
+<text x="35" y="505" class="body" text-anchor="start">North · radius one</text>
+<text x="868" y="505" class="value" text-anchor="end">−3.040</text>
+<line x1="383.35125" y1="500" x2="545.045625" y2="500" stroke="#245d69" stroke-width="2.6"/>
+<line x1="383.35125" y1="495" x2="383.35125" y2="505" stroke="#245d69" stroke-width="1.7"/>
+<line x1="545.045625" y1="495" x2="545.045625" y2="505" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="463.55" cy="500" r="5.5" fill="#245d69"/>
+<text x="35" y="544" class="body" text-anchor="start">Tropical · exact</text>
+<text x="868" y="544" class="value" text-anchor="end">0.036</text>
+<line x1="604.8575000000001" y1="539" x2="641.6368749999999" y2="539" stroke="#245d69" stroke-width="2.6"/>
+<line x1="604.8575000000001" y1="534" x2="604.8575000000001" y2="544" stroke="#245d69" stroke-width="1.7"/>
+<line x1="641.6368749999999" y1="534" x2="641.6368749999999" y2="544" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="623.1175000000001" cy="539" r="5.5" fill="#245d69"/>
+<text x="35" y="583" class="body" text-anchor="start">Tropical · radius one</text>
+<text x="868" y="583" class="value" text-anchor="end">−3.929</text>
+<line x1="339.77625" y1="578" x2="498.150625" y2="578" stroke="#245d69" stroke-width="2.6"/>
+<line x1="339.77625" y1="573" x2="339.77625" y2="583" stroke="#245d69" stroke-width="1.7"/>
+<line x1="498.150625" y1="573" x2="498.150625" y2="583" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="417.433125" cy="578" r="5.5" fill="#245d69"/>
+<text x="32" y="636" class="note" text-anchor="start">15 genera | 742 north; 106 tropical | block weights</text>
+<text x="868" y="656" class="sub" text-anchor="end">Rarity geometry run 46818813057</text>
 </g>
 <g id="panel-C">
-<text x="32" y="505" class="panel" text-anchor="start">C  Species-count rarity</text>
-<text x="32" y="530" class="sub" text-anchor="start">Profile-count-adjusted rare minus common</text>
-<line x1="297.38461538461536" y1="548" x2="297.38461538461536" y2="798" stroke="#dce4e6" stroke-width="1" />
-<text x="297.38461538461536" y="817" class="tick" text-anchor="middle">−8</text>
-<line x1="338.1538461538462" y1="548" x2="338.1538461538462" y2="798" stroke="#dce4e6" stroke-width="1" />
-<text x="338.1538461538462" y="817" class="tick" text-anchor="middle">−6</text>
-<line x1="378.9230769230769" y1="548" x2="378.9230769230769" y2="798" stroke="#dce4e6" stroke-width="1" />
-<text x="378.9230769230769" y="817" class="tick" text-anchor="middle">−4</text>
-<line x1="419.6923076923077" y1="548" x2="419.6923076923077" y2="798" stroke="#dce4e6" stroke-width="1" />
-<text x="419.6923076923077" y="817" class="tick" text-anchor="middle">−2</text>
-<line x1="460.46153846153845" y1="548" x2="460.46153846153845" y2="798" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="460.46153846153845" y="817" class="tick" text-anchor="middle">0</text>
-<line x1="501.2307692307692" y1="548" x2="501.2307692307692" y2="798" stroke="#dce4e6" stroke-width="1" />
-<text x="501.2307692307692" y="817" class="tick" text-anchor="middle">2</text>
-<line x1="542" y1="548" x2="542" y2="798" stroke="#dce4e6" stroke-width="1" />
-<text x="542" y="817" class="tick" text-anchor="middle">4</text>
-<line x1="277" y1="798" x2="542" y2="798" stroke="#6a7d82" stroke-width="1" />
-<text x="35" y="592.75" class="body" text-anchor="start">North · exact</text>
-<text x="678" y="592.75" class="value" text-anchor="end">0.013</text>
-<line x1="441.0553846153846" y1="587.75" x2="479.6638461538462" y2="587.75" stroke="#245d69" stroke-width="2.6" />
-<line x1="441.0553846153846" y1="582.75" x2="441.0553846153846" y2="592.75" stroke="#245d69" stroke-width="1.7" />
-<line x1="479.6638461538462" y1="582.75" x2="479.6638461538462" y2="592.75" stroke="#245d69" stroke-width="1.7" />
-<circle cx="460.72653846153844" cy="587.75" r="5.5" fill="#245d69"/>
-<text x="35" y="648.25" class="body" text-anchor="start">North · radius one</text>
-<text x="678" y="648.25" class="value" text-anchor="end">−2.627</text>
-<line x1="373.9492307692308" y1="643.25" x2="438.2626923076923" y2="643.25" stroke="#245d69" stroke-width="2.6" />
-<line x1="373.9492307692308" y1="638.25" x2="373.9492307692308" y2="648.25" stroke="#245d69" stroke-width="1.7" />
-<line x1="438.2626923076923" y1="638.25" x2="438.2626923076923" y2="648.25" stroke="#245d69" stroke-width="1.7" />
-<circle cx="406.91115384615387" cy="643.25" r="5.5" fill="#245d69"/>
-<text x="35" y="703.75" class="body" text-anchor="start">Tropical · exact</text>
-<text x="678" y="703.75" class="value" text-anchor="end">−0.888</text>
-<line x1="423.09653846153844" y1="698.75" x2="461.74576923076927" y2="698.75" stroke="#245d69" stroke-width="2.6" />
-<line x1="423.09653846153844" y1="693.75" x2="423.09653846153844" y2="703.75" stroke="#245d69" stroke-width="1.7" />
-<line x1="461.74576923076927" y1="693.75" x2="461.74576923076927" y2="703.75" stroke="#245d69" stroke-width="1.7" />
-<circle cx="442.36" cy="698.75" r="5.5" fill="#245d69"/>
-<text x="35" y="759.25" class="body" text-anchor="start">Tropical · radius one</text>
-<text x="678" y="759.25" class="value" text-anchor="end">−3.456</text>
-<line x1="358.3142307692308" y1="754.25" x2="426.21538461538466" y2="754.25" stroke="#245d69" stroke-width="2.6" />
-<line x1="358.3142307692308" y1="749.25" x2="358.3142307692308" y2="759.25" stroke="#245d69" stroke-width="1.7" />
-<line x1="426.21538461538466" y1="749.25" x2="426.21538461538466" y2="759.25" stroke="#245d69" stroke-width="1.7" />
-<circle cx="390.0123076923077" cy="754.25" r="5.5" fill="#245d69"/>
-<text x="32" y="836" class="note" text-anchor="start">15 genera | 742 north; 106 tropical | block weights</text>
-<text x="678" y="856" class="sub" text-anchor="end">Rarity geometry run 46818813057</text>
+<text x="32" y="682" class="panel" text-anchor="start">C  Species-count rarity</text>
+<text x="32" y="705" class="sub" text-anchor="start">Profile-count-adjusted rare minus common</text>
+<line x1="341.9230769230769" y1="720" x2="341.9230769230769" y2="872" stroke="#dce4e6" stroke-width="1"/>
+<text x="341.9230769230769" y="891" class="tick" text-anchor="middle">−8</text>
+<line x1="405.7692307692308" y1="720" x2="405.7692307692308" y2="872" stroke="#dce4e6" stroke-width="1"/>
+<text x="405.7692307692308" y="891" class="tick" text-anchor="middle">−6</text>
+<line x1="469.61538461538464" y1="720" x2="469.61538461538464" y2="872" stroke="#dce4e6" stroke-width="1"/>
+<text x="469.61538461538464" y="891" class="tick" text-anchor="middle">−4</text>
+<line x1="533.4615384615385" y1="720" x2="533.4615384615385" y2="872" stroke="#dce4e6" stroke-width="1"/>
+<text x="533.4615384615385" y="891" class="tick" text-anchor="middle">−2</text>
+<line x1="597.3076923076924" y1="720" x2="597.3076923076924" y2="872" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="597.3076923076924" y="891" class="tick" text-anchor="middle">0</text>
+<line x1="661.1538461538462" y1="720" x2="661.1538461538462" y2="872" stroke="#dce4e6" stroke-width="1"/>
+<text x="661.1538461538462" y="891" class="tick" text-anchor="middle">2</text>
+<line x1="725" y1="720" x2="725" y2="872" stroke="#dce4e6" stroke-width="1"/>
+<text x="725" y="891" class="tick" text-anchor="middle">4</text>
+<line x1="310" y1="872" x2="725" y2="872" stroke="#6a7d82" stroke-width="1"/>
+<text x="35" y="744" class="body" text-anchor="start">North · exact</text>
+<text x="868" y="744" class="value" text-anchor="end">0.013</text>
+<line x1="566.916923076923" y1="739" x2="627.3792307692308" y2="739" stroke="#245d69" stroke-width="2.6"/>
+<line x1="566.916923076923" y1="734" x2="566.916923076923" y2="744" stroke="#245d69" stroke-width="1.7"/>
+<line x1="627.3792307692308" y1="734" x2="627.3792307692308" y2="744" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="597.7226923076923" cy="739" r="5.5" fill="#245d69"/>
+<text x="35" y="783" class="body" text-anchor="start">North · radius one</text>
+<text x="868" y="783" class="value" text-anchor="end">−2.627</text>
+<line x1="461.82615384615383" y1="778" x2="562.5434615384615" y2="778" stroke="#245d69" stroke-width="2.6"/>
+<line x1="461.82615384615383" y1="773" x2="461.82615384615383" y2="783" stroke="#245d69" stroke-width="1.7"/>
+<line x1="562.5434615384615" y1="773" x2="562.5434615384615" y2="783" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="513.4457692307692" cy="778" r="5.5" fill="#245d69"/>
+<text x="35" y="822" class="body" text-anchor="start">Tropical · exact</text>
+<text x="868" y="822" class="value" text-anchor="end">−0.888</text>
+<line x1="538.7926923076923" y1="817" x2="599.3188461538462" y2="817" stroke="#245d69" stroke-width="2.6"/>
+<line x1="538.7926923076923" y1="812" x2="538.7926923076923" y2="822" stroke="#245d69" stroke-width="1.7"/>
+<line x1="599.3188461538462" y1="812" x2="599.3188461538462" y2="822" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="568.96" cy="817" r="5.5" fill="#245d69"/>
+<text x="35" y="861" class="body" text-anchor="start">Tropical · radius one</text>
+<text x="868" y="861" class="value" text-anchor="end">−3.456</text>
+<line x1="437.3411538461538" y1="856" x2="543.6769230769231" y2="856" stroke="#245d69" stroke-width="2.6"/>
+<line x1="437.3411538461538" y1="851" x2="437.3411538461538" y2="861" stroke="#245d69" stroke-width="1.7"/>
+<line x1="543.6769230769231" y1="851" x2="543.6769230769231" y2="861" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="486.9815384615385" cy="856" r="5.5" fill="#245d69"/>
+<text x="32" y="914" class="note" text-anchor="start">15 genera | 742 north; 106 tropical | block weights</text>
+<text x="868" y="934" class="sub" text-anchor="end">Rarity geometry run 46818813057</text>
 </g>
 <g id="panel-D">
-<text x="706" y="505" class="panel" text-anchor="start">D  Genus-count rarity</text>
-<text x="706" y="530" class="sub" text-anchor="start">Profile-count-adjusted rare minus common</text>
-<line x1="971.3846153846154" y1="548" x2="971.3846153846154" y2="798" stroke="#dce4e6" stroke-width="1" />
-<text x="971.3846153846154" y="817" class="tick" text-anchor="middle">−8</text>
-<line x1="1012.1538461538462" y1="548" x2="1012.1538461538462" y2="798" stroke="#dce4e6" stroke-width="1" />
-<text x="1012.1538461538462" y="817" class="tick" text-anchor="middle">−6</text>
-<line x1="1052.923076923077" y1="548" x2="1052.923076923077" y2="798" stroke="#dce4e6" stroke-width="1" />
-<text x="1052.923076923077" y="817" class="tick" text-anchor="middle">−4</text>
-<line x1="1093.6923076923076" y1="548" x2="1093.6923076923076" y2="798" stroke="#dce4e6" stroke-width="1" />
-<text x="1093.6923076923076" y="817" class="tick" text-anchor="middle">−2</text>
-<line x1="1134.4615384615386" y1="548" x2="1134.4615384615386" y2="798" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="1134.4615384615386" y="817" class="tick" text-anchor="middle">0</text>
-<line x1="1175.2307692307693" y1="548" x2="1175.2307692307693" y2="798" stroke="#dce4e6" stroke-width="1" />
-<text x="1175.2307692307693" y="817" class="tick" text-anchor="middle">2</text>
-<line x1="1216" y1="548" x2="1216" y2="798" stroke="#dce4e6" stroke-width="1" />
-<text x="1216" y="817" class="tick" text-anchor="middle">4</text>
-<line x1="951" y1="798" x2="1216" y2="798" stroke="#6a7d82" stroke-width="1" />
-<text x="709" y="592.75" class="body" text-anchor="start">North · exact</text>
-<text x="1352" y="592.75" class="value" text-anchor="end">1.209</text>
-<line x1="1121.5988461538461" y1="587.75" x2="1196.39" y2="587.75" stroke="#245d69" stroke-width="2.6" />
-<line x1="1121.5988461538461" y1="582.75" x2="1121.5988461538461" y2="592.75" stroke="#245d69" stroke-width="1.7" />
-<line x1="1196.39" y1="582.75" x2="1196.39" y2="592.75" stroke="#245d69" stroke-width="1.7" />
-<circle cx="1159.1065384615385" cy="587.75" r="5.5" fill="#245d69"/>
-<text x="709" y="648.25" class="body" text-anchor="start">North · radius one</text>
-<text x="1352" y="648.25" class="value" text-anchor="end">−3.666</text>
-<line x1="1028.0946153846153" y1="643.25" x2="1089.9415384615384" y2="643.25" stroke="#245d69" stroke-width="2.6" />
-<line x1="1028.0946153846153" y1="638.25" x2="1028.0946153846153" y2="648.25" stroke="#245d69" stroke-width="1.7" />
-<line x1="1089.9415384615384" y1="638.25" x2="1089.9415384615384" y2="648.25" stroke="#245d69" stroke-width="1.7" />
-<circle cx="1059.7315384615385" cy="643.25" r="5.5" fill="#245d69"/>
-<text x="709" y="703.75" class="body" text-anchor="start">Tropical · exact</text>
-<text x="1352" y="703.75" class="value" text-anchor="end">−6.003</text>
-<line x1="969.2034615384615" y1="698.75" x2="1053.1473076923078" y2="698.75" stroke="#245d69" stroke-width="2.6" />
-<line x1="969.2034615384615" y1="693.75" x2="969.2034615384615" y2="703.75" stroke="#245d69" stroke-width="1.7" />
-<line x1="1053.1473076923078" y1="693.75" x2="1053.1473076923078" y2="703.75" stroke="#245d69" stroke-width="1.7" />
-<circle cx="1012.0926923076923" cy="698.75" r="5.5" fill="#245d69"/>
-<text x="709" y="759.25" class="body" text-anchor="start">Tropical · radius one</text>
-<text x="1352" y="759.25" class="value" text-anchor="end">−3.594</text>
-<line x1="1032.8238461538463" y1="754.25" x2="1088.7388461538462" y2="754.25" stroke="#245d69" stroke-width="2.6" />
-<line x1="1032.8238461538463" y1="749.25" x2="1032.8238461538463" y2="759.25" stroke="#245d69" stroke-width="1.7" />
-<line x1="1088.7388461538462" y1="749.25" x2="1088.7388461538462" y2="759.25" stroke="#245d69" stroke-width="1.7" />
-<circle cx="1061.1992307692308" cy="754.25" r="5.5" fill="#245d69"/>
-<text x="706" y="836" class="note" text-anchor="start">15 genera | 742 north; 106 tropical | block weights</text>
-<text x="1352" y="856" class="sub" text-anchor="end">Rarity geometry run 46818813057</text>
+<text x="32" y="960" class="panel" text-anchor="start">D  Genus-count rarity</text>
+<text x="32" y="983" class="sub" text-anchor="start">Profile-count-adjusted rare minus common</text>
+<line x1="341.9230769230769" y1="998" x2="341.9230769230769" y2="1150" stroke="#dce4e6" stroke-width="1"/>
+<text x="341.9230769230769" y="1169" class="tick" text-anchor="middle">−8</text>
+<line x1="405.7692307692308" y1="998" x2="405.7692307692308" y2="1150" stroke="#dce4e6" stroke-width="1"/>
+<text x="405.7692307692308" y="1169" class="tick" text-anchor="middle">−6</text>
+<line x1="469.61538461538464" y1="998" x2="469.61538461538464" y2="1150" stroke="#dce4e6" stroke-width="1"/>
+<text x="469.61538461538464" y="1169" class="tick" text-anchor="middle">−4</text>
+<line x1="533.4615384615385" y1="998" x2="533.4615384615385" y2="1150" stroke="#dce4e6" stroke-width="1"/>
+<text x="533.4615384615385" y="1169" class="tick" text-anchor="middle">−2</text>
+<line x1="597.3076923076924" y1="998" x2="597.3076923076924" y2="1150" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="597.3076923076924" y="1169" class="tick" text-anchor="middle">0</text>
+<line x1="661.1538461538462" y1="998" x2="661.1538461538462" y2="1150" stroke="#dce4e6" stroke-width="1"/>
+<text x="661.1538461538462" y="1169" class="tick" text-anchor="middle">2</text>
+<line x1="725" y1="998" x2="725" y2="1150" stroke="#dce4e6" stroke-width="1"/>
+<text x="725" y="1169" class="tick" text-anchor="middle">4</text>
+<line x1="310" y1="1150" x2="725" y2="1150" stroke="#6a7d82" stroke-width="1"/>
+<text x="35" y="1022" class="body" text-anchor="start">North · exact</text>
+<text x="868" y="1022" class="value" text-anchor="end">1.209</text>
+<line x1="577.1642307692307" y1="1017" x2="694.29" y2="1017" stroke="#245d69" stroke-width="2.6"/>
+<line x1="577.1642307692307" y1="1012" x2="577.1642307692307" y2="1022" stroke="#245d69" stroke-width="1.7"/>
+<line x1="694.29" y1="1012" x2="694.29" y2="1022" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="635.9026923076923" cy="1017" r="5.5" fill="#245d69"/>
+<text x="35" y="1061" class="body" text-anchor="start">North · radius one</text>
+<text x="868" y="1061" class="value" text-anchor="end">−3.666</text>
+<line x1="430.73307692307696" y1="1056" x2="527.5876923076924" y2="1056" stroke="#245d69" stroke-width="2.6"/>
+<line x1="430.73307692307696" y1="1051" x2="430.73307692307696" y2="1061" stroke="#245d69" stroke-width="1.7"/>
+<line x1="527.5876923076924" y1="1051" x2="527.5876923076924" y2="1061" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="480.2776923076923" cy="1056" r="5.5" fill="#245d69"/>
+<text x="35" y="1100" class="body" text-anchor="start">Tropical · exact</text>
+<text x="868" y="1100" class="value" text-anchor="end">−6.003</text>
+<line x1="338.50730769230773" y1="1095" x2="469.96653846153845" y2="1095" stroke="#245d69" stroke-width="2.6"/>
+<line x1="338.50730769230773" y1="1090" x2="338.50730769230773" y2="1100" stroke="#245d69" stroke-width="1.7"/>
+<line x1="469.96653846153845" y1="1090" x2="469.96653846153845" y2="1100" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="405.67346153846154" cy="1095" r="5.5" fill="#245d69"/>
+<text x="35" y="1139" class="body" text-anchor="start">Tropical · radius one</text>
+<text x="868" y="1139" class="value" text-anchor="end">−3.594</text>
+<line x1="438.1392307692308" y1="1134" x2="525.7042307692308" y2="1134" stroke="#245d69" stroke-width="2.6"/>
+<line x1="438.1392307692308" y1="1129" x2="438.1392307692308" y2="1139" stroke="#245d69" stroke-width="1.7"/>
+<line x1="525.7042307692308" y1="1129" x2="525.7042307692308" y2="1139" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="482.57615384615383" cy="1134" r="5.5" fill="#245d69"/>
+<text x="32" y="1192" class="note" text-anchor="start">15 genera | 742 north; 106 tropical | block weights</text>
+<text x="868" y="1212" class="sub" text-anchor="end">Rarity geometry run 46818813057</text>
 </g>
-<line x1="32" y1="866" x2="1328" y2="866" stroke="#c8d3d5" stroke-width="1" />
-<text x="32" y="896" class="note" text-anchor="start">Island minus candidate donor; all effects in percentage points; lines are reported conditional 95% cluster intervals.</text>
-<text x="32" y="919" class="note" text-anchor="start">Absolute rare coverage (A–B) and adjusted rare-minus-common (C–D) are different estimands. Radius one includes exact hits.</text>
+<line x1="32" y1="1230" x2="868" y2="1230" stroke="#c8d3d5" stroke-width="1"/>
+<text x="32" y="1253" class="note" text-anchor="start">Island minus candidate donor; all effects in percentage points; lines are reported conditional 95% cluster</text>
+<text x="32" y="1271" class="note" text-anchor="start">intervals.</text>
+<text x="32" y="1289" class="note" text-anchor="start">Absolute rare coverage (A–B) and adjusted rare-minus-common (C–D) are different estimands. Radius one includes</text>
+<text x="32" y="1307" class="note" text-anchor="start">exact hits.</text>
 </svg>

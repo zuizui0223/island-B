@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0",
+  "date_jst": "2026-12-06",
+  "source_parent_commit": "b88d51da21d47b72a275cd2a1cef7fb5a33a1a48",
+  "scope": "Author-review text integration and figure layout/export; no new ecological fit.",
+  "editorial": {
+    "source_commit": "b88d51da21d47b72a275cd2a1cef7fb5a33a1a48",
+    "empirical_tables_unchanged": 20,
+    "empirical_rows_unchanged": 157,
+    "editorial_figure_index_unchanged": true,
+    "sc_diagnostic_moved_without_content_change": true,
+    "notes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "relative_links_resolved_against_pinned_tree": 75,
+    "selected_source_review_ids_absent": true,
+    "scope": "Editorial and aggregate consistency; no protected re-estimation.",
+    "all_changed_document_relative_links_resolved": 176,
+    "independent_scientific_wording_review_completed": true,
+    "corrected_64_total_vs_12_graded_panel_denominator": true
+  },
+  "words_whitespace_delimited": {
+    "main_before_references": 4910,
+    "main_full": 5961,
+    "abstract_before_keywords": 231,
+    "supplement": 7189
+  },
+  "visual_proof": {
+    "schema_version": "1.0",
+    "date_jst": "2026-12-06",
+    "source_commit": "b88d51da21d47b72a275cd2a1cef7fb5a33a1a48",
+    "scope": "Layout-only revision of four focused author-review figures; protected-source analyses not rerun.",
+    "original_replay": {
+      "command": "node scripts/render_focused_review_figures.mjs --check",
+      "exit_code": 0,
+      "original_svgs_byte_identical": 4,
+      "interval_triples": 48,
+      "deterministic_ranges": 16
+    },
+    "layout": {
+      "physical_width_mm": 180,
+      "physical_height_mm": 272,
+      "viewBox": [
+        0,
+        0,
+        900,
+        1360
+      ],
+      "panels": "four vertically stacked panels",
+      "minimum_font_svg_px": 13,
+      "minimum_font_pt": 7.3700787401574805,
+      "body_font_pt": 8.503937007874017,
+      "right_value_anchor_svg_x": 868,
+      "right_value_anchor_margin_svg_units": 32
+    },
+    "preservation": {
+      "scientific_input_values_changed": false,
+      "focused_input_only_change": "Figure 3C note: remove Both from Both source-equal intervals also negative",
+      "focused_input_sha256_before": "efa08957d5fc6847b8fc993e25bc94b2e3a0679739685e5697912e590923e200",
+      "focused_input_sha256_after": "81f25c97e2921197aa005aa3c258a28853b90916ae581a617cfca23326a9cfa6",
+      "envelope_input_sha256_unchanged": "33fd6648b41f688c312626adf46de9c288ec26a0a989462bedea703c1cbea350",
+      "normalized_visible_text_preserved_except_approved_note": true,
+      "all_estimates_intervals_bounds_scales_source_and_gate_labels_preserved": true,
+      "new_ecological_fits": 0
+    },
+    "verification": {
+      "revised_renderer_check_exit_code": 0,
+      "interval_triples": 48,
+      "deterministic_ranges": 16,
+      "rendered_pngs_viewed": 4,
+      "text_elements_with_canvas_bboxes": 315,
+      "outside_canvas_objects": 0,
+      "renderer": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+      "font_resolution": "Arial resolves to Liberation Sans in this environment",
+      "zero_lines_visible": true,
+      "text_clipping_or_collisions_observed": false,
+      "failed_primary_and_post_result_distinction_preserved": true,
+      "confidence_intervals_and_deterministic_ranges_distinguished": true,
+      "author_approval": false,
+      "journal_specific_typesetting_approval": false
+    },
+    "files": [
+      {
+        "path": "scripts/render_focused_review_figures.mjs",
+        "sha256": "42c82d36cbcf1fb824fbec67adb05f293e6865da60bcc3e4dcd8b5e06068b8cd",
+        "bytes": 8096
+      },
+      {
+        "path": "figures/focused_review/inputs.json",
+        "sha256": "81f25c97e2921197aa005aa3c258a28853b90916ae581a617cfca23326a9cfa6",
+        "bytes": 15309
+      },
+      {
+        "path": "figures/focused_review/figure_1.svg",
+        "sha256": "0948ee7847aab15725a994f2d2892584e99372de63bfd26ccfdfcd767980ec7a",
+        "bytes": 15909
+      },
+      {
+        "path": "figures/focused_review/figure_2.svg",
+        "sha256": "50366ee17975d949d00d17f301cda5064225b2fb3f5da769a0b74e2ee44a9843",
+        "bytes": 15788
+      },
+      {
+        "path": "figures/focused_review/figure_3.svg",
+        "sha256": "fdb864afa7b91144ad13d25cdc32b2b01bb7dad971fc17bd801a30c0fdbfe766",
+        "bytes": 15793
+      },
+      {
+        "path": "figures/focused_review/figure_4.svg",
+        "sha256": "0c4a5de7f877a33a65af56a79732cd0f098d4f115d50427686deb574a052a0a2",
+        "bytes": 14312
+      }
+    ],
+    "figures": [
+      {
+        "figure": "figure_1.svg",
+        "svg_sha256": "0948ee7847aab15725a994f2d2892584e99372de63bfd26ccfdfcd767980ec7a",
+        "png_sha256": "ed9330d1df7d2e6a259d05b045d65e797849c47c2b89cbb04b0f3ccd41c6bc5d",
+        "physical_mm": [
+          180.0,
+          272.0
+        ],
+        "viewBox": [
+          0.0,
+          0.0,
+          900.0,
+          1360.0
+        ],
+        "minimum_font_pt": 7.3701,
+        "minimum_font_svg_px": 13.0,
+        "text_count": 78,
+        "outside_canvas_count": 0,
+        "rightmost_text_margin_mm": 6.4821,
+        "visible_text_preserved_except_approved_both_removal": true,
+        "viewed_after_revision": true
+      },
+      {
+        "figure": "figure_2.svg",
+        "svg_sha256": "50366ee17975d949d00d17f301cda5064225b2fb3f5da769a0b74e2ee44a9843",
+        "png_sha256": "06cd2525053a37a0dd40acf16b8f5741cd2432d2b2b785b52323552a55415cef",
+        "physical_mm": [
+          180.0,
+          272.0
+        ],
+        "viewBox": [
+          0.0,
+          0.0,
+          900.0,
+          1360.0
+        ],
+        "minimum_font_pt": 7.3701,
+        "minimum_font_svg_px": 13.0,
+        "text_count": 79,
+        "outside_canvas_count": 0,
+        "rightmost_text_margin_mm": 6.4821,
+        "visible_text_preserved_except_approved_both_removal": true,
+        "viewed_after_revision": true
+      },
+      {
+        "figure": "figure_3.svg",
+        "svg_sha256": "fdb864afa7b91144ad13d25cdc32b2b01bb7dad971fc17bd801a30c0fdbfe766",
+        "png_sha256": "e45e6f2b01eed9816f7ceb66cb670257a8b9643ea554a2e30b1664e8db4f5841",
+        "physical_mm": [
+          180.0,
+          272.0
+        ],
+        "viewBox": [
+          0.0,
+          0.0,
+          900.0,
+          1360.0
+        ],
+        "minimum_font_pt": 7.3701,
+        "minimum_font_svg_px": 13.0,
+        "text_count": 80,
+        "outside_canvas_count": 0,
+        "rightmost_text_margin_mm": 6.482,
+        "visible_text_preserved_except_approved_both_removal": true,
+        "viewed_after_revision": true
+      },
+      {
+        "figure": "figure_4.svg",
+        "svg_sha256": "0c4a5de7f877a33a65af56a79732cd0f098d4f115d50427686deb574a052a0a2",
+        "png_sha256": "4b38637778fe047013b4a321a7b025725642232e62e674120562cd2ddeb0d3a2",
+        "physical_mm": [
+          180.0,
+          272.0
+        ],
+        "viewBox": [
+          0.0,
+          0.0,
+          900.0,
+          1360.0
+        ],
+        "minimum_font_pt": 7.3701,
+        "minimum_font_svg_px": 13.0,
+        "text_count": 78,
+        "outside_canvas_count": 0,
+        "rightmost_text_margin_mm": 6.5093,
+        "visible_text_preserved_except_approved_both_removal": true,
+        "viewed_after_revision": true
+      }
+    ],
+    "remaining": "Author review and final journal-specific formatting; physical-width readability and right-margin defects resolved for the specified 180 mm author-review layout."
+  },
+  "pdf_proof": {
+    "pages": [
+      {
+        "page": 1,
+        "width_mm": 210.0,
+        "height_mm": 297.0,
+        "spans": 79,
+        "minimum_font_pt": 7.37,
+        "text_chars": 1419
+      },
+      {
+        "page": 2,
+        "width_mm": 210.0,
+        "height_mm": 297.0,
+        "spans": 80,
+        "minimum_font_pt": 7.37,
+        "text_chars": 1432
+      },
+      {
+        "page": 3,
+        "width_mm": 210.0,
+        "height_mm": 297.0,
+        "spans": 81,
+        "minimum_font_pt": 7.37,
+        "text_chars": 1482
+      },
+      {
+        "page": 4,
+        "width_mm": 210.0,
+        "height_mm": 297.0,
+        "spans": 79,
+        "minimum_font_pt": 7.37,
+        "text_chars": 2104
+      },
+      {
+        "page": 5,
+        "width_mm": 210.0,
+        "height_mm": 297.0,
+        "spans": 53,
+        "minimum_font_pt": 7.5,
+        "text_chars": 4103
+      }
+    ],
+    "all_text_inside_pages": true,
+    "min_font_above_7_3_pt": true,
+    "pdf_sha256": "077e5efc9523b35acf153e7df9461140d3bd0fb4d7326c92a42718e0f1827de3",
+    "filename": "Article_B_Figure_Proof_180mm_20261206.pdf",
+    "page_count": 5,
+    "rendered_pages_visually_inspected": 5,
+    "figure_pages": 4,
+    "legend_pages": 1,
+    "vector_graphics": true,
+    "figure_width_mm": 180,
+    "figure_height_mm": 272
+  },
+  "changed_file_sha256": {
+    "README.md": "487dcf6d29f07f3ef2dad404266b3e8acefc33705257198aff2a6a2e81934324",
+    "docs/CURRENT_WORK_STATE.md": "f79ef6a1603246fa13c61ee17ed2620d5eda10c2f3ad03dc3d1c94aa80a81d59",
+    "docs/B_DATA_ACCESSIBILITY_GATE_20261205.md": "acc5e5563a4f1f1fa9c4a98daca319fa61ad8592c3767d6230d961b5e9e7a444",
+    "docs/CLAIM_ALLOCATION_AND_FIGURES.md": "85895a338f93197307aa09c733f3fa387290e457a9dc7d36b8f8018238512320",
+    "manuscript/MANUSCRIPT_AUTHOR_REVIEW.md": "2881f6e6356f5bc73f0c25576141f7fa674e4ac798f0b377090999dda2ed85eb",
+    "manuscript/SUPPLEMENTARY_INFORMATION_AUTHOR_REVIEW.md": "c9233719b6a09032b8f06e499970d8ed76d54302ab12bff0cc213184cd04f0c7",
+    "manuscript/FOCUSED_FIGURE_CAPTIONS.md": "521a26449f39559aa8857f7466674e1a017b112fdc69d88950276318d8df59f6",
+    "scripts/render_focused_review_figures.mjs": "42c82d36cbcf1fb824fbec67adb05f293e6865da60bcc3e4dcd8b5e06068b8cd",
+    "scripts/build_focused_figure_proof.py": "935ff3b09eabd776720b154c1623d866799ec18694379cab30150867eda6c26d",
+    "figures/focused_review/inputs.json": "81f25c97e2921197aa005aa3c258a28853b90916ae581a617cfca23326a9cfa6",
+    "figures/focused_review/figure_1.svg": "0948ee7847aab15725a994f2d2892584e99372de63bfd26ccfdfcd767980ec7a",
+    "figures/focused_review/figure_2.svg": "50366ee17975d949d00d17f301cda5064225b2fb3f5da769a0b74e2ee44a9843",
+    "figures/focused_review/figure_3.svg": "fdb864afa7b91144ad13d25cdc32b2b01bb7dad971fc17bd801a30c0fdbfe766",
+    "figures/focused_review/figure_4.svg": "0c4a5de7f877a33a65af56a79732cd0f098d4f115d50427686deb574a052a0a2",
+    "evidence/AUTHOR_REVIEW_INTEGRATION_AND_FIGURE_PROOF_20261206.md": "d85a5a8802fcd9f97f6e913ae332df805952905cb153313b9323a59b62cbd583"
+  },
+  "limits": {
+    "new_ecological_fits": 0,
+    "new_trait_or_origin_labels": 0,
+    "protected_biological_input_exported": false,
+    "author_approval": false,
+    "source_rights_approval": false,
+    "journal_specific_final_placement_approval": false,
+    "pr_merge_or_submission": false
+  }
+}
