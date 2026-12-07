@@ -4,7 +4,11 @@
 
 Working title: *Taxonomic composition and the representation of rare floral trait combinations in island floras*.
 
-## Latest completed check — 6 December 2026
+## Latest completed check — 7 December 2026
+
+[Historical GBIF attribution](evidence/HISTORICAL_GBIF_ATTRIBUTION_RESULT_20261207.md): 103/103 acquisition DOI matches, 1,039,757/1,039,757 canonical pairs and 81,635/81,635 B focal pairs traced. [Complete acquisition DOI addendum](provenance/GBIF_ACQUISITION_DOIS_20261207.csv). The [revised author manuscript](manuscript/MANUSCRIPT_AUTHOR_REVISED_20261207.md) includes the recovered acquisition attribution; the previous author-review manuscript is retained as the comparison baseline. Record-level contributing dataset attribution and permissions remain open.
+
+### 6 December manuscript and figure proof
 
 [Current work state](docs/CURRENT_WORK_STATE.md) | [Manuscript integration and figure proof](evidence/AUTHOR_REVIEW_INTEGRATION_AND_FIGURE_PROOF_20261206.md) | [DoPI feasibility decision](evidence/DOPI_ORIGINAL_SOURCE_REVIEW_RESULT_20261206.md).
 
@@ -22,7 +26,7 @@ How do the representation of rare floral trait combinations and floral trait rep
 
 - [Author-review manuscript](manuscript/MANUSCRIPT_AUTHOR_REVIEW.md) — current author-review derivative of [island #376](https://github.com/zuizui0223/island/pull/376).
 - [Supporting information, 13 notes and 20 source-verified tables](manuscript/SUPPLEMENTARY_INFORMATION_AUTHOR_REVIEW.md) — [table provenance](provenance/FOCUSED_SI_TABLE_MAP_20261205.json).
-- [Author-date reference metadata](provenance/B_REFERENCE_METADATA_20261205.json) and [data accessibility / rights gate](docs/B_DATA_ACCESSIBILITY_GATE_20261205.md) — 16 literature and six source citation records verified; exact GBIF/GIFT/trait provenance still needs closure.
+- [Author-date reference metadata](provenance/B_REFERENCE_METADATA_20261205.json) and [data accessibility / rights gate](docs/B_DATA_ACCESSIBILITY_GATE_20261205.md) — 16 literature and six source citation records verified; acquisition-wide GBIF DOI attribution and mainland GIFT bibliography linkage verified; exact record-level, original trait and island-origin provenance remain open.
 - [Literature and novelty audit](docs/LITERATURE_NOVELTY_AUDIT_20261205.md) — targeted comparison with 17 prior studies/reviews, including the 2026 global trait-spectrum study.
 - [Four focused main figures](figures/focused_review/) — [focused captions and reproduction](manuscript/FOCUSED_FIGURE_CAPTIONS.md).
 - [Aggregate-only author-review preflight](scripts/check_focused_review_package.mjs) — run `node scripts/check_focused_review_package.mjs` in a checkout to check local manuscript/SI links, exact SI table text against the source reports, and byte-identical focused SVG reproduction. The 6 December connector readback matched all 20 tables (157 rows, 10 reports), all 97 relative links at the inspected revision, and all four SVGs (48 interval triples and 16 exact bounds) using the repository renderer with an in-memory read adapter. The combined Node entry point was then executed successfully in a real GitHub Actions checkout ([run 47614581264](https://github.com/zuizui0223/island-B/actions/runs/47614581264), Node v24.22.3, 98 relative links, 20/157 tables/rows, 10 source reports, 48 interval triples, 16 exact ranges, four byte-identical SVGs). [Workflow](.github/workflows/focused-review-preflight.yml) runs on review-branch updates. The subsequent 180 mm assistant visual proof is documented above; original data re-estimation, author approval and rights decisions remain separate.

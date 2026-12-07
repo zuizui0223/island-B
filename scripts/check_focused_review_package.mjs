@@ -12,6 +12,7 @@ const fail = message => { throw new Error(message); };
 const siPath = 'manuscript/SUPPLEMENTARY_INFORMATION_AUTHOR_REVIEW.md';
 const mapPath = 'provenance/FOCUSED_SI_TABLE_MAP_20261205.json';
 const reviewDocs = ['README.md', 'manuscript/MANUSCRIPT_AUTHOR_REVIEW.md',
+  'manuscript/MANUSCRIPT_AUTHOR_REVISED_20261207.md',
   siPath, 'manuscript/FOCUSED_FIGURE_CAPTIONS.md'];
 const tableBlocks = s => [...s.matchAll(/(?:^\|[^\n]*\|\r?\n)+/gm)]
   .map(m => m[0].trimEnd());

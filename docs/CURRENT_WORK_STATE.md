@@ -19,8 +19,12 @@ Integrate the completed source-method review and later supporting diagnostics in
 - Bibliography identities and detailed selected-source assessments remain private. A DOI is not an independent-study key. The exact DoPI–EuPPollNet join remains empty; nearby records were not admitted by approximate matching.
 - The common-carrier reproductive bridge and repeated archived-source acquisition checks stay closed until materially new evidence becomes available. Do not reopen these fixed cohorts by changing thresholds or multiplying sensitivity variants.
 
+## Completed 7 December — historical GBIF acquisition ancestry
+
+[Verified source receipt](../evidence/HISTORICAL_GBIF_ATTRIBUTION_RESULT_20261207.md): all 103 download DOIs match the Article A acquisition roster; the historical incidence table matches the archived canonical status flora on all 1,039,757 pairs, and all 81,635 B focal pairs trace to that incidence table. The 44 effort-only islands explain the earlier denominator assertion. [Complete acquisition DOI addendum](../provenance/GBIF_ACQUISITION_DOIS_20261207.csv). The [7 December revised author manuscript](../manuscript/MANUSCRIPT_AUTHOR_REVISED_20261207.md) incorporates this attribution; the previous author-review text remains the preserved comparison baseline. No biological fit or new source rights. Record-level attribution and lawful reviewer access remain open.
+
 ## Remaining work
 
-Actual author review, final journal-specific placement, original trait and island-origin evidence, GBIF attribution, source-specific permissions and a lawful permanent data/reviewer-access arrangement remain open. The [source register](B_DATA_ACCESSIBILITY_GATE_20261205.md) identifies the precise completed and unresolved stages. Assistant visual checks do not constitute author or submission approval.
+Actual author review, final journal-specific placement, original trait and island-origin evidence, record-level GBIF attribution, source-specific permissions and a lawful permanent data/reviewer-access arrangement remain open. The [source register](B_DATA_ACCESSIBILITY_GATE_20261205.md) identifies the precise completed and unresolved stages. Assistant visual checks do not constitute author or submission approval.
 
 Any future empirical extension must use materially new eligible evidence or a separately specified question, while retaining the present adverse results and A/B/FD allocation. The selected-source consultation authorization remains limited to the already authorized citation/DOI review.
