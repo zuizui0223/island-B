@@ -6,6 +6,8 @@ Working title: *Taxonomic composition and the representation of rare floral trai
 
 ## Latest completed check — 7 December 2026
 
+[Historical package approval and input ancestry](evidence/HISTORICAL_PACKAGE_MEMBERSHIP_RESULT_20261207.md): five manifest gates and thirteen input-pair gates replay; 1,257 unique matching state/quality/locator cells across these complementary evidence tiers. Twelve successful PR runs traced, stopping at unavailable earlier dispatch inputs. No final selected lineage, actual runtime merge-tree identity, or reuse permission certified. Do not add to previous locator counts.
+
 [Legacy-format evidence recovery](evidence/HISTORICAL_LEGACY_SCHEMA_RECOVERY_RESULT_20261207.md): exact state/quality/locator leads increase to 2,871/6,702 unique cells (339 triple-complete species), and old/legacy individual-row review union to 285 cells (ten triple-complete species). Original historical selection and release rights are not certified. No biological estimates changed.
 
 [Original-era floral packet audit](evidence/HISTORICAL_TRAIT_PACKET_AUDIT_RESULT_20261207.md): 90/6,702 values match historical cited, individually reviewed evidence, including all three axes in nine species. Original selection identity and permissions remain unverified; the subsequent legacy-format audit classifies all 44 evidence files. No scientific result or label changed.
