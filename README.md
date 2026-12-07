@@ -1,5 +1,7 @@
 # Island-B — rare floral trait combinations in island floras
 
+> **7 December author-directed reallocation candidate:** [joint-repertoire manuscript](manuscript/MANUSCRIPT_JOINT_REPERTOIRE_20261207.md), [SI](manuscript/SUPPLEMENTARY_INFORMATION_JOINT_REPERTOIRE_20261207.md), [five-figure captions](manuscript/FIGURE_CAPTIONS_JOINT_REPERTOIRE_20261207.md), [allocation receipt](docs/JOINT_REPERTOIRE_REALLOCATION_20261207.md). General matched-marginal composition prediction from island PR382 is now an Article B retrospective main result; the previous verified focused package remains immutable. New rendering/author proof pending.
+
 **Canonical workspace for Article B, migrated 1 December 2026.** This is a distinct plant-side study, not an additional FD visitor-morphology paper.
 
 Working title: *Taxonomic composition and the representation of rare floral trait combinations in island floras*.
