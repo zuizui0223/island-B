@@ -1,0 +1,43 @@
+name: Joint repertoire author-review package (five figures)
+on:
+  push:
+    branches: [docs/article-a-b-publication-boundary-20261202]
+    paths:
+      - 'manuscript/*JOINT_REPERTOIRE*'
+      - 'figures/joint_repertoire_review/**'
+      - 'scripts/*joint_repertoire*'
+      - '.github/workflows/build-joint-repertoire-review.yml'
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install editorial tools
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends libreoffice-writer pandoc inkscape fonts-liberation
+          python -m pip install python-docx pymupdf reportlab pypdf
+      - name: Render and check exact source candidate
+        run: |
+          python scripts/build_joint_repertoire_review_20261207.py --source-commit "$GITHUB_SHA" --out "$RUNNER_TEMP/joint-review" --qa "$RUNNER_TEMP/joint-qa"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: island-b-joint-repertoire-page-qa
+          path: ${{ runner.temp }}/joint-qa
+          if-no-files-found: warn
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        with:
+          name: island-b-joint-repertoire-author-review-only
+          path: ${{ runner.temp }}/ARTICLE_B_JOINT_REPERTOIRE_AUTHOR_REVIEW_ONLY.zip
+          if-no-files-found: error
+          retention-days: 30
