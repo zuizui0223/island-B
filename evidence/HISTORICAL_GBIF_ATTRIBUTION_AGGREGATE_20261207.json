@@ -1,0 +1,119 @@
+{
+  "source_run": 47754491441,
+  "source_job": 146414638479,
+  "source_commit": "10147bf4a0cb876208be50e2116d431c68856bee",
+  "artifact": [
+    {
+      "id": 16031483577,
+      "size": 1980,
+      "digest": "sha256:8c021d0461a3d7a1974cfd2bc89be1c8038617f78618777ee9b6ca44cb8e9143"
+    }
+  ],
+  "receipt_method": "Parsed successful authenticated source-job stdout. ZIP metadata checked; ZIP bytes not independently downloaded.",
+  "result": {
+    "article_a_roster_blob": "ba826ac312bfacc0160992cc0ca44cd9a43f6b65",
+    "article_a_roster_commit": "0d3ee7ea108d7c5da2726228e5d030780df25544",
+    "article_a_roster_sha256": "1ad1ee6dcd46bf612c95817420826a5e797e402b6143edaa8fabd5ee127eee71",
+    "article_b": {
+      "islands": 928,
+      "pairs": 81635,
+      "species": 2135,
+      "sum_pair_reported_distinct_gbif_id_counts": 17583352,
+      "sum_reported_retained_occurrence_counts": 17583352
+    },
+    "article_b_pair_readback": {
+      "equal": true,
+      "left_only": 0,
+      "left_pairs": 81635,
+      "right_only": 0,
+      "right_pairs": 81635,
+      "shared_pairs": 81635
+    },
+    "campaign": {
+      "archive_sha256_nonempty": 103,
+      "article_a_common_field_equal_counts": {
+        "archive_sha256": 103,
+        "block_id": 103,
+        "collection_status": 103,
+        "doi": 103,
+        "n_rows_retained_after_global_dedup": 103,
+        "n_source_rows": 103
+      },
+      "article_a_shared_download_keys": 103,
+      "collected": 103,
+      "distinct_download_dois": 103,
+      "distinct_download_keys": 103,
+      "downloads": 103,
+      "total_retained_rows": 112532433,
+      "total_source_rows": 120388699
+    },
+    "dataset_key_contribution_counts_recovered": false,
+    "five_frozen_input_hashes_verified": true,
+    "full_status_parent_pair_comparison": {
+      "equal": true,
+      "left_only": 0,
+      "left_pairs": 1039757,
+      "right_only": 0,
+      "right_pairs": 1039757,
+      "shared_pairs": 1039757
+    },
+    "historical_campaign_citation_ready": true,
+    "historical_canonical_commit": "660036d934045a885fc129fb8209385de080e4b5",
+    "historical_canonical_run": 32845980788,
+    "historical_collection_denominators": {
+      "actual_effort_islands": 4549,
+      "actual_taxa_distinct_names": 115328,
+      "actual_taxa_rows": 115328,
+      "effort_only_islands": 44,
+      "incidence_islands": 4505,
+      "incidence_only_islands": 0,
+      "incidence_only_species": 0,
+      "incidence_species": 115328,
+      "manifest_reported_effort_islands": 4549,
+      "manifest_reported_pairs": 1039757,
+      "manifest_reported_taxa_rows": 115328,
+      "taxa_only_species": 0
+    },
+    "historical_git_blob_pins": {
+      "data/v2/staging/gbif/collected/collection_manifest.csv": "efa918fef76f47255d28ebb53737eff37769b90e",
+      "data/v2/staging/gbif/collected/collection_status.json": "9b186799a43f9108cf62f6a54eef074f8d42d3c3",
+      "data/v2/staging/gbif/collected/island_observation_effort.csv": "8abb8203dd60293eb3595a6a8daa0943cc373137",
+      "data/v2/staging/gbif/collected/island_species_occurrences.csv.gz": "d311557334579a7efbef838cc01f927339d16f77",
+      "data/v2/staging/gbif/collected/island_taxa.csv": "5ae92313517118f0dbb29d8863aa2e379ce88747",
+      "src/island_v2/flora_status_support.py": "5bb35269a3daa88ff16918a5d585709cb9c028fd",
+      "src/island_v2/gbif_collect_incremental.py": "67e3b9d40bd1ac334026906db56c204219967205"
+    },
+    "historical_parent": {
+      "duplicate_or_blank_source_rows": 0,
+      "islands": 4505,
+      "pairs": 1039757,
+      "species": 115328
+    },
+    "limits": "All historical campaign downloads form the acquisition citation universe, not a certified minimal B-specific subset. Aggregated occurrence table does not retain individual GBIF IDs or dataset keys. Reported per-pair sums are not a new global occurrence-ID deduplication. Original archive hash and manifest agreement do not certify publisher-specific redistribution rights or current availability of original raw archives. No new DOI created.",
+    "minimal_b_only_download_subset_recovered": false,
+    "new_biological_fits": 0,
+    "new_rights_decisions": 0,
+    "protected_identifiers_exported": false,
+    "record_attribution_fields_present": {
+      "datasetKey": false,
+      "dataset_key": false,
+      "doi": false,
+      "download_key": false,
+      "gbifID": false,
+      "gbif_download_key": false,
+      "gbif_id": false,
+      "licence": false,
+      "license": false
+    },
+    "source_sha256": {
+      "data/v2/staging/gbif/collected/collection_manifest.csv": "abb379fdf324696738c9e4f41da256fc2e6129923bcf5d5e422d07984b9b62f1",
+      "data/v2/staging/gbif/collected/collection_status.json": "ad701b04e8ccf598cf4c07ff510636ddc44a2c17467667972f7d2ef696f118ad",
+      "data/v2/staging/gbif/collected/island_observation_effort.csv": "db044b73faab466b6f5f37e00471844b6cb55dc536ff378909ae214fb968e8d8",
+      "data/v2/staging/gbif/collected/island_species_occurrences.csv.gz": "ae33ad190a3f029bc625525a547b50dee532a0ab4137f98efc3d8f84b6a1216d",
+      "data/v2/staging/gbif/collected/island_taxa.csv": "c0586264d9a877b88c26e866264f2c77b20423cd93380a8eebe269582d53352e",
+      "src/island_v2/flora_status_support.py": "2ef41fe3fc8e3285e238628a78550bd104e1a5ecf80914204e06917df74f18a4",
+      "src/island_v2/gbif_collect_incremental.py": "9f8bde81992f4b9d67ecde0de8a4aee0aacbafec751f9970ff5cd9db80180186"
+    },
+    "status": "historical_gbif_campaign_and_pair_ancestry_not_record_level_attribution"
+  }
+}
