@@ -6,6 +6,8 @@ Working title: *Taxonomic composition and the representation of rare floral trai
 
 ## Latest completed check — 7 December 2026
 
+[Original-era floral packet audit](evidence/HISTORICAL_TRAIT_PACKET_AUDIT_RESULT_20261207.md): 90/6,702 values match historical cited, individually reviewed evidence, including all three axes in nine species. Original selection identity and permissions remain unverified; 44 evidence files outside the common schema remain a separate source-recovery route. No scientific result or label changed.
+
 [Historical GBIF attribution](evidence/HISTORICAL_GBIF_ATTRIBUTION_RESULT_20261207.md): 103/103 acquisition DOI matches, 1,039,757/1,039,757 canonical pairs and 81,635/81,635 B focal pairs traced. [Complete acquisition DOI addendum](provenance/GBIF_ACQUISITION_DOIS_20261207.csv). The [revised author manuscript](manuscript/MANUSCRIPT_AUTHOR_REVISED_20261207.md) includes the recovered acquisition attribution; the previous author-review manuscript is retained as the comparison baseline. Record-level contributing dataset attribution and permissions remain open.
 
 ### 6 December manuscript and figure proof

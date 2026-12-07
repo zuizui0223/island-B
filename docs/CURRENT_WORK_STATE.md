@@ -23,6 +23,10 @@ Integrate the completed source-method review and later supporting diagnostics in
 
 [Verified source receipt](../evidence/HISTORICAL_GBIF_ATTRIBUTION_RESULT_20261207.md): all 103 download DOIs match the Article A acquisition roster; the historical incidence table matches the archived canonical status flora on all 1,039,757 pairs, and all 81,635 B focal pairs trace to that incidence table. The 44 effort-only islands explain the earlier denominator assertion. [Complete acquisition DOI addendum](../provenance/GBIF_ACQUISITION_DOIS_20261207.csv). The [7 December revised author manuscript](../manuscript/MANUSCRIPT_AUTHOR_REVISED_20261207.md) incorporates this attribution; the previous author-review text remains the preserved comparison baseline. No biological fit or new source rights. Record-level attribution and lawful reviewer access remain open.
 
+## Completed 7 December — original-era trait packet recovery
+
+[Historical evidence packet audit](../evidence/HISTORICAL_TRAIT_PACKET_AUDIT_RESULT_20261207.md), successful source run 47757114586: 263 authenticated historical source blobs, 90/6,702 frozen cells with exact state, quality, source locator and archived individual review, nine species with all three. The original promoted ledger remains unavailable. Actual historical selection identity and release rights are not certified; do not sum with the later v1 concordance. The next bounded recovery task is to inspect the 44 schema-ineligible evidence files and their historical field definitions; 57 audit files also fail the common schema. No biological refit or new label.
+
 ## Remaining work
 
 Actual author review, final journal-specific placement, original trait and island-origin evidence, record-level GBIF attribution, source-specific permissions and a lawful permanent data/reviewer-access arrangement remain open. The [source register](B_DATA_ACCESSIBILITY_GATE_20261205.md) identifies the precise completed and unresolved stages. Assistant visual checks do not constitute author or submission approval.
