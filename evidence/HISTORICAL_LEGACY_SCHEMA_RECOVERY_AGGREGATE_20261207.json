@@ -1,0 +1,231 @@
+{
+  "source_run": 47759367983,
+  "source_job": 146429985722,
+  "source_commit": "afb2e67733acfb5a45a9ca4ba89958528c9f3fdd",
+  "schema_census_run": 47758900640,
+  "artifact": [
+    {
+      "id": 16033204321,
+      "size": 2154,
+      "digest": "sha256:c65ea871c34ad183825d27565c294ab864e0a13fbe2f2e90bca3ef69a884c58b"
+    }
+  ],
+  "receipt_method": "Parsed successful source-job stdout; GitHub artifact metadata verified, ZIP bytes not independently downloaded.",
+  "result": {
+    "accepted_page_state_leads_with_matching_review_but_missing_quality_scope_lineage": {
+      "all_three_species": 0,
+      "by_trait": {
+        "floral_form": 0,
+        "floral_symmetry": 0,
+        "flower_primary_color": 0
+      },
+      "cells": 0
+    },
+    "accepted_page_state_leads_without_quality_scope_lineage": {
+      "all_three_species": 2,
+      "by_trait": {
+        "floral_form": 3,
+        "floral_symmetry": 3,
+        "flower_primary_color": 7
+      },
+      "cells": 13
+    },
+    "additional_exact_state_quality_locator_vs_old90": {
+      "all_three_species": 309,
+      "by_trait": {
+        "floral_form": 813,
+        "floral_symmetry": 1232,
+        "flower_primary_color": 736
+      },
+      "cells": 2781
+    },
+    "additional_legacy_row_review_vs_old90": {
+      "all_three_species": 1,
+      "by_trait": {
+        "floral_form": 75,
+        "floral_symmetry": 85,
+        "flower_primary_color": 35
+      },
+      "cells": 195
+    },
+    "audit_format_rows": {
+      "explicit_flags_without_hash_requirement": 71534,
+      "legacy_accepted_correct": 18770
+    },
+    "coverage": {
+      "known_rejected_review_key": {
+        "all_three_species": 0,
+        "by_trait": {
+          "floral_form": 8,
+          "floral_symmetry": 0,
+          "flower_primary_color": 1
+        },
+        "cells": 9
+      },
+      "legacy_accepted_correct_review": {
+        "all_three_species": 1,
+        "by_trait": {
+          "floral_form": 75,
+          "floral_symmetry": 85,
+          "flower_primary_color": 38
+        },
+        "cells": 198
+      },
+      "legacy_common_exact_state_quality": {
+        "all_three_species": 314,
+        "by_trait": {
+          "floral_form": 813,
+          "floral_symmetry": 1235,
+          "flower_primary_color": 741
+        },
+        "cells": 2789
+      },
+      "legacy_direct_locator": {
+        "all_three_species": 350,
+        "by_trait": {
+          "floral_form": 820,
+          "floral_symmetry": 1449,
+          "flower_primary_color": 746
+        },
+        "cells": 3015
+      },
+      "legacy_exact_row_review": {
+        "all_three_species": 1,
+        "by_trait": {
+          "floral_form": 75,
+          "floral_symmetry": 85,
+          "flower_primary_color": 38
+        },
+        "cells": 198
+      },
+      "legacy_exact_state": {
+        "all_three_species": 348,
+        "by_trait": {
+          "floral_form": 815,
+          "floral_symmetry": 1446,
+          "flower_primary_color": 745
+        },
+        "cells": 3006
+      },
+      "legacy_exact_state_quality_after_exclusions": {
+        "all_three_species": 314,
+        "by_trait": {
+          "floral_form": 813,
+          "floral_symmetry": 1235,
+          "flower_primary_color": 741
+        },
+        "cells": 2789
+      },
+      "legacy_exact_state_quality_before_exclusions": {
+        "all_three_species": 314,
+        "by_trait": {
+          "floral_form": 813,
+          "floral_symmetry": 1235,
+          "flower_primary_color": 741
+        },
+        "cells": 2789
+      },
+      "old90": {
+        "all_three_species": 9,
+        "by_trait": {
+          "floral_form": 26,
+          "floral_symmetry": 38,
+          "flower_primary_color": 26
+        },
+        "cells": 90
+      },
+      "wfo_original_converter_exact_state_quality": {
+        "all_three_species": 7,
+        "by_trait": {
+          "floral_form": 61,
+          "floral_symmetry": 19,
+          "flower_primary_color": 156
+        },
+        "cells": 236
+      }
+    },
+    "file_manifest_sha256": "19954a277a4b311106e7a65fd52de839e29b9ae3b62af263a06b84c9ab4d4865",
+    "file_row_accounting": {
+      "file_accepted_page_no_quality_scope_lineage": 3,
+      "file_derived_low_not_direct_source": 2,
+      "file_legacy_common": 37,
+      "file_pmc_reproductive_only": 1,
+      "file_wfo_original_converter": 1,
+      "mapped_legacy_audit_files": 39,
+      "previously_ineligible_audit_files": 57,
+      "previously_ineligible_evidence_files": 44,
+      "rows_accepted_page_no_quality_scope_lineage": 768,
+      "rows_derived_low_not_direct_source": 133249,
+      "rows_legacy_common": 208829,
+      "rows_pmc_reproductive_only": 8,
+      "rows_wfo_original_converter": 6445,
+      "unmapped_audit_files": 18
+    },
+    "five_frozen_hashes_verified": true,
+    "historical_exclusion_rules": 19,
+    "historical_producer_file_sha256": {
+      "analysis/curate_india_flora_online_traits_20260812.py": "94868f004f2160b21852d7174f808a8706f5914b58bb3c598c7c0f34af61bfda",
+      "analysis/integrate_europe_pmc_reproduction_scale_20260807.py": "a30430b9f2060ed96f08988a37c5837e435212ead158b291a8d21e254a10f323",
+      "analysis/integrate_wfo_bulk_round2_20260807.py": "375c6f374e5463628861047faa2fc1e4f997c05daf87cf42d7cd63e6490f9b80",
+      "data/v2/staging/traits/open_web_pilot/direct_evidence_exclusions_20260811.csv": "e2748e34017ebb8d508b82bac4a90c23e96457496ea96e82e27709a3e65a828a",
+      "src/island_v2/direct_evidence_exclusions.py": "7b08fe40c4165caad98347c284265d068fbf5a02c04f1f44d2d784e790ea9aa9",
+      "src/island_v2/integrated_trait_coverage.py": "bef740620e41b51c952e6ff1ed11e5b03c18924e4e60ef5b0684e8a6ff03dd21",
+      "src/island_v2/open_web_common.py": "19509d168cce83a24b7ba0f378eae1d3d108b565a5d1ae7aea3ef0d33c4ed635"
+    },
+    "legacy_state_quality_multiple_lineages": {
+      "all_three_species": 0,
+      "by_trait": {
+        "floral_form": 59,
+        "floral_symmetry": 14,
+        "flower_primary_color": 282
+      },
+      "cells": 355
+    },
+    "legacy_state_quality_with_other_state_leads": {
+      "all_three_species": 0,
+      "by_trait": {
+        "floral_form": 10,
+        "floral_symmetry": 1,
+        "flower_primary_color": 1
+      },
+      "cells": 12
+    },
+    "limits": "Legacy common evidence maps original quality verbatim; WFO explicit historical accepted-row converter assigns its documented high/species_direct. Historical exclusions applied to leads, not changing frozen data. Legacy individual review requires exact original record ID, species/trait/value/URL and matching quote with original recorded decision; not equivalent to modern hash-based review. Package audit acceptance alone does not certify individual rows. Wiki accepted-page rows lacking quality/scope/lineage are separate state leads, never promoted. Original promoted ledger remains unavailable; no source permission inferred.",
+    "new_biological_fits": 0,
+    "new_trait_origin_labels": 0,
+    "old90_after_historical_exclusion_check": {
+      "all_three_species": 9,
+      "by_trait": {
+        "floral_form": 26,
+        "floral_symmetry": 38,
+        "flower_primary_color": 26
+      },
+      "cells": 90
+    },
+    "original_commit": "82ea5608a70d9b76ff9619f66dc5cbaaa4f2573b",
+    "original_selected_lineage_cells_certified": 0,
+    "protected_identifiers_exported": false,
+    "redistribution_permission_cells_certified": 0,
+    "reference_cells": 6702,
+    "reference_species": 2234,
+    "status": "historical_legacy_schema_evidence_leads_not_selected_lineage_or_rights",
+    "union_old_and_legacy_exact_state_quality_locator": {
+      "all_three_species": 339,
+      "by_trait": {
+        "floral_form": 839,
+        "floral_symmetry": 1270,
+        "flower_primary_color": 762
+      },
+      "cells": 2871
+    },
+    "union_old_and_legacy_row_review": {
+      "all_three_species": 10,
+      "by_trait": {
+        "floral_form": 101,
+        "floral_symmetry": 123,
+        "flower_primary_color": 61
+      },
+      "cells": 285
+    }
+  }
+}
