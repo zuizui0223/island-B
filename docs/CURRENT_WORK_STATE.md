@@ -25,7 +25,11 @@ Integrate the completed source-method review and later supporting diagnostics in
 
 ## Completed 7 December — original-era trait packet recovery
 
-[Historical evidence packet audit](../evidence/HISTORICAL_TRAIT_PACKET_AUDIT_RESULT_20261207.md), successful source run 47757114586: 263 authenticated historical source blobs, 90/6,702 frozen cells with exact state, quality, source locator and archived individual review, nine species with all three. The original promoted ledger remains unavailable. Actual historical selection identity and release rights are not certified; do not sum with the later v1 concordance. The next bounded recovery task is to inspect the 44 schema-ineligible evidence files and their historical field definitions; 57 audit files also fail the common schema. No biological refit or new label.
+[Historical evidence packet audit](../evidence/HISTORICAL_TRAIT_PACKET_AUDIT_RESULT_20261207.md), successful source run 47757114586: 263 authenticated historical source blobs, 90/6,702 frozen cells with exact state, quality, source locator and archived individual review, nine species with all three. The original promoted ledger remains unavailable. Actual historical selection identity and release rights are not certified; do not sum with the later v1 concordance. The schema-ineligible-file task is now completed in the legacy recovery section below. No biological refit or new label.
+
+## Completed 7 December — legacy schema recovery
+
+[Verified result](../evidence/HISTORICAL_LEGACY_SCHEMA_RECOVERY_RESULT_20261207.md), source run 47759367983. All 44 previously ineligible evidence formats classified; 39/57 audit files mapped using documented historical fields. The deduplicated union of original-era exact state/quality/locator leads is 2,871/6,702; 339 species have all three. The union of modern and legacy individual-row review matches is 285 cells and ten triple-complete species. Locator leads include candidates requiring negative-review/conflict resolution; no original selected observation or redistribution permission is certified. Preserve 355 multi-lineage and 12 different-state lead cells and nine cells with negative/incomplete review candidates. Next source task is historical source-package acceptance/membership verification using original manifests and producer semantics, not another schema census or v1 state match.
 
 ## Remaining work
 
