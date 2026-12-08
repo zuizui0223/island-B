@@ -15,13 +15,22 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-          ref: 34adf88fddbf2e42ef0f7b7d4a5f3dad47cd40c7
+          ref: a2109130e932d61b374a8fe85820149171796fe8
+          path: frozen-source
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          path: review-tools
+      - name: Verify pinned review source inventory
+        run: |
+          python review-tools/scripts/check_b_review_reproducibility_inventory_20261208.py --source-root frozen-source --output "$RUNNER_TEMP/review_inventory_receipt.json"
       - name: Download pinned existing artifact and check exact bytes
+        working-directory: frozen-source
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          curl --fail --silent --show-error --location --retry 3 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/16038598528/zip" -o "$RUNNER_TEMP/outer.zip"
-          echo "7b606ed02a8c7a304c196e80d5c2d301e880346ac18ca88bb1a353e3afbb2ae5  $RUNNER_TEMP/outer.zip" | sha256sum -c -
+          curl --fail --silent --show-error --location --retry 3 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/16130414780/zip" -o "$RUNNER_TEMP/outer.zip"
+          echo "f45fa2393335204990f6c5087c6715ea67cea1e91295c6f9525cfba957184c06  $RUNNER_TEMP/outer.zip" | sha256sum -c -
           python - "$RUNNER_TEMP/outer.zip" "$RUNNER_TEMP/readback.json" <<'PY'
           import csv, hashlib, io, json, re, sys, zipfile
           from pathlib import Path, PurePosixPath
@@ -63,13 +72,16 @@ jobs:
           receipt = json.loads(inner["PREDICTION_PANEL_SOURCE_RECEIPT.json"])
           assert receipt["total_slots"] == 150 and not receipt["complete_table_bytes_in_this_package"]
           assert not receipt["cross_repo_release_approved"]
+          assert m["audit"]["source_commit"] == "a2109130e932d61b374a8fe85820149171796fe8"
           assert not m["audit"]["ready_to_submit"] and not any(m["audit"]["automated_page_flags"].values())
-          result = {"artifact":16038598528,"inner_sha256":sha(raw),"manifest_members_verified":len(m["files"]),"source_files_exact":len(source),"original_si_tables":20,"original_si_rows":157,"additional_si_tables":2,"figure5_input_exact":True,"docx_crc_pass":len(words),"pdf_headers_pass":len(pdfs),"human_visual_proof":False,"reviewer_access_verified":False,"ready_to_submit":False}
+          result = {"artifact":16130414780,"inner_sha256":sha(raw),"manifest_members_verified":len(m["files"]),"source_files_exact":len(source),"original_si_tables":20,"original_si_rows":157,"additional_si_tables":2,"figure5_input_exact":True,"docx_crc_pass":len(words),"pdf_headers_pass":len(pdfs),"human_visual_proof":False,"reviewer_access_verified":False,"ready_to_submit":False}
           Path(sys.argv[2]).write_text(json.dumps(result, indent=2)+"\n")
           print("JOINT_REPERTOIRE_READBACK "+json.dumps(result))
           PY
       - uses: actions/upload-artifact@v4
         with:
           name: island-b-joint-repertoire-independent-readback
-          path: ${{ runner.temp }}/readback.json
+          path: |
+            ${{ runner.temp }}/readback.json
+            ${{ runner.temp }}/review_inventory_receipt.json
           if-no-files-found: error
