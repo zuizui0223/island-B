@@ -1,9 +1,11 @@
 name: Joint repertoire author-review package (five figures)
 on:
   push:
-    branches: [docs/article-a-b-publication-boundary-20261202]
+    branches: [main, docs/er-ib2026-target-20261208, docs/article-a-b-publication-boundary-20261202]
     paths:
       - 'manuscript/*JOINT_REPERTOIRE*'
+      - 'submission/TARGET.json'
+      - 'scripts/check_er_target_20261208.py'
       - 'figures/joint_repertoire_review/**'
       - 'scripts/*joint_repertoire*'
       - '.github/workflows/build-joint-repertoire-review.yml'
@@ -17,6 +19,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           persist-credentials: false
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -27,6 +30,7 @@ jobs:
           python -m pip install python-docx pymupdf reportlab pypdf
       - name: Render and check exact source candidate
         run: |
+          python scripts/check_er_target_20261208.py
           python scripts/build_joint_repertoire_review_20261207.py --source-commit "$GITHUB_SHA" --out "$RUNNER_TEMP/joint-review" --qa "$RUNNER_TEMP/joint-qa"
       - uses: actions/upload-artifact@v4
         if: always()

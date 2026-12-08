@@ -1,5 +1,7 @@
 # Article B | submission close-out decision, 8 December 2026
 
+> **Superseded journal-specific instructions (8 December 2026):** [active Ecological Research / IB2026 target](SUBMISSION_TARGET_ER_IB2026_20261208.md). The JBI requirements and proposed inquiry below are historical only; scientific, source-rights and access limitations remain relevant. No submission approval.
+
 **Current candidate:** *Joint trait structure and the representation of floral repertoires in island floras*, JBI Research Article candidate, not approved for submission. Active draft [PR1](https://github.com/zuizui0223/island-B/pull/1); no new biological fit or data-release decision. The four-figure version and the five-figure 7 December package remain immutable. The current revision is an editorial and citation correction, not an independent analysis.
 
 ## 1. Scientific claim lock for author review

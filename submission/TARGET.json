@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "article": "B",
+  "journal": "Ecological Research",
+  "article_type": "Research Article",
+  "special_issue": "Selected Papers from ISLAND BIOLOGY 2026: Edge of Biodiversity, Evolution and Global Change",
+  "submission_deadline_month": "2027-07",
+  "submission_deadline_day": null,
+  "eligible": "IB2026 participants only",
+  "participant_eligibility_confirmed": false,
+  "invitation_confirmed": false,
+  "review_model": "single-anonymized (general journal policy)",
+  "max_abstract_words": 250,
+  "max_keywords": 5,
+  "approximate_main_text_word_limit_excluding_references": 7000,
+  "main": "manuscript/MANUSCRIPT_JOINT_REPERTOIRE_20261207.md",
+  "supporting_information": "manuscript/SUPPLEMENTARY_INFORMATION_JOINT_REPERTOIRE_20261207.md",
+  "captions": "manuscript/FIGURE_CAPTIONS_JOINT_REPERTOIRE_20261207.md",
+  "previous_target": "Journal of Biogeography",
+  "previous_candidate_commit": "456c82fa9c405e3ca233323eca12bd95f743ec45",
+  "policy_sources": [
+    "https://www.esj.ne.jp/er/callforpapers.html",
+    "https://sites.google.com/view/island-biology-2026/call-for-papers-soon",
+    "https://esj-journals.onlinelibrary.wiley.com/hub/journal/14401703/homepage/forauthors"
+  ],
+  "checked": "2026-12-08",
+  "author_approval": false,
+  "rights_cleared": false,
+  "submitted": false
+}

@@ -1,5 +1,7 @@
 # Article B | reproducibility and reviewer-access packet (8 December 2026)
 
+> **Superseded journal-specific instructions (8 December 2026):** [active Ecological Research / IB2026 target](SUBMISSION_TARGET_ER_IB2026_20261208.md). The JBI requirements and proposed inquiry below are historical only; scientific, source-rights and access limitations remain relevant. No submission approval.
+
 **Author-review only; not a data deposit.** Publication candidate pinned at `a2109130e932d61b374a8fe85820149171796fe8`. The [8 December Word/PDF build](https://github.com/zuizui0223/island-B/actions/runs/47978993002) succeeded; [archive](https://github.com/zuizui0223/island-B/actions/runs/47978993002/artifacts/16130414780), [page QA](https://github.com/zuizui0223/island-B/actions/runs/47978993002/artifacts/16131712653). Previous archives remain intact.
 
 ## Material inventory and checks

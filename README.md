@@ -1,17 +1,19 @@
 # Island-B — joint floral trait repertoires in island floras
 
-**One paper, one repository.** Article B is the research, code and editorial home of *Joint trait structure and the representation of floral repertoires in island floras* (Journal of Biogeography candidate). This is an author-review workspace, not a submitted paper or approval to distribute protected data.
+**One paper, one repository.** Article B is the research, code and editorial home of *Joint trait structure and the representation of floral repertoires in island floras* (Ecological Research — Island Biology 2026 special issue, Research Article candidate). This is an author-review workspace, not a submitted paper or approval to distribute protected data.
 
 ## Current work — 8 December 2026
+
+**Active journal target:** [ER / IB2026 special issue](docs/SUBMISSION_TARGET_ER_IB2026_20261208.md) · [machine-readable target](submission/TARGET.json). Deadline July 2027; participant eligibility and any invitation require confirmation. JBI-specific preparation is historical.
 
 | Material | Entry point |
 |---|---|
 | Current paper | [Five-figure main manuscript](manuscript/MANUSCRIPT_JOINT_REPERTOIRE_20261207.md) |
 | Supporting information | [Current SI](manuscript/SUPPLEMENTARY_INFORMATION_JOINT_REPERTOIRE_20261207.md) and [five-figure captions](manuscript/FIGURE_CAPTIONS_JOINT_REPERTOIRE_20261207.md) |
-| Review files | [8 December Word/PDF archive](https://github.com/zuizui0223/island-B/actions/runs/47978993002/artifacts/16130414780), [independent readback](https://github.com/zuizui0223/island-B/actions/runs/47981628446/artifacts/16132476950) |
+| Review files | [Prior verified Word/PDF archive (JBI-era text)](https://github.com/zuizui0223/island-B/actions/runs/47978993002/artifacts/16130414780), [independent readback](https://github.com/zuizui0223/island-B/actions/runs/47981628446/artifacts/16132476950) |
 | Analysis | [Local analysis code and instructions](analysis/README.md), [71 scripts + 57 disabled recipes, exact original inventory](analysis/legacy/SOURCE_INVENTORY.json) |
 | Verification | [12 original synthetic checks](https://github.com/zuizui0223/island-B/actions/runs/47983159521) passed at `350a9c194ccf02802b387456c14a24b02e06602e`, with no external repository checkout or protected biological inputs opened |
-| Remaining work | [Source access and rights](docs/SUBMISSION_CLOSEOUT_20261208.md), [reproducibility and access gates](docs/REVIEW_REPRODUCIBILITY_20261208.md) |
+| Remaining work | [ER submission gates](docs/SUBMISSION_TARGET_ER_IB2026_20261208.md), [historical source-access inventory](docs/SUBMISSION_CLOSEOUT_20261208.md), [reproducibility receipts](docs/REVIEW_REPRODUCIBILITY_20261208.md) |
 
 Article B owns rare-profile geometry, taxonomic and documented-native composition, membership sensitivity, and the general six-pair matched-marginal prediction. A owns isolation/reproduction/pollination-specific inference. FD is a separate visitor-interaction paper; numerical shared routines vendored here are code dependencies, not FD publication results. Exact old archives and source lineage remain in island custody; no raw rows, keys, credentials, permission, new biological fit, or independent external reproduction claimed. B-specific original scripts and recipes are now copied locally; some non-core historical acquisition and external diagnostic dependencies are not yet fully portable. Main core tests are independently runnable; full biological replay still requires authorized data and remaining historical dependencies.
 
@@ -108,7 +110,7 @@ Source-first ancestry remains controlling for data ownership. Migration does not
 1. The manuscript, 13-note supplement and four 180 mm figures have completed the documented editorial and visual checks. Obtain actual author review of the scientific wording and figures; historical panels and detailed results remain in the appendix.
 2. Preserve the failed original five-genus test and actual 15/8/9 post-withholding status gate. No further acquisition-budget variants without new adjudicated evidence.
 3. Perform owner-only review of original status evidence. Catalogue-only linkage succeeded, but GIFT citation identity and individual determinations remain incomplete; do not export protected pair records.
-4. Targeted literature/novelty review and structured SI are prepared (20/20 table blocks and 157/157 rows exactly matched to source reports). The contextual bibliography and six source citations have been converted to author-date form; complete the actual input-level citation and original-evidence inventory, final journal-specific typesetting, source-specific rights checks, Article A/B allocation and author review. Journal of Biogeography Research Article remains a working candidate; no submission or author approval.
+4. Targeted literature/novelty review and structured SI are prepared (20/20 table blocks and 157/157 rows exactly matched to source reports). The contextual bibliography and six source citations have been converted to author-date form; complete the actual input-level citation and original-evidence inventory, final journal-specific typesetting, source-specific rights checks, Article A/B allocation and author review. Journal of Biogeography was the earlier working candidate; ER/IB2026 supersedes that target. No submission or author approval.
 
 The migrated source wording is preserved in the pinned history and evidence excerpt. This review branch corrects the denominator description and defines the concentration endpoint from original archived results. The 5 December targeted literature audit checked publisher/index records; final bibliographic formatting, complete critical review and source rights remain open. The prospective conditional genus-frame analysis ran in island; no submission, protected source release or permission change occurred. The original migrated plot plan now has a deterministic aggregate review rendering.
 

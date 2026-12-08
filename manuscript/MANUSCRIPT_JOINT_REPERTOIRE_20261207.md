@@ -1,26 +1,24 @@
-> **7 December 2026 — paired A/B allocation candidate.** This full author-review variant integrates previously archived composition prediction from island PR382 Appendix S11.2–5 and historical B results. The original five-figure version was rendered and independently read back on 7 December. The 8 December citation-corrected candidate remains author-review only; original B source `9dacd5196dddec6d5df4fee9520ed44c16250a3c` and PR382 package remain intact. All estimates and adverse outcomes retain their original scope.
+> **8 December 2026 — Ecological Research, Island Biology 2026 special issue author-review candidate.** Prior verified five-figure version remains at `456c82fa9c405e3ca233323eca12bd95f743ec45`; no author approval, new biological fit, or submission.
 
 # Joint trait structure and the representation of floral repertoires in island floras
 
-Focused author-review draft, updated 6 December 2026. Article B in the plant-side programme; distinct from the active PRSB reproductive/isolation manuscript and the external-only FD visitor-morphology manuscript. This is a retrospective synthesis with a prospective conditional genus-frame validation completed on 2 December 2026; it is not submission-ready. The primary source is the complete SI of island #375 at `148f425f8e7dfd2ac59577402e217c305b3a6c4f` (S10–S12.2), supplemented by the original source reports cited below. The companion allocation and verification document is authoritative for evidence overlap and open issues.
+**Article type:** Research Article
+
+**Special issue:** Selected Papers from ISLAND BIOLOGY 2026: Edge of Biodiversity, Evolution and Global Change
+
+**Authors:** [Confirm author list and order]
+
+**Affiliations:** [Confirm affiliations and present addresses if applicable]
+
+**Corresponding author:** [Confirm name and contact details]
 
 **Running title:** Joint floral repertoires on islands
 
 ## Abstract
 
-**Aim:** We ask whether marginal trait diversity captures the representation of floral combinations, and how taxonomic composition and trait co-occurrence contribute to island repertoires.
+Understanding the functional composition of island floras requires considering combinations of traits rather than their marginal diversity alone. We examined categorical floral traits of 2,234 angiosperm species across 928 eligible island floras, of which 926 were comparable with candidate mainland pools. We standardized sampling by genus richness and compared the coverage of exact rare profiles and their one-mismatch neighborhoods. A separate prediction analysis held out geographic blocks and species to assess joint floral composition at identical predicted marginal probabilities and known target genus counts. At 15 genera, adjusted rare-minus-common neighborhood contrasts were −3.59 and −3.67 percentage points in broad tropical and northern midlatitude floras, respectively, when rarity was defined by genus count. Exact rare-profile coverage was not consistently lower. Joint profiles improved both composition scores in 13 of 19 estimable direct-evidence panels, but slope prediction improved in only nine. Neither prospective five-genus comparison passed. The documented-native regional contrast persisted across 21,682 admissible cohorts and audited membership disputes, but native-status resolution remained insufficient and trait-state concordance attenuated the contrast. Floral repertoire representation depends on trait combinations and taxonomic sampling beyond marginal diversity. These comparisons do not establish historical trait loss, complete native-flora differences or equivalent pollination functions among categorical neighbors.
 
-**Location:** Island floras worldwide and candidate mainland pools.
-
-**Taxon:** Angiosperms with documented categorical floral traits.
-
-**Methods:** Rare-profile analyses used 2,234 species across 928 eligible floras (926 source-comparable), with genus-standardized exact and one-mismatch coverage. A separate held-out geographic and species-disjoint prediction family compared six binary floral pairs at identical predicted margins and known target genus counts.
-
-**Results:** At 15 genera, adjusted rare-minus-common neighborhood contrasts were −3.59 and −3.67 percentage points in broad tropical and northern midlatitude floras under genus rarity; exact rare coverage was not consistently lower. Joint profiles improved both held-out composition scores in 13/19 estimable exact atomic Direct panels, including colour–symmetry in all four regions, but slope prediction improved in only 9/19. Neither prospective five-genus comparison passed. The approximately −4-point documented-native regional contrast persisted across 21,682 admissible cohorts and audited disputes, but actual resolution-qualified support remained below 30/10/10 and trait-state concordance attenuated the contrast. Visitor calibration did not establish functional equivalence.
-
-**Main conclusions:** Floral repertoire representation and predictability depend on trait combinations and taxonomic sampling beyond marginal diversity. The comparisons do not establish historical trait loss, a complete native-flora contrast or functional equivalence of categorical neighborhoods.
-
-**Keywords:** island biogeography; floral traits; categorical trait profiles; functional diversity; source pools; taxonomic composition; trait coverage
+**Keywords:** floral traits; functional diversity; island biogeography; source pools; trait combinations
 
 ## Introduction
 
@@ -152,6 +150,18 @@ Broad recorded island floras show reduced representation of rare floral neighbor
 
 See [five-figure candidate captions](FIGURE_CAPTIONS_JOINT_REPERTOIRE_20261207.md). Figures 1–4 retain the original geometry, prospective failure, native status frame and exact membership bounds. Figure 5 displays the matched-marginal colour–symmetry prediction comparisons and genus-equal sensitivity. All original panels, figures and reported estimates remain source-linked.
 
+## Acknowledgments and funding — author confirmation required
+
+[Confirm acknowledgments, funding and contributor permissions.]
+
+## Conflict of interest statement — author confirmation required
+
+[Obtain actual declarations from all authors.]
+
+## Data availability statement — author-review draft, not a release statement
+
+The study uses a frozen project assemblage and trait reference identified by archived file digests, rather than a fully public, reconstructed native inventory. The exact five input file digests and protected execution receipts identify the analysed data. The public aggregate review tables and figure inputs are not a substitute for the underlying species-level evidence. Historical mainland donor list identities, the declared GIFT version and same-version bibliography linkage have been recovered; original atomic trait evidence lineage, historical citation-text identity and island-origin source provenance remain unresolved. The historical GBIF acquisition DOI roster and incidence ancestry have been verified ([source receipt](../evidence/HISTORICAL_GBIF_ATTRIBUTION_RESULT_20261207.md)); record-level contributing dataset attribution and permissions remain unresolved. Before submission, authors must complete the remaining source checks, establish applicable source-specific permissions and prepare an appropriate permanent code/data archive and lawful reviewer-access route. The Chapter 1 rights-filtered public derivative is a different data product, not the exact three-axis Article B trait ledger. No permission to redistribute restricted records or journal exemption is presumed. See [source and accessibility register](../docs/B_DATA_ACCESSIBILITY_GATE_20261205.md). The statements on authorship, contributions, competing interests and funding require actual author confirmation.
+
 ## References (author-review format)
 
 - Acevedo-Rodríguez, P., & Strong, M. T. (2012). Catalogue of Seed Plants of the West Indies (eds.). *Smithsonian Contributions to Botany*, 98. https://doi.org/10.5479/si.0081024X.98.1
@@ -199,8 +209,4 @@ See [five-figure candidate captions](FIGURE_CAPTIONS_JOINT_REPERTOIRE_20261207.m
 - Zhang, C., Zhang, Q., Sun, X., Wang, R., Wang, H., & Zheng, P. (2026). Biogeographical variation of angiosperm taxonomic traits exhibits a globally consistent structure. *Nature Plants*, 12, 1707–1724. https://doi.org/10.1038/s41477-026-02358-w
 
 The exact original records, numerical summaries and code receipts are in the companion allocation document. No raw protected input, identifying site list or new redistribution permission is included. The original source archive has been verified again from an owner-only private backup; offline recovery is available after Actions expiry. The old restricted WCVP status ledger remains missing; the exact historical geographic mapping and a new full-Direct v16 regional-compatible sensitivity have been successfully reconstructed. Final source-specific rights, author review and actual journal selection remain open.
-
-## Data accessibility — author-review draft, not a release statement
-
-The study uses a frozen project assemblage and trait reference identified by archived file digests, rather than a fully public, reconstructed native inventory. The exact five input file digests and protected execution receipts identify the analysed data. The public aggregate review tables and figure inputs are not a substitute for the underlying species-level evidence. Historical mainland donor list identities, the declared GIFT version and same-version bibliography linkage have been recovered; original atomic trait evidence lineage, historical citation-text identity and island-origin source provenance remain unresolved. The historical GBIF acquisition DOI roster and incidence ancestry have been verified ([source receipt](../evidence/HISTORICAL_GBIF_ATTRIBUTION_RESULT_20261207.md)); record-level contributing dataset attribution and permissions remain unresolved. Before submission, authors must complete the remaining source checks, establish applicable source-specific permissions and prepare an appropriate permanent code/data archive and lawful reviewer-access route. The Chapter 1 rights-filtered public derivative is a different data product, not the exact three-axis Article B trait ledger. No permission to redistribute restricted records or journal exemption is presumed. See [source and accessibility register](../docs/B_DATA_ACCESSIBILITY_GATE_20261205.md). The statements on authorship, contributions, competing interests and funding require actual author confirmation.
 
