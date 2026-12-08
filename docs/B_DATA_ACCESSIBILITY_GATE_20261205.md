@@ -73,3 +73,7 @@ The Wang floral symmetry file in the transferred prediction appendix has its dat
 ## 8 December — public GBIF contribution census and independent readback
 
 [Audit and verified receipt](GBIF_CAMPAIGN_DATASET_METADATA_AUDIT_20261208.md): all 103 original downloads and all 12,365 download–dataset pairs verified, 2,963 distinct dataset keys with DOI, 120,388,699 records exactly matching original collection totals. Two zero-record downloads. 1,956 keys have one observed citation, three have multiple, 1,004 have none; no cross-download recovery of missing citations. This completes the campaign-level dataset identity layer only. The exact selected-record attribution and historical license decisions remain blocked; do not infer permission or B-only source contributions.
+
+## 9 December — targeted registry citation recovery closed
+
+[Verified close-out](GBIF_REGISTRY_CITATION_GAPS_20261208.md) and [aggregate receipt](../provenance/GBIF_REGISTRY_READBACK_20261209.json): independent readback passed; 1,003 of 1,004 missing-citation keys have current exact-identity candidates. Of 2,963 keys, 1,956 historical unique, 1,001 unflagged current candidates, two deleted/duplicate status-review candidates, three historical variants and one DOI disagreement. No historical citation overwrite, historical record-license certification, B-specific retained-record attribution, rights clearance or submission. Close campaign-level citation recovery; do not rerun the census. Original floral-trait selected-source recovery remains the next gate.

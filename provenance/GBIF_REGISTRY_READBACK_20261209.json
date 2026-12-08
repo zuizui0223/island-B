@@ -1,0 +1,33 @@
+{
+  "article_b_record_level_attribution_certified": false,
+  "dispositions": {
+    "current_candidate_exact_identity": 1001,
+    "current_candidate_status_review": 2,
+    "doi_disagreement_hold": 1,
+    "historical_unique": 1956,
+    "historical_variants_current_differs": 3
+  },
+  "exception_count": 6,
+  "historical_citations_modified": false,
+  "historical_record_licenses_certified": false,
+  "input_target_count": 1007,
+  "member_sha256": {
+    "current_registry_citation_candidates.csv": "ca29b85d78282301796182eb2945cfdb0a739eb688343213b91935efa87e4199",
+    "registry_gap_receipt.json": "3c35349a855ab70a424879c9748b7dea5f83af23821d68df553a87f3393588a6"
+  },
+  "missing_current_citation_candidates": 1003,
+  "missing_rows_with_current_candidates": 5126,
+  "new_biological_fits": 0,
+  "new_registry_requests": 0,
+  "registry_artifact": 16169902065,
+  "registry_zip_sha256": "ac5ff9d989e4662aded798d8ce72d081e70646967b2276b2759123121bfc35a7",
+  "rights_cleared": false,
+  "submitted": false,
+  "unique_dataset_count": 2963,
+  "readback_run": 48145315722,
+  "readback_job": 147757598767,
+  "readback_head": "608f832b8e535c1b8cdc6660ecf8f9522fe6ce0b",
+  "final_inventory_artifact": 16205804209,
+  "final_inventory_zip_sha256": "5ab29ba9c0154a117c5ed1cd60338d72bdf4a70b7c2f1e100859cb6973e3a479",
+  "receipt_method": "Parsed successful independent readback stdout; registry and input ZIP verified by runner, final output ZIP digest matches API and upload receipt."
+}
