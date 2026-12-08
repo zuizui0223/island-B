@@ -1,0 +1,30 @@
+name: Article B independent GBIF metadata readback
+on:
+  push:
+    branches: [audit/gbif-campaign-dataset-metadata-20261208]
+    paths:
+      - 'scripts/verify_gbif_campaign_readback_20261208.py'
+      - '.github/workflows/verify-gbif-campaign-readback-20261208.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  readback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Download exact existing metadata artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --silent --show-error --location --retry 3 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/16166483077/zip" -o "$RUNNER_TEMP/gbif_campaign.zip"
+          python scripts/verify_gbif_campaign_readback_20261208.py --zip "$RUNNER_TEMP/gbif_campaign.zip" --roster provenance/GBIF_ACQUISITION_DOIS_20261207.csv --output gbif_campaign_readback
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-gbif-campaign-independent-readback
+          path: gbif_campaign_readback/
+          if-no-files-found: error
