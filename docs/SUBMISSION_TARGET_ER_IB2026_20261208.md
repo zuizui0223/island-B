@@ -40,3 +40,7 @@ Sincerely,
 [Corresponding author]
 
 Do not send until the authors approve.
+
+## 8 December — merged ER candidate and verified build
+
+[PR3](https://github.com/zuizui0223/island-B/pull/3) merged after [run 48014971745](https://github.com/zuizui0223/island-B/actions/runs/48014971745) succeeded. The active target is ER / IB2026 on main at `c70415dbaa838d1c98ea1139ee6d0650d45f9a00`. The [author-review Word/PDF archive](https://github.com/zuizui0223/island-B/actions/runs/48014971745/artifacts/16147557111) and [page QA](https://github.com/zuizui0223/island-B/actions/runs/48014971745/artifacts/16147476245) were built at `342e96f2fd7cd649a352e5c864ef0458cb472457`. The exact prior scientific body, SI, numerical figure input and all five figures were checked. No new fit, final author declarations, rights or submission. The 199-word abstract and five keywords meet the general limits; the full final layout/reference formatting and author proof remain outstanding. The original JBI-era archive is not the active candidate. The independently downloaded ER archive will be checked by the separate readback workflow, not a new biological or editorial render.
