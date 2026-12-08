@@ -76,7 +76,10 @@ def chicago(record):
 
 def derivative():
     src=text(MAIN)
-    require((ROOT/MAIN).read_bytes()==pinned(MAIN),"canonical main changed")
+    # The target guard authenticates the permitted prose revision against the
+    # fixed methods/results, figures and SI. The derivative is compared to
+    # the current canonical prose below.
+    call("python","scripts/check_er_target_20261208.py")
     for rel in (SI,CAP,REFMETA,*previous.FIGS,previous.CSV5):
         require((ROOT/rel).read_bytes()==pinned(rel),"frozen file changed: "+rel)
     front,refs=src.split("## References (author-review format)\n\n",1)

@@ -8,9 +8,9 @@
 
 | Material | Entry point |
 |---|---|
-| Current paper | [Five-figure main manuscript](manuscript/MANUSCRIPT_JOINT_REPERTOIRE_20261207.md) |
+| Current paper | [Five-figure main manuscript (repertoire-focused prose revision)](manuscript/MANUSCRIPT_JOINT_REPERTOIRE_20261207.md) |
 | Supporting information | [Current SI](manuscript/SUPPLEMENTARY_INFORMATION_JOINT_REPERTOIRE_20261207.md) and [five-figure captions](manuscript/FIGURE_CAPTIONS_JOINT_REPERTOIRE_20261207.md) |
-| Review files | [ER / IB2026 Word/PDF author-review archive](https://github.com/zuizui0223/island-B/actions/runs/48014971745/artifacts/16147557111), [page QA](https://github.com/zuizui0223/island-B/actions/runs/48014971745/artifacts/16147476245); [prior JBI-era archive](https://github.com/zuizui0223/island-B/actions/runs/47978993002/artifacts/16130414780) retained |
+| Review files | [Previous verified ER formatted Word/PDF and five individual figures](https://github.com/zuizui0223/island-B/actions/runs/48041351360/artifacts/16159111365), [page QA](https://github.com/zuizui0223/island-B/actions/runs/48041351360/artifacts/16158058883); revised prose export requires its own verified build |
 | Analysis | [Local analysis code and instructions](analysis/README.md), [71 scripts + 57 disabled recipes, exact original inventory](analysis/legacy/SOURCE_INVENTORY.json) |
 | Verification | [Post-merge local replay checks](https://github.com/zuizui0223/island-B/actions/runs/48013992292) and [ER target/body preservation and build](https://github.com/zuizui0223/island-B/actions/runs/48014971745) passed; no biological input opened or refit |
 | Remaining work | [ER submission gates](docs/SUBMISSION_TARGET_ER_IB2026_20261208.md), [historical source-access inventory](docs/SUBMISSION_CLOSEOUT_20261208.md), [reproducibility receipts](docs/REVIEW_REPRODUCIBILITY_20261208.md) |

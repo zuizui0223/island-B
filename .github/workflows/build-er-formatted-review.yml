@@ -1,8 +1,8 @@
 name: ER IB2026 formatted author-review package
 on:
   push:
-    branches: [main, docs/er-formatted-review-20261208]
-    paths: ['scripts/build_er_formatted_review_20261208.py', '.github/workflows/build-er-formatted-review.yml']
+    branches: [main, docs/er-formatted-review-20261208, docs/er-repertoire-prose-20261208]
+    paths: ['manuscript/MANUSCRIPT_JOINT_REPERTOIRE_20261207.md', 'submission/TARGET.json', 'scripts/check_er_target_20261208.py', 'scripts/build_er_formatted_review_20261208.py', '.github/workflows/build-er-formatted-review.yml']
   workflow_dispatch:
 permissions:
   contents: read

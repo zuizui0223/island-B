@@ -28,5 +28,11 @@
   "author_approval": false,
   "rights_cleared": false,
   "submitted": false,
-  "special_issue_call_url": "https://esj-journals.onlinelibrary.wiley.com/hub/journal/14401703/call-for-papers"
+  "special_issue_call_url": "https://esj-journals.onlinelibrary.wiley.com/hub/journal/14401703/call-for-papers",
+  "editorial_revision": {
+    "base_commit": "0ebb02807c1f5585b9ecd89888ddd29433cd30b4",
+    "scope": "Abstract, Introduction, first two Discussion subsections, Conclusion only",
+    "methods_results_unchanged": true,
+    "author_approved": false
+  }
 }
