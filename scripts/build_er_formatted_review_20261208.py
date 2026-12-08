@@ -164,7 +164,12 @@ def paragraph_format(doc):
             if node is None:
                 node=OxmlElement("w:"+tag);rp.append(node)
             node.set(qn("w:val"),"24")
+    # Use the same footer on all pages, including the first and even pages.
+    # The Pandoc reference template can contain a first-page or even-page
+    # override, which is inappropriate for continuous submission numbering.
+    doc.settings.odd_and_even_pages_header_footer=False
     for sec in doc.sections:
+        sec.different_first_page_header_footer=False
         sec.page_width=Mm(210);sec.page_height=Mm(297)
         sec.top_margin=sec.bottom_margin=Mm(23)
         sec.left_margin=Mm(31);sec.right_margin=Mm(25)
@@ -176,13 +181,30 @@ def paragraph_format(doc):
         for key,value in {"countBy":"1","start":"1","restart":"continuous","distance":"200"}.items():
             ln.set(qn("w:"+key),value)
         sp.insert_element_before(ln,"w:pgNumType","w:cols","w:formProt","w:vAlign","w:noEndnote","w:titlePg","w:textDirection","w:bidi","w:rtlGutter","w:docGrid","w:printerSettings","w:sectPrChange")
+        # Complex field syntax is supported by both Word and LibreOffice.
+        # Set a clean paragraph and explicit PAGE field; do not rely on the
+        # stored cached value as proof that page numbering works.
+        sec.footer.is_linked_to_previous=False
+        for para in list(sec.footer.paragraphs)[1:]:
+            para._element.getparent().remove(para._element)
         footer=sec.footer.paragraphs[0]
         footer.clear()
         footer.alignment=WD_ALIGN_PARAGRAPH.CENTER
-        field=OxmlElement("w:fldSimple")
-        field.set(qn("w:instr"),"PAGE")
-        rr=OxmlElement("w:r");tt=OxmlElement("w:t");tt.text="1";rr.append(tt);field.append(rr)
-        footer._p.append(field)
+        footer.paragraph_format.line_spacing=1
+        footer.paragraph_format.space_before=Pt(0)
+        footer.paragraph_format.space_after=Pt(0)
+        def field_char(kind):
+            r=OxmlElement("w:r")
+            el=OxmlElement("w:fldChar")
+            el.set(qn("w:fldCharType"),kind)
+            r.append(el);footer._p.append(r)
+        field_char("begin")
+        r=OxmlElement("w:r");el=OxmlElement("w:instrText")
+        el.set(qn("xml:space"),"preserve");el.text=" PAGE "
+        r.append(el);footer._p.append(r)
+        field_char("separate")
+        footer.add_run("1")
+        field_char("end")
     doc.core_properties.author="Author review"
     doc.core_properties.last_modified_by="Author review"
 
@@ -212,7 +234,13 @@ def main_word(md,out,qa,work,commit):
         for page in d:
             words=page.get_text("words")
             line_counts.append(sum(w[2]<80 and w[4].isdigit() for w in words))
-            footer_pages.append(any(w[1]>page.rect.height-55 and w[4]==str(page.number+1) for w in words))
+            # Check the centered footer, not incidental digits in the line
+            # number margin or the last paragraph. Keep diagnostics if it fails.
+            found=[w[4] for w in words if w[1]>page.rect.height-65
+                   and abs((w[0]+w[2])/2-page.rect.width/2)<60]
+            footer_pages.append(str(page.number+1) in found)
+            print("ER_PAGE_FOOTER",page.number+1,repr(found),flush=True)
+    (qa/"MAIN_NUMBERING_QA.json").write_text(json.dumps({"line_counts":line_counts,"footer_pages":footer_pages},indent=2)+"\n")
     require(sum(line_counts)>100 and sum(x>5 for x in line_counts)>=len(pages)//2,"rendered line numbering not observed")
     require(all(footer_pages),"rendered page numbering not observed")
     return pages,line_counts
