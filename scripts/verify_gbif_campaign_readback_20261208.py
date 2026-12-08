@@ -86,7 +86,7 @@ def main():
     assert tuple(reader.fieldnames)==FIELDS
     rows=list(reader)
     assert len(rows)==EXPECTED["download_dataset_pairs"]
-    assert {r["download_doi"] for r in rows}==dois
+    assert {r["download_doi"] for r in rows}<=dois, "unrequested DOI in CSV"
     assert len({(r["download_doi"],r["dataset_key"]) for r in rows})==len(rows)
     assert len({r["dataset_key"] for r in rows})==EXPECTED["distinct_dataset_keys"]
     assert sum(not r["dataset_citation"] for r in rows)==5129
@@ -98,10 +98,13 @@ def main():
     receipts=receipt["download_receipts"]
     assert len(receipts)==103 and {r["download_doi"] for r in receipts}==dois
     assert len({r["download_key"] for r in receipts})==103
+    zero_downloads=[x for x in receipts if x["dataset_rows"]==0]
+    assert all(x["dataset_record_sum"]==x["gbif_reported_records"]==0 for x in zero_downloads), "nonzero records without dataset rows"
+    assert {r["download_doi"] for r in rows}=={x["download_doi"] for x in receipts if x["dataset_rows"]>0}, "CSV DOI set differs from nonempty receipt set"
     for x in receipts:
         g=grouped[x["download_doi"]]
         assert x["status"]=="retrieved" and x["record_count_matches"] is True
-        assert {r["download_key"] for r in g}=={x["download_key"]}
+        assert {r["download_key"] for r in g}==({x["download_key"]} if g else set())
         assert len(g)==x["dataset_rows"]
         assert sum(int(r["number_records"]) for r in g)==x["dataset_record_sum"]==x["gbif_reported_records"]
         assert sum(not r["dataset_citation"] for r in g)==x["missing_dataset_citation"]
@@ -124,7 +127,8 @@ def main():
         w.writerows(inventory)
     result={"artifact_id":ARTIFACT,"zip_sha256":DIGEST,"zip_crc_pass":True,
             "roster_sha256":ROSTER_DIGEST,"member_sha256":{k:sha(v) for k,v in files.items()},
-            "verified_downloads":103,"verified_download_dataset_pairs":12365,
+            "verified_downloads":103,"zero_record_downloads":len(zero_downloads),
+            "verified_download_dataset_pairs":12365,
             "verified_dataset_keys":2963,"verified_campaign_record_sum":total,
             "dataset_status_counts":dict(status),"missing_rows_by_status":dict(missing_status),
             "whitespace_only_citations":whitespace_only,
