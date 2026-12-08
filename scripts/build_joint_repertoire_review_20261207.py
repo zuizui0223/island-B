@@ -146,7 +146,7 @@ def build(out, qa, commit):
         check(list(csv.reader(f))[1:] == parsed, "Figure 5 exact Table S22 values")
     out.mkdir(parents=True, exist_ok=False)
     qa.mkdir(parents=True, exist_ok=False)
-    source_files = [MAIN, SI, CAP, CSV5, *FIGS, "docs/JOINT_REPERTOIRE_REALLOCATION_20261207.md"]
+    source_files = [MAIN, SI, CAP, CSV5, *FIGS, "docs/JOINT_REPERTOIRE_REALLOCATION_20261207.md", "docs/SUBMISSION_TARGET_ER_IB2026_20261208.md", "submission/TARGET.json"]
     for rel in source_files:
         p = out / "SOURCE" / rel
         p.parent.mkdir(parents=True, exist_ok=True)
@@ -173,7 +173,7 @@ def build(out, qa, commit):
         pages["Five_Figures_Proof"] = raster(proof, qa / "Five_Figures_Proof")
     flags = {k: [p for p in v if p["outside_text_spans"] or not p["text_chars"]] for k,v in pages.items()}
     audit = {
-        "source_commit": commit, "original_si_tables_identical": 20, "original_si_rows": 157,
+        "source_commit": commit, "journal_target": "Ecological Research / IB2026", "original_si_tables_identical": 20, "original_si_rows": 157,
         "additional_summary_tables": 2, "additional_summary_rows": 9,
         "figure_count": 5, "word_table_counts": doc_tables,
         "page_counts": {k: len(v) for k,v in pages.items()}, "automated_page_flags": flags,
