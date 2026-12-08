@@ -1,0 +1,3 @@
+# Article B historical analysis source
+
+Exact B-specific code from island PR379, pinned to c38cec5701e4056d5bd7c5c0a29e36ecbe892bee. Workflow YAML is preserved as `.txt` recipes outside GitHub Actions so the old protected-download and acquisition jobs cannot execute here automatically. These are source-only migration copies, not standalone executable or authorized biological replay. The source inventory records original blob identities. No raw biological records, source credentials, keys, archive bytes or rights transferred. Do not activate legacy workflows. New portable entry points must use explicitly supplied authorized local inputs and synthetic-only CI. Preserve historical failures and frozen estimands; do not treat this move as a new fit.
