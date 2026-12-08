@@ -1,0 +1,32 @@
+name: Article B registry citation independent readback
+on:
+  push:
+    branches: [audit/gbif-registry-citation-gaps-20261208]
+    paths:
+      - 'scripts/verify_gbif_registry_gap_readback_20261209.py'
+      - '.github/workflows/verify-gbif-registry-gap-readback-20261209.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  readback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Authenticate fixed artifacts and assemble campaign citation inventory
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for id in 16167110793 16169902065; do
+            curl --fail --silent --show-error --location --retry 3 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$RUNNER_TEMP/$id.zip"
+          done
+          python scripts/verify_gbif_registry_gap_readback_20261209.py --readback "$RUNNER_TEMP/16167110793.zip" --registry "$RUNNER_TEMP/16169902065.zip" --output registry_readback
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gbif-campaign-citation-final-inventory
+          path: registry_readback/
+          if-no-files-found: error

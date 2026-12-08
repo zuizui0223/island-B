@@ -1,0 +1,37 @@
+name: Article B bounded GBIF registry citation gaps
+on:
+  push:
+    branches: [audit/gbif-registry-citation-gaps-20261208]
+    paths:
+      - 'scripts/audit_gbif_registry_citation_gaps_20261208.py'
+      - 'scripts/test_audit_gbif_registry_citation_gaps_20261208.py'
+      - '.github/workflows/audit-gbif-registry-citation-gaps-20261208.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  registry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Synthetic fixtures
+        run: python scripts/test_audit_gbif_registry_citation_gaps_20261208.py
+      - name: Verify fixed readback and query only unresolved registry keys
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --silent --show-error --location --retry 3 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/16167110793/zip" -o "$RUNNER_TEMP/gbif_readback.zip"
+          python scripts/audit_gbif_registry_citation_gaps_20261208.py --zip "$RUNNER_TEMP/gbif_readback.zip" --output registry_gaps
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: public-gbif-current-registry-citation-candidates
+          path: registry_gaps/
+          if-no-files-found: warn
