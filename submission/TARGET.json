@@ -19,6 +19,7 @@
   "previous_target": "Journal of Biogeography",
   "previous_candidate_commit": "456c82fa9c405e3ca233323eca12bd95f743ec45",
   "policy_sources": [
+    "https://esj-journals.onlinelibrary.wiley.com/hub/journal/14401703/call-for-papers",
     "https://www.esj.ne.jp/er/callforpapers.html",
     "https://sites.google.com/view/island-biology-2026/call-for-papers-soon",
     "https://esj-journals.onlinelibrary.wiley.com/hub/journal/14401703/homepage/forauthors"
@@ -26,5 +27,6 @@
   "checked": "2026-12-08",
   "author_approval": false,
   "rights_cleared": false,
-  "submitted": false
+  "submitted": false,
+  "special_issue_call_url": "https://esj-journals.onlinelibrary.wiley.com/hub/journal/14401703/call-for-papers"
 }

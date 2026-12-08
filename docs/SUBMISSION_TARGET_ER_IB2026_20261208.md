@@ -4,6 +4,8 @@
 
 ## Special issue
 
+- [Wiley official Call for Papers](https://esj-journals.onlinelibrary.wiley.com/hub/journal/14401703/call-for-papers): IB2026 participants only; this page directs authors to the conference page for the forthcoming scope and procedure details. Confirmed directly on 8 December 2026.
+
 Official title: **Selected Papers from ISLAND BIOLOGY 2026: Edge of Biodiversity, Evolution and Global Change**.
 
 - [Ecological Society of Japan call](https://www.esj.ne.jp/er/callforpapers.html): eligible submitters are Island Biology 2026 participants; manuscript deadline July 2027 (specific day not announced).
@@ -13,7 +15,7 @@ Official title: **Selected Papers from ISLAND BIOLOGY 2026: Edge of Biodiversity
 
 ## Current paper and formatting
 
-[Active main](../manuscript/MANUSCRIPT_JOINT_REPERTOIRE_20261207.md), [SI](../manuscript/SUPPLEMENTARY_INFORMATION_JOINT_REPERTOIRE_20261207.md), [captions](../manuscript/FIGURE_CAPTIONS_JOINT_REPERTOIRE_20261207.md). The old JBI review build is preserved at `456c82fa9c405e3ca233323eca12bd95f743ec45` and [verified archive](https://github.com/zuizui0223/island-B/actions/runs/47978993002/artifacts/16130414780). The ER derivative replaces structured JBI abstract with a 199-word continuous abstract, reduces keywords to five, adds author/affiliation and declaration placeholders, and places the existing conditional data statement before references. The Introduction through figure legends is unchanged (5537 whitespace-delimited words, includes headings and legends; not a journal-certified count). All numerical estimates, five figures and 22 numerical SI tables remain unchanged. A graphic abstract is not required and is deferred. Final individual figure files and journal reference style need author proof.
+[Active main](../manuscript/MANUSCRIPT_JOINT_REPERTOIRE_20261207.md), [SI](../manuscript/SUPPLEMENTARY_INFORMATION_JOINT_REPERTOIRE_20261207.md), [captions](../manuscript/FIGURE_CAPTIONS_JOINT_REPERTOIRE_20261207.md). The old JBI review build is preserved at `456c82fa9c405e3ca233323eca12bd95f743ec45` and [verified archive](https://github.com/zuizui0223/island-B/actions/runs/47978993002/artifacts/16130414780). The ER derivative replaces structured JBI abstract with a 199-word continuous abstract, reduces keywords to five, adds author/affiliation and declaration placeholders, and places the existing conditional data statement before references. The Introduction through figure legends is unchanged (5537 whitespace-delimited words, includes headings and legends; not a journal-certified count). All numerical estimates, five figures and 22 numerical SI tables remain unchanged. A graphic abstract is not required and is deferred. Final ER formatting remains a separate gate: 12-point consistent type, 1.5-line spacing, automatic page and line numbers, Chicago author-date references in alphabetical order with DOI URLs, and separate figure files. The author-review build is not yet a fully journal-formatted submission package.
 
 ## Scientific fit and claims
 
