@@ -1,0 +1,40 @@
+name: ER IB2026 formatted author-review package
+on:
+  push:
+    branches: [main, docs/er-formatted-review-20261208]
+    paths: ['scripts/build_er_formatted_review_20261208.py', '.github/workflows/build-er-formatted-review.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  format-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install manuscript rendering tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libreoffice-writer pandoc inkscape fonts-liberation
+          python -m pip install python-docx pymupdf reportlab pypdf
+      - name: Format and validate ER review derivative
+        run: python scripts/build_er_formatted_review_20261208.py --source-commit "$GITHUB_SHA" --out "$RUNNER_TEMP/er-format" --qa "$RUNNER_TEMP/er-format-qa"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: er-ib2026-format-page-qa
+          path: ${{ runner.temp }}/er-format-qa
+          if-no-files-found: warn
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        with:
+          name: er-ib2026-formatted-author-review-only
+          path: ${{ runner.temp }}/ER_IB2026_FORMATTED_AUTHOR_REVIEW_ONLY.zip
+          if-no-files-found: error
+          retention-days: 30
