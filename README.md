@@ -1,12 +1,21 @@
 # Island-B — joint floral trait repertoires in island floras
 
-> **7 December author-directed reallocation candidate:** [joint-repertoire manuscript](manuscript/MANUSCRIPT_JOINT_REPERTOIRE_20261207.md), [SI](manuscript/SUPPLEMENTARY_INFORMATION_JOINT_REPERTOIRE_20261207.md), [five-figure captions](manuscript/FIGURE_CAPTIONS_JOINT_REPERTOIRE_20261207.md), [allocation receipt](docs/JOINT_REPERTOIRE_REALLOCATION_20261207.md). General matched-marginal composition prediction from island PR382 is now an Article B retrospective main result; the previous verified focused package remains immutable. The original five-figure package was built and independently read back on 7 December; the 8 December citation correction requires its own verified render. Author proof remains pending.
+**One paper, one repository.** Article B is the research, code and editorial home of *Joint trait structure and the representation of floral repertoires in island floras* (Journal of Biogeography candidate). This is an author-review workspace, not a submitted paper or approval to distribute protected data.
 
-**Canonical workspace for Article B, migrated 1 December 2026.** This is a distinct plant-side study, not an additional FD visitor-morphology paper.
+## Current work — 8 December 2026
 
-Working title: *Joint trait structure and the representation of floral repertoires in island floras*.
+| Material | Entry point |
+|---|---|
+| Current paper | [Five-figure main manuscript](manuscript/MANUSCRIPT_JOINT_REPERTOIRE_20261207.md) |
+| Supporting information | [Current SI](manuscript/SUPPLEMENTARY_INFORMATION_JOINT_REPERTOIRE_20261207.md) and [five-figure captions](manuscript/FIGURE_CAPTIONS_JOINT_REPERTOIRE_20261207.md) |
+| Review files | [8 December Word/PDF archive](https://github.com/zuizui0223/island-B/actions/runs/47978993002/artifacts/16130414780), [independent readback](https://github.com/zuizui0223/island-B/actions/runs/47981628446/artifacts/16132476950) |
+| Analysis | [Local analysis code and instructions](analysis/README.md), [71 scripts + 57 disabled recipes, exact original inventory](analysis/legacy/SOURCE_INVENTORY.json) |
+| Verification | [12 original synthetic checks](https://github.com/zuizui0223/island-B/actions/runs/47983159521) passed at `350a9c194ccf02802b387456c14a24b02e06602e`, with no external repository checkout or protected biological inputs opened |
+| Remaining work | [Source access and rights](docs/SUBMISSION_CLOSEOUT_20261208.md), [reproducibility and access gates](docs/REVIEW_REPRODUCIBILITY_20261208.md) |
 
-**8 December submission close-out:** [scientific claim lock, source-citation reconciliation, reviewer-access plan and author decisions](docs/SUBMISSION_CLOSEOUT_20261208.md). Wang symmetry dataset DOI, mirror and archived file digest now reconcile; other original-source and access gates remain blocked. No submission or release.
+Article B owns rare-profile geometry, taxonomic and documented-native composition, membership sensitivity, and the general six-pair matched-marginal prediction. A owns isolation/reproduction/pollination-specific inference. FD is a separate visitor-interaction paper; numerical shared routines vendored here are code dependencies, not FD publication results. Exact old archives and source lineage remain in island custody; no raw rows, keys, credentials, permission, new biological fit, or independent external reproduction claimed. B-specific original scripts and recipes are now copied locally; some non-core historical acquisition and external diagnostic dependencies are not yet fully portable. Main core tests are independently runnable; full biological replay still requires authorized data and remaining historical dependencies.
+
+See [analysis separation receipt](docs/ANALYSIS_SEPARATION_20261208.md). Earlier dated development records below are historical, not alternate active publication routes.
 
 ## Latest completed check — 7 December 2026
 
