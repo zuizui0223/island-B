@@ -1,0 +1,37 @@
+{
+  "artifact_id": 16166483077,
+  "zip_sha256": "77d7e4eed4af2097023529e7e22d69d57b299a1ecaa26b78f879fc319ae46b8f",
+  "zip_crc_pass": true,
+  "verified_downloads": 103,
+  "zero_record_downloads": 2,
+  "verified_download_dataset_pairs": 12365,
+  "verified_dataset_keys": 2963,
+  "verified_campaign_record_sum": 120388699,
+  "dataset_status_counts": {
+    "multiple_observed_citations_review": 3,
+    "no_observed_citation": 1004,
+    "unique_observed_citation_candidate": 1956
+  },
+  "missing_rows_by_status": {
+    "multiple_observed_citations_review": 0,
+    "no_observed_citation": 5129,
+    "unique_observed_citation_candidate": 0
+  },
+  "missing_rows_with_unique_cross_download_citation_candidate": 0,
+  "member_sha256": {
+    "audit_receipt.json": "0cda2b595b4bb8ef5dc64c79cd982ef7cb52afb2c4c39c7f2ceafc44afdf8f17",
+    "download_dataset_citations.csv": "f2eba7fcc1b6d7469a607bfbac7001f1a658da7739388b803e578c8b95aa7cda"
+  },
+  "roster_sha256": "691e22200e89a0941b2de0ad00f9bd477bfaa340f855618413c58b08c621ebb8",
+  "readback_run": 48058827469,
+  "readback_job": 147451259232,
+  "readback_head": "214c157a306603f35a9a4e010bd7b968679cccdf",
+  "readback_artifact": 16167110793,
+  "readback_artifact_sha256": "21f4b6491508fc019cfa3cbe4989b88f51f76dfad3c61dd924caecc3d40c799d",
+  "receipt_method": "Parsed successful independent readback stdout; original campaign ZIP bytes verified by runner. Readback ZIP upload digest and API metadata match; readback ZIP itself not yet independently downloaded.",
+  "original_historical_citation_identity_certified": false,
+  "article_b_record_level_attribution_certified": false,
+  "rights_cleared": false,
+  "new_biological_fits": 0,
+  "submitted": false
+}

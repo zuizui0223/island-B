@@ -1,0 +1,34 @@
+name: Article B public GBIF campaign metadata audit
+on:
+  push:
+    branches: [audit/gbif-campaign-dataset-metadata-20261208]
+    paths:
+      - 'scripts/audit_gbif_campaign_metadata_20261208.py'
+      - 'scripts/test_audit_gbif_campaign_metadata_20261208.py'
+      - '.github/workflows/audit-gbif-campaign-metadata-20261208.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  campaign-metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Synthetic tests
+        run: python scripts/test_audit_gbif_campaign_metadata_20261208.py
+      - name: Public download contribution metadata only
+        run: |
+          python scripts/audit_gbif_campaign_metadata_20261208.py \
+            --roster provenance/GBIF_ACQUISITION_DOIS_20261207.csv \
+            --output gbif_campaign_audit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: public-gbif-campaign-citation-metadata
+          path: gbif_campaign_audit/
+          if-no-files-found: warn
+          retention-days: 30
