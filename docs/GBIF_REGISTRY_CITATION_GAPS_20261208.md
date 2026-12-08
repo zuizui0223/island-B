@@ -1,0 +1,7 @@
+# Targeted current GBIF registry citation-gap audit — 8 December 2026
+
+The [completed campaign census](GBIF_CAMPAIGN_DATASET_METADATA_AUDIT_20261208.md) identified all 2,963 acquisition dataset keys and DOIs. No observed citation exists for 1,004 keys, and three have multiple observed variants. The 1,956 previously resolved keys will not be requested again. This follow-up authenticates the existing readback ZIP and its exact 2,963-row inventory, selects precisely 1,007 unresolved/variant keys, and requests only public registry metadata (GET /v1/dataset/{key}; [official API](https://techdocs.gbif.org/en/openapi/v1/registry-principal-methods)).
+
+Current registry citation, DOI, title, license and status are date-stamped in a separate allowlisted CSV. UUID and DOI must both agree to count a current citation as a candidate for a missing historical citation. DOI disagreement, missing citation, deleted or duplicate metadata, and HTTP failures are retained. Original download citation fields are never overwritten. Current licensing metadata does not certify the historical record-level license and does not itself clear redistribution rights. These counts are not the B-retained occurrence subset.
+
+Seven synthetic tests precede the bounded public census. The original acquisition request, scientific results, manuscript, protected sources, permissions and submission are untouched. Do not rerun the original 103-download census. Review the actual receipt and candidate coverage before making any editorial claim.
