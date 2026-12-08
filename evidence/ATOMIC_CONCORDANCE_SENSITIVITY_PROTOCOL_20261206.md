@@ -1,0 +1,13 @@
+# Fixed-reference atomic-concordance sensitivity — 6 December 2026
+
+Post-result sensitivity, not a replacement for the original primary. [Frozen implementation](https://github.com/zuizui0223/island/blob/1f7fdd87a88c6951c32c6e639513bf5cc57ab3f7/scripts/run_island_b_atomic_concordance_sensitivity.py), [source run 47616769192](https://github.com/zuizui0223/island/actions/runs/47616769192).
+
+The previous provenance audit found 2,029 of 2,234 complete-reference species with all three historical categorical states exactly matching the later v1 atomic ledger and nonempty candidate source lineage tokens. This restriction is not a random sample, verified original evidence or a release-authorized subset. Test whether the principal rare-neighborhood observations persist after filtering the island and donor rosters to these species.
+
+- Preserve all 100 original reference profiles and fixed species-count (29 rare) and genus-count (37 rare) definitions. Do not re-estimate rarity after the restriction. Keep original geography, origin labels, donor assignments and focal-name exclusions. Record retained profile centers.
+- On original northern midlatitude and tropical parent islands, compare n=15 and n=10 distinct genera, one uniform species per genus, using exact expected radius-zero and inclusive radius-one coverage, and the paired neighborhood-only increment.
+- Broad scope retains the original >=30 focal-carrier rule. Native scope uses the original expanded >=n documented-native genus opportunity, without a 30-native-carrier floor. For native status frames report B, N, N−B and G−E. Recompute genus membership on the concordant roster, never change species status. Track original >=50% resolution-qualified support without redefining the status denominator or claiming disputed labels were resolved.
+- Compare the original full eligible cohort, original endpoint on the restricted-eligible common island cohort, and restricted endpoint on the same cohort. Estimate paired restriction changes with 1,999 group bootstrap draws for geographical-block and first-source equal weights; direct tropical-minus-northern contrasts use shared group resampling. Preserve the 30/10/10 support gate.
+- Authenticate original input bytes and prior geometry/native-frame receipts, reproduce original eligible counts and original point estimates before interpreting new results. No protected identifiers, raw values or source tokens exported. Neither a stable nor unstable result identifies biological mechanism or verifies source rights. The original five-genus prospective tests remain failed.
+
+The test was specified in the committed source before inspecting its outcome. No result asserted in this protocol.

@@ -1,0 +1,69 @@
+{
+  "purpose": "Code-only local dependencies for Article B. Same-owner repositories; no redistribution licence inferred. Exact original source blobs or explicitly extracted functions.",
+  "files": [
+    {
+      "source_repository": "zuizui0223/fd",
+      "source_commit": "a384161d0bf1b1f8306e25e1e5a5ce71e08b2d4d",
+      "source_path": "src/fd/__init__.py",
+      "source_blob_sha1": "a0907de48c396e3989cc683e9b59fa4e8652a1da",
+      "destination": "analysis/portable/vendor/fd/__init__.py",
+      "copy": "exact"
+    },
+    {
+      "source_repository": "zuizui0223/fd",
+      "source_commit": "a384161d0bf1b1f8306e25e1e5a5ce71e08b2d4d",
+      "source_path": "src/fd/discrete_functional_volume.py",
+      "source_blob_sha1": "42bedfe9980b32890548169ec899eacde755223b",
+      "destination": "analysis/portable/vendor/fd/discrete_functional_volume.py",
+      "copy": "exact"
+    },
+    {
+      "source_repository": "zuizui0223/fd",
+      "source_commit": "a384161d0bf1b1f8306e25e1e5a5ce71e08b2d4d",
+      "source_path": "src/fd/rare_profile_decomposition.py",
+      "source_blob_sha1": "91e85432d0276ffa9ae49febdcc6694a2a60fe5a",
+      "destination": "analysis/portable/vendor/fd/rare_profile_decomposition.py",
+      "copy": "exact"
+    },
+    {
+      "source_repository": "zuizui0223/fd",
+      "source_commit": "a384161d0bf1b1f8306e25e1e5a5ce71e08b2d4d",
+      "source_path": "src/fd/genus_richness_rare_volume.py",
+      "source_blob_sha1": "548b76049b0c280f01705056e506bda67ae906c8",
+      "destination": "analysis/portable/vendor/fd/genus_richness_rare_volume.py",
+      "copy": "exact"
+    },
+    {
+      "source_repository": "zuizui0223/fd",
+      "source_commit": "a384161d0bf1b1f8306e25e1e5a5ce71e08b2d4d",
+      "source_path": "src/fd/regional_native_provenance_volume.py",
+      "source_blob_sha1": "b97d7e69484c6208d6bfb977b369b98cc9874b8a",
+      "destination": "analysis/portable/vendor/fd/regional_native_provenance_volume.py",
+      "copy": "exact"
+    },
+    {
+      "source_repository": "zuizui0223/fd",
+      "source_commit": "a384161d0bf1b1f8306e25e1e5a5ce71e08b2d4d",
+      "source_path": "src/fd/genus_matched_rare_volume.py",
+      "source_blob_sha1": "096bba8d925437be314c28cf1d30b655f113d2b5",
+      "destination": "analysis/portable/vendor/fd/genus_matched_rare_volume.py",
+      "copy": "exact"
+    },
+    {
+      "source_repository": "zuizui0223/island",
+      "source_commit": "c38cec5701e4056d5bd7c5c0a29e36ecbe892bee",
+      "source_path": "scripts/run_fd_genus_richness_rare_volume.py",
+      "source_blob_sha1": "fb7e64b5d50944301f7056503abc53ef95ed5f64",
+      "destination": "analysis/portable/helpers/run_fd_genus_richness_rare_volume.py",
+      "copy": "exact"
+    },
+    {
+      "source_repository": "zuizui0223/island",
+      "source_commit": "c38cec5701e4056d5bd7c5c0a29e36ecbe892bee",
+      "source_path": "src/island_v2/fd_globi_macro_928_locality_v09.py",
+      "source_blob_sha1": "01259bc1fbe15b69e42590c0fe4efe6b29757607",
+      "destination": "analysis/portable/vendor/island_v2/fd_globi_macro_928_locality_v09.py",
+      "copy": "extracted unchanged carrier function and constants, imports reduced"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "source_commit": "a2109130e932d61b374a8fe85820149171796fe8",
+  "scope": "author-review-only; pinned files already in island-B; not a deposit or licence clearance",
+  "release_allowed": false,
+  "reviewer_access_verified": false,
+  "biological_reestimation_verified": false,
+  "rendered_review": {
+    "run": 47978993002,
+    "artifact": 16130414780,
+    "outer_sha256": "f45fa2393335204990f6c5087c6715ea67cea1e91295c6f9525cfba957184c06",
+    "page_qa_artifact": 16131712653
+  },
+  "expected": {
+    "original_si_tables": 20,
+    "original_si_rows": 157,
+    "added_si_tables": 2,
+    "added_si_rows": 9,
+    "figures": 5,
+    "external_panel_slots": 30,
+    "internal_panel_slots": 120
+  },
+  "files": [
+    {
+      "role": "manuscript",
+      "path": "manuscript/MANUSCRIPT_JOINT_REPERTOIRE_20261207.md",
+      "git_blob_sha1": "2c1777312bd38eff396f7def96160908ef46ddbd"
+    },
+    {
+      "role": "manuscript",
+      "path": "manuscript/SUPPLEMENTARY_INFORMATION_JOINT_REPERTOIRE_20261207.md",
+      "git_blob_sha1": "e98a1089f3706b068bc6a39aab55ba3af91cb6d9"
+    },
+    {
+      "role": "manuscript",
+      "path": "manuscript/FIGURE_CAPTIONS_JOINT_REPERTOIRE_20261207.md",
+      "git_blob_sha1": "eb15fd908f2a2625b764feb2b4fd400e5e14e701"
+    },
+    {
+      "role": "manuscript",
+      "path": "manuscript/SUPPLEMENTARY_INFORMATION_AUTHOR_REVIEW.md",
+      "git_blob_sha1": "a3363bf7295196cc3468dfb3e8bb6a3bbd7e733c"
+    },
+    {
+      "role": "figure_inputs",
+      "path": "figures/focused_review/inputs.json",
+      "git_blob_sha1": "ac6763b9228cf360d3f49308d5ccde1803d062d8"
+    },
+    {
+      "role": "figure_inputs",
+      "path": "figures/author_review/disputed_membership_envelope_inputs.json",
+      "git_blob_sha1": "15ce16fcf3559a188477fd0b15c65a9e776bc5db"
+    },
+    {
+      "role": "figure_inputs",
+      "path": "figures/joint_repertoire_review/figure_5.csv",
+      "git_blob_sha1": "b265598468b4f7af9e4d62fd81b384d7b34df210"
+    },
+    {
+      "role": "figure_outputs",
+      "path": "figures/focused_review/figure_1.svg",
+      "git_blob_sha1": "f555f74459f6062bcd9838a4a16751baf4f8e3d6"
+    },
+    {
+      "role": "figure_outputs",
+      "path": "figures/focused_review/figure_2.svg",
+      "git_blob_sha1": "821ddc9361e10953523513f1484a32a8195b22b1"
+    },
+    {
+      "role": "figure_outputs",
+      "path": "figures/focused_review/figure_3.svg",
+      "git_blob_sha1": "44c1de81f0ed06c68bf564afc230dc925cda6f32"
+    },
+    {
+      "role": "figure_outputs",
+      "path": "figures/focused_review/figure_4.svg",
+      "git_blob_sha1": "d2b9a6ce720589a0ad46db28696db3269f713f98"
+    },
+    {
+      "role": "figure_outputs",
+      "path": "figures/joint_repertoire_review/figure_5.svg",
+      "git_blob_sha1": "61eb741aa887752a553dbc3583c76c216a7d3e5f"
+    },
+    {
+      "role": "renderers",
+      "path": "scripts/render_focused_review_figures.mjs",
+      "git_blob_sha1": "69189f1b36d0749144ebf4d40a100c7d73be3cba"
+    },
+    {
+      "role": "renderers",
+      "path": "scripts/render_joint_repertoire_figure5_20261207.mjs",
+      "git_blob_sha1": "67124c2deea6e70bcb57017fe76e315325fdb88d"
+    },
+    {
+      "role": "renderers",
+      "path": "scripts/check_focused_review_package.mjs",
+      "git_blob_sha1": "dabd7897ad6dff6b902e7d8ef46a8f1e2225a531"
+    },
+    {
+      "role": "renderers",
+      "path": "scripts/build_joint_repertoire_review_20261207.py",
+      "git_blob_sha1": "8dce626ffc6db564bf839094c36be074e32cbf0d"
+    },
+    {
+      "role": "renderers",
+      "path": "scripts/build_joint_repertoire_figure_proof_20261207.py",
+      "git_blob_sha1": "3fd9666c58f595e9e866d42cca7c6a0444f4b5f8"
+    },
+    {
+      "role": "aggregate_evidence",
+      "path": "evidence/COHORT_AND_CONCENTRATION_AUDIT_20261202.md",
+      "git_blob_sha1": "de0ad3ad724d893ea085e8c4c78987eb5c8b262c"
+    },
+    {
+      "role": "aggregate_evidence",
+      "path": "evidence/RARITY_GEOMETRY_RESULT_20261202.md",
+      "git_blob_sha1": "413dd9878bc60689e3cd3c942f9db24d2c857119"
+    },
+    {
+      "role": "aggregate_evidence",
+      "path": "evidence/SAME_K_GENUS_IDENTITY_20261202.md",
+      "git_blob_sha1": "096c749bc46f4e844b1c2fb3c5b85562d076e09f"
+    },
+    {
+      "role": "aggregate_evidence",
+      "path": "evidence/ALTERNATIVE_DONOR_RESULT_20261202.md",
+      "git_blob_sha1": "d24f8a79d00e9914575ba5ae4b7a52782f858f95"
+    },
+    {
+      "role": "aggregate_evidence",
+      "path": "evidence/NATIVE_STATUS_FRAME_RESULT_20261202.md",
+      "git_blob_sha1": "ffd02223a59d81347bfffa4ba7f5c18d84e5a554"
+    },
+    {
+      "role": "aggregate_evidence",
+      "path": "evidence/STATUS_OPPORTUNITY_RESULT_20261202.md",
+      "git_blob_sha1": "55e085dd9a99cc0981752598ca0076deeb3e7f2b"
+    },
+    {
+      "role": "aggregate_evidence",
+      "path": "evidence/SOURCE_ASSISTED_RESOLUTION_SENSITIVITY_RESULT_20261203.md",
+      "git_blob_sha1": "90c8ece815108b0845990a0a59c234a2566d9fe2"
+    },
+    {
+      "role": "aggregate_evidence",
+      "path": "evidence/NATIVE_DISPUTED_MEMBERSHIP_ENVELOPE_RESULT_20261204.md",
+      "git_blob_sha1": "4890a0be6b4e3f9a06614f77ee6b50a9c1bed601"
+    },
+    {
+      "role": "aggregate_evidence",
+      "path": "evidence/CONFLICT_RESOLUTION_CAPACITY_RESULT_20261204.md",
+      "git_blob_sha1": "4afcaab98b57e5bf0887fafccb3622dba4d1fd55"
+    },
+    {
+      "role": "aggregate_evidence",
+      "path": "evidence/CATALOGUE_ONLY_LINKAGE_RESULT_20261204.md",
+      "git_blob_sha1": "0ae0242f74d2ebae5b72dd2b41cc3c2ff4e0481b"
+    },
+    {
+      "role": "provenance",
+      "path": "provenance/FOCUSED_SI_TABLE_MAP_20261205.json",
+      "git_blob_sha1": "f4c87c43334c3f6ab3e6232c13bc17b443172cb8"
+    },
+    {
+      "role": "provenance",
+      "path": "provenance/GBIF_ACQUISITION_DOIS_20261207.csv",
+      "git_blob_sha1": "3f32bcd6fee1d12087f9e884f70268ba2bdf92e1"
+    },
+    {
+      "role": "provenance",
+      "path": "provenance/B_REFERENCE_METADATA_20261205.json",
+      "git_blob_sha1": "f2c0a220d9534fc5253bc63cf8d8c333d4fe19b1"
+    },
+    {
+      "role": "provenance",
+      "path": "provenance/MIGRATION_RECEIPT.json",
+      "git_blob_sha1": "a7250e855748726eeb193c90ff10d9ab4b6ad950"
+    },
+    {
+      "role": "provenance",
+      "path": "docs/JOINT_REPERTOIRE_REALLOCATION_20261207.md",
+      "git_blob_sha1": "28795a9b42c2cbe80ea5f935fb6bf8eecceeea0e"
+    },
+    {
+      "role": "provenance",
+      "path": "docs/B_DATA_ACCESSIBILITY_GATE_20261205.md",
+      "git_blob_sha1": "933b6372c1aadecd18fbc9c0575b773ec3820fd8"
+    },
+    {
+      "role": "provenance",
+      "path": "docs/SUBMISSION_CLOSEOUT_20261208.md",
+      "git_blob_sha1": "d7623aa7afe27a949b01a73b4f07dc1a538603d0"
+    },
+    {
+      "role": "source_recovery_receipts",
+      "path": "evidence/HISTORICAL_GBIF_ATTRIBUTION_RESULT_20261207.md",
+      "git_blob_sha1": "31650386e49d3e53aaa33cc6cbea58854b957560"
+    },
+    {
+      "role": "source_recovery_receipts",
+      "path": "evidence/HISTORICAL_TRAIT_PACKET_AUDIT_RESULT_20261207.md",
+      "git_blob_sha1": "6ad42bae5d73d2c8cafaf2446af967c3ecb03df2"
+    },
+    {
+      "role": "source_recovery_receipts",
+      "path": "evidence/HISTORICAL_LEGACY_SCHEMA_RECOVERY_RESULT_20261207.md",
+      "git_blob_sha1": "628a304a8ca403c21333a6ec3eb5afdb2ca23e2f"
+    },
+    {
+      "role": "source_recovery_receipts",
+      "path": "evidence/HISTORICAL_PACKAGE_MEMBERSHIP_RESULT_20261207.md",
+      "git_blob_sha1": "1faf525490f6bc28e4e11e3983e65b1e39ec1f97"
+    }
+  ],
+  "excluded_and_blocked": [
+    {
+      "component": "exact historical trait ledger and selected provenance",
+      "custodian": "island",
+      "reason": "6,702 selected cells; final observation lineage and rights unresolved"
+    },
+    {
+      "component": "GBIF focal record-level attribution",
+      "custodian": "island",
+      "reason": "81,635 pairs traced; individual dataset keys/rights incomplete"
+    },
+    {
+      "component": "GIFT frozen checklist/roster and origin records",
+      "custodian": "island",
+      "reason": "321 donor lists linked; historical island-origin citation and permissions unresolved"
+    },
+    {
+      "component": "full 150 prediction-panel tables and protected analysis inputs/code",
+      "custodian": "island",
+      "reason": "no authorized cross-repository redistribution; exact table hashes preserved"
+    },
+    {
+      "component": "anonymous reviewer access, source rights, author declarations and submission",
+      "custodian": "authors",
+      "reason": "not approved; no Dryad deposit or editor exception"
+    }
+  ],
+  "historical_dispatch": {
+    "run": 31666705636,
+    "event": "workflow_dispatch",
+    "accessible_artifacts": 0,
+    "logs_previously_http_status": 410,
+    "selection_identity_recovered": false,
+    "action": "stop unless materially new authenticated baseline, dispatch receipt or selected ledger appears"
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "source_run": 47253530292,
+  "source_artifact": 15803207670,
+  "source_json_sha256": "afc3904c62d51cfb47c0809fc6e291b23aaa01b82e60628da217d3f552e2a554",
+  "units": "percentage points after multiplying fraction by 100",
+  "islands": 35,
+  "disputed_records": 94,
+  "local_membership_configurations": 3348,
+  "admissible_subsets": 21682,
+  "northern_comparison": 68,
+  "actual_tropical_support": [
+    15,
+    8,
+    9
+  ],
+  "minimum_support": [
+    30,
+    10,
+    10
+  ],
+  "panels": [
+    {
+      "letter": "A",
+      "title": "Rare neighborhood-only: island minus donor (N)",
+      "domain": [
+        -9,
+        1
+      ],
+      "ticks": [
+        -8,
+        -6,
+        -4,
+        -2,
+        0
+      ],
+      "term": "N_neighbor_increment",
+      "rows": [
+        [
+          "Species rarity · block",
+          -0.07298291890443022,
+          -0.024650818434972726,
+          21682,
+          0,
+          0
+        ],
+        [
+          "Species rarity · source",
+          -0.07498293393756723,
+          -0.03604983765238211,
+          21682,
+          0,
+          0
+        ],
+        [
+          "Genus rarity · block",
+          -0.07787164788343018,
+          -0.026233917608075127,
+          21682,
+          0,
+          0
+        ],
+        [
+          "Genus rarity · source",
+          -0.08164567114969348,
+          -0.04064220613667733,
+          21682,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Rare neighborhood-only: native minus broad (N − B)",
+      "domain": [
+        -9,
+        1
+      ],
+      "ticks": [
+        -8,
+        -6,
+        -4,
+        -2,
+        0
+      ],
+      "term": "N_minus_B_neighbor_increment",
+      "rows": [
+        [
+          "Species rarity · block",
+          -0.04735878212672213,
+          -0.014951889410237682,
+          21682,
+          0,
+          0
+        ],
+        [
+          "Species rarity · source",
+          -0.046228618628773366,
+          -0.017069864026594474,
+          21682,
+          0,
+          0
+        ],
+        [
+          "Genus rarity · block",
+          -0.046281975653837584,
+          -0.013786857887393044,
+          21682,
+          0,
+          0
+        ],
+        [
+          "Genus rarity · source",
+          -0.044755193117878955,
+          -0.016626721611738175,
+          21682,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Rare exact: island minus donor (N)",
+      "domain": [
+        -1.4,
+        0.8
+      ],
+      "ticks": [
+        -1,
+        -0.5,
+        0,
+        0.5
+      ],
+      "term": "N_exact",
+      "rows": [
+        [
+          "Species rarity · block",
+          -0.011649478246608641,
+          -0.0031496329560431876,
+          21682,
+          0,
+          0
+        ],
+        [
+          "Species rarity · source",
+          -0.009506770101419783,
+          -0.0033252787151740533,
+          21682,
+          0,
+          0
+        ],
+        [
+          "Genus rarity · block",
+          -0.009334781161952277,
+          -0.0018030083247505529,
+          21682,
+          0,
+          0
+        ],
+        [
+          "Genus rarity · source",
+          -0.007820480967491798,
+          -0.0026862673647554255,
+          21682,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "letter": "D",
+      "title": "Rare exact: native minus broad (N − B)",
+      "domain": [
+        -1.4,
+        0.8
+      ],
+      "ticks": [
+        -1,
+        -0.5,
+        0,
+        0.5
+      ],
+      "term": "N_minus_B_exact",
+      "rows": [
+        [
+          "Species rarity · block",
+          -0.0013804497506079505,
+          0.004818209329758999,
+          31,
+          20810,
+          841
+        ],
+        [
+          "Species rarity · source",
+          0.0001810402089328519,
+          0.005538059015737868,
+          0,
+          21682,
+          0
+        ],
+        [
+          "Genus rarity · block",
+          -0.0031167357179073293,
+          0.0042815901298204565,
+          161,
+          18956,
+          2565
+        ],
+        [
+          "Genus rarity · source",
+          -0.0029345999788496445,
+          0.0028761031881055304,
+          1394,
+          11741,
+          8547
+        ]
+      ]
+    }
+  ]
+}

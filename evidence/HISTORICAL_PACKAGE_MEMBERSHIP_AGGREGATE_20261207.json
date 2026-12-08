@@ -1,0 +1,568 @@
+{
+  "source_run": 47761715052,
+  "source_job": 146437464011,
+  "source_commit": "c38cec5701e4056d5bd7c5c0a29e36ecbe892bee",
+  "artifact": [
+    {
+      "id": 16034124264,
+      "size": 3728,
+      "digest": "sha256:af6608244a091299a7c8139ef62d8baaa3c76444316d055b82a89b125c70ee36"
+    }
+  ],
+  "receipt_method": "Parsed successful source-job stdout. GitHub ZIP metadata checked; ZIP bytes not independently downloaded.",
+  "result": {
+    "chain_boundary": {
+      "reason": "dispatch inputs unavailable; historical logs returned 410",
+      "run": 31666705636
+    },
+    "chain_replay_results": [
+      {
+        "both_input_blobs_match": true,
+        "kind": "curated",
+        "reference_cell_count": 0,
+        "run": 32702160934,
+        "selected_rows": 2,
+        "status": "producer_gate_replay_passed"
+      },
+      {
+        "both_input_blobs_match": true,
+        "kind": "curated",
+        "reference_cell_count": 1,
+        "run": 32698552866,
+        "selected_rows": 2,
+        "status": "producer_gate_replay_passed"
+      },
+      {
+        "both_input_blobs_match": true,
+        "kind": "curated",
+        "reference_cell_count": 0,
+        "run": 32694486236,
+        "selected_rows": 5,
+        "status": "producer_gate_replay_passed"
+      },
+      {
+        "both_input_blobs_match": true,
+        "kind": "curated",
+        "reference_cell_count": 0,
+        "run": 32694047189,
+        "selected_rows": 1,
+        "status": "producer_gate_replay_passed"
+      },
+      {
+        "both_input_blobs_match": true,
+        "kind": "curated",
+        "reference_cell_count": 0,
+        "run": 32686741283,
+        "selected_rows": 3,
+        "status": "producer_gate_replay_passed"
+      },
+      {
+        "both_input_blobs_match": true,
+        "kind": "curated",
+        "reference_cell_count": 0,
+        "run": 32685093016,
+        "selected_rows": 1,
+        "status": "producer_gate_replay_passed"
+      },
+      {
+        "both_input_blobs_match": true,
+        "kind": "curated",
+        "reference_cell_count": 0,
+        "run": 32637872865,
+        "selected_rows": 3,
+        "status": "producer_gate_replay_passed"
+      },
+      {
+        "both_input_blobs_match": true,
+        "kind": "curated",
+        "reference_cell_count": 88,
+        "run": 32551742699,
+        "selected_rows": 2958,
+        "status": "producer_gate_replay_passed"
+      },
+      {
+        "both_input_blobs_match": true,
+        "kind": "curated",
+        "reference_cell_count": 87,
+        "run": 31771437676,
+        "selected_rows": 2751,
+        "status": "producer_gate_replay_passed"
+      },
+      {
+        "both_input_blobs_match": true,
+        "kind": "curated",
+        "reference_cell_count": 87,
+        "run": 31769914116,
+        "selected_rows": 2749,
+        "status": "producer_gate_replay_passed"
+      },
+      {
+        "both_input_blobs_match": true,
+        "kind": "curated",
+        "reference_cell_count": 87,
+        "run": 31765847152,
+        "selected_rows": 2718,
+        "status": "producer_gate_replay_passed"
+      },
+      {
+        "both_input_blobs_match": true,
+        "kind": "curated",
+        "reference_cell_count": 81,
+        "run": 31758203023,
+        "selected_rows": 1959,
+        "status": "producer_gate_replay_passed"
+      },
+      {
+        "both_input_blobs_match": true,
+        "kind": "package",
+        "reference_cell_count": 7,
+        "run": 31758203023,
+        "selected_rows": 187,
+        "status": "producer_gate_replay_passed"
+      }
+    ],
+    "coverage": {
+      "all_package_and_workflow_head_union": {
+        "all_three_species": 11,
+        "by_trait": {
+          "floral_form": 32,
+          "floral_symmetry": 1192,
+          "flower_primary_color": 33
+        },
+        "cells": 1257
+      },
+      "manifest_and_workflow_overlap": {
+        "all_three_species": 0,
+        "by_trait": {
+          "floral_form": 0,
+          "floral_symmetry": 0,
+          "flower_primary_color": 0
+        },
+        "cells": 0
+      },
+      "manifest_gate_cells": {
+        "all_three_species": 2,
+        "by_trait": {
+          "floral_form": 6,
+          "floral_symmetry": 1155,
+          "flower_primary_color": 3
+        },
+        "cells": 1164
+      },
+      "workflow_head_curated_cells": {
+        "all_three_species": 9,
+        "by_trait": {
+          "floral_form": 26,
+          "floral_symmetry": 37,
+          "flower_primary_color": 26
+        },
+        "cells": 89
+      },
+      "workflow_head_package_cells": {
+        "all_three_species": 0,
+        "by_trait": {
+          "floral_form": 0,
+          "floral_symmetry": 0,
+          "flower_primary_color": 7
+        },
+        "cells": 7
+      },
+      "workflow_head_union": {
+        "all_three_species": 9,
+        "by_trait": {
+          "floral_form": 26,
+          "floral_symmetry": 37,
+          "flower_primary_color": 30
+        },
+        "cells": 93
+      }
+    },
+    "distinct_cell_lineage_leads": {
+      "all_union": 1259,
+      "manifest": 1166,
+      "workflow_head_curated": 89,
+      "workflow_head_package": 7
+    },
+    "five_frozen_hashes_verified": true,
+    "historical_commit": "82ea5608a70d9b76ff9619f66dc5cbaaa4f2573b",
+    "limits": "Manifest replay verifies package-level approval only. Workflow head traces establish declared fixed/default inputs for successful PR/push runs, not recovered runtime merge-tree bytes. Producer replay uses preserved final original-era implementation and historical master/ontology. Missing dispatch input values and logs stop the chain. Actual subsequent novelty filters, exclusions, lineage deduplication and conflict resolution may change membership. No claim that any candidate was the final selected observation or that a licence permits redistribution.",
+    "manifest_outcomes": {
+      "exact_manifest_gate_replay": 5
+    },
+    "manifest_results": [
+      {
+        "manifest": "data/v2/staging/traits/open_web_pilot/bsdb_csiro_wang_checkpoint_20260811/bsdb_csiro_wang_symmetry_source_package_manifest_20260811.json",
+        "manifest_blob": "307bb7872a040578376ce2752a29c182fe728545",
+        "reference_cell_count": 1145,
+        "selected_rows": 30165,
+        "status": "exact_manifest_gate_replay"
+      },
+      {
+        "manifest": "data/v2/staging/traits/open_web_pilot/combined_florml_size_source_package_20260812/combined_source_package_with_florml_size_20260812_manifest.json",
+        "manifest_blob": "0bd4ae067f064051ba0d7a2666da7a9baf578ecc",
+        "reference_cell_count": 18,
+        "selected_rows": 1844,
+        "status": "exact_manifest_gate_replay"
+      },
+      {
+        "manifest": "data/v2/staging/traits/open_web_pilot/combined_florml_source_package_20260811/combined_source_package_with_florml_20260811_manifest.json",
+        "manifest_blob": "c0931d7b42af5f4c29c38c01adaa72ebd51d089d",
+        "reference_cell_count": 18,
+        "selected_rows": 1524,
+        "status": "exact_manifest_gate_replay"
+      },
+      {
+        "manifest": "data/v2/staging/traits/open_web_pilot/combined_iospe_source_package_20260812/combined_source_package_with_iospe_20260812_manifest.json",
+        "manifest_blob": "b5c2d7fd636af114f13d0ef34fb7f78af00853b6",
+        "reference_cell_count": 19,
+        "selected_rows": 2505,
+        "status": "exact_manifest_gate_replay"
+      },
+      {
+        "manifest": "data/v2/staging/traits/open_web_pilot/goal_scale_source_package_20260811/goal_scale_source_package_20260811_manifest.json",
+        "manifest_blob": "3615d125816cbb34a2204bd4dd60a5b1c626578c",
+        "reference_cell_count": 1163,
+        "selected_rows": 31227,
+        "status": "exact_manifest_gate_replay"
+      }
+    ],
+    "new_biological_fits": 0,
+    "new_trait_origin_labels": 0,
+    "original_final_selection_certified_cells": 0,
+    "protected_identifiers_exported": false,
+    "redistribution_permission_certified_cells": 0,
+    "reference_cells": 6702,
+    "reference_species": 2234,
+    "status": "historical_package_approval_and_workflow_head_membership_not_final_selection",
+    "workflow_head_chain": [
+      {
+        "event": "pull_request",
+        "head": "82ea5608a70d9b76ff9619f66dc5cbaaa4f2573b",
+        "pairs": [
+          {
+            "both_match": true,
+            "fields": [
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/endemic_form_pilot_wave30_checkpoint_20260824/curated_evidence_20260824.csv",
+                "run_head_blob": "66f4ee37f9312ab8abe77d3330799cdf223cc3c6"
+              },
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/endemic_form_pilot_wave30_checkpoint_20260824/curated_manual_audit_20260824.csv",
+                "run_head_blob": "441fb89d3c3fbe101bf9ede829cd33de3a6ef31f"
+              }
+            ],
+            "kind": "curated"
+          }
+        ],
+        "prior": 32698552866,
+        "run": 32702160934,
+        "workflow": ".github/workflows/promote-endemic-form-pilot-wave30.yml",
+        "workflow_blob": "8aa7d84d858fe10ee4c2a143fe9c72105bebed7c"
+      },
+      {
+        "event": "pull_request",
+        "head": "ec6e82f5d6146d70169a9c7c546e34d0011382cd",
+        "pairs": [
+          {
+            "both_match": true,
+            "fields": [
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/endemic_form_sc_pilot_wave29_checkpoint_20260824/curated_evidence_20260824.csv",
+                "run_head_blob": "1dd6705cd75a7bbd5897da73a45933c73c059a8e"
+              },
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/endemic_form_sc_pilot_wave29_checkpoint_20260824/curated_manual_audit_20260824.csv",
+                "run_head_blob": "0d79c7c7a323fe7a0ae491be13146d01c63f6056"
+              }
+            ],
+            "kind": "curated"
+          }
+        ],
+        "prior": 32694486236,
+        "run": 32698552866,
+        "workflow": ".github/workflows/promote-endemic-form-sc-pilot-wave29.yml",
+        "workflow_blob": "0b8ea1ed483b06f7cc238e83549a2ff77122f185"
+      },
+      {
+        "event": "pull_request",
+        "head": "02cc9f63694b350c1f85805ccfd2b87115fdd6d2",
+        "pairs": [
+          {
+            "both_match": true,
+            "fields": [
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/minimum_endemic_colour_wave28_checkpoint_20260824/curated_evidence_20260824.csv",
+                "run_head_blob": "08bd1b71e71f71ec158d6480a5becb76b0c3a9ef"
+              },
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/minimum_endemic_colour_wave28_checkpoint_20260824/curated_manual_audit_20260824.csv",
+                "run_head_blob": "befc63718ffcff82b7ee770b0b28af357a37d653"
+              }
+            ],
+            "kind": "curated"
+          }
+        ],
+        "prior": 32694047189,
+        "run": 32694486236,
+        "workflow": ".github/workflows/promote-minimum-endemic-colour-wave28.yml",
+        "workflow_blob": "3074184d38b5c686d2407b145efd10376336589b"
+      },
+      {
+        "event": "pull_request",
+        "head": "c30221f765990539c48fe412e30656c30a77c38a",
+        "pairs": [
+          {
+            "both_match": true,
+            "fields": [
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/minimum_endemic_colour_wave27_checkpoint_20260824/curated_evidence_20260824.csv",
+                "run_head_blob": "49ec5682ae0d7710bdda845d2a478e9aa82251ab"
+              },
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/minimum_endemic_colour_wave27_checkpoint_20260824/curated_manual_audit_20260824.csv",
+                "run_head_blob": "8b175ba161cea5eb5b623738093319093fce330c"
+              }
+            ],
+            "kind": "curated"
+          }
+        ],
+        "prior": 32686741283,
+        "run": 32694047189,
+        "workflow": ".github/workflows/promote-minimum-endemic-colour-wave27.yml",
+        "workflow_blob": "ea89aad851ea4242b85254b3a9f6330fd50456c4"
+      },
+      {
+        "event": "pull_request",
+        "head": "3b2b803c03a107033d9b1fbef87deceebaa822b5",
+        "pairs": [
+          {
+            "both_match": true,
+            "fields": [
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/minimum_endemic_colour_wave26_checkpoint_20260824/curated_evidence_20260824.csv",
+                "run_head_blob": "8413b5560c8cba3710539daa0d3be47e9f798470"
+              },
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/minimum_endemic_colour_wave26_checkpoint_20260824/curated_manual_audit_20260824.csv",
+                "run_head_blob": "cf02bdec56758955a6bc3c3ad87aa4fe7668e158"
+              }
+            ],
+            "kind": "curated"
+          }
+        ],
+        "prior": 32685093016,
+        "run": 32686741283,
+        "workflow": ".github/workflows/promote-minimum-endemic-colour-wave26.yml",
+        "workflow_blob": "06d5adeac3b539b45f9a35fd483359bcc1244a56"
+      },
+      {
+        "event": "pull_request",
+        "head": "a7c9de779e52c65de1fd9edad7b7eab36187ce20",
+        "pairs": [
+          {
+            "both_match": true,
+            "fields": [
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/minimum_endemic_colour_wave25_checkpoint_20260824/curated_evidence_20260824.csv",
+                "run_head_blob": "d0dd370e705be5fe502fd84983284f3f146583b7"
+              },
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/minimum_endemic_colour_wave25_checkpoint_20260824/curated_manual_audit_20260824.csv",
+                "run_head_blob": "4c5947fc2c755b3cac34e0e9368c36ab927d90eb"
+              }
+            ],
+            "kind": "curated"
+          }
+        ],
+        "prior": 32637872865,
+        "run": 32685093016,
+        "workflow": ".github/workflows/promote-minimum-endemic-colour-wave25.yml",
+        "workflow_blob": "4f56ed634131cb1d9ea4ec07b414ea9e55b1e14c"
+      },
+      {
+        "event": "pull_request",
+        "head": "fe193e6df0419bb2d490aef1449091967817db3f",
+        "pairs": [
+          {
+            "both_match": true,
+            "fields": [
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/minimum_endemic_colour_wave24_checkpoint_20260823/curated_evidence_20260823.csv",
+                "run_head_blob": "b58bd60817f81430b3fbf317d9f311866c6ab311"
+              },
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/minimum_endemic_colour_wave24_checkpoint_20260823/curated_manual_audit_20260823.csv",
+                "run_head_blob": "1ef0b36e4fcac38eb9123a597f29871ad5828342"
+              }
+            ],
+            "kind": "curated"
+          }
+        ],
+        "prior": 32551742699,
+        "run": 32637872865,
+        "workflow": ".github/workflows/promote-minimum-endemic-colour-wave24.yml",
+        "workflow_blob": "cede3155e500eee6ad8bc879bb73d2ad06942c79"
+      },
+      {
+        "event": "pull_request",
+        "head": "8d713dac4f79ee1258e357b8625d9b7ccd9c1582",
+        "pairs": [
+          {
+            "both_match": true,
+            "fields": [
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/targeted_dioecy_wave23_checkpoint_20260821/combined_curated_evidence_20260821.csv",
+                "run_head_blob": "76712a5ee5c1f3d0e1a399e048c1748e8419788a"
+              },
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/targeted_dioecy_wave23_checkpoint_20260821/combined_curated_manual_audit_20260821.csv",
+                "run_head_blob": "38a401a23d983dc153e6a8abbb23fe5a177ea60e"
+              }
+            ],
+            "kind": "curated"
+          }
+        ],
+        "prior": 31771437676,
+        "run": 32551742699,
+        "workflow": ".github/workflows/open-web-review-promote.yml",
+        "workflow_blob": "beeee56c5ada405aa59a73be732d437a4cbfe78e"
+      },
+      {
+        "event": "pull_request",
+        "head": "3f6692d23002d765eabf9b9444b40524616b6894",
+        "pairs": [
+          {
+            "both_match": true,
+            "fields": [
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/targeted_support2_wave13_checkpoint_20260814/combined_curated_evidence_20260814.csv",
+                "run_head_blob": "527fbbb751a0159c2538a803cfb332a9e5e8250a"
+              },
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/targeted_support2_wave13_checkpoint_20260814/combined_curated_manual_audit_20260814.csv",
+                "run_head_blob": "ac8c2529b03e85324873f0bcea2dbfa330f2cfda"
+              }
+            ],
+            "kind": "curated"
+          }
+        ],
+        "prior": 31769914116,
+        "run": 31771437676,
+        "workflow": ".github/workflows/open-web-review-promote.yml",
+        "workflow_blob": "7e96703eff8d721dec899771e0a68c10f5076c85"
+      },
+      {
+        "event": "pull_request",
+        "head": "6f253ec51bc72e55c3b79691606df810e1643d91",
+        "pairs": [
+          {
+            "both_match": true,
+            "fields": [
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/regional_flora_network_wave12_checkpoint_20260814/combined_curated_evidence_20260814.csv",
+                "run_head_blob": "29e695c3a81ddcbf950ba8d7ec98d969cdfeab1a"
+              },
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/regional_flora_network_wave12_checkpoint_20260814/combined_curated_manual_audit_20260814.csv",
+                "run_head_blob": "cd55baf5191e76f19d232b09368de5a007f9d98d"
+              }
+            ],
+            "kind": "curated"
+          }
+        ],
+        "prior": 31765847152,
+        "run": 31769914116,
+        "workflow": ".github/workflows/open-web-review-promote.yml",
+        "workflow_blob": "f17889c26645038988fe9fe7b717dec8126d8845"
+      },
+      {
+        "event": "pull_request",
+        "head": "4a6f737f62940cfa72efe818ca63d05674ac671c",
+        "pairs": [
+          {
+            "both_match": true,
+            "fields": [
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/regional_flora_wave11_checkpoint_20260814/combined_curated_evidence_20260814.csv",
+                "run_head_blob": "62339fb38f3b4de321d444c9f2da0c2c27708401"
+              },
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/regional_flora_wave11_checkpoint_20260814/combined_curated_manual_audit_20260814.csv",
+                "run_head_blob": "98154fa56d7abe0465045330e3153a8649548296"
+              }
+            ],
+            "kind": "curated"
+          }
+        ],
+        "prior": 31758203023,
+        "run": 31765847152,
+        "workflow": ".github/workflows/open-web-review-promote.yml",
+        "workflow_blob": "8738b660c8a487b5b9ab0acb1fabe1b7b147770f"
+      },
+      {
+        "event": "pull_request",
+        "head": "5094f8834b43a7fc82559a33043d103f18541f69",
+        "pairs": [
+          {
+            "both_match": true,
+            "fields": [
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/high_yield_reproductive_wave10_checkpoint_20260814/combined_curated_evidence_20260814.csv",
+                "run_head_blob": "0deb0556c70ab089e2261815363e08bd466413dc"
+              },
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/high_yield_reproductive_wave10_checkpoint_20260814/combined_curated_manual_audit_20260814.csv",
+                "run_head_blob": "1cfd6f9865df10bd30ff5b0a4f70cbd8ea57d8c0"
+              }
+            ],
+            "kind": "curated"
+          },
+          {
+            "both_match": true,
+            "fields": [
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/cached_evidence_recovery_checkpoint_20260813/cached_evidence_recovery_evidence_20260813.csv.gz",
+                "run_head_blob": "c3895b4433f0082936deda17240a4ff520d7374b"
+              },
+              {
+                "current_matches": true,
+                "path": "data/v2/staging/traits/open_web_pilot/cached_evidence_recovery_checkpoint_20260813/cached_evidence_recovery_audit_200_20260813.csv",
+                "run_head_blob": "9f3999649b1825c26eb5225bd2bdaa0f33a65cee"
+              }
+            ],
+            "kind": "package"
+          }
+        ],
+        "prior": 31666705636,
+        "run": 31758203023,
+        "workflow": ".github/workflows/open-web-review-promote.yml",
+        "workflow_blob": "d1f32afc0e29878eeca99b63e49219419b96b501"
+      }
+    ]
+  }
+}

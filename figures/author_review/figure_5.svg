@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 979" width="1360" height="979" role="img"><title>Conditional prediction and carrier completeness</title><desc>Author-review figure from frozen aggregate reports; no new biological analysis.</desc><style>text{font-family:Arial,Helvetica,sans-serif;fill:#18272d}.title{font-size:29px;font-weight:700}.kicker{font-size:15px;font-weight:700;letter-spacing:1px;fill:#47636b}.panel{font-size:20px;font-weight:700}.sub{font-size:14px;fill:#53646b}.body{font-size:15px}.value{font-size:14px;font-variant-numeric:tabular-nums}.tick{font-size:13px;fill:#53646b}.note{font-size:14px;fill:#53646b}</style><rect width="1360" height="979" fill="white"/>
+<text x="32" y="30" class="kicker" text-anchor="start">ARTICLE B   /   FIGURE 5   /   AUTHOR REVIEW</text>
+<text x="32" y="68" class="title" text-anchor="start">Conditional prediction and carrier completeness</text>
+<g id="panel-A">
+<text x="32" y="120" class="panel" text-anchor="start">A  Coverage-adjusted isolation slopes</text>
+<text x="32" y="145" class="sub" text-anchor="start">North MI (742); tropical marginal Q (105)</text>
+<line x1="297.3846153846154" y1="163" x2="297.3846153846154" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="297.3846153846154" y="432" class="tick" text-anchor="middle">−0.02</text>
+<line x1="378.9230769230769" y1="163" x2="378.9230769230769" y2="413" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="378.9230769230769" y="432" class="tick" text-anchor="middle">0</text>
+<line x1="460.46153846153845" y1="163" x2="460.46153846153845" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="460.46153846153845" y="432" class="tick" text-anchor="middle">0.02</text>
+<line x1="542" y1="163" x2="542" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="542" y="432" class="tick" text-anchor="middle">0.04</text>
+<line x1="277" y1="413" x2="542" y2="413" stroke="#6a7d82" stroke-width="1" />
+<text x="35" y="260.5" class="body" text-anchor="start">North excess MI</text>
+<text x="678" y="260.5" class="value" text-anchor="end">0.02003</text>
+<line x1="412.55769230769226" y1="255.5" x2="508.5692307692308" y2="255.5" stroke="#245d69" stroke-width="2.6" />
+<line x1="412.55769230769226" y1="250.5" x2="412.55769230769226" y2="260.5" stroke="#245d69" stroke-width="1.7" />
+<line x1="508.5692307692308" y1="250.5" x2="508.5692307692308" y2="260.5" stroke="#245d69" stroke-width="1.7" />
+<circle cx="460.58384615384614" cy="255.5" r="5.5" fill="#245d69"/>
+<text x="35" y="321.5" class="body" text-anchor="start">Tropical marginal Q</text>
+<text x="678" y="321.5" class="value" text-anchor="end">−0.01108</text>
+<line x1="311.2053846153846" y1="316.5" x2="356.29615384615386" y2="316.5" stroke="#245d69" stroke-width="2.6" />
+<line x1="311.2053846153846" y1="311.5" x2="311.2053846153846" y2="321.5" stroke="#245d69" stroke-width="1.7" />
+<line x1="356.29615384615386" y1="311.5" x2="356.29615384615386" y2="321.5" stroke="#245d69" stroke-width="1.7" />
+<circle cx="333.75076923076927" cy="316.5" r="5.5" fill="#245d69"/>
+<text x="32" y="451" class="note" text-anchor="start">Different metrics; BY .02353 / .00850</text>
+<text x="678" y="471" class="sub" text-anchor="end">S10c</text>
+</g>
+<g id="panel-B">
+<text x="706" y="120" class="panel" text-anchor="start">B  Observed and predicted slopes</text>
+<text x="706" y="145" class="sub" text-anchor="start">Earlier held-out-species analysis; known genera</text>
+<line x1="971.3846153846154" y1="163" x2="971.3846153846154" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="971.3846153846154" y="432" class="tick" text-anchor="middle">−0.02</text>
+<line x1="1052.923076923077" y1="163" x2="1052.923076923077" y2="413" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="1052.923076923077" y="432" class="tick" text-anchor="middle">0</text>
+<line x1="1134.4615384615386" y1="163" x2="1134.4615384615386" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="1134.4615384615386" y="432" class="tick" text-anchor="middle">0.02</text>
+<line x1="1216" y1="163" x2="1216" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="1216" y="432" class="tick" text-anchor="middle">0.04</text>
+<line x1="951" y1="413" x2="1216" y2="413" stroke="#6a7d82" stroke-width="1" />
+<text x="709" y="198.5" class="body" text-anchor="start">North: observed</text>
+<text x="1352" y="198.5" class="value" text-anchor="end">0.02003</text>
+<circle cx="1134.5838461538463" cy="193.5" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="709" y="235.5" class="body" text-anchor="start">North: seed 1</text>
+<text x="1352" y="235.5" class="value" text-anchor="end">0.00979</text>
+<circle cx="1092.8361538461538" cy="230.5" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="709" y="272.5" class="body" text-anchor="start">North: seed 2</text>
+<text x="1352" y="272.5" class="value" text-anchor="end">0.00862</text>
+<circle cx="1088.0661538461538" cy="267.5" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="709" y="309.5" class="body" text-anchor="start">Tropics: observed</text>
+<text x="1352" y="309.5" class="value" text-anchor="end">−0.01108</text>
+<circle cx="1007.7507692307693" cy="304.5" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="709" y="346.5" class="body" text-anchor="start">Tropics: seed 1</text>
+<text x="1352" y="346.5" class="value" text-anchor="end">−0.00444</text>
+<circle cx="1034.8215384615385" cy="341.5" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="709" y="383.5" class="body" text-anchor="start">Tropics: seed 2</text>
+<text x="1352" y="383.5" class="value" text-anchor="end">−0.00399</text>
+<circle cx="1036.6561538461538" cy="378.5" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="706" y="451" class="note" text-anchor="start">Point values; tropical forecast range spans 0</text>
+<text x="1352" y="471" class="sub" text-anchor="end">S12a</text>
+</g>
+<g id="panel-C">
+<text x="32" y="505" class="panel" text-anchor="start">C  MSE reduction versus baseline</text>
+<text x="32" y="530" class="sub" text-anchor="start">Earlier held-out-species analysis</text>
+<line x1="277" y1="548" x2="277" y2="798" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="277" y="817" class="tick" text-anchor="middle">0</text>
+<line x1="358.53846153846155" y1="548" x2="358.53846153846155" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="358.53846153846155" y="817" class="tick" text-anchor="middle">20</text>
+<line x1="440.0769230769231" y1="548" x2="440.0769230769231" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="440.0769230769231" y="817" class="tick" text-anchor="middle">40</text>
+<line x1="521.6153846153846" y1="548" x2="521.6153846153846" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="521.6153846153846" y="817" class="tick" text-anchor="middle">60</text>
+<line x1="277" y1="798" x2="542" y2="798" stroke="#6a7d82" stroke-width="1" />
+<text x="35" y="592.75" class="body" text-anchor="start">North: seed 1</text>
+<text x="678" y="592.75" class="value" text-anchor="end">54.6</text>
+<circle cx="499.6" cy="587.75" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="35" y="648.25" class="body" text-anchor="start">North: seed 2</text>
+<text x="678" y="648.25" class="value" text-anchor="end">51.2</text>
+<circle cx="485.73846153846154" cy="643.25" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="35" y="703.75" class="body" text-anchor="start">Tropics: seed 1</text>
+<text x="678" y="703.75" class="value" text-anchor="end">53.0</text>
+<circle cx="493.0769230769231" cy="698.75" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="35" y="759.25" class="body" text-anchor="start">Tropics: seed 2</text>
+<text x="678" y="759.25" class="value" text-anchor="end">49.5</text>
+<circle cx="478.80769230769226" cy="754.25" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="32" y="836" class="note" text-anchor="start">Percent reduction; no interval reported</text>
+<text x="678" y="856" class="sub" text-anchor="end">S12a</text>
+</g>
+<g id="panel-D">
+<text x="706" y="505" class="panel" text-anchor="start">D  Four-axis carrier restriction</text>
+<text x="706" y="530" class="sub" text-anchor="start">Tropical radial-minus-bilateral deep contrast</text>
+<line x1="987.551724137931" y1="548" x2="987.551724137931" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="987.551724137931" y="817" class="tick" text-anchor="middle">−0.1</text>
+<line x1="1078.9310344827586" y1="548" x2="1078.9310344827586" y2="798" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="1078.9310344827586" y="817" class="tick" text-anchor="middle">0</text>
+<line x1="1170.3103448275863" y1="548" x2="1170.3103448275863" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="1170.3103448275863" y="817" class="tick" text-anchor="middle">0.1</text>
+<line x1="951" y1="798" x2="1216" y2="798" stroke="#6a7d82" stroke-width="1" />
+<text x="709" y="587.2" class="body" text-anchor="start">Broad contrast</text>
+<text x="1352" y="587.2" class="value" text-anchor="end">0.122974</text>
+<circle cx="1191.3038275862068" cy="582.2" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="709" y="631.6" class="body" text-anchor="start">Island eligibility component</text>
+<text x="1352" y="631.6" class="value" text-anchor="end">−0.048012</text>
+<circle cx="1035.058" cy="626.6" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="709" y="676" class="body" text-anchor="start">Target-carrier component</text>
+<text x="1352" y="676" class="value" text-anchor="end">−0.103593</text>
+<circle cx="984.2684655172413" cy="671" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="709" y="720.4000000000001" class="body" text-anchor="start">Donor-carrier component</text>
+<text x="1352" y="720.4000000000001" class="value" text-anchor="end">−0.058031</text>
+<circle cx="1025.9027068965518" cy="715.4000000000001" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="709" y="764.8000000000001" class="body" text-anchor="start">Complete-carrier contrast</text>
+<text x="1352" y="764.8000000000001" class="value" text-anchor="end">−0.086662</text>
+<circle cx="999.7398965517241" cy="759.8000000000001" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="706" y="836" class="note" text-anchor="start">Endpoint change and ordered components</text>
+<text x="1352" y="856" class="sub" text-anchor="end">S10.4</text>
+</g>
+<line x1="32" y1="866" x2="1328" y2="866" stroke="#c8d3d5" stroke-width="1" />
+<text x="32" y="896" class="note" text-anchor="start">Prediction uses known genera, not an oracle-free assembly forecast. Seeds are not independent replications.</text>
+<text x="32" y="919" class="note" text-anchor="start">Panel D is a descriptive ordered accounting; all four-axis primary residual tests failed.</text>
+</svg>

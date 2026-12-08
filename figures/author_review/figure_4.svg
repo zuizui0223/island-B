@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 979" width="1360" height="979" role="img"><title>Repertoire mismatch, systematic distance and reference dependence</title><desc>Author-review figure from frozen aggregate reports; no new biological analysis.</desc><style>text{font-family:Arial,Helvetica,sans-serif;fill:#18272d}.title{font-size:29px;font-weight:700}.kicker{font-size:15px;font-weight:700;letter-spacing:1px;fill:#47636b}.panel{font-size:20px;font-weight:700}.sub{font-size:14px;fill:#53646b}.body{font-size:15px}.value{font-size:14px;font-variant-numeric:tabular-nums}.tick{font-size:13px;fill:#53646b}.note{font-size:14px;fill:#53646b}</style><rect width="1360" height="979" fill="white"/>
+<text x="32" y="30" class="kicker" text-anchor="start">ARTICLE B   /   FIGURE 4   /   AUTHOR REVIEW</text>
+<text x="32" y="68" class="title" text-anchor="start">Repertoire mismatch, systematic distance and reference dependence</text>
+<g id="panel-A">
+<text x="32" y="120" class="panel" text-anchor="start">A  Balanced mismatch, tropical − north</text>
+<text x="32" y="145" class="sub" text-anchor="start">k = 5 disjoint | primary Holm .102 / .088</text>
+<line x1="301.09090909090907" y1="163" x2="301.09090909090907" y2="413" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="301.09090909090907" y="432" class="tick" text-anchor="middle">0</text>
+<line x1="361.3181818181818" y1="163" x2="361.3181818181818" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="361.3181818181818" y="432" class="tick" text-anchor="middle">0.05</text>
+<line x1="421.54545454545456" y1="163" x2="421.54545454545456" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="421.54545454545456" y="432" class="tick" text-anchor="middle">0.1</text>
+<line x1="481.77272727272725" y1="163" x2="481.77272727272725" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="481.77272727272725" y="432" class="tick" text-anchor="middle">0.15</text>
+<line x1="542" y1="163" x2="542" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="542" y="432" class="tick" text-anchor="middle">0.2</text>
+<line x1="277" y1="413" x2="542" y2="413" stroke="#6a7d82" stroke-width="1" />
+<text x="35" y="260.5" class="body" text-anchor="start">Colour × form</text>
+<text x="678" y="260.5" class="value" text-anchor="end">0.134580</text>
+<line x1="421.4346363636364" y1="255.5" x2="504.8771136363636" y2="255.5" stroke="#245d69" stroke-width="2.6" />
+<line x1="421.4346363636364" y1="250.5" x2="421.4346363636364" y2="260.5" stroke="#245d69" stroke-width="1.7" />
+<line x1="504.8771136363636" y1="250.5" x2="504.8771136363636" y2="260.5" stroke="#245d69" stroke-width="1.7" />
+<circle cx="463.19863636363635" cy="255.5" r="5.5" fill="#245d69"/>
+<text x="35" y="321.5" class="body" text-anchor="start">Symmetry × depth</text>
+<text x="678" y="321.5" class="value" text-anchor="end">0.129073</text>
+<line x1="429.0726590909091" y1="316.5" x2="482.17625" y2="316.5" stroke="#245d69" stroke-width="2.6" />
+<line x1="429.0726590909091" y1="311.5" x2="429.0726590909091" y2="321.5" stroke="#245d69" stroke-width="1.7" />
+<line x1="482.17625" y1="311.5" x2="482.17625" y2="321.5" stroke="#245d69" stroke-width="1.7" />
+<circle cx="456.56520454545455" cy="316.5" r="5.5" fill="#245d69"/>
+<text x="32" y="451" class="note" text-anchor="start">Not a directional depletion measure</text>
+<text x="678" y="471" class="sub" text-anchor="end">S11a</text>
+</g>
+<g id="panel-B">
+<text x="706" y="120" class="panel" text-anchor="start">B  Systematic symmetry–depth distance</text>
+<text x="706" y="145" class="sub" text-anchor="start">1,579 north / 670 tropical islands</text>
+<line x1="984.125" y1="163" x2="984.125" y2="413" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="984.125" y="432" class="tick" text-anchor="middle">0</text>
+<line x1="1050.375" y1="163" x2="1050.375" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="1050.375" y="432" class="tick" text-anchor="middle">0.02</text>
+<line x1="1116.625" y1="163" x2="1116.625" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="1116.625" y="432" class="tick" text-anchor="middle">0.04</text>
+<line x1="1182.875" y1="163" x2="1182.875" y2="413" stroke="#dce4e6" stroke-width="1" />
+<text x="1182.875" y="432" class="tick" text-anchor="middle">0.06</text>
+<line x1="951" y1="413" x2="1216" y2="413" stroke="#6a7d82" stroke-width="1" />
+<text x="709" y="230" class="body" text-anchor="start">Observed contrast</text>
+<text x="1352" y="230" class="value" text-anchor="end">0.038840</text>
+<line x1="1054.3864375" y1="225" x2="1176.892625" y2="225" stroke="#245d69" stroke-width="2.6" />
+<line x1="1054.3864375" y1="220" x2="1054.3864375" y2="230" stroke="#245d69" stroke-width="1.7" />
+<line x1="1176.892625" y1="220" x2="1176.892625" y2="230" stroke="#245d69" stroke-width="1.7" />
+<circle cx="1112.7825" cy="225" r="5.5" fill="#245d69"/>
+<text x="709" y="291" class="body" text-anchor="start">Genus-grade expectation</text>
+<text x="1352" y="291" class="value" text-anchor="end">0.025879</text>
+<circle cx="1069.8491875" cy="286" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="709" y="352" class="body" text-anchor="start">Residual</text>
+<text x="1352" y="352" class="value" text-anchor="end">0.012962</text>
+<line x1="1007.8524375" y1="347" x2="1046.51925" y2="347" stroke="#245d69" stroke-width="2.6" />
+<line x1="1007.8524375" y1="342" x2="1007.8524375" y2="352" stroke="#245d69" stroke-width="1.7" />
+<line x1="1046.51925" y1="342" x2="1046.51925" y2="352" stroke="#245d69" stroke-width="1.7" />
+<circle cx="1027.061625" cy="347" r="5.5" fill="#245d69"/>
+<text x="706" y="451" class="note" text-anchor="start">Post-result; origin/grade sensitive</text>
+<text x="1352" y="471" class="sub" text-anchor="end">S11b</text>
+</g>
+<g id="panel-C">
+<text x="32" y="505" class="panel" text-anchor="start">C  Systematic contrast partition</text>
+<text x="32" y="530" class="sub" text-anchor="start">Tropical − north | geographic-block weighting</text>
+<line x1="277" y1="548" x2="277" y2="798" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="277" y="817" class="tick" text-anchor="middle">0</text>
+<line x1="330" y1="548" x2="330" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="330" y="817" class="tick" text-anchor="middle">0.01</text>
+<line x1="383" y1="548" x2="383" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="383" y="817" class="tick" text-anchor="middle">0.02</text>
+<line x1="436" y1="548" x2="436" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="436" y="817" class="tick" text-anchor="middle">0.03</text>
+<line x1="489" y1="548" x2="489" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="489" y="817" class="tick" text-anchor="middle">0.04</text>
+<line x1="542" y1="548" x2="542" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="542" y="817" class="tick" text-anchor="middle">0.05</text>
+<line x1="277" y1="798" x2="542" y2="798" stroke="#6a7d82" stroke-width="1" />
+<text x="35" y="615" class="body" text-anchor="start">Directional mean</text>
+<text x="678" y="615" class="value" text-anchor="end">0.016069</text>
+<circle cx="362.1657" cy="610" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="35" y="676" class="body" text-anchor="start">Among-island heterogeneity</text>
+<text x="678" y="676" class="value" text-anchor="end">0.022771</text>
+<circle cx="397.6863" cy="671" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="35" y="737" class="body" text-anchor="start">Sum (observed)</text>
+<text x="678" y="737" class="value" text-anchor="end">0.038840</text>
+<circle cx="482.852" cy="732" r="5.5" fill="white" stroke="#245d69" stroke-width="2.3"/>
+<text x="32" y="836" class="note" text-anchor="start">Accounting, not separately tested</text>
+<text x="678" y="856" class="sub" text-anchor="end">S11.2</text>
+</g>
+<g id="panel-D">
+<text x="706" y="505" class="panel" text-anchor="start">D  First-ranked − pooled source gamma</text>
+<text x="706" y="530" class="sub" text-anchor="start">Same islands and matched sample sizes</text>
+<line x1="967.060606060606" y1="548" x2="967.060606060606" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="967.060606060606" y="817" class="tick" text-anchor="middle">−1</text>
+<line x1="1047.3636363636363" y1="548" x2="1047.3636363636363" y2="798" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="1047.3636363636363" y="817" class="tick" text-anchor="middle">0</text>
+<line x1="1127.6666666666667" y1="548" x2="1127.6666666666667" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="1127.6666666666667" y="817" class="tick" text-anchor="middle">1</text>
+<line x1="1207.969696969697" y1="548" x2="1207.969696969697" y2="798" stroke="#dce4e6" stroke-width="1" />
+<text x="1207.969696969697" y="817" class="tick" text-anchor="middle">2</text>
+<line x1="951" y1="798" x2="1216" y2="798" stroke="#6a7d82" stroke-width="1" />
+<text x="709" y="645.5" class="body" text-anchor="start">North</text>
+<text x="1352" y="645.5" class="value" text-anchor="end">1.424</text>
+<line x1="1122.7681818181818" y1="640.5" x2="1199.939393939394" y2="640.5" stroke="#245d69" stroke-width="2.6" />
+<line x1="1122.7681818181818" y1="635.5" x2="1122.7681818181818" y2="645.5" stroke="#245d69" stroke-width="1.7" />
+<line x1="1199.939393939394" y1="635.5" x2="1199.939393939394" y2="645.5" stroke="#245d69" stroke-width="1.7" />
+<circle cx="1161.7151515151515" cy="640.5" r="5.5" fill="#245d69"/>
+<text x="709" y="706.5" class="body" text-anchor="start">Tropical</text>
+<text x="1352" y="706.5" class="value" text-anchor="end">−0.608</text>
+<line x1="973.1636363636363" y1="701.5" x2="1026.0030303030303" y2="701.5" stroke="#245d69" stroke-width="2.6" />
+<line x1="973.1636363636363" y1="696.5" x2="973.1636363636363" y2="706.5" stroke="#245d69" stroke-width="1.7" />
+<line x1="1026.0030303030303" y1="696.5" x2="1026.0030303030303" y2="706.5" stroke="#245d69" stroke-width="1.7" />
+<circle cx="998.5393939393939" cy="701.5" r="5.5" fill="#245d69"/>
+<text x="706" y="836" class="note" text-anchor="start">Gamma diversity difference (pp)</text>
+<text x="1352" y="856" class="sub" text-anchor="end">S11c</text>
+</g>
+<line x1="32" y1="866" x2="1328" y2="866" stroke="#c8d3d5" stroke-width="1" />
+<text x="32" y="896" class="note" text-anchor="start">Panel A: pointwise intervals; neither primary genus-grade Holm test passed. Panel B: post-result residual (Holm .028).</text>
+<text x="32" y="919" class="note" text-anchor="start">Panel C: exact accounting without separate component intervals. Panel D: percentage-point scale.</text>
+</svg>

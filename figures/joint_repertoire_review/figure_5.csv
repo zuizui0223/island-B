@@ -1,0 +1,5 @@
+region,islands,common_brier,joint_increment_brier,common_log_loss,joint_increment_log_loss,genus_equal_joint_increment_brier
+Northern midlatitude,1440,0.00243,0.00142,0.00835,0.00703,-0.00058
+Northern high latitude,161,0.00259,0.00051,0.00911,0.00737,-0.00024
+Tropical,610,0.00523,0.00292,0.01329,0.00843,-0.00021
+Southern extratropical,135,0.00391,0.00259,0.01105,0.00802,0.00136

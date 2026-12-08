@@ -1,0 +1,39 @@
+{
+  "source_repository": "zuizui0223/island",
+  "source_commit": "894a0be1b486eac26c45d1015fe556e4bcef8b2b",
+  "files": [
+    {
+      "source_path": ".github/workflows/chapter1-el-joint-profile-transport.yml",
+      "destination": "analysis/legacy/prediction/chapter1-el-joint-profile-transport.yml.txt",
+      "git_blob_sha1": "04e2fbe6521483b78bd100707575f52de4c17a67"
+    },
+    {
+      "source_path": ".github/workflows/chapter1-el-common-or.yml",
+      "destination": "analysis/legacy/prediction/chapter1-el-common-or.yml.txt",
+      "git_blob_sha1": "dcdc5c480280151e19920536d6d2ded234621abb"
+    },
+    {
+      "source_path": ".github/workflows/chapter1-el-stratified-or.yml",
+      "destination": "analysis/legacy/prediction/chapter1-el-stratified-or.yml.txt",
+      "git_blob_sha1": "9281632330c84eb3f3af6b369b968b75af62f490"
+    },
+    {
+      "source_path": "research/chapter1_el_20261129/joint_profile_transport.py",
+      "destination": "analysis/legacy/prediction/joint_profile_transport.py.txt",
+      "git_blob_sha1": "700789d916aea2025ad721f7e3fda1399af39007"
+    },
+    {
+      "source_path": "research/chapter1_el_20261129/common_or_transport.py",
+      "destination": "analysis/legacy/prediction/common_or_transport.py.txt",
+      "git_blob_sha1": "d35c0950aaa02a17f45ef28118c42356b8063919"
+    },
+    {
+      "source_path": "research/chapter1_el_20261129/stratified_or_transport.py",
+      "destination": "analysis/legacy/prediction/stratified_or_transport.py.txt",
+      "git_blob_sha1": "c26ab7f08bf5e08cbad936b92b61104f68482dc0"
+    }
+  ],
+  "local_portable_commit": "350a9c194ccf02802b387456c14a24b02e06602e",
+  "synthetic_run": 47983159521,
+  "scope": "B prediction-only source and disabled recipes; no A-specific matched recurrence or protected data"
+}

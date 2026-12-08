@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1360" width="180mm" height="272mm" role="img"><title>Documented native genus frame and regional differences</title><desc>Author-review figure at 180 mm width from frozen aggregate reports; no new biological analysis.</desc><style>text{font-family:Arial,Helvetica,sans-serif;fill:#18272d}.title{font-size:29px;font-weight:700}.kicker{font-size:15px;font-weight:700;letter-spacing:1px;fill:#47636b}.panel{font-size:20px;font-weight:700}.sub{font-size:14px;fill:#53646b}.body{font-size:15px}.value,.range{font-size:14px;font-variant-numeric:tabular-nums}.tick{font-size:13px;fill:#53646b}.note{font-size:14px;fill:#53646b}.em{font-size:15px;font-weight:700;fill:#245d69}</style><rect width="900" height="1360" fill="white"/>
+<text x="32" y="30" class="kicker" text-anchor="start">ARTICLE B   /   FIGURE 3   /   AUTHOR REVIEW</text>
+<text x="32" y="68" class="title" text-anchor="start">Documented native genus frame and regional</text>
+<text x="32" y="102" class="title" text-anchor="start">differences</text>
+<g id="panel-A">
+<text x="32" y="126" class="panel" text-anchor="start">A  Northern midlatitude</text>
+<text x="32" y="149" class="sub" text-anchor="start">82 islands | 15 genera | species rarity</text>
+<line x1="310" y1="164" x2="310" y2="316" stroke="#dce4e6" stroke-width="1"/>
+<text x="310" y="335" class="tick" text-anchor="middle">−6</text>
+<line x1="393" y1="164" x2="393" y2="316" stroke="#dce4e6" stroke-width="1"/>
+<text x="393" y="335" class="tick" text-anchor="middle">−4</text>
+<line x1="476" y1="164" x2="476" y2="316" stroke="#dce4e6" stroke-width="1"/>
+<text x="476" y="335" class="tick" text-anchor="middle">−2</text>
+<line x1="559" y1="164" x2="559" y2="316" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="559" y="335" class="tick" text-anchor="middle">0</text>
+<line x1="642" y1="164" x2="642" y2="316" stroke="#dce4e6" stroke-width="1"/>
+<text x="642" y="335" class="tick" text-anchor="middle">2</text>
+<line x1="725" y1="164" x2="725" y2="316" stroke="#dce4e6" stroke-width="1"/>
+<text x="725" y="335" class="tick" text-anchor="middle">4</text>
+<line x1="310" y1="316" x2="725" y2="316" stroke="#6a7d82" stroke-width="1"/>
+<text x="35" y="188" class="body" text-anchor="start">B  All recorded</text>
+<text x="868" y="188" class="value" text-anchor="end">−1.035</text>
+<line x1="441.6795" y1="183" x2="590.5815" y2="183" stroke="#245d69" stroke-width="2.6"/>
+<line x1="441.6795" y1="178" x2="441.6795" y2="188" stroke="#245d69" stroke-width="1.7"/>
+<line x1="590.5815" y1="178" x2="590.5815" y2="188" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="516.0475" cy="183" r="5.5" fill="#245d69"/>
+<text x="35" y="227" class="body" text-anchor="start">E  Known introduced excluded</text>
+<text x="868" y="227" class="value" text-anchor="end">−0.622</text>
+<line x1="456.7025" y1="222" x2="609.049" y2="222" stroke="#245d69" stroke-width="2.6"/>
+<line x1="456.7025" y1="217" x2="456.7025" y2="227" stroke="#245d69" stroke-width="1.7"/>
+<line x1="609.049" y1="217" x2="609.049" y2="227" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="533.187" cy="222" r="5.5" fill="#245d69"/>
+<text x="35" y="266" class="body" text-anchor="start">G  Documented-native genera</text>
+<text x="868" y="266" class="value" text-anchor="end">0.524</text>
+<line x1="493.43" y1="261" x2="669.5145" y2="261" stroke="#245d69" stroke-width="2.6"/>
+<line x1="493.43" y1="256" x2="493.43" y2="266" stroke="#245d69" stroke-width="1.7"/>
+<line x1="669.5145" y1="256" x2="669.5145" y2="266" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="580.746" cy="261" r="5.5" fill="#245d69"/>
+<text x="35" y="305" class="body" text-anchor="start">N  Documented native</text>
+<text x="868" y="305" class="value" text-anchor="end">0.759</text>
+<line x1="496.9575" y1="300" x2="688.729" y2="300" stroke="#245d69" stroke-width="2.6"/>
+<line x1="496.9575" y1="295" x2="496.9575" y2="305" stroke="#245d69" stroke-width="1.7"/>
+<line x1="688.729" y1="295" x2="688.729" y2="305" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="590.4985" cy="300" r="5.5" fill="#245d69"/>
+<text x="32" y="358" class="note" text-anchor="start">Absolute rare neighbor-only support</text>
+<text x="868" y="378" class="sub" text-anchor="end">Native status-frame run 46842429800</text>
+</g>
+<g id="panel-B">
+<text x="32" y="404" class="panel" text-anchor="start">B  Tropical</text>
+<text x="32" y="427" class="sub" text-anchor="start">36 islands | 15 genera | species rarity</text>
+<line x1="310" y1="442" x2="310" y2="594" stroke="#dce4e6" stroke-width="1"/>
+<text x="310" y="613" class="tick" text-anchor="middle">−8</text>
+<line x1="379.16666666666663" y1="442" x2="379.16666666666663" y2="594" stroke="#dce4e6" stroke-width="1"/>
+<text x="379.16666666666663" y="613" class="tick" text-anchor="middle">−6</text>
+<line x1="448.3333333333333" y1="442" x2="448.3333333333333" y2="594" stroke="#dce4e6" stroke-width="1"/>
+<text x="448.3333333333333" y="613" class="tick" text-anchor="middle">−4</text>
+<line x1="517.5" y1="442" x2="517.5" y2="594" stroke="#dce4e6" stroke-width="1"/>
+<text x="517.5" y="613" class="tick" text-anchor="middle">−2</text>
+<line x1="586.6666666666666" y1="442" x2="586.6666666666666" y2="594" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="586.6666666666666" y="613" class="tick" text-anchor="middle">0</text>
+<line x1="655.8333333333334" y1="442" x2="655.8333333333334" y2="594" stroke="#dce4e6" stroke-width="1"/>
+<text x="655.8333333333334" y="613" class="tick" text-anchor="middle">2</text>
+<line x1="725" y1="442" x2="725" y2="594" stroke="#dce4e6" stroke-width="1"/>
+<text x="725" y="613" class="tick" text-anchor="middle">4</text>
+<line x1="310" y1="594" x2="725" y2="594" stroke="#6a7d82" stroke-width="1"/>
+<text x="35" y="466" class="body" text-anchor="start">B  All recorded</text>
+<text x="868" y="466" class="value" text-anchor="end">−1.574</text>
+<line x1="437.5779166666667" y1="461" x2="627.2674999999999" y2="461" stroke="#245d69" stroke-width="2.6"/>
+<line x1="437.5779166666667" y1="456" x2="437.5779166666667" y2="466" stroke="#245d69" stroke-width="1.7"/>
+<line x1="627.2674999999999" y1="456" x2="627.2674999999999" y2="466" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="532.2325" cy="461" r="5.5" fill="#245d69"/>
+<text x="35" y="505" class="body" text-anchor="start">E  Known introduced excluded</text>
+<text x="868" y="505" class="value" text-anchor="end">−1.731</text>
+<line x1="437.09375" y1="500" x2="621.2154166666667" y2="500" stroke="#245d69" stroke-width="2.6"/>
+<line x1="437.09375" y1="495" x2="437.09375" y2="505" stroke="#245d69" stroke-width="1.7"/>
+<line x1="621.2154166666667" y1="495" x2="621.2154166666667" y2="505" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="526.8029166666666" cy="500" r="5.5" fill="#245d69"/>
+<text x="35" y="544" class="body" text-anchor="start">G  Documented-native genera</text>
+<text x="868" y="544" class="value" text-anchor="end">−3.344</text>
+<line x1="379.9275" y1="539" x2="559.5879166666666" y2="539" stroke="#245d69" stroke-width="2.6"/>
+<line x1="379.9275" y1="534" x2="379.9275" y2="544" stroke="#245d69" stroke-width="1.7"/>
+<line x1="559.5879166666666" y1="534" x2="559.5879166666666" y2="544" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="471.02000000000004" cy="539" r="5.5" fill="#245d69"/>
+<text x="35" y="583" class="body" text-anchor="start">N  Documented native</text>
+<text x="868" y="583" class="value" text-anchor="end">−3.257</text>
+<line x1="381.69125" y1="578" x2="565.225" y2="578" stroke="#245d69" stroke-width="2.6"/>
+<line x1="381.69125" y1="573" x2="381.69125" y2="583" stroke="#245d69" stroke-width="1.7"/>
+<line x1="565.225" y1="573" x2="565.225" y2="583" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="474.02875000000006" cy="578" r="5.5" fill="#245d69"/>
+<text x="32" y="636" class="note" text-anchor="start">Absolute rare neighbor-only support</text>
+<text x="868" y="656" class="sub" text-anchor="end">Native status-frame run 46842429800</text>
+</g>
+<g id="panel-C">
+<text x="32" y="682" class="panel" text-anchor="start">C  Direct regional difference in N</text>
+<text x="32" y="705" class="sub" text-anchor="start">Tropical minus north | block-equal</text>
+<line x1="310" y1="720" x2="310" y2="872" stroke="#dce4e6" stroke-width="1"/>
+<text x="310" y="891" class="tick" text-anchor="middle">−10</text>
+<line x1="379.16666666666663" y1="720" x2="379.16666666666663" y2="872" stroke="#dce4e6" stroke-width="1"/>
+<text x="379.16666666666663" y="891" class="tick" text-anchor="middle">−8</text>
+<line x1="448.3333333333333" y1="720" x2="448.3333333333333" y2="872" stroke="#dce4e6" stroke-width="1"/>
+<text x="448.3333333333333" y="891" class="tick" text-anchor="middle">−6</text>
+<line x1="517.5" y1="720" x2="517.5" y2="872" stroke="#dce4e6" stroke-width="1"/>
+<text x="517.5" y="891" class="tick" text-anchor="middle">−4</text>
+<line x1="586.6666666666666" y1="720" x2="586.6666666666666" y2="872" stroke="#dce4e6" stroke-width="1"/>
+<text x="586.6666666666666" y="891" class="tick" text-anchor="middle">−2</text>
+<line x1="655.8333333333334" y1="720" x2="655.8333333333334" y2="872" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="655.8333333333334" y="891" class="tick" text-anchor="middle">0</text>
+<line x1="725" y1="720" x2="725" y2="872" stroke="#dce4e6" stroke-width="1"/>
+<text x="725" y="891" class="tick" text-anchor="middle">2</text>
+<line x1="310" y1="872" x2="725" y2="872" stroke="#6a7d82" stroke-width="1"/>
+<text x="35" y="744" class="body" text-anchor="start">15 · species rarity</text>
+<text x="868" y="744" class="value" text-anchor="end">−4.016</text>
+<line x1="388.60791666666665" y1="739" x2="638.7491666666667" y2="739" stroke="#245d69" stroke-width="2.6"/>
+<line x1="388.60791666666665" y1="734" x2="388.60791666666665" y2="744" stroke="#245d69" stroke-width="1.7"/>
+<line x1="638.7491666666667" y1="734" x2="638.7491666666667" y2="744" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="516.9466666666667" cy="739" r="5.5" fill="#245d69"/>
+<text x="35" y="783" class="body" text-anchor="start">15 · genus rarity</text>
+<text x="868" y="783" class="value" text-anchor="end">−4.082</text>
+<line x1="382.34833333333336" y1="778" x2="639.82125" y2="778" stroke="#245d69" stroke-width="2.6"/>
+<line x1="382.34833333333336" y1="773" x2="382.34833333333336" y2="783" stroke="#245d69" stroke-width="1.7"/>
+<line x1="639.82125" y1="773" x2="639.82125" y2="783" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="514.6641666666667" cy="778" r="5.5" fill="#245d69"/>
+<text x="35" y="822" class="body" text-anchor="start">10 · species rarity</text>
+<text x="868" y="822" class="value" text-anchor="end">−4.609</text>
+<line x1="365.2295833333333" y1="817" x2="631.1754166666667" y2="817" stroke="#245d69" stroke-width="2.6"/>
+<line x1="365.2295833333333" y1="812" x2="365.2295833333333" y2="822" stroke="#245d69" stroke-width="1.7"/>
+<line x1="631.1754166666667" y1="812" x2="631.1754166666667" y2="822" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="496.43875" cy="817" r="5.5" fill="#245d69"/>
+<text x="35" y="861" class="body" text-anchor="start">10 · genus rarity</text>
+<text x="868" y="861" class="value" text-anchor="end">−5.270</text>
+<line x1="350.8429166666666" y1="856" x2="595.105" y2="856" stroke="#245d69" stroke-width="2.6"/>
+<line x1="350.8429166666666" y1="851" x2="350.8429166666666" y2="861" stroke="#245d69" stroke-width="1.7"/>
+<line x1="595.105" y1="851" x2="595.105" y2="861" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="473.57916666666665" cy="856" r="5.5" fill="#245d69"/>
+<text x="32" y="914" class="note" text-anchor="start">Source-equal intervals also negative</text>
+<text x="868" y="934" class="sub" text-anchor="end">Joint cluster intervals</text>
+</g>
+<g id="panel-D">
+<text x="32" y="960" class="panel" text-anchor="start">D  Genus opportunity: direct regional contrast</text>
+<text x="32" y="983" class="sub" text-anchor="start">Tropical minus north | 15 genera, block-equal</text>
+<line x1="310" y1="998" x2="310" y2="1150" stroke="#dce4e6" stroke-width="1"/>
+<text x="310" y="1169" class="tick" text-anchor="middle">−6</text>
+<line x1="413.75" y1="998" x2="413.75" y2="1150" stroke="#dce4e6" stroke-width="1"/>
+<text x="413.75" y="1169" class="tick" text-anchor="middle">−4</text>
+<line x1="517.5" y1="998" x2="517.5" y2="1150" stroke="#dce4e6" stroke-width="1"/>
+<text x="517.5" y="1169" class="tick" text-anchor="middle">−2</text>
+<line x1="621.25" y1="998" x2="621.25" y2="1150" stroke="#516970" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="621.25" y="1169" class="tick" text-anchor="middle">0</text>
+<line x1="725" y1="998" x2="725" y2="1150" stroke="#dce4e6" stroke-width="1"/>
+<text x="725" y="1169" class="tick" text-anchor="middle">2</text>
+<line x1="310" y1="1150" x2="725" y2="1150" stroke="#6a7d82" stroke-width="1"/>
+<text x="35" y="1022" class="body" text-anchor="start">Species · O − E</text>
+<text x="868" y="1022" class="value" text-anchor="end">−0.091</text>
+<line x1="598.11375" y1="1017" x2="632.76625" y2="1017" stroke="#245d69" stroke-width="2.6"/>
+<line x1="598.11375" y1="1012" x2="598.11375" y2="1022" stroke="#245d69" stroke-width="1.7"/>
+<line x1="632.76625" y1="1012" x2="632.76625" y2="1022" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="616.5293750000001" cy="1017" r="5.5" fill="#245d69"/>
+<text x="35" y="1061" class="body" text-anchor="start">Species · G − O</text>
+<text x="868" y="1061" class="value" text-anchor="end">−2.667</text>
+<line x1="374.791875" y1="1056" x2="585.8712499999999" y2="1056" stroke="#245d69" stroke-width="2.6"/>
+<line x1="374.791875" y1="1051" x2="374.791875" y2="1061" stroke="#245d69" stroke-width="1.7"/>
+<line x1="585.8712499999999" y1="1051" x2="585.8712499999999" y2="1061" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="482.899375" cy="1056" r="5.5" fill="#245d69"/>
+<text x="35" y="1100" class="body" text-anchor="start">Genus · O − E</text>
+<text x="868" y="1100" class="value" text-anchor="end">−0.008</text>
+<line x1="606.361875" y1="1095" x2="634.581875" y2="1095" stroke="#245d69" stroke-width="2.6"/>
+<line x1="606.361875" y1="1090" x2="606.361875" y2="1100" stroke="#245d69" stroke-width="1.7"/>
+<line x1="634.581875" y1="1090" x2="634.581875" y2="1100" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="620.835" cy="1095" r="5.5" fill="#245d69"/>
+<text x="35" y="1139" class="body" text-anchor="start">Genus · G − O</text>
+<text x="868" y="1139" class="value" text-anchor="end">−2.715</text>
+<line x1="379.875625" y1="1134" x2="583.640625" y2="1134" stroke="#245d69" stroke-width="2.6"/>
+<line x1="379.875625" y1="1129" x2="379.875625" y2="1139" stroke="#245d69" stroke-width="1.7"/>
+<line x1="583.640625" y1="1129" x2="583.640625" y2="1139" stroke="#245d69" stroke-width="1.7"/>
+<circle cx="480.409375" cy="1134" r="5.5" fill="#245d69"/>
+<text x="32" y="1192" class="note" text-anchor="start">Carrier-count opportunity null, not causal filtering</text>
+<text x="868" y="1212" class="sub" text-anchor="end">Opportunity null run 46855835933</text>
+</g>
+<line x1="32" y1="1230" x2="868" y2="1230" stroke="#c8d3d5" stroke-width="1"/>
+<text x="32" y="1253" class="note" text-anchor="start">All effects are percentage points; B all recorded; E excludes documented introduced; G documented-native</text>
+<text x="32" y="1271" class="note" text-anchor="start">genera; N documented native.</text>
+<text x="32" y="1289" class="note" text-anchor="start">O: expected carrier-count-stratified genus selection from E. Actual ≥50% tropical support is below gate;</text>
+<text x="32" y="1307" class="note" text-anchor="start">post-result contrasts.</text>
+</svg>

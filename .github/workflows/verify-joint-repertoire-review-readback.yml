@@ -1,0 +1,87 @@
+name: Verify uploaded joint repertoire review package
+on:
+  push:
+    branches: [docs/article-a-b-publication-boundary-20261202]
+    paths:
+      - '.github/workflows/verify-joint-repertoire-review-readback.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  readback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: a2109130e932d61b374a8fe85820149171796fe8
+          path: frozen-source
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          path: review-tools
+      - name: Verify pinned review source inventory
+        run: |
+          python review-tools/scripts/check_b_review_reproducibility_inventory_20261208.py --source-root frozen-source --output "$RUNNER_TEMP/review_inventory_receipt.json"
+      - name: Download pinned existing artifact and check exact bytes
+        working-directory: frozen-source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --silent --show-error --location --retry 3 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/16130414780/zip" -o "$RUNNER_TEMP/outer.zip"
+          echo "f45fa2393335204990f6c5087c6715ea67cea1e91295c6f9525cfba957184c06  $RUNNER_TEMP/outer.zip" | sha256sum -c -
+          python - "$RUNNER_TEMP/outer.zip" "$RUNNER_TEMP/readback.json" <<'PY'
+          import csv, hashlib, io, json, re, sys, zipfile
+          from pathlib import Path, PurePosixPath
+          def sha(raw):
+              return hashlib.sha256(raw).hexdigest()
+          def read(raw):
+              with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                  assert z.testzip() is None
+                  names = [n for n in z.namelist() if not n.endswith("/")]
+                  assert len(names) == len(set(names))
+                  assert all(not PurePosixPath(n).is_absolute() and ".." not in PurePosixPath(n).parts for n in names)
+                  return {n: z.read(n) for n in names}
+          outer = read(Path(sys.argv[1]).read_bytes())
+          assert set(outer) == {"ARTICLE_B_JOINT_REPERTOIRE_AUTHOR_REVIEW_ONLY.zip"}
+          raw = next(iter(outer.values()))
+          inner = read(raw)
+          m = json.loads(inner["REVIEW_MANIFEST.json"])
+          assert set(inner) == set(m["files"]) | {"REVIEW_MANIFEST.json"}
+          for n, spec in m["files"].items():
+              assert len(inner[n]) == spec["bytes"] and sha(inner[n]) == spec["sha256"], n
+          source = {n.removeprefix("SOURCE/"): v for n,v in inner.items() if n.startswith("SOURCE/")}
+          assert len(source) == 10
+          for n,v in source.items():
+              assert Path(n).read_bytes() == v, n
+          def tables(t):
+              return [a[0].rstrip() for a in re.finditer(r"(?:^\|[^\n]*\|\r?\n)+", t, re.M)]
+          old = tables(Path("manuscript/SUPPLEMENTARY_INFORMATION_AUTHOR_REVIEW.md").read_text())
+          new = tables(source["manuscript/SUPPLEMENTARY_INFORMATION_JOINT_REPERTOIRE_20261207.md"].decode())
+          assert len(old) == 21 and len(new) == 23 and old[:20] == new[:20]
+          assert sum(len(t.splitlines())-2 for t in old[:20]) == 157
+          rows = [[v.strip() for v in l.split("|")[1:-1]] for l in new[21].splitlines()[2:]]
+          assert list(csv.reader(io.StringIO(source["figures/joint_repertoire_review/figure_5.csv"].decode())))[1:] == rows
+          words = [n for n in inner if n.endswith(".docx")]
+          assert len(words) == 3
+          for n in words:
+              assert "word/document.xml" in read(inner[n]), n
+          pdfs = [n for n in inner if n.endswith(".pdf")]
+          assert len(pdfs) == 4 and all(inner[n].startswith(b"%PDF-") for n in pdfs)
+          receipt = json.loads(inner["PREDICTION_PANEL_SOURCE_RECEIPT.json"])
+          assert receipt["total_slots"] == 150 and not receipt["complete_table_bytes_in_this_package"]
+          assert not receipt["cross_repo_release_approved"]
+          assert m["audit"]["source_commit"] == "a2109130e932d61b374a8fe85820149171796fe8"
+          assert not m["audit"]["ready_to_submit"] and not any(m["audit"]["automated_page_flags"].values())
+          result = {"artifact":16130414780,"inner_sha256":sha(raw),"manifest_members_verified":len(m["files"]),"source_files_exact":len(source),"original_si_tables":20,"original_si_rows":157,"additional_si_tables":2,"figure5_input_exact":True,"docx_crc_pass":len(words),"pdf_headers_pass":len(pdfs),"human_visual_proof":False,"reviewer_access_verified":False,"ready_to_submit":False}
+          Path(sys.argv[2]).write_text(json.dumps(result, indent=2)+"\n")
+          print("JOINT_REPERTOIRE_READBACK "+json.dumps(result))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: island-b-joint-repertoire-independent-readback
+          path: |
+            ${{ runner.temp }}/readback.json
+            ${{ runner.temp }}/review_inventory_receipt.json
+          if-no-files-found: error

@@ -1,0 +1,1122 @@
+{
+  "source_run": 47617656206,
+  "source_job": 145981357338,
+  "source_commit": "0875724ffdd85c19cdd6e16ba6bdcee2df3a1167",
+  "artifact": [
+    {
+      "id": 15974440749,
+      "size": 3113,
+      "digest": "sha256:215451e86a2ac7ed576ad1f0740d389f3fe8551ce020c1d6df6983607d2dd151"
+    }
+  ],
+  "receipt_method": "Parsed actual successful job stdout. Artifact bytes not independently downloaded in this session.",
+  "result": {
+    "candidate_support": {
+      "anchors": 231,
+      "components": 24,
+      "directed_pair_rows": 11364,
+      "genera": 148,
+      "species": 231,
+      "studies": 43,
+      "unique_pairs": 2620,
+      "webs": 424
+    },
+    "gates": {
+      "components": 10,
+      "genera": 20,
+      "species": 50,
+      "unique_pairs": 100,
+      "webs": 30
+    },
+    "limits": "Recorded European visitor species-set overlap, not effective pollination, actual substitution, island effect or global validation. Pairs matched on same web, anchor identity and candidate degree, excluding same genus. Residual within-genus/family, phenology and observation confounding remain. Nested concordance and protocol panels are not independent replication.",
+    "network_intake": {
+      "plant_name_collisions": 0,
+      "qualified_visit_rows": 553291,
+      "visitor_name_collisions": 0
+    },
+    "new_trait_or_origin_labels": 0,
+    "pair_intake": {
+      "full_eligible_webs": 913,
+      "webs_with_at_least_three_trait_plants": 424
+    },
+    "panels": [
+      {
+        "anchor": "all",
+        "contrast": "one_vs_far",
+        "protocol": "broad",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 56,
+          "components": 9,
+          "directed_pair_rows": 323,
+          "genera": 63,
+          "species": 82,
+          "studies": 9,
+          "unique_pairs": 227,
+          "webs": 27
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "all",
+        "contrast": "one_vs_far",
+        "protocol": "broad",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 56,
+          "components": 9,
+          "directed_pair_rows": 323,
+          "genera": 63,
+          "species": 82,
+          "studies": 9,
+          "unique_pairs": 227,
+          "webs": 27
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "all",
+        "contrast": "exact_vs_one",
+        "protocol": "broad",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 23,
+          "components": 5,
+          "directed_pair_rows": 80,
+          "genera": 33,
+          "species": 39,
+          "studies": 5,
+          "unique_pairs": 66,
+          "webs": 13
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "all",
+        "contrast": "exact_vs_one",
+        "protocol": "broad",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 23,
+          "components": 5,
+          "directed_pair_rows": 80,
+          "genera": 33,
+          "species": 39,
+          "studies": 5,
+          "unique_pairs": 66,
+          "webs": 13
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "rare_species",
+        "contrast": "one_vs_far",
+        "protocol": "broad",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 2,
+          "components": 1,
+          "directed_pair_rows": 5,
+          "genera": 6,
+          "species": 7,
+          "studies": 1,
+          "unique_pairs": 5,
+          "webs": 2
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "rare_species",
+        "contrast": "one_vs_far",
+        "protocol": "broad",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 2,
+          "components": 1,
+          "directed_pair_rows": 5,
+          "genera": 6,
+          "species": 7,
+          "studies": 1,
+          "unique_pairs": 5,
+          "webs": 2
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "rare_species",
+        "contrast": "exact_vs_one",
+        "protocol": "broad",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "rare_species",
+        "contrast": "exact_vs_one",
+        "protocol": "broad",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "rare_genera",
+        "contrast": "one_vs_far",
+        "protocol": "broad",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 2,
+          "components": 1,
+          "directed_pair_rows": 5,
+          "genera": 6,
+          "species": 7,
+          "studies": 1,
+          "unique_pairs": 5,
+          "webs": 2
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "rare_genera",
+        "contrast": "one_vs_far",
+        "protocol": "broad",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 2,
+          "components": 1,
+          "directed_pair_rows": 5,
+          "genera": 6,
+          "species": 7,
+          "studies": 1,
+          "unique_pairs": 5,
+          "webs": 2
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "rare_genera",
+        "contrast": "exact_vs_one",
+        "protocol": "broad",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "rare_genera",
+        "contrast": "exact_vs_one",
+        "protocol": "broad",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "all",
+        "contrast": "one_vs_far",
+        "protocol": "broad",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 29,
+          "components": 8,
+          "directed_pair_rows": 117,
+          "genera": 39,
+          "species": 50,
+          "studies": 8,
+          "unique_pairs": 91,
+          "webs": 19
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "all",
+        "contrast": "one_vs_far",
+        "protocol": "broad",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 29,
+          "components": 8,
+          "directed_pair_rows": 117,
+          "genera": 39,
+          "species": 50,
+          "studies": 8,
+          "unique_pairs": 91,
+          "webs": 19
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "all",
+        "contrast": "exact_vs_one",
+        "protocol": "broad",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 15,
+          "components": 3,
+          "directed_pair_rows": 60,
+          "genera": 19,
+          "species": 23,
+          "studies": 3,
+          "unique_pairs": 47,
+          "webs": 8
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "all",
+        "contrast": "exact_vs_one",
+        "protocol": "broad",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 15,
+          "components": 3,
+          "directed_pair_rows": 60,
+          "genera": 19,
+          "species": 23,
+          "studies": 3,
+          "unique_pairs": 47,
+          "webs": 8
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "rare_species",
+        "contrast": "one_vs_far",
+        "protocol": "broad",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "rare_species",
+        "contrast": "one_vs_far",
+        "protocol": "broad",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "rare_species",
+        "contrast": "exact_vs_one",
+        "protocol": "broad",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "rare_species",
+        "contrast": "exact_vs_one",
+        "protocol": "broad",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "rare_genera",
+        "contrast": "one_vs_far",
+        "protocol": "broad",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "rare_genera",
+        "contrast": "one_vs_far",
+        "protocol": "broad",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "rare_genera",
+        "contrast": "exact_vs_one",
+        "protocol": "broad",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "rare_genera",
+        "contrast": "exact_vs_one",
+        "protocol": "broad",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "all",
+        "contrast": "one_vs_far",
+        "contrast_leave_component_range": [
+          0.008867300732491677,
+          0.042478411843602785
+        ],
+        "equal_component_weights": true,
+        "intervals": {
+          "contrast": [
+            -0.03096608926844145,
+            0.09993662532474082
+          ],
+          "far": [
+            0.06687862029288957,
+            0.19343166025267589
+          ],
+          "near": [
+            0.08031048041080766,
+            0.24076857281451466
+          ]
+        },
+        "means": {
+          "contrast": 0.029873619745230166,
+          "far": 0.12378270822757953,
+          "near": 0.1536563279728097
+        },
+        "protocol": "inclusive",
+        "roster": "original",
+        "status": "descriptive_estimable",
+        "support": {
+          "anchors": 152,
+          "components": 21,
+          "directed_pair_rows": 2311,
+          "genera": 126,
+          "species": 183,
+          "studies": 33,
+          "unique_pairs": 1252,
+          "webs": 194
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "all",
+        "contrast": "one_vs_far",
+        "contrast_leave_component_range": [
+          0.00859332323659999,
+          0.0422970269403037
+        ],
+        "equal_component_weights": true,
+        "intervals": {
+          "contrast": [
+            -0.03130496560883277,
+            0.09926595771164268
+          ],
+          "far": [
+            0.06704122318961493,
+            0.19382009448995277
+          ],
+          "near": [
+            0.08010770078899966,
+            0.24044995638527977
+          ]
+        },
+        "means": {
+          "contrast": 0.029612688796761894,
+          "far": 0.12387113311542011,
+          "near": 0.15348382191218202
+        },
+        "protocol": "inclusive",
+        "roster": "original",
+        "status": "descriptive_estimable",
+        "support": {
+          "anchors": 152,
+          "components": 21,
+          "directed_pair_rows": 2311,
+          "genera": 126,
+          "species": 183,
+          "studies": 33,
+          "unique_pairs": 1252,
+          "webs": 194
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "all",
+        "contrast": "exact_vs_one",
+        "contrast_leave_component_range": [
+          0.032881872458035706,
+          0.0704366055336021
+        ],
+        "equal_component_weights": true,
+        "intervals": {
+          "contrast": [
+            -0.023096528923438005,
+            0.1329282802870808
+          ],
+          "far": [
+            0.03960505184656347,
+            0.10137735053389722
+          ],
+          "near": [
+            0.06097887350746528,
+            0.19184213722515955
+          ]
+        },
+        "means": {
+          "contrast": 0.052145428798863094,
+          "far": 0.0702544187093478,
+          "near": 0.1223998475082109
+        },
+        "protocol": "inclusive",
+        "roster": "original",
+        "status": "descriptive_estimable",
+        "support": {
+          "anchors": 74,
+          "components": 16,
+          "directed_pair_rows": 616,
+          "genera": 76,
+          "species": 102,
+          "studies": 23,
+          "unique_pairs": 370,
+          "webs": 82
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "all",
+        "contrast": "exact_vs_one",
+        "contrast_leave_component_range": [
+          0.03320367108471337,
+          0.07054211504815733
+        ],
+        "equal_component_weights": true,
+        "intervals": {
+          "contrast": [
+            -0.022960357300255602,
+            0.13314441998332022
+          ],
+          "far": [
+            0.03943048009706148,
+            0.10098041338623373
+          ],
+          "near": [
+            0.060786749407804416,
+            0.19144822375653905
+          ]
+        },
+        "means": {
+          "contrast": 0.052244343968758614,
+          "far": 0.06992076802521968,
+          "near": 0.1221651119939783
+        },
+        "protocol": "inclusive",
+        "roster": "original",
+        "status": "descriptive_estimable",
+        "support": {
+          "anchors": 74,
+          "components": 16,
+          "directed_pair_rows": 616,
+          "genera": 76,
+          "species": 102,
+          "studies": 23,
+          "unique_pairs": 370,
+          "webs": 82
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "rare_species",
+        "contrast": "one_vs_far",
+        "protocol": "inclusive",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 3,
+          "components": 2,
+          "directed_pair_rows": 11,
+          "genera": 10,
+          "species": 12,
+          "studies": 2,
+          "unique_pairs": 9,
+          "webs": 4
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "rare_species",
+        "contrast": "one_vs_far",
+        "protocol": "inclusive",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 3,
+          "components": 2,
+          "directed_pair_rows": 11,
+          "genera": 10,
+          "species": 12,
+          "studies": 2,
+          "unique_pairs": 9,
+          "webs": 4
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "rare_species",
+        "contrast": "exact_vs_one",
+        "protocol": "inclusive",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "rare_species",
+        "contrast": "exact_vs_one",
+        "protocol": "inclusive",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "rare_genera",
+        "contrast": "one_vs_far",
+        "protocol": "inclusive",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 4,
+          "components": 3,
+          "directed_pair_rows": 13,
+          "genera": 13,
+          "species": 15,
+          "studies": 3,
+          "unique_pairs": 11,
+          "webs": 5
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "rare_genera",
+        "contrast": "one_vs_far",
+        "protocol": "inclusive",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 4,
+          "components": 3,
+          "directed_pair_rows": 13,
+          "genera": 13,
+          "species": 15,
+          "studies": 3,
+          "unique_pairs": 11,
+          "webs": 5
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "rare_genera",
+        "contrast": "exact_vs_one",
+        "protocol": "inclusive",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "rare_genera",
+        "contrast": "exact_vs_one",
+        "protocol": "inclusive",
+        "roster": "original",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "all",
+        "contrast": "one_vs_far",
+        "contrast_leave_component_range": [
+          0.03452451296374578,
+          0.07788801220959796
+        ],
+        "equal_component_weights": true,
+        "intervals": {
+          "contrast": [
+            -0.0053487912359058256,
+            0.15222298053682556
+          ],
+          "far": [
+            0.04894055681655457,
+            0.19410500694490454
+          ],
+          "near": [
+            0.09856372971753222,
+            0.27528347683288373
+          ]
+        },
+        "means": {
+          "contrast": 0.0650138918731673,
+          "far": 0.11368061779615626,
+          "near": 0.17869450966932357
+        },
+        "protocol": "inclusive",
+        "roster": "concordant",
+        "status": "descriptive_estimable",
+        "support": {
+          "anchors": 81,
+          "components": 18,
+          "directed_pair_rows": 753,
+          "genera": 83,
+          "species": 114,
+          "studies": 24,
+          "unique_pairs": 460,
+          "webs": 93
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "all",
+        "contrast": "one_vs_far",
+        "contrast_leave_component_range": [
+          0.0346976494558325,
+          0.07806114870168468
+        ],
+        "equal_component_weights": true,
+        "intervals": {
+          "contrast": [
+            -0.00578428571543189,
+            0.15278511257479774
+          ],
+          "far": [
+            0.0487490886498353,
+            0.19411379243265467
+          ],
+          "near": [
+            0.09954741573139392,
+            0.27477630454214674
+          ]
+        },
+        "means": {
+          "contrast": 0.06517740967124921,
+          "far": 0.1135675645840505,
+          "near": 0.17874497425529973
+        },
+        "protocol": "inclusive",
+        "roster": "concordant",
+        "status": "descriptive_estimable",
+        "support": {
+          "anchors": 81,
+          "components": 18,
+          "directed_pair_rows": 753,
+          "genera": 83,
+          "species": 114,
+          "studies": 24,
+          "unique_pairs": 460,
+          "webs": 93
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "all",
+        "contrast": "exact_vs_one",
+        "contrast_leave_component_range": [
+          -0.05761644002581188,
+          -0.01969882807745126
+        ],
+        "equal_component_weights": true,
+        "intervals": {
+          "contrast": [
+            -0.10912272904896429,
+            0.021316651631491608
+          ],
+          "far": [
+            0.07580859986909418,
+            0.18857886281905697
+          ],
+          "near": [
+            0.03659451029937141,
+            0.15020834428560126
+          ]
+        },
+        "means": {
+          "contrast": -0.043555810764401626,
+          "far": 0.1290645441129167,
+          "near": 0.0855087333485151
+        },
+        "protocol": "inclusive",
+        "roster": "concordant",
+        "status": "descriptive_estimable",
+        "support": {
+          "anchors": 50,
+          "components": 12,
+          "directed_pair_rows": 415,
+          "genera": 48,
+          "species": 67,
+          "studies": 16,
+          "unique_pairs": 244,
+          "webs": 57
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "all",
+        "contrast": "exact_vs_one",
+        "contrast_leave_component_range": [
+          -0.05722145385831019,
+          -0.019303841909949573
+        ],
+        "equal_component_weights": true,
+        "intervals": {
+          "contrast": [
+            -0.10945127322631587,
+            0.02159279762887851
+          ],
+          "far": [
+            0.07449947300871745,
+            0.18814640451816572
+          ],
+          "near": [
+            0.036020121082621086,
+            0.15015005207626736
+          ]
+        },
+        "means": {
+          "contrast": -0.043193740110858414,
+          "far": 0.1282998285044511,
+          "near": 0.0851060883935927
+        },
+        "protocol": "inclusive",
+        "roster": "concordant",
+        "status": "descriptive_estimable",
+        "support": {
+          "anchors": 50,
+          "components": 12,
+          "directed_pair_rows": 415,
+          "genera": 48,
+          "species": 67,
+          "studies": 16,
+          "unique_pairs": 244,
+          "webs": 57
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "rare_species",
+        "contrast": "one_vs_far",
+        "protocol": "inclusive",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "rare_species",
+        "contrast": "one_vs_far",
+        "protocol": "inclusive",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "rare_species",
+        "contrast": "exact_vs_one",
+        "protocol": "inclusive",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "rare_species",
+        "contrast": "exact_vs_one",
+        "protocol": "inclusive",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "rare_genera",
+        "contrast": "one_vs_far",
+        "protocol": "inclusive",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "rare_genera",
+        "contrast": "one_vs_far",
+        "protocol": "inclusive",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "inverse_pair_recurrence"
+      },
+      {
+        "anchor": "rare_genera",
+        "contrast": "exact_vs_one",
+        "protocol": "inclusive",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "equal_candidate"
+      },
+      {
+        "anchor": "rare_genera",
+        "contrast": "exact_vs_one",
+        "protocol": "inclusive",
+        "roster": "concordant",
+        "status": "insufficient_support",
+        "support": {
+          "anchors": 0,
+          "components": 0,
+          "directed_pair_rows": 0,
+          "genera": 0,
+          "species": 0,
+          "studies": 0,
+          "unique_pairs": 0,
+          "webs": 0
+        },
+        "weight": "inverse_pair_recurrence"
+      }
+    ],
+    "protected_identifiers_exported": false,
+    "reference_definition": "Original B fixed rarity, exact binomials only",
+    "source_pins": {
+      "Interaction_data.csv.gz": {
+        "bytes": 2374060,
+        "publisher_blob": "6e639d4af81feee76eefa6804622f8b901c39feb",
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61"
+      },
+      "Metadata.csv": {
+        "bytes": 28483,
+        "publisher_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed",
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833"
+      }
+    },
+    "status": "recorded_visitor_overlap_bridge_not_functional_equivalence",
+    "trait_support": {
+      "concordant_species": 2029,
+      "exact_binomial_concordant": 2029,
+      "exact_binomial_traits": 2234,
+      "original_species": 2234
+    }
+  }
+}

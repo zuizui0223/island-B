@@ -1,0 +1,114 @@
+{
+  "source_commit": "9adfa813bec574361d18be836c5dbb0517cac48b",
+  "tables": [
+    {
+      "table": "S1",
+      "source": "COHORT_AND_CONCENTRATION_AUDIT_20261202",
+      "rows": 5
+    },
+    {
+      "table": "S2",
+      "source": "RARITY_GEOMETRY_RESULT_20261202",
+      "rows": 12
+    },
+    {
+      "table": "S3",
+      "source": "RARITY_GEOMETRY_RESULT_20261202",
+      "rows": 8
+    },
+    {
+      "table": "S4",
+      "source": "SAME_K_GENUS_IDENTITY_20261202",
+      "rows": 8
+    },
+    {
+      "table": "S5",
+      "source": "ALTERNATIVE_DONOR_RESULT_20261202",
+      "rows": 16
+    },
+    {
+      "table": "S6",
+      "source": "ALTERNATIVE_DONOR_RESULT_20261202",
+      "rows": 14
+    },
+    {
+      "table": "S7",
+      "source": "ALTERNATIVE_DONOR_RESULT_20261202",
+      "rows": 8
+    },
+    {
+      "table": "S8",
+      "source": "NATIVE_STATUS_FRAME_RESULT_20261202",
+      "rows": 8
+    },
+    {
+      "table": "S9",
+      "source": "NATIVE_STATUS_FRAME_RESULT_20261202",
+      "rows": 8
+    },
+    {
+      "table": "S10",
+      "source": "NATIVE_STATUS_FRAME_RESULT_20261202",
+      "rows": 4
+    },
+    {
+      "table": "S11",
+      "source": "NATIVE_STATUS_FRAME_RESULT_20261202",
+      "rows": 8
+    },
+    {
+      "table": "S12",
+      "source": "STATUS_OPPORTUNITY_RESULT_20261202",
+      "rows": 8
+    },
+    {
+      "table": "S13",
+      "source": "STATUS_OPPORTUNITY_RESULT_20261202",
+      "rows": 4
+    },
+    {
+      "table": "S14",
+      "source": "SOURCE_ASSISTED_RESOLUTION_SENSITIVITY_RESULT_20261203",
+      "rows": 12
+    },
+    {
+      "table": "S15",
+      "source": "SOURCE_ASSISTED_RESOLUTION_SENSITIVITY_RESULT_20261203",
+      "rows": 8
+    },
+    {
+      "table": "S16",
+      "source": "NATIVE_DISPUTED_MEMBERSHIP_ENVELOPE_RESULT_20261204",
+      "rows": 8
+    },
+    {
+      "table": "S17",
+      "source": "CONFLICT_RESOLUTION_CAPACITY_RESULT_20261204",
+      "rows": 6
+    },
+    {
+      "table": "S18",
+      "source": "CONFLICT_RESOLUTION_CAPACITY_RESULT_20261204",
+      "rows": 6
+    },
+    {
+      "table": "S19",
+      "source": "CONFLICT_RESOLUTION_CAPACITY_RESULT_20261204",
+      "rows": 4
+    },
+    {
+      "table": "S20",
+      "source": "CATALOGUE_ONLY_LINKAGE_RESULT_20261204",
+      "rows": 2
+    }
+  ],
+  "scope": "verbatim table blocks from verified reports; not new fits",
+  "verification": {
+    "verified_on": "2026-12-05",
+    "verified_supplement_blob": "baf051f3d41be32b633546352b54dbd31ef54667",
+    "table_blocks_exactly_matched": 20,
+    "body_rows": 157,
+    "excluded_editorial_figure_index": true,
+    "method": "Read-back comparison of complete table text to corresponding report blocks at source_commit; no re-estimation."
+  }
+}

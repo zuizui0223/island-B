@@ -1,0 +1,114 @@
+{
+  "source_run": 47757114586,
+  "source_job": 146422888430,
+  "source_commit": "95bced52eac3041a12e75c433ee1eafbda371279",
+  "artifact": [
+    {
+      "id": 16033045149,
+      "size": 1169,
+      "digest": "sha256:3c2aecb970d2a677158148ecacdd048f80686664002550de02ce5a0805734e44"
+    }
+  ],
+  "receipt_method": "Read successful source-job stdout. Artifact ZIP metadata checked; ZIP bytes not independently downloaded.",
+  "result": {
+    "actual_b_redistribution_permission_certified_cells": 0,
+    "coverage": {
+      "direct_locator_key": {
+        "by_trait": {
+          "floral_form": 26,
+          "floral_symmetry": 38,
+          "flower_primary_color": 26
+        },
+        "cells": 90,
+        "species_with_all_three": 9
+      },
+      "key_present": {
+        "by_trait": {
+          "floral_form": 27,
+          "floral_symmetry": 38,
+          "flower_primary_color": 28
+        },
+        "cells": 93,
+        "species_with_all_three": 9
+      },
+      "state_locator": {
+        "by_trait": {
+          "floral_form": 26,
+          "floral_symmetry": 38,
+          "flower_primary_color": 26
+        },
+        "cells": 90,
+        "species_with_all_three": 9
+      },
+      "state_quality_candidate_metadata": {
+        "by_trait": {
+          "floral_form": 26,
+          "floral_symmetry": 38,
+          "flower_primary_color": 26
+        },
+        "cells": 90,
+        "species_with_all_three": 9
+      },
+      "state_quality_individual_review": {
+        "by_trait": {
+          "floral_form": 26,
+          "floral_symmetry": 38,
+          "flower_primary_color": 26
+        },
+        "cells": 90,
+        "species_with_all_three": 9
+      },
+      "state_quality_locator": {
+        "by_trait": {
+          "floral_form": 26,
+          "floral_symmetry": 38,
+          "flower_primary_color": 26
+        },
+        "cells": 90,
+        "species_with_all_three": 9
+      }
+    },
+    "file_accounting": {
+      "audit_candidate_files": 138,
+      "audit_rows_read": 71581,
+      "audit_schema_eligible_files": 81,
+      "audit_schema_ineligible_files": 57,
+      "authenticated_files": 263,
+      "evidence_candidate_files": 125,
+      "evidence_rows_read": 71391,
+      "evidence_schema_eligible_files": 81,
+      "evidence_schema_ineligible_files": 44
+    },
+    "file_manifest_sha256": "19954a277a4b311106e7a65fd52de839e29b9ae3b62af263a06b84c9ab4d4865",
+    "five_original_hashes_verified": true,
+    "historical_commit": "82ea5608a70d9b76ff9619f66dc5cbaaa4f2573b",
+    "limits": "Archive packets at the historical source-run checkout are candidates for original evidence. Exact name/state/quality plus source metadata and archived individual review does not identify which record was selected by the missing promoted ledger. Some source packets may have been excluded or overlap. No original source observation independently checked, no rights grant or transfer from later axis ledger, no identifiers exported. Scope is the two fixed historical directories and filename/schema rules, not all possible sources.",
+    "new_biological_fits": 0,
+    "new_trait_or_origin_labels": 0,
+    "original_observation_identity_certified_cells": 0,
+    "protected_identifiers_exported": false,
+    "reference_cells": 6702,
+    "reference_species": 2234,
+    "state_match_with_alternative_single_state_lead": {
+      "by_trait": {
+        "floral_form": 0,
+        "floral_symmetry": 0,
+        "flower_primary_color": 0
+      },
+      "cells": 0,
+      "species_with_all_three": 0
+    },
+    "state_quality_multiple_lineage_leads": {
+      "by_trait": {
+        "floral_form": 0,
+        "floral_symmetry": 0,
+        "flower_primary_color": 0
+      },
+      "cells": 0,
+      "species_with_all_three": 0
+    },
+    "status": "historical_packet_evidence_leads_not_original_selection_or_rights",
+    "unique_accepted_audit_tokens": 3322,
+    "unique_state_matched_quality_lineage_records": 90
+  }
+}
