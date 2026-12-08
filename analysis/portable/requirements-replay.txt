@@ -1,0 +1,11 @@
+-r requirements.txt
+pytest==9.2.0
+geopandas
+pyogrio
+shapely
+httpx
+typer
+openpyxl==3.1.5
+requests
+beautifulsoup4==4.14.3
+pymupdf==1.26.5

@@ -1,0 +1,77 @@
+{
+  "scope": "Exact code-only replay dependencies; no protected input copied or rights granted",
+  "source_files": [
+    {
+      "source_repository": "zuizui0223/fd",
+      "source_commit": "fcad3f3d5021972452d47ad2ebd1340e4f33cdaf",
+      "source_path": "src/fd/genus_shapley_functional_volume.py",
+      "destination": "analysis/portable/vendor/fd/genus_shapley_functional_volume.py",
+      "git_blob_sha1": "21cd52b9319912e3088c8fe5810a6770756d62f1"
+    },
+    {
+      "source_repository": "zuizui0223/fd",
+      "source_commit": "fcad3f3d5021972452d47ad2ebd1340e4f33cdaf",
+      "source_path": "tests/test_genus_shapley_functional_volume.py",
+      "destination": "analysis/portable/tests/test_genus_shapley_functional_volume.py",
+      "git_blob_sha1": "7fffe4614f6c8515b0c6a91db1e30a86792a8db1"
+    },
+    {
+      "source_repository": "zuizui0223/fd",
+      "source_commit": "a2ac4f1b9be5f302d4824fbb366b8d76afe65528",
+      "source_path": "tests/test_genus_richness_rare_volume.py",
+      "destination": "analysis/portable/tests/test_genus_richness_rare_volume.py",
+      "git_blob_sha1": "6aa14e1abbd0e36ec6bff6446870444bb3469e10"
+    },
+    {
+      "source_repository": "zuizui0223/fd",
+      "source_commit": "a384161d0bf1b1f8306e25e1e5a5ce71e08b2d4d",
+      "source_path": "tests/test_regional_native_provenance_volume.py",
+      "destination": "analysis/portable/tests/test_regional_native_provenance_volume.py",
+      "git_blob_sha1": "7741ede39c93f375cfb07794a65fb45d48f27362"
+    },
+    {
+      "source_repository": "zuizui0223/island",
+      "source_commit": "c38cec5701e4056d5bd7c5c0a29e36ecbe892bee",
+      "source_path": "scripts/run_fd_genus_shapley_functional_volume.py",
+      "destination": "analysis/portable/helpers/run_fd_genus_shapley_functional_volume.py",
+      "git_blob_sha1": "533b438e362c714d0bb83f7eb5c62e6a34cfa723"
+    },
+    {
+      "source_repository": "zuizui0223/island",
+      "source_commit": "c38cec5701e4056d5bd7c5c0a29e36ecbe892bee",
+      "source_path": "src/island_v2/flora_status_support.py",
+      "destination": "analysis/portable/vendor/island_v2/flora_status_support.py",
+      "git_blob_sha1": "9efda6a7fd824a99c33fcfb98adbd41be3de3b39"
+    },
+    {
+      "source_repository": "zuizui0223/island",
+      "source_commit": "f9d070440ce42a213507b26f42db43830e19e1b8",
+      "source_path": "src/island_v2/flora_status_support.py",
+      "destination": "analysis/legacy/work/historical/src/island_v2/flora_status_support.py",
+      "git_blob_sha1": "60710df905f595fe06f411a33a376ee301922ea3"
+    },
+    {
+      "source_repository": "zuizui0223/island",
+      "source_commit": "f9d070440ce42a213507b26f42db43830e19e1b8",
+      "source_path": "src/island_v2/gift_floristic_status_match.py",
+      "destination": "analysis/legacy/work/historical/src/island_v2/gift_floristic_status_match.py",
+      "git_blob_sha1": "c477e7d405871c8ab60bf2136a84f8fd7b82bbea"
+    },
+    {
+      "source_repository": "zuizui0223/island",
+      "source_commit": "f9d070440ce42a213507b26f42db43830e19e1b8",
+      "source_path": "src/island_v2/gshhg_source.py",
+      "destination": "analysis/legacy/work/historical/src/island_v2/gshhg_source.py",
+      "git_blob_sha1": "9d70d8ce4996a4b3405969193e9629e4b12b3fcc"
+    },
+    {
+      "source_repository": "zuizui0223/island",
+      "source_commit": "f9d070440ce42a213507b26f42db43830e19e1b8",
+      "source_path": "config/island_source_gshhg.yml",
+      "destination": "analysis/legacy/work/historical/config/island_source_gshhg.yml",
+      "git_blob_sha1": "91fc80b7093e772730cac7d0c4b5c2ce0371fc69"
+    }
+  ],
+  "historical_path": "Retained solely to satisfy the original pinned matcher and AST gates; no other repository checkout",
+  "biological_replay_verified": false
+}

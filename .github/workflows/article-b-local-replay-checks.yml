@@ -1,0 +1,27 @@
+name: Article B empirical-entrypoint portability checks
+on:
+  push:
+    branches: [main]
+    paths: ['analysis/**', '.github/workflows/article-b-local-replay-checks.yml']
+  pull_request:
+    paths: ['analysis/**', '.github/workflows/article-b-local-replay-checks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  local-closure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install local numerical and geographic dependencies
+        run: python -m pip install -r analysis/portable/requirements-replay.txt
+      - name: Check original core, replay fixtures and dependency closure
+        run: |
+          python analysis/run_core_checks.py
+          python analysis/run_replay_checks.py
