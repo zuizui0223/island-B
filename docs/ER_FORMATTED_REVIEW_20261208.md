@@ -1,0 +1,11 @@
+# ER / IB2026 formatted author-review derivative
+
+The author-approved submission decision is not recorded. The canonical scientific manuscript, supplement, five figure sources and input data remain byte-identical to `e5fa4c7b9f85da9871398e79bc8827d5cc1f0177`. This separate export targets the [ER author instructions, 4 August 2026](https://esj-journals.onlinelibrary.wiley.com/hub/journal/14401703/homepage/forauthors). It is not a new fit or submission.
+
+- Main: single consistent 12-point Liberation Serif, 1.5-line spacing, continuous native Word line numbers, automatic page footer, title-page author placeholders. Main includes the five existing legends after the references. Only mechanical citation shortening and bibliography formatting occur in the derivative; source and scientific numbers are unchanged.
+- References: all 22 existing DOI records from the source-verified metadata ledger, Chicago-style author/date order and punctuation, using the journal's three-name-plus-et-al example for >6 authors. Source metadata retained, no invented missing issue number. Final title capitalization, source-specific citation completeness (including historical GBIF and provider rights), and supplement-only citations require author copyediting.
+- Figures: five individual vector PDFs at the original 180 mm width. Remove only the visible draft kicker on Figures 1–4; leave all other SVG bytes, numerical labels and source inputs unchanged. Colour figures retained for peer review; print legibility and human page proof remain open.
+- SI: separate landscape Word and PDF; 22 numerical tables plus editorial index, preserving wide-table legibility rather than forcing the main-text layout.
+- The build checks source hashes, original SI tables/figure input replay, exact main scientific body apart from listed citation substitutions, Word XML style and number fields, rendered line/page numbers, basic page geometry, ZIP roster and member digests. Automated checks are not a substitute for human visual proof. No protected row release.
+
+Build via [workflow](../.github/workflows/build-er-formatted-review.yml). Prior ER review archive and readback remain immutable. Author list, affiliations, correspondence, conflict and funding declarations, related-paper disclosure, attendance/invitation, data rights and actual archive access all remain pending.
