@@ -1,4 +1,4 @@
-> **7 December 2026 — paired A/B allocation candidate.** This full author-review variant integrates previously archived composition prediction from island PR382 Appendix S11.2–5 and historical B results. Not submitted or rendered; original B source `9dacd5196dddec6d5df4fee9520ed44c16250a3c` and PR382 package remain intact. All estimates and adverse outcomes retain their original scope.
+> **7 December 2026 — paired A/B allocation candidate.** This full author-review variant integrates previously archived composition prediction from island PR382 Appendix S11.2–5 and historical B results. The original five-figure version was rendered and independently read back on 7 December. The 8 December citation-corrected candidate remains author-review only; original B source `9dacd5196dddec6d5df4fee9520ed44c16250a3c` and PR382 package remain intact. All estimates and adverse outcomes retain their original scope.
 
 # Joint trait structure and the representation of floral repertoires in island floras
 

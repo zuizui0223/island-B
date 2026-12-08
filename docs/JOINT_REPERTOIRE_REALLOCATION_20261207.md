@@ -10,3 +10,7 @@ Author-directed editorial candidate, not submission approval. B moves from a rar
 ### Further audited historical results now in the main text
 
 The earlier systematic-distance symmetry–depth residual +.012962 (Holm .028, conditional and native/High-limited) and northern excess MI/tropical marginal Q slopes are explicitly reported under Results 6 with their failed stricter reference tests. These are the original values in the [detailed evidence appendix](../manuscript/DETAILED_RESULTS_EVIDENCE_APPENDIX.md), not new fits or independent confirmations. Original Notes S1–S13 are text-identical in the new SI; only Note S14 and navigation are added. Older genus forecasts and unsupported higher-dimensional and functional-calibration analyses remain explanatory/limiting evidence, not an additional publication.
+
+## 7–8 December package and citation status (superseding earlier pending-render statements)
+
+The original 7 December candidate was built successfully ([package](https://github.com/zuizui0223/island-B/actions/runs/47773898015/artifacts/16038598528)) and independently read back ([run](https://github.com/zuizui0223/island-B/actions/runs/47783576756)); no numeric table or figure changed in the 8 December editorial citation correction. The [close-out decision](SUBMISSION_CLOSEOUT_20261208.md) reconciles the Wang dataset mirror and DOI and sets the remaining reviewer-access/author gates. A new render/readback is required for the revised text, not a biological refit. Original archives are immutable. No author proof, release or submission.

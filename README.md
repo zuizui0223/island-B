@@ -1,10 +1,12 @@
-# Island-B — rare floral trait combinations in island floras
+# Island-B — joint floral trait repertoires in island floras
 
-> **7 December author-directed reallocation candidate:** [joint-repertoire manuscript](manuscript/MANUSCRIPT_JOINT_REPERTOIRE_20261207.md), [SI](manuscript/SUPPLEMENTARY_INFORMATION_JOINT_REPERTOIRE_20261207.md), [five-figure captions](manuscript/FIGURE_CAPTIONS_JOINT_REPERTOIRE_20261207.md), [allocation receipt](docs/JOINT_REPERTOIRE_REALLOCATION_20261207.md). General matched-marginal composition prediction from island PR382 is now an Article B retrospective main result; the previous verified focused package remains immutable. New rendering/author proof pending.
+> **7 December author-directed reallocation candidate:** [joint-repertoire manuscript](manuscript/MANUSCRIPT_JOINT_REPERTOIRE_20261207.md), [SI](manuscript/SUPPLEMENTARY_INFORMATION_JOINT_REPERTOIRE_20261207.md), [five-figure captions](manuscript/FIGURE_CAPTIONS_JOINT_REPERTOIRE_20261207.md), [allocation receipt](docs/JOINT_REPERTOIRE_REALLOCATION_20261207.md). General matched-marginal composition prediction from island PR382 is now an Article B retrospective main result; the previous verified focused package remains immutable. The original five-figure package was built and independently read back on 7 December; the 8 December citation correction requires its own verified render. Author proof remains pending.
 
 **Canonical workspace for Article B, migrated 1 December 2026.** This is a distinct plant-side study, not an additional FD visitor-morphology paper.
 
-Working title: *Taxonomic composition and the representation of rare floral trait combinations in island floras*.
+Working title: *Joint trait structure and the representation of floral repertoires in island floras*.
+
+**8 December submission close-out:** [scientific claim lock, source-citation reconciliation, reviewer-access plan and author decisions](docs/SUBMISSION_CLOSEOUT_20261208.md). Wang symmetry dataset DOI, mirror and archived file digest now reconcile; other original-source and access gates remain blocked. No submission or release.
 
 ## Latest completed check — 7 December 2026
 
@@ -32,7 +34,9 @@ How do the representation of rare floral trait combinations and floral trait rep
 
 ## Start here
 
-- [Author-review manuscript](manuscript/MANUSCRIPT_AUTHOR_REVIEW.md) — current author-review derivative of [island #376](https://github.com/zuizui0223/island/pull/376).
+- [Current five-figure joint-repertoire manuscript](manuscript/MANUSCRIPT_JOINT_REPERTOIRE_20261207.md), [SI](manuscript/SUPPLEMENTARY_INFORMATION_JOINT_REPERTOIRE_20261207.md), [captions](manuscript/FIGURE_CAPTIONS_JOINT_REPERTOIRE_20261207.md) — current editorial candidate.
+- [Verified 7 December package](https://github.com/zuizui0223/island-B/actions/runs/47773898015/artifacts/16038598528) and [readback](https://github.com/zuizui0223/island-B/actions/runs/47783576756) — pinned previous candidate, not the new correction.
+- [Earlier four-figure author-review manuscript](manuscript/MANUSCRIPT_AUTHOR_REVIEW.md) — preserved author-review derivative of [island #376](https://github.com/zuizui0223/island/pull/376).
 - [Supporting information, 13 notes and 20 source-verified tables](manuscript/SUPPLEMENTARY_INFORMATION_AUTHOR_REVIEW.md) — [table provenance](provenance/FOCUSED_SI_TABLE_MAP_20261205.json).
 - [Author-date reference metadata](provenance/B_REFERENCE_METADATA_20261205.json) and [data accessibility / rights gate](docs/B_DATA_ACCESSIBILITY_GATE_20261205.md) — 16 literature and six source citation records verified; acquisition-wide GBIF DOI attribution and mainland GIFT bibliography linkage verified; exact record-level, original trait and island-origin provenance remain open.
 - [Literature and novelty audit](docs/LITERATURE_NOVELTY_AUDIT_20261205.md) — targeted comparison with 17 prior studies/reviews, including the 2026 global trait-spectrum study.
