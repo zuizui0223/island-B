@@ -1,0 +1,366 @@
+{
+  "all": {
+    "atomic_state_pointer": {
+      "all_three_species": 2029,
+      "by_trait": {
+        "floral_form": 2093,
+        "floral_symmetry": 2186,
+        "flower_primary_color": 2184
+      },
+      "cells": 6463
+    },
+    "atomic_state_quality_pointer": {
+      "all_three_species": 1657,
+      "by_trait": {
+        "floral_form": 1696,
+        "floral_symmetry": 2152,
+        "flower_primary_color": 2155
+      },
+      "cells": 6003
+    },
+    "both_state_quality": {
+      "all_three_species": 711,
+      "by_trait": {
+        "floral_form": 1194,
+        "floral_symmetry": 1244,
+        "flower_primary_color": 2142
+      },
+      "cells": 4580
+    },
+    "both_state_quality_disjoint_lineage_tokens": {
+      "all_three_species": 0,
+      "by_trait": {
+        "floral_form": 0,
+        "floral_symmetry": 0,
+        "flower_primary_color": 0
+      },
+      "cells": 0
+    },
+    "both_state_quality_shared_exact_lineage_token": {
+      "all_three_species": 711,
+      "by_trait": {
+        "floral_form": 1194,
+        "floral_symmetry": 1244,
+        "flower_primary_color": 2142
+      },
+      "cells": 4580
+    },
+    "either_state_pointer": {
+      "all_three_species": 2030,
+      "by_trait": {
+        "floral_form": 2094,
+        "floral_symmetry": 2186,
+        "flower_primary_color": 2189
+      },
+      "cells": 6469
+    },
+    "either_state_quality_pointer": {
+      "all_three_species": 1658,
+      "by_trait": {
+        "floral_form": 1697,
+        "floral_symmetry": 2173,
+        "flower_primary_color": 2155
+      },
+      "cells": 6025
+    },
+    "historical_locator_or_later_state_pointer": {
+      "all_three_species": 2044,
+      "by_trait": {
+        "floral_form": 2102,
+        "floral_symmetry": 2190,
+        "flower_primary_color": 2191
+      },
+      "cells": 6483
+    },
+    "historical_locator_or_later_state_quality_pointer": {
+      "all_three_species": 2019,
+      "by_trait": {
+        "floral_form": 2083,
+        "floral_symmetry": 2188,
+        "flower_primary_color": 2157
+      },
+      "cells": 6428
+    },
+    "snapshot_state_pointer": {
+      "all_three_species": 1520,
+      "by_trait": {
+        "floral_form": 1615,
+        "floral_symmetry": 2120,
+        "flower_primary_color": 2174
+      },
+      "cells": 5909
+    },
+    "snapshot_state_quality_pointer": {
+      "all_three_species": 712,
+      "by_trait": {
+        "floral_form": 1195,
+        "floral_symmetry": 1265,
+        "flower_primary_color": 2142
+      },
+      "cells": 4602
+    }
+  },
+  "archive_sha256": "b7d7f357d9d4d93062abc4671f27434725f6e0da07c48c1c574c2b601c64f999",
+  "archived_later_review": {
+    "all_archived_records": 326,
+    "also_quality_match": {
+      "all_three_species": 0,
+      "by_trait": {
+        "floral_form": 0,
+        "floral_symmetry": 0,
+        "flower_primary_color": 0
+      },
+      "cells": 0
+    },
+    "excluded_focal_records_by_reason": {},
+    "floral_records": 69,
+    "focal_floral_rows": 0,
+    "lineage_token_match_to_later_state": {
+      "all_three_species": 0,
+      "by_trait": {
+        "floral_form": 0,
+        "floral_symmetry": 0,
+        "flower_primary_color": 0
+      },
+      "cells": 0
+    },
+    "matching_cited_rows": 0,
+    "matching_cited_unique_cells": {
+      "all_three_species": 0,
+      "by_trait": {
+        "floral_form": 0,
+        "floral_symmetry": 0,
+        "flower_primary_color": 0
+      },
+      "cells": 0
+    },
+    "new_to_historical_locator_tier": {
+      "all_three_species": 0,
+      "by_trait": {
+        "floral_form": 0,
+        "floral_symmetry": 0,
+        "flower_primary_color": 0
+      },
+      "cells": 0
+    }
+  },
+  "historical_commit": "82ea5608a70d9b76ff9619f66dc5cbaaa4f2573b",
+  "limits": "Later representations share a source campaign; matching tokens are retrieval leads, not verified historical selections, independent evidence, current source access or rights. Archived reviews are recorded decisions, not fresh source or human verification. No frozen values changed.",
+  "missing_original_locator": {
+    "atomic_state_pointer": {
+      "all_three_species": 364,
+      "by_trait": {
+        "floral_form": 1263,
+        "floral_symmetry": 920,
+        "flower_primary_color": 1424
+      },
+      "cells": 3607
+    },
+    "atomic_state_quality_pointer": {
+      "all_three_species": 358,
+      "by_trait": {
+        "floral_form": 1244,
+        "floral_symmetry": 897,
+        "flower_primary_color": 1395
+      },
+      "cells": 3536
+    },
+    "both_state_quality_disjoint_lineage_tokens": {
+      "all_three_species": 0,
+      "by_trait": {
+        "floral_form": 0,
+        "floral_symmetry": 0,
+        "flower_primary_color": 0
+      },
+      "cells": 0
+    },
+    "both_state_quality_shared_exact_lineage_token": {
+      "all_three_species": 308,
+      "by_trait": {
+        "floral_form": 764,
+        "floral_symmetry": 798,
+        "flower_primary_color": 1382
+      },
+      "cells": 2944
+    },
+    "either_state_pointer": {
+      "all_three_species": 364,
+      "by_trait": {
+        "floral_form": 1263,
+        "floral_symmetry": 920,
+        "flower_primary_color": 1429
+      },
+      "cells": 3612
+    },
+    "either_state_quality_pointer": {
+      "all_three_species": 358,
+      "by_trait": {
+        "floral_form": 1244,
+        "floral_symmetry": 918,
+        "flower_primary_color": 1395
+      },
+      "cells": 3557
+    },
+    "historical_legacy_state_only_candidates_before_exclusions": {
+      "all_three_species": 0,
+      "by_trait": {
+        "floral_form": 2,
+        "floral_symmetry": 211,
+        "flower_primary_color": 4
+      },
+      "cells": 217
+    },
+    "lineage_family_cell_counts_overlapping": {
+      "baseflor": 100,
+      "bhl": 56,
+      "biolflor": 559,
+      "bsdb-trait-original": 30,
+      "citation": 81,
+      "dataset": 325,
+      "doi": 2,
+      "ecoflora": 77,
+      "efloras": 35,
+      "efloras-treatment": 136,
+      "floraweb": 46,
+      "florml-content": 3,
+      "glopl-burns-trait-compilation": 29,
+      "official-species-profile": 2,
+      "origin": 172,
+      "other": 1,
+      "pladias": 1609,
+      "plantnet-text": 38,
+      "provider-treatment": 29,
+      "provider_treatment": 70,
+      "rothmaler": 19,
+      "url": 2037
+    },
+    "priority_partition": {
+      "archived_later_cited_review_matches_state": {
+        "all_three_species": 0,
+        "by_trait": {
+          "floral_form": 0,
+          "floral_symmetry": 0,
+          "flower_primary_color": 0
+        },
+        "cells": 0
+      },
+      "both_ledgers_exact_state_quality_shared_token": {
+        "all_three_species": 308,
+        "by_trait": {
+          "floral_form": 764,
+          "floral_symmetry": 798,
+          "flower_primary_color": 1382
+        },
+        "cells": 2944
+      },
+      "no_exact_state_pointer_or_review_record": {
+        "all_three_species": 4,
+        "by_trait": {
+          "floral_form": 132,
+          "floral_symmetry": 44,
+          "flower_primary_color": 43
+        },
+        "cells": 219
+      },
+      "one_or_more_exact_state_quality_pointer": {
+        "all_three_species": 0,
+        "by_trait": {
+          "floral_form": 480,
+          "floral_symmetry": 120,
+          "flower_primary_color": 13
+        },
+        "cells": 613
+      },
+      "state_only_pointer_quality_differs": {
+        "all_three_species": 0,
+        "by_trait": {
+          "floral_form": 19,
+          "floral_symmetry": 2,
+          "flower_primary_color": 34
+        },
+        "cells": 55
+      }
+    },
+    "snapshot_additional_state_pointer": {
+      "all_three_species": 0,
+      "by_trait": {
+        "floral_form": 0,
+        "floral_symmetry": 0,
+        "flower_primary_color": 5
+      },
+      "cells": 5
+    },
+    "snapshot_additional_state_quality_pointer": {
+      "all_three_species": 0,
+      "by_trait": {
+        "floral_form": 0,
+        "floral_symmetry": 21,
+        "flower_primary_color": 0
+      },
+      "cells": 21
+    },
+    "snapshot_state_pointer": {
+      "all_three_species": 316,
+      "by_trait": {
+        "floral_form": 789,
+        "floral_symmetry": 854,
+        "flower_primary_color": 1414
+      },
+      "cells": 3057
+    },
+    "snapshot_state_quality_pointer": {
+      "all_three_species": 308,
+      "by_trait": {
+        "floral_form": 764,
+        "floral_symmetry": 819,
+        "flower_primary_color": 1382
+      },
+      "cells": 2965
+    },
+    "with_explicit_url_or_doi_among_state_matches": {
+      "all_three_species": 72,
+      "by_trait": {
+        "floral_form": 973,
+        "floral_symmetry": 225,
+        "flower_primary_color": 840
+      },
+      "cells": 2038
+    }
+  },
+  "new_biological_fits": 0,
+  "new_original_selected_lineage_cells_certified": 0,
+  "new_redistribution_permission_cells_certified": 0,
+  "new_trait_labels": 0,
+  "original_locator_cells": {
+    "all_three_species": 339,
+    "by_trait": {
+      "floral_form": 839,
+      "floral_symmetry": 1270,
+      "flower_primary_color": 762
+    },
+    "cells": 2871
+  },
+  "original_locator_receipt_reproduced": true,
+  "original_no_locator_cells": {
+    "all_three_species": 486,
+    "by_trait": {
+      "floral_form": 1395,
+      "floral_symmetry": 964,
+      "flower_primary_color": 1472
+    },
+    "cells": 3831
+  },
+  "private_queue_created": true,
+  "private_queue_rows": 3831,
+  "protected_identifiers_exported": false,
+  "reference_cells": 6702,
+  "reference_species": 2234,
+  "snapshot_source_run": 34191508045,
+  "source_members_sha256": {
+    "snapshot/chapter1_trait_ledger_direct_only.csv.gz": "d7d6a0372ce7f3ebe958047a222ae0504f01564e364f93bab360273235c6661b",
+    "snapshot/chapter1_trait_snapshot_manifest.json": "5b683a4c4e1b1850663a4e48b152be9d07c72e514ca9576f7406df40d7aabf1f",
+    "trait-source/direct_species_trait_ledger.csv.gz": "7e86170218814abe2845da9a0282aecfdc930819b9d0c439bae8df4a0679c577",
+    "trait-source/reviewed_source_records.json": "ebb93a575a53f85bfb43f60b73431f7a3467b4ba43fe3c84620fedaaf0998499"
+  },
+  "source_representation_is_not_independent_replication": true
+}
