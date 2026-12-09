@@ -77,3 +77,7 @@ The Wang floral symmetry file in the transferred prediction appendix has its dat
 ## 9 December — targeted registry citation recovery closed
 
 [Verified close-out](GBIF_REGISTRY_CITATION_GAPS_20261208.md) and [aggregate receipt](../provenance/GBIF_REGISTRY_READBACK_20261209.json): independent readback passed; 1,003 of 1,004 missing-citation keys have current exact-identity candidates. Of 2,963 keys, 1,956 historical unique, 1,001 unflagged current candidates, two deleted/duplicate status-review candidates, three historical variants and one DOI disagreement. No historical citation overwrite, historical record-license certification, B-specific retained-record attribution, rights clearance or submission. Close campaign-level citation recovery; do not rerun the census. Original floral-trait selected-source recovery remains the next gate.
+
+## 9 December — original trait tier intersection blocked by expired archive
+
+[Custody checkpoint](B_TRAIT_TIER_OVERLAP_CUSTODY_20261209.md): the prior candidate tiers cannot be added. Exact overlap implementation stopped before calculation because the original Actions archive returned HTTP 404. Matching private split backup metadata and manifest are verified; owner-local restore launcher synthetic CI passed. Actual source bytes and aggregate overlap remain to be verified in the authorized local environment. No new trait selection, biological fit, or rights clearance.
