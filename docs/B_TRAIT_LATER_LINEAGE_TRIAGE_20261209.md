@@ -51,3 +51,7 @@ Prioritize source verification of the explicit URL/DOI leads and resolving struc
 ## Subsequent feature-specific correction
 
 The [Pladias feature audit](B_PLADIAS_FEATURE_SCOPE_20261209.md) shows that later snapshot source tokens can be inherited from other traits: 926 mixed-feature and 21 unrelated-feature-only cells in its 1,609-cell family scope. The atomic ledger has 1,588 matching state/quality and trait-specific features, zero unrelated Pladias features. All 21 other-feature-only cells have alternative-family pointers, not certified sources. The 6,483-cell broad union above remains a retrieval diagnostic only; it is not a count of trait-specific or verified source citations. Prioritize atomic, feature-specific evidence and actual statements. No frozen label changed.
+
+## BIOLFLOR/FloraWeb feature check
+
+The [BIOLFLOR audit](B_BIOLFLOR_FEATURE_SCOPE_20261209.md) independently confirms the snapshot inheritance problem: of 559 family-pointer cells, only 80 are atomic form candidates, while 479 symmetry cells have a form token inherited in the snapshot. Source-specific verification should start with atomic pointers, not the merged snapshot. The earlier aggregate gives a historical-plus-atomic-only state-pointer union of 6,478 and state-and-quality union of 6,407; these remain retrieval leads, not source evidence or rights. No raw historical source file or current species-page values were obtained in this follow-up.

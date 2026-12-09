@@ -1,0 +1,106 @@
+{
+  "archive_sha256": "b7d7f357d9d4d93062abc4671f27434725f6e0da07c48c1c574c2b601c64f999",
+  "atomic_form_by_frozen_category": {
+    "bell_campanulate": 16,
+    "bilabiate": 31,
+    "composite_head": 2,
+    "funnel_trumpet": 4,
+    "open_radial": 23,
+    "papilionaceous": 1,
+    "salverform": 3
+  },
+  "atomic_form_cells": 80,
+  "biolflor_only_family_cells": 4,
+  "by_trait": {
+    "floral_form": {
+      "by_token_kind": {
+        "blumentyp_nach_kugler_1970": 78,
+        "floral_form": 2
+      },
+      "form_feature_and_quality": 61,
+      "form_feature_candidate": 80,
+      "other_trait_and_quality": 0,
+      "other_trait_only": 0,
+      "provider_pointer": 80
+    },
+    "floral_symmetry": {
+      "by_token_kind": {
+        "blumentyp_nach_kugler_1970": 472,
+        "floral_form": 7
+      },
+      "form_feature_and_quality": 0,
+      "form_feature_candidate": 0,
+      "other_trait_and_quality": 479,
+      "other_trait_only": 479,
+      "provider_pointer": 479
+    },
+    "flower_primary_color": {
+      "by_token_kind": {},
+      "form_feature_and_quality": 0,
+      "form_feature_candidate": 0,
+      "other_trait_and_quality": 0,
+      "other_trait_only": 0,
+      "provider_pointer": 0
+    }
+  },
+  "combined": {
+    "by_token_kind": {
+      "blumentyp_nach_kugler_1970": 550,
+      "floral_form": 9
+    },
+    "form_feature_and_quality": 61,
+    "form_feature_candidate": 80,
+    "other_trait_and_quality": 479,
+    "other_trait_only": 479,
+    "provider_pointer": 559
+  },
+  "complement_cells": 3831,
+  "distinct_accepted_species_hashes": 8,
+  "distinct_floraweb_name_use_ids": 489,
+  "form_cells_biolflor_only_family": 4,
+  "form_explicit_kugler_token_cells": 78,
+  "form_generic_alias_only_cells": 2,
+  "form_hash_only_cells": 2,
+  "form_numeric_locator_cells": 78,
+  "historical_importer_git_blob": "934c9b6e1b04dd9f447fbaf0f95e98360b2710e2",
+  "historical_locator_cells": 2871,
+  "historical_mapping_scope": "Kugler flower type -> floral_form only; functional display categories not necessarily individual corolla morphology; generic alias needs raw source verification",
+  "member_sha256": {
+    "snapshot/chapter1_trait_ledger_direct_only.csv.gz": "d7d6a0372ce7f3ebe958047a222ae0504f01564e364f93bab360273235c6661b",
+    "trait-source/direct_species_trait_ledger.csv.gz": "7e86170218814abe2845da9a0282aecfdc930819b9d0c439bae8df4a0679c577"
+  },
+  "new_biological_fits": 0,
+  "new_trait_labels": 0,
+  "original_selected_lineage_cells_certified": 0,
+  "other_trait_without_alternative_family": 0,
+  "protected_identifiers_exported": false,
+  "redistribution_permission_cells_certified": 0,
+  "reference_cells": 6702,
+  "representation_counts": {
+    "snapshot/chapter1_trait_ledger_direct_only.csv.gz": {
+      "by_token_kind": {
+        "blumentyp_nach_kugler_1970": 550,
+        "floral_form": 9
+      },
+      "form_feature_and_quality": 61,
+      "form_feature_candidate": 80,
+      "other_trait_and_quality": 452,
+      "other_trait_only": 479,
+      "provider_pointer": 559
+    },
+    "trait-source/direct_species_trait_ledger.csv.gz": {
+      "by_token_kind": {
+        "blumentyp_nach_kugler_1970": 78,
+        "floral_form": 2
+      },
+      "form_feature_and_quality": 61,
+      "form_feature_candidate": 80,
+      "other_trait_and_quality": 0,
+      "other_trait_only": 0,
+      "provider_pointer": 80
+    }
+  },
+  "scope_cells": 559,
+  "scope_species": 497,
+  "snapshot_only_form_cells": 0
+}
