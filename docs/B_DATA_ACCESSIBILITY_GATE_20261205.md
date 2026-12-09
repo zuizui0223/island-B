@@ -109,3 +109,7 @@ The Wang floral symmetry file in the transferred prediction appendix has its dat
 ## 9 December — bounded reference-only head-coding sensitivity
 
 [Actual counterfactual reference check](B_HEAD_REFERENCE_SENSITIVITY_20261209.md): all 100 profiles remain exactly present after recoding the 67 candidate form alternatives on a copy. Genus rarity bin changes 37→36 rare, 11 common unchanged; 18 species change genus-count bin. No frozen labels or island-level estimates changed. Original effect robustness remains untested. This is a coding diagnostic, not a source-permission or adjudication result.
+
+## 9 December — paired island-level head-coding sensitivity completed
+
+[Actual paired sensitivity and replay receipt](B_HEAD_ISLAND_SENSITIVITY_20261209.md): 67 temporary recodes, 927 matched 15-genus recorded-flora pairs, 72 raw estimate/interval sets exactly equal to the archived result; 72 adjusted sets numerically equivalent within a documented post-diagnosis 1e-6 proportion tolerance (max 7.55e-7). Strict 1e-10 full replay did not pass; exact numerical cause not isolated. Tropical and northern midlatitude radius-one deficits persist for both bin definitions and both cluster schemes; south attenuates and remains uncertain. No accepted trait correction or new rights; frozen manuscript results preserved. No same-input repetition needed.

@@ -1,0 +1,943 @@
+{
+  "all_five_member_hashes_verified": true,
+  "array_schema": [
+    "estimate",
+    "lower_95",
+    "upper_95"
+  ],
+  "baseline_replay": {
+    "mc_adjusted": {
+      "max_abs_error": 7.546375806848082e-07,
+      "point_max_abs_error": 2.2851911699733884e-07,
+      "sets": 72
+    },
+    "raw": {
+      "max_abs_error": 0.0,
+      "point_max_abs_error": 0.0,
+      "sets": 72
+    }
+  },
+  "bootstrap_draws": 1999,
+  "counterfactual_form_changes": 67,
+  "current_environment": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "python": "3.13.5"
+  },
+  "draws_per_seed": 1000,
+  "eligible_islands": 928,
+  "fixed_bins": {
+    "genera": {
+      "common": 11,
+      "middle": 52,
+      "rare": 37
+    },
+    "species": {
+      "common": 25,
+      "middle": 46,
+      "rare": 29
+    }
+  },
+  "fixed_profile_set": 100,
+  "full_compact_sha256": "6950ea34684122886122f8f7543466b8501988c37526431e78cf249dff6edae9",
+  "historical_environment": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "python": "3.11"
+  },
+  "input_archive_sha256": "b7d7f357d9d4d93062abc4671f27434725f6e0da07c48c1c574c2b601c64f999",
+  "matched_pairs": 927,
+  "mc_adjusted_tolerance_post_diagnosis": 1e-06,
+  "n_genera_per_side": 15,
+  "new_adjudicated_labels": 0,
+  "original_traits_changed": 0,
+  "paired_common_random_draws": true,
+  "panels": [
+    {
+      "definitions": [],
+      "estimable": false,
+      "region": "northern_high_latitude",
+      "support": {
+        "blocks": 7,
+        "islands": 53,
+        "sources": 3
+      }
+    },
+    {
+      "definitions": [
+        {
+          "adjusted_gap": {
+            "frozen": {
+              "block": [
+                0.012997,
+                -0.952295,
+                0.942069
+              ],
+              "source": [
+                -0.565136,
+                -1.336493,
+                0.213488
+              ]
+            },
+            "head_fixed_bins": {
+              "block": [
+                1.288784,
+                0.248921,
+                2.344325
+              ],
+              "source": [
+                0.969991,
+                0.118612,
+                1.820176
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                -0.120272,
+                -1.073294,
+                0.767391
+              ],
+              "source": [
+                -0.698439,
+                -1.466975,
+                0.044728
+              ]
+            }
+          },
+          "paired_adjusted_change": {
+            "head_fixed_bins": {
+              "block": [
+                1.275787,
+                0.696235,
+                1.864237
+              ],
+              "source": [
+                1.535126,
+                1.083134,
+                1.997887
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                -0.133269,
+                -0.364154,
+                0.115717
+              ],
+              "source": [
+                -0.133303,
+                -0.320756,
+                0.03963
+              ]
+            }
+          },
+          "radius": 0,
+          "rarity": "species"
+        },
+        {
+          "adjusted_gap": {
+            "frozen": {
+              "block": [
+                -2.626808,
+                -4.244264,
+                -1.089389
+              ],
+              "source": [
+                -2.441878,
+                -3.791379,
+                -1.122739
+              ]
+            },
+            "head_fixed_bins": {
+              "block": [
+                -2.382306,
+                -3.811543,
+                -0.966994
+              ],
+              "source": [
+                -2.244853,
+                -3.46514,
+                -1.039365
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                -2.582644,
+                -4.060813,
+                -1.102091
+              ],
+              "source": [
+                -2.547219,
+                -3.808359,
+                -1.299986
+              ]
+            }
+          },
+          "paired_adjusted_change": {
+            "head_fixed_bins": {
+              "block": [
+                0.244502,
+                -0.054495,
+                0.536424
+              ],
+              "source": [
+                0.197025,
+                -0.062601,
+                0.489186
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                0.044164,
+                -0.234779,
+                0.317762
+              ],
+              "source": [
+                -0.105341,
+                -0.334646,
+                0.151827
+              ]
+            }
+          },
+          "radius": 1,
+          "rarity": "species"
+        },
+        {
+          "adjusted_gap": {
+            "frozen": {
+              "block": [
+                1.208706,
+                -0.631393,
+                3.037969
+              ],
+              "source": [
+                1.142409,
+                -0.311981,
+                2.698583
+              ]
+            },
+            "head_fixed_bins": {
+              "block": [
+                2.170452,
+                0.342683,
+                4.188403
+              ],
+              "source": [
+                2.425533,
+                0.774621,
+                4.229481
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                1.670457,
+                -0.122889,
+                3.609702
+              ],
+              "source": [
+                1.774791,
+                0.224913,
+                3.494571
+              ]
+            }
+          },
+          "paired_adjusted_change": {
+            "head_fixed_bins": {
+              "block": [
+                0.961746,
+                0.421621,
+                1.5693
+              ],
+              "source": [
+                1.283124,
+                0.723155,
+                1.89238
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                0.461751,
+                -0.002715,
+                0.975881
+              ],
+              "source": [
+                0.632382,
+                0.14476,
+                1.170892
+              ]
+            }
+          },
+          "radius": 0,
+          "rarity": "genera"
+        },
+        {
+          "adjusted_gap": {
+            "frozen": {
+              "block": [
+                -3.666391,
+                -5.217523,
+                -2.184132
+              ],
+              "source": [
+                -2.93087,
+                -4.295993,
+                -1.623391
+              ]
+            },
+            "head_fixed_bins": {
+              "block": [
+                -3.513156,
+                -4.982203,
+                -2.068344
+              ],
+              "source": [
+                -2.991399,
+                -4.266272,
+                -1.739296
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                -3.612031,
+                -5.11779,
+                -2.16972
+              ],
+              "source": [
+                -3.132002,
+                -4.429088,
+                -1.847227
+              ]
+            }
+          },
+          "paired_adjusted_change": {
+            "head_fixed_bins": {
+              "block": [
+                0.153235,
+                -0.103707,
+                0.419532
+              ],
+              "source": [
+                -0.060529,
+                -0.280945,
+                0.187109
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                0.05436,
+                -0.198953,
+                0.314742
+              ],
+              "source": [
+                -0.201132,
+                -0.418059,
+                0.034733
+              ]
+            }
+          },
+          "radius": 1,
+          "rarity": "genera"
+        }
+      ],
+      "estimable": true,
+      "region": "northern_midlatitude",
+      "support": {
+        "blocks": 52,
+        "islands": 742,
+        "sources": 65
+      }
+    },
+    {
+      "definitions": [
+        {
+          "adjusted_gap": {
+            "frozen": {
+              "block": [
+                0.700085,
+                -1.154036,
+                2.776757
+              ],
+              "source": [
+                0.138663,
+                -1.865163,
+                2.235816
+              ]
+            },
+            "head_fixed_bins": {
+              "block": [
+                4.873719,
+                2.88396,
+                7.169688
+              ],
+              "source": [
+                4.138518,
+                2.233991,
+                6.332978
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                -0.796253,
+                -2.335281,
+                0.865281
+              ],
+              "source": [
+                -1.324746,
+                -3.050725,
+                0.476359
+              ]
+            }
+          },
+          "paired_adjusted_change": {
+            "head_fixed_bins": {
+              "block": [
+                4.173635,
+                3.614955,
+                4.685485
+              ],
+              "source": [
+                3.999855,
+                3.248728,
+                4.659451
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                -1.496338,
+                -1.980462,
+                -1.004836
+              ],
+              "source": [
+                -1.463409,
+                -1.855976,
+                -1.055153
+              ]
+            }
+          },
+          "radius": 0,
+          "rarity": "species"
+        },
+        {
+          "adjusted_gap": {
+            "frozen": {
+              "block": [
+                -1.205357,
+                -3.824287,
+                1.405938
+              ],
+              "source": [
+                -1.266939,
+                -3.735249,
+                1.135778
+              ]
+            },
+            "head_fixed_bins": {
+              "block": [
+                -0.215793,
+                -2.802491,
+                2.436666
+              ],
+              "source": [
+                -0.292743,
+                -2.797089,
+                2.189999
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                -0.687319,
+                -3.361993,
+                2.033701
+              ],
+              "source": [
+                -0.846251,
+                -3.402856,
+                1.641552
+              ]
+            }
+          },
+          "paired_adjusted_change": {
+            "head_fixed_bins": {
+              "block": [
+                0.989564,
+                0.596458,
+                1.424306
+              ],
+              "source": [
+                0.974197,
+                0.525857,
+                1.519941
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                0.518038,
+                0.167299,
+                0.846787
+              ],
+              "source": [
+                0.420688,
+                0.058754,
+                0.785563
+              ]
+            }
+          },
+          "radius": 1,
+          "rarity": "species"
+        },
+        {
+          "adjusted_gap": {
+            "frozen": {
+              "block": [
+                2.829262,
+                -1.104752,
+                7.647378
+              ],
+              "source": [
+                2.394857,
+                -2.405533,
+                8.308974
+              ]
+            },
+            "head_fixed_bins": {
+              "block": [
+                5.639906,
+                1.33265,
+                11.267645
+              ],
+              "source": [
+                5.300919,
+                -0.164054,
+                12.326614
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                3.866853,
+                -0.381803,
+                9.372539
+              ],
+              "source": [
+                3.58733,
+                -1.819758,
+                10.438751
+              ]
+            }
+          },
+          "paired_adjusted_change": {
+            "head_fixed_bins": {
+              "block": [
+                2.810644,
+                1.911097,
+                3.9209
+              ],
+              "source": [
+                2.906062,
+                1.887261,
+                4.145504
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                1.037591,
+                0.189873,
+                2.038401
+              ],
+              "source": [
+                1.192473,
+                0.259045,
+                2.327418
+              ]
+            }
+          },
+          "radius": 0,
+          "rarity": "genera"
+        },
+        {
+          "adjusted_gap": {
+            "frozen": {
+              "block": [
+                -1.140732,
+                -3.520981,
+                1.068589
+              ],
+              "source": [
+                -2.241173,
+                -4.491508,
+                0.022375
+              ]
+            },
+            "head_fixed_bins": {
+              "block": [
+                -0.521588,
+                -2.732726,
+                1.589758
+              ],
+              "source": [
+                -1.638652,
+                -3.685279,
+                0.487535
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                -0.679188,
+                -3.006805,
+                1.515232
+              ],
+              "source": [
+                -1.852343,
+                -4.05002,
+                0.386483
+              ]
+            }
+          },
+          "paired_adjusted_change": {
+            "head_fixed_bins": {
+              "block": [
+                0.619143,
+                0.351208,
+                0.955321
+              ],
+              "source": [
+                0.602521,
+                0.308931,
+                0.947706
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                0.461543,
+                0.21278,
+                0.739568
+              ],
+              "source": [
+                0.38883,
+                0.137121,
+                0.668286
+              ]
+            }
+          },
+          "radius": 1,
+          "rarity": "genera"
+        }
+      ],
+      "estimable": true,
+      "region": "southern_extratropical",
+      "support": {
+        "blocks": 13,
+        "islands": 26,
+        "sources": 11
+      }
+    },
+    {
+      "definitions": [
+        {
+          "adjusted_gap": {
+            "frozen": {
+              "block": [
+                -0.88826,
+                -1.833379,
+                0.063431
+              ],
+              "source": [
+                -0.909611,
+                -2.078096,
+                0.145624
+              ]
+            },
+            "head_fixed_bins": {
+              "block": [
+                -0.154562,
+                -1.136591,
+                0.814296
+              ],
+              "source": [
+                -0.205456,
+                -1.426464,
+                0.869891
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                -0.94845,
+                -1.76973,
+                -0.131199
+              ],
+              "source": [
+                -0.843366,
+                -1.800044,
+                -0.003956
+              ]
+            }
+          },
+          "paired_adjusted_change": {
+            "head_fixed_bins": {
+              "block": [
+                0.733698,
+                0.306753,
+                1.196981
+              ],
+              "source": [
+                0.704155,
+                0.224818,
+                1.217429
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                -0.06019,
+                -0.372625,
+                0.268398
+              ],
+              "source": [
+                0.066245,
+                -0.300901,
+                0.485401
+              ]
+            }
+          },
+          "radius": 0,
+          "rarity": "species"
+        },
+        {
+          "adjusted_gap": {
+            "frozen": {
+              "block": [
+                -3.455794,
+                -5.010632,
+                -1.679537
+              ],
+              "source": [
+                -3.454421,
+                -5.130896,
+                -1.722884
+              ]
+            },
+            "head_fixed_bins": {
+              "block": [
+                -3.275187,
+                -4.796738,
+                -1.524519
+              ],
+              "source": [
+                -3.2459,
+                -4.933632,
+                -1.558663
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                -3.484032,
+                -5.078085,
+                -1.659736
+              ],
+              "source": [
+                -3.451435,
+                -5.216167,
+                -1.649966
+              ]
+            }
+          },
+          "paired_adjusted_change": {
+            "head_fixed_bins": {
+              "block": [
+                0.180607,
+                0.002354,
+                0.379922
+              ],
+              "source": [
+                0.20852,
+                0.009748,
+                0.41085
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                -0.028238,
+                -0.282556,
+                0.226767
+              ],
+              "source": [
+                0.002986,
+                -0.309656,
+                0.314061
+              ]
+            }
+          },
+          "radius": 1,
+          "rarity": "species"
+        },
+        {
+          "adjusted_gap": {
+            "frozen": {
+              "block": [
+                -6.002681,
+                -8.106815,
+                -3.988777
+              ],
+              "source": [
+                -6.104984,
+                -8.454827,
+                -3.733124
+              ]
+            },
+            "head_fixed_bins": {
+              "block": [
+                -5.5823,
+                -7.797134,
+                -3.523678
+              ],
+              "source": [
+                -5.62869,
+                -8.069992,
+                -3.191799
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                -5.801572,
+                -7.923683,
+                -3.838635
+              ],
+              "source": [
+                -5.821014,
+                -8.164797,
+                -3.497024
+              ]
+            }
+          },
+          "paired_adjusted_change": {
+            "head_fixed_bins": {
+              "block": [
+                0.420381,
+                0.117817,
+                0.726708
+              ],
+              "source": [
+                0.476294,
+                0.168276,
+                0.800551
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                0.201109,
+                -0.024119,
+                0.465429
+              ],
+              "source": [
+                0.283969,
+                0.043425,
+                0.561023
+              ]
+            }
+          },
+          "radius": 0,
+          "rarity": "genera"
+        },
+        {
+          "adjusted_gap": {
+            "frozen": {
+              "block": [
+                -3.593868,
+                -4.985578,
+                -2.243246
+              ],
+              "source": [
+                -3.55544,
+                -5.069268,
+                -1.981329
+              ]
+            },
+            "head_fixed_bins": {
+              "block": [
+                -3.421641,
+                -4.788688,
+                -2.067637
+              ],
+              "source": [
+                -3.357205,
+                -4.873167,
+                -1.749081
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                -3.567879,
+                -4.981757,
+                -2.163181
+              ],
+              "source": [
+                -3.503244,
+                -5.063505,
+                -1.865188
+              ]
+            }
+          },
+          "paired_adjusted_change": {
+            "head_fixed_bins": {
+              "block": [
+                0.172227,
+                0.002202,
+                0.346696
+              ],
+              "source": [
+                0.198235,
+                0.012236,
+                0.379053
+              ]
+            },
+            "head_reestimated_bins": {
+              "block": [
+                0.025989,
+                -0.162577,
+                0.205819
+              ],
+              "source": [
+                0.052196,
+                -0.148688,
+                0.244288
+              ]
+            }
+          },
+          "radius": 1,
+          "rarity": "genera"
+        }
+      ],
+      "estimable": true,
+      "region": "tropical",
+      "support": {
+        "blocks": 42,
+        "islands": 106,
+        "sources": 36
+      }
+    }
+  ],
+  "prior_archive_sha256": "4f3d7f8bd0555b631bb854c0865193fd4891227929d78eafa46224aabfd4ea2f",
+  "prior_json_sha256": "9cc4ef3bb751f4f8b6c918e8840602fa13f80aa019dd280e443174196aed163e",
+  "private_queue_sha256": "dbd8d1eeba363b594ad8cddde45b9a84413f66acc1b56f34a9093850f0e54088",
+  "protected_identifiers_exported": false,
+  "raw_tolerance": 1e-10,
+  "reestimated_bins": {
+    "genera": {
+      "common": 11,
+      "middle": 53,
+      "rare": 36
+    },
+    "species": {
+      "common": 27,
+      "middle": 45,
+      "rare": 28
+    }
+  },
+  "rights_cleared": false,
+  "seeds": [
+    20261206,
+    20261207
+  ],
+  "source_aggregate_sha256": "0b5e11d34c40b4056fc8a758401a79c633b9a339f8d11dc3fbfd030e9c8d40da",
+  "species": 2234,
+  "status": "bounded_coding_sensitivity_complete_numerical_replay",
+  "strict_1e_10_full_replay_passed": false,
+  "units": "percentage points, rounded to 6 decimals; paired 95% cluster intervals"
+}
