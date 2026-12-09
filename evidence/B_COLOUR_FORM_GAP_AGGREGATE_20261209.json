@@ -1,0 +1,151 @@
+{
+  "cohort": {
+    "floral_form": {
+      "different_state": 124,
+      "multistate_contains_frozen": 0,
+      "no_later_key": 8,
+      "total": 132
+    },
+    "flower_primary_color": {
+      "different_state": 3,
+      "multistate_contains_frozen": 40,
+      "no_later_key": 0,
+      "total": 43
+    }
+  },
+  "current_review_representative": false,
+  "current_source_dispositions": {
+    "both_colours_sex_specific": 1,
+    "both_forms_different_observation_units": 1,
+    "frozen_colour_present_variable_organ_hold": 1,
+    "frozen_colour_supported_not_exclusivity": 1,
+    "frozen_colour_supported_primary_vs_marking": 1,
+    "frozen_form_supported_at_floret_scale_no_later_key": 1,
+    "later_form_supported_frozen_tubular_unverified": 1,
+    "later_head_supported_frozen_residual_underdetermined": 1
+  },
+  "form_transition_counts": [
+    {
+      "cells": 1,
+      "frozen": "bell_campanulate",
+      "later_atomic": "(missing)"
+    },
+    {
+      "cells": 3,
+      "frozen": "bell_campanulate",
+      "later_atomic": "bilabiate"
+    },
+    {
+      "cells": 5,
+      "frozen": "bell_campanulate",
+      "later_atomic": "open_radial"
+    },
+    {
+      "cells": 2,
+      "frozen": "bell_campanulate",
+      "later_atomic": "papilionaceous"
+    },
+    {
+      "cells": 1,
+      "frozen": "composite_head",
+      "later_atomic": "open_radial"
+    },
+    {
+      "cells": 6,
+      "frozen": "funnel_trumpet",
+      "later_atomic": "open_radial"
+    },
+    {
+      "cells": 4,
+      "frozen": "funnel_trumpet",
+      "later_atomic": "salverform"
+    },
+    {
+      "cells": 1,
+      "frozen": "open_radial",
+      "later_atomic": "bell_campanulate"
+    },
+    {
+      "cells": 9,
+      "frozen": "open_radial",
+      "later_atomic": "salverform"
+    },
+    {
+      "cells": 5,
+      "frozen": "other_described",
+      "later_atomic": "bilabiate"
+    },
+    {
+      "cells": 51,
+      "frozen": "other_described",
+      "later_atomic": "composite_head"
+    },
+    {
+      "cells": 1,
+      "frozen": "salverform",
+      "later_atomic": "(missing)"
+    },
+    {
+      "cells": 6,
+      "frozen": "tubular",
+      "later_atomic": "(missing)"
+    },
+    {
+      "cells": 6,
+      "frozen": "tubular",
+      "later_atomic": "bell_campanulate"
+    },
+    {
+      "cells": 3,
+      "frozen": "tubular",
+      "later_atomic": "bilabiate"
+    },
+    {
+      "cells": 16,
+      "frozen": "tubular",
+      "later_atomic": "composite_head"
+    },
+    {
+      "cells": 2,
+      "frozen": "tubular",
+      "later_atomic": "open_radial"
+    },
+    {
+      "cells": 4,
+      "frozen": "tubular",
+      "later_atomic": "papilionaceous"
+    },
+    {
+      "cells": 1,
+      "frozen": "tubular",
+      "later_atomic": "salverform"
+    },
+    {
+      "cells": 4,
+      "frozen": "urn_urceolate",
+      "later_atomic": "bell_campanulate"
+    },
+    {
+      "cells": 1,
+      "frozen": "urn_urceolate",
+      "later_atomic": "open_radial"
+    }
+  ],
+  "later_composite_head": 67,
+  "later_composite_head_by_frozen": {
+    "other_described": 51,
+    "tubular": 16
+  },
+  "new_biological_fits": 0,
+  "new_original_selected_lineage_certified": 0,
+  "new_redistribution_permission_certified": 0,
+  "new_trait_labels": 0,
+  "private_observation_receipt_sha256": "c012cb3383258f2078b2971c3ebf1a9da0d69dcc9b47f2fe66fd2846dde46bb4",
+  "private_queue_sha256": "dbd8d1eeba363b594ad8cddde45b9a84413f66acc1b56f34a9093850f0e54088",
+  "protected_identifiers_exported": false,
+  "reviewed_by_trait": {
+    "floral_form": 4,
+    "flower_primary_color": 4
+  },
+  "reviewed_current_source_cells": 8
+}
