@@ -105,3 +105,7 @@ The Wang floral symmetry file in the transferred prediction appendix has its dat
 ## 9 December — colour/form definition and source-statement review
 
 [Audit](B_COLOUR_FORM_GAP_REVIEW_20261209.md): of 175 colour/form cells without a prior exact pointer, 40/43 colour cells contain the original colour in a later multistate value; 124/132 form cells differ (67 move to composite_head) and eight lack a later key. Eight purposive current source accounts examined, including all three distinct-colour disagreements. Source-specific evidence indicates organ/sex/observation-unit distinctions; no automatic correction or representative accuracy estimate. The 32 selected old eFloras form evidence rows contain no focal matches. No new historical selected-source identity, rights, labels or biological fits; 2,871 exact historical locator candidates unchanged. A bounded alternative-coding profile sensitivity is justified but not yet run.
+
+## 9 December — bounded reference-only head-coding sensitivity
+
+[Actual counterfactual reference check](B_HEAD_REFERENCE_SENSITIVITY_20261209.md): all 100 profiles remain exactly present after recoding the 67 candidate form alternatives on a copy. Genus rarity bin changes 37→36 rare, 11 common unchanged; 18 species change genus-count bin. No frozen labels or island-level estimates changed. Original effect robustness remains untested. This is a coding diagnostic, not a source-permission or adjudication result.
