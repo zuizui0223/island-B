@@ -1,0 +1,212 @@
+{
+  "all_frozen_symmetry": {
+    "absent": 216,
+    "cells": 2234,
+    "different_state": 81,
+    "different_state_reasons": {
+      "controversial_family_definition": 13,
+      "family_precision_below_threshold": 58,
+      "insufficient_independent_family_audit": 6,
+      "selected_family_validated_species_row": 4
+    },
+    "duplicate_species": 0,
+    "gate_selected": 1276,
+    "gate_selected_positive_archived_crosscheck": 277,
+    "gate_selected_same_state": 1272,
+    "gate_selected_same_state_and_quality": 1040,
+    "gate_selected_same_state_dataset_token": 995,
+    "historical_excluded": 0,
+    "same_state": 1937,
+    "same_state_reasons": {
+      "controversial_family_definition": 337,
+      "family_conflict": 7,
+      "family_precision_below_threshold": 278,
+      "insufficient_independent_family_audit": 43,
+      "selected_family_validated_species_row": 1272
+    },
+    "same_state_with_note": 241,
+    "same_state_with_note2": 0,
+    "unique_exact_species": 2018
+  },
+  "archive_sha256": "b7d7f357d9d4d93062abc4671f27434725f6e0da07c48c1c574c2b601c64f999",
+  "atomic_wang_pointer": {
+    "absent": 0,
+    "cells": 982,
+    "different_state": 0,
+    "different_state_reasons": {},
+    "duplicate_species": 0,
+    "gate_selected": 982,
+    "gate_selected_positive_archived_crosscheck": 0,
+    "gate_selected_same_state": 982,
+    "gate_selected_same_state_and_quality": 982,
+    "gate_selected_same_state_dataset_token": 982,
+    "historical_excluded": 0,
+    "same_state": 982,
+    "same_state_reasons": {
+      "selected_family_validated_species_row": 982
+    },
+    "same_state_with_note": 0,
+    "same_state_with_note2": 0,
+    "unique_exact_species": 982
+  },
+  "atomic_wang_pointer_without_historical_locator": {
+    "absent": 0,
+    "cells": 0,
+    "different_state": 0,
+    "different_state_reasons": {},
+    "duplicate_species": 0,
+    "gate_selected": 0,
+    "gate_selected_positive_archived_crosscheck": 0,
+    "gate_selected_same_state": 0,
+    "gate_selected_same_state_and_quality": 0,
+    "gate_selected_same_state_dataset_token": 0,
+    "historical_excluded": 0,
+    "same_state": 0,
+    "same_state_reasons": {},
+    "same_state_with_note": 0,
+    "same_state_with_note2": 0,
+    "unique_exact_species": 0
+  },
+  "atomic_wang_state_quality_pointer_without_historical_locator": {
+    "absent": 0,
+    "cells": 0,
+    "different_state": 0,
+    "different_state_reasons": {},
+    "duplicate_species": 0,
+    "gate_selected": 0,
+    "gate_selected_positive_archived_crosscheck": 0,
+    "gate_selected_same_state": 0,
+    "gate_selected_same_state_and_quality": 0,
+    "gate_selected_same_state_dataset_token": 0,
+    "historical_excluded": 0,
+    "same_state": 0,
+    "same_state_reasons": {},
+    "same_state_with_note": 0,
+    "same_state_with_note2": 0,
+    "unique_exact_species": 0
+  },
+  "crosscheck_positive": 1601,
+  "crosscheck_rows_reconciled": 1636,
+  "frozen_reference_cells": 6702,
+  "historical_commit": "82ea5608a70d9b76ff9619f66dc5cbaaa4f2573b",
+  "historical_locator_symmetry": {
+    "absent": 25,
+    "cells": 1270,
+    "different_state": 25,
+    "different_state_reasons": {
+      "controversial_family_definition": 9,
+      "family_precision_below_threshold": 13,
+      "insufficient_independent_family_audit": 2,
+      "selected_family_validated_species_row": 1
+    },
+    "duplicate_species": 0,
+    "gate_selected": 1074,
+    "gate_selected_positive_archived_crosscheck": 78,
+    "gate_selected_same_state": 1073,
+    "gate_selected_same_state_and_quality": 1040,
+    "gate_selected_same_state_dataset_token": 995,
+    "historical_excluded": 0,
+    "same_state": 1220,
+    "same_state_reasons": {
+      "controversial_family_definition": 41,
+      "family_conflict": 1,
+      "family_precision_below_threshold": 84,
+      "insufficient_independent_family_audit": 21,
+      "selected_family_validated_species_row": 1073
+    },
+    "same_state_with_note": 33,
+    "same_state_with_note2": 0,
+    "unique_exact_species": 1245
+  },
+  "historical_members": {
+    "wang_2023_symmetry_checkpoint_manifest_20260811.json": {
+      "git_blob": "d0ef5847ec96f96d8919fb9cabbee798ecfa2f44",
+      "sha256": "85b0e804893be86df73dea98ef45cc9cd862cbfaf476c7a04164319627d8d57f"
+    },
+    "wang_2023_symmetry_evidence_20260811.csv.gz": {
+      "git_blob": "4488bf287074997984be2855639b26ddf485b50a",
+      "sha256": "9834596fc2bd95d6075faa17a81d64fb3680fb148d02e2c71f58ea45cbb6336d"
+    },
+    "wang_2023_symmetry_independent_audit_20260811.csv.gz": {
+      "git_blob": "96af7d9c9fcde4dd5609549cf5d75502346bce46",
+      "sha256": "ca5cb8c47878db3fa5b6764cae77ddc2879dbd108751c10ad304715dd9abe14a"
+    },
+    "wang_2023_symmetry_selection_audit_20260811.csv.gz": {
+      "git_blob": "32549004390befe9802548773450532d0556a19f",
+      "sha256": "31470fa2ce324fed4669357fa85508235a7ebc531dd1e56ae6d2f8637854357b"
+    }
+  },
+  "historical_producer_git_blob": "b9011cdd3d877d02f5f8b2f714a2ab33380f3ece",
+  "later_atomic_member_sha256": "7e86170218814abe2845da9a0282aecfdc930819b9d0c439bae8df4a0679c577",
+  "new_biological_fits": 0,
+  "new_original_selected_lineage_cells_certified": 0,
+  "new_redistribution_permission_cells_certified": 0,
+  "new_trait_labels": 0,
+  "no_historical_locator_no_atomic_wang_pointer": {
+    "absent": 191,
+    "cells": 964,
+    "different_state": 56,
+    "different_state_reasons": {
+      "controversial_family_definition": 4,
+      "family_precision_below_threshold": 45,
+      "insufficient_independent_family_audit": 4,
+      "selected_family_validated_species_row": 3
+    },
+    "duplicate_species": 0,
+    "gate_selected": 202,
+    "gate_selected_positive_archived_crosscheck": 199,
+    "gate_selected_same_state": 199,
+    "gate_selected_same_state_and_quality": 0,
+    "gate_selected_same_state_dataset_token": 0,
+    "historical_excluded": 0,
+    "same_state": 717,
+    "same_state_reasons": {
+      "controversial_family_definition": 296,
+      "family_conflict": 6,
+      "family_precision_below_threshold": 194,
+      "insufficient_independent_family_audit": 22,
+      "selected_family_validated_species_row": 199
+    },
+    "same_state_with_note": 208,
+    "same_state_with_note2": 0,
+    "unique_exact_species": 773
+  },
+  "no_historical_locator_symmetry": {
+    "absent": 191,
+    "cells": 964,
+    "different_state": 56,
+    "different_state_reasons": {
+      "controversial_family_definition": 4,
+      "family_precision_below_threshold": 45,
+      "insufficient_independent_family_audit": 4,
+      "selected_family_validated_species_row": 3
+    },
+    "duplicate_species": 0,
+    "gate_selected": 202,
+    "gate_selected_positive_archived_crosscheck": 199,
+    "gate_selected_same_state": 199,
+    "gate_selected_same_state_and_quality": 0,
+    "gate_selected_same_state_dataset_token": 0,
+    "historical_excluded": 0,
+    "same_state": 717,
+    "same_state_reasons": {
+      "controversial_family_definition": 296,
+      "family_conflict": 6,
+      "family_precision_below_threshold": 194,
+      "insufficient_independent_family_audit": 22,
+      "selected_family_validated_species_row": 199
+    },
+    "same_state_with_note": 208,
+    "same_state_with_note2": 0,
+    "unique_exact_species": 773
+  },
+  "original_locator_tier_reproduced": true,
+  "private_queue_rows": 964,
+  "protected_identifiers_exported": false,
+  "reported_raw_rdata_sha256_not_newly_read": "c381206d3f99825fc766e66425a123cea055682432e448358727ecf831d5c45b",
+  "selected_evidence_rows_reconciled": 28083,
+  "source_compilation_not_upstream_observation": true,
+  "source_rdata_new_byte_readback": false,
+  "source_rows_authenticated": 279877,
+  "symmetry_cells": 2234
+}
