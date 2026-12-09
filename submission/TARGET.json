@@ -34,5 +34,12 @@
     "scope": "Abstract, Introduction, first two Discussion subsections, Conclusion only",
     "methods_results_unchanged": true,
     "author_approved": false
+  },
+  "head_coding_addendum": {
+    "base_commit": "1e9fbe3435dbc8fb6353ed4ad5dce69bfc2d8541",
+    "scope": "Insertion-only Methods, Results, Discussion, Abstract, data availability; Note S15 and Tables S23–S24",
+    "source_aggregate": "evidence/B_HEAD_ISLAND_SENSITIVITY_AGGREGATE_20261209.json",
+    "original_estimates_unchanged": true,
+    "author_approved": false
   }
 }

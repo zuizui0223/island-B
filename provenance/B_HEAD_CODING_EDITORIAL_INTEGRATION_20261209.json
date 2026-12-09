@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "base_commit": "1e9fbe3435dbc8fb6353ed4ad5dce69bfc2d8541",
+  "source_aggregate": "evidence/B_HEAD_ISLAND_SENSITIVITY_AGGREGATE_20261209.json",
+  "source_aggregate_git_blob": "99ed732de7b3d66390f5b0e7a62b364903a6777e",
+  "source_aggregate_sha256": "95b116c3bd50d1902be2d1f5a63c8eb868c3d8bce896d796528f5f16de3df83c",
+  "main": "manuscript/MANUSCRIPT_JOINT_REPERTOIRE_20261207.md",
+  "si": "manuscript/SUPPLEMENTARY_INFORMATION_JOINT_REPERTOIRE_20261207.md",
+  "main_edits": [
+    {
+      "anchor": "broad neighborhood deficits persisted after restricting the analysis to concordant trait states",
+      "where": "after",
+      "text": " and in a bounded flower-form coding sensitivity"
+    },
+    {
+      "anchor": "\n\n### Genus identity and the prospective test",
+      "where": "before",
+      "text": "\n\nA post-result coding sensitivity addressed ambiguous observation units in floral form. Of 132 form cells without a qualifying historical locator or later exact-state pointer, 67 had a later atomic `composite_head` alternative (51 `other_described`, 16 `tubular`). We temporarily assigned these 67 species the head code, retaining the same species, island and donor rosters, focal-name exclusion and equal-15-genus sampling. We evaluated both frozen rarity bins and bins recomputed with the same count thresholds. The scenarios shared genus/species draws and paired cluster resamples. This deliberately bounded counterfactual is not an adjudication of the 67 alternate values. See Note S15."
+    },
+    {
+      "anchor": "\n\n### 2. Taxonomic sampling frames alter rare-neighborhood coverage",
+      "where": "before",
+      "text": "\n\nThe head-coding sensitivity retained all 100 occupied reference profiles and all 927 matched 15-genus recorded-flora pairs; genus-count rare profiles decreased from 37 to 36 with re-estimated bins. For genus-count rarity and radius one, block-equal adjusted island-minus-donor contrasts under the alternate coding were −3.42 and −3.57 percentage points in the tropics (fixed and re-estimated bins, respectively), and −3.51 and −3.61 in northern midlatitudes. All four corresponding conditional 95% intervals excluded zero; both clustering schemes and both rarity definitions retained negative radius-one intervals in those regions. Re-estimated-bin paired block-equal changes were +0.026 [−0.163, 0.206] and +0.054 [−0.199, 0.315] percentage points, respectively. The southern extratropical gap weakened (+0.462 [0.213, 0.740] change), while its absolute contrast remained uncertain. Exact-match endpoints were more sensitive to bin choice. The high-latitude comparison remained unsupported. See Note S15 and Tables S23–S24."
+    },
+    {
+      "anchor": "\n\nUnknown native taxa, unrecognized errors",
+      "where": "before",
+      "text": "\n\nTrait harmonization also involves the unit of observation: a tubular floret can occur within a composite head, and primary colour need not describe every marking, organ or sexual morph. The bounded head-coding sensitivity preserved the broad tropical and northern midlatitude one-mismatch result while changing some exact-profile and southern contrasts. This supports reporting exact and neighborhood coverage separately, not treating the categorical ontology as interchangeable with measured flower geometry. It neither establishes the correct coding of individual taxa nor bounds uncertainty in all traits, the documented-native contrast or the separate prediction analysis. The original raw coverage replay agreed exactly; the geometry-adjusted replay showed a small numerical discrepancy (maximum 0.000076 percentage points across estimates and interval limits), accepted only under a documented post-diagnosis tolerance (Note S15)."
+    },
+    {
+      "anchor": "Before submission, authors must complete the remaining source checks",
+      "where": "before",
+      "text": "Campaign-wide contributor metadata now identify 2,963 datasets across the 103 downloads; this is not the set of individually attributed retained records. Of 6,702 frozen floral values, 2,871 have historical state-and-quality locator candidates, not confirmed original selected observations; later ledger pointers can inherit identifiers from other traits. See the [source audit](../docs/B_TRAIT_TIER_OVERLAP_CUSTODY_20261209.md) and [campaign citation inventory](../docs/GBIF_REGISTRY_CITATION_GAPS_20261208.md). "
+    }
+  ],
+  "si_guide_edit": {
+    "anchor": "Note S13 contains the exploratory reproductive/floral common-carrier checks.",
+    "where": "after",
+    "text": " Note S15 reports the bounded head-coding sensitivity and Tables S23–S24, whose entries are rounded to three decimal places in percentage points; the source aggregate retains six decimal places."
+  },
+  "si_note_anchor": "## Figure and reproducibility index",
+  "si_prefix": "## Note S15. Sensitivity to the observation unit of floral form (post-result)\n\nThe [source-statement and coding audit](../docs/B_COLOUR_FORM_GAP_REVIEW_20261209.md) identified 67 of the 132 form cells lacking a qualifying historical locator or later exact-state pointer that have a later atomic composite_head alternative: 51 originally other_described, 16 tubular. Selected public botanical descriptions demonstrate why a tubular floret and a head can both describe the same taxon at different observation units. The 67 alternatives are not adjudicated corrections or a random error sample. No original value was changed. A temporary reference copy retained the same 2,234 species and exactly the same 100 occupied profile types. Under the unchanged <=2/ >=26 thresholds, re-estimation moved species-count rare/common profile counts from 29/25 to 28/27 and genus-count counts from 37/11 to 36/11; 18 species changed genus-count rarity bin. See the [reference-only result](../docs/B_HEAD_REFERENCE_SENSITIVITY_20261209.md).\n\nWe repeated the broad all-recorded 15-genus island-minus-donor comparison only, with identical rosters, five original donors, focal-name exclusion, expected coverage arithmetic and geometry correction. Both fixed original bins and re-estimated bins were evaluated for each rarity definition and radius. The two 1,000-draw seeds (20261206, 20261207) used common genus/species indices within each pair of scenarios; paired differences used 1,999 common cluster resamples within each weighting scheme. All 927 matched pairs were retained: tropical 106 islands/42 blocks/36 first-source groups; northern midlatitude 742/52/65; southern extratropical 26/13/11; northern high latitude 53/7/3. The last remains nonestimable under the original minimum of five source signatures, not a zero effect.\n\nAll five frozen input hashes, the private queue hash and the archived baseline geometry ZIP and JSON hashes were verified. The 72 raw estimate/interval sets reproduced exactly; the other 72 adjusted sets had maximum absolute difference 7.5464 × 10^-7 in proportion units (0.000075464 percentage points), and maximum point-estimate difference 2.2852 × 10^-7 in proportion units. The initial strict 10^-10 full replay criterion did not pass. The separate verifier applied a post-diagnosis raw tolerance of 10^-10 and adjusted tolerance of 10^-6 in proportion units; both passed this limited numerical-equivalence check. The present Python/NumPy/pandas environment differs from the archived recipe; the exact source of the difference was not isolated. This was not a preregistered tolerance, bit-identical full replay or independent biological replication.\n\n**Table S23.** Adjusted rare-minus-common island-minus-donor score, by rarity definition, radius, and cluster weighting, for the three coding/bin scenarios. Values are percentage points [conditional 95% cluster bootstrap interval]. Radius zero is exact and radius one includes at most one categorical mismatch. Block and source indicate the alternative block-equal and first-source-equal summaries. The northern high-latitude slot is nonestimable as described above. Source: [rounded aggregate](../evidence/B_HEAD_ISLAND_SENSITIVITY_AGGREGATE_20261209.json).\n\n",
+  "si_between": "\n\n**Table S24.** Paired change in the adjusted genus-count radius-one score between each head-coding scenario and the frozen scenario. Values are percentage points [conditional 95% interval]; a positive difference weakens a negative deficit. These intervals are computed from paired cluster resampling, not subtraction of the limits in Table S23.\n\n",
+  "si_end": "\n\nThe negative adjusted neighborhood result persists in the tropical and northern midlatitude broad recorded floras for both bin conditions, both rarity definitions and both weights. Fixed-bin tropical changes are small but positive, and the southern extratropical effect attenuates without becoming determinate. Exact-match contrasts are sensitive to coding and bin choice (Table S23). These are bounded coding sensitivities, not validated changes in floral phenotypes, estimates of functional equivalence, or proof of robustness to all trait uncertainty. The native-status, prospective matching, visitor and prediction endpoints were not recomputed. Original figures and primary estimates remain unchanged. The [complete diagnostic and replay report](../docs/B_HEAD_ISLAND_SENSITIVITY_20261209.md) documents the executed code, the full local aggregate digest, numerical tolerances and source boundary. Underlying private rows and queue remain under source custody.\n\n",
+  "original_table_count": 23,
+  "additional_table_rows": [
+    24,
+    6
+  ],
+  "author_approved": false,
+  "rights_cleared": false,
+  "submitted": false
+}

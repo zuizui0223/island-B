@@ -80,7 +80,7 @@ def derivative():
     # fixed methods/results, figures and SI. The derivative is compared to
     # the current canonical prose below.
     call("python","scripts/check_er_target_20261208.py")
-    for rel in (SI,CAP,REFMETA,*previous.FIGS,previous.CSV5):
+    for rel in (CAP,REFMETA,*previous.FIGS,previous.CSV5):
         require((ROOT/rel).read_bytes()==pinned(rel),"frozen file changed: "+rel)
     front,refs=src.split("## References (author-review format)\n\n",1)
     # Strip the working-draft banner only in the derivative. Retain title page
@@ -289,13 +289,18 @@ def build(out,qa,commit):
         main_pages,line_counts=main_word(md,out,qa,work,commit)
         si_pdf,n=previous.convert(SI,"ER_Supporting_Information",out,work,commit,True)
         si_pages=previous.raster(si_pdf,qa/"SI")
-        require(n==23,"SI empirical tables plus editorial index")
+        require(n==25,"24 numerical SI tables plus editorial index")
         figs=individual_figures(out,qa,work)
     require(not any(p["outside_text_spans"] or not p["text_chars"] for p in main_pages+si_pages),"page layout flags")
+    # Bundle the already verified non-identifying sensitivity source and integration receipt.
+    source=out/"SOURCE";source.mkdir()
+    for rel in ("evidence/B_HEAD_ISLAND_SENSITIVITY_AGGREGATE_20261209.json","provenance/B_HEAD_CODING_EDITORIAL_INTEGRATION_20261209.json"):
+        dest=source/rel;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/rel,dest)
     (out/"AUTHOR_REVIEW_ONLY.txt").write_text("Ecological Research IB2026 candidate. Main 12 point, 1.5 spacing, native continuous line numbering and automatic page numbers. Bibliography formatted from the verified 22-record ledger; full authors and prior citation sources remain in the repository. SI is separate landscape review material to preserve wide-table legibility. Five individual vector PDF figures; only editorial draft kickers removed. Author placeholders, special issue eligibility/invitation, permissions, source attribution, human page proof, final copyediting and submission approval remain open. Do not submit this package as-is.\n")
     record.update(source_commit=commit,scientific_source_pin=PIN,main_pages=len(main_pages),si_pages=len(si_pages),
         si_word_tables=n,main_rendered_line_number_counts=line_counts,main_font=FONT,main_font_points=12,
         main_line_spacing=1.5,automatic_page_numbers=True,figures=figs,
+        head_coding_addendum=True,original_SI_numerical_tables_preserved=22,new_SI_tables=["S23","S24"],
         biological_refit=False,human_visual_proof=False,ready_to_submit=False)
     (qa/"FORMAT_QA.json").write_text(json.dumps(record,indent=2)+"\n")
     manifest={"audit":record,"files":{p.relative_to(out).as_posix():{"sha256":sha(p.read_bytes()),"bytes":p.stat().st_size} for p in sorted(out.rglob("*")) if p.is_file()}}
