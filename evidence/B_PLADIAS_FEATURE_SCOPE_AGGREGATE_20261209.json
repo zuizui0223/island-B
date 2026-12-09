@@ -1,0 +1,75 @@
+{
+  "archive_sha256": "b7d7f357d9d4d93062abc4671f27434725f6e0da07c48c1c574c2b601c64f999",
+  "combined_by_trait": {
+    "floral_form": {
+      "any_other_feature": 314,
+      "matching_feature": 302,
+      "matching_feature_and_quality": 302,
+      "mixed_features": 302,
+      "other_features_only": 12,
+      "provider_pointer": 314
+    },
+    "floral_symmetry": {
+      "any_other_feature": 633,
+      "matching_feature": 723,
+      "matching_feature_and_quality": 723,
+      "mixed_features": 624,
+      "other_features_only": 9,
+      "provider_pointer": 732
+    },
+    "flower_primary_color": {
+      "any_other_feature": 0,
+      "matching_feature": 563,
+      "matching_feature_and_quality": 563,
+      "mixed_features": 0,
+      "other_features_only": 0,
+      "provider_pointer": 563
+    }
+  },
+  "complement_cells": 3831,
+  "current_source_pilot": {
+    "checked": 6,
+    "checked_floral_form": 1,
+    "checked_floral_symmetry": 3,
+    "checked_flower_primary_color": 2,
+    "current_source_value_matches": 6,
+    "matching_feature_pointer": 6
+  },
+  "current_source_pilot_representative": false,
+  "current_source_pilot_species": 3,
+  "feature_mapping_public_blob": "725fe52fe00523bc226f116c1ed35d5dc6057803",
+  "historical_locator_cells": 2871,
+  "member_sha256": {
+    "snapshot/chapter1_trait_ledger_direct_only.csv.gz": "d7d6a0372ce7f3ebe958047a222ae0504f01564e364f93bab360273235c6661b",
+    "trait-source/direct_species_trait_ledger.csv.gz": "7e86170218814abe2845da9a0282aecfdc930819b9d0c439bae8df4a0679c577"
+  },
+  "new_biological_fits": 0,
+  "new_original_selected_lineage_cells_certified": 0,
+  "new_redistribution_permission_cells_certified": 0,
+  "new_trait_labels": 0,
+  "other_feature_only_cells": 21,
+  "other_feature_only_without_alternative_family": 0,
+  "pladias_only_family_cells": 974,
+  "protected_identifiers_exported": false,
+  "reference_cells": 6702,
+  "representation_counts": {
+    "snapshot/chapter1_trait_ledger_direct_only.csv.gz": {
+      "any_other_feature": 947,
+      "matching_feature": 1588,
+      "matching_feature_and_quality": 1588,
+      "mixed_features": 926,
+      "other_features_only": 21,
+      "provider_pointer": 1609
+    },
+    "trait-source/direct_species_trait_ledger.csv.gz": {
+      "any_other_feature": 0,
+      "matching_feature": 1588,
+      "matching_feature_and_quality": 1588,
+      "mixed_features": 0,
+      "other_features_only": 0,
+      "provider_pointer": 1588
+    }
+  },
+  "scope_cells": 1609,
+  "scope_species": 739
+}

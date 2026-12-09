@@ -47,3 +47,7 @@ python analysis/source_audit/audit_b_later_lineage_triage_20261209.py \
 ```
 
 Prioritize source verification of the explicit URL/DOI leads and resolving structured provider IDs; new untargeted searches can be limited to the 219 cells without later exact-state pointers. Original historical selected-observation identity, actual source statements, historical versus current licenses, and source-specific redistribution permissions remain separate requirements. Even the original-era 2,871 cells are candidates, not certified original selections. No new original selected-lineage cells or rights certified; no new trait labels, biological fits, human approval, data release or submission. Do not substitute a later ledger for the original frozen values, or treat matching representations as independent support.
+
+## Subsequent feature-specific correction
+
+The [Pladias feature audit](B_PLADIAS_FEATURE_SCOPE_20261209.md) shows that later snapshot source tokens can be inherited from other traits: 926 mixed-feature and 21 unrelated-feature-only cells in its 1,609-cell family scope. The atomic ledger has 1,588 matching state/quality and trait-specific features, zero unrelated Pladias features. All 21 other-feature-only cells have alternative-family pointers, not certified sources. The 6,483-cell broad union above remains a retrieval diagnostic only; it is not a count of trait-specific or verified source citations. Prioritize atomic, feature-specific evidence and actual statements. No frozen label changed.
