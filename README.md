@@ -2,7 +2,7 @@
 
 **One paper, one repository.** Article B is the research, code and editorial home of *Joint trait structure and the representation of floral repertoires in island floras* (Ecological Research — Island Biology 2026 special issue, Research Article candidate). This is an author-review workspace, not a submitted paper or approval to distribute protected data.
 
-## Current work — 8 December 2026
+## Current work — 9 December 2026
 
 **Active journal target:** [ER / IB2026 special issue](docs/SUBMISSION_TARGET_ER_IB2026_20261208.md) · [machine-readable target](submission/TARGET.json). Deadline July 2027; participant eligibility and any invitation require confirmation. JBI-specific preparation is historical.
 
@@ -19,7 +19,7 @@
 
 **GBIF campaign citation audit:** [complete campaign census and independent readback](docs/GBIF_CAMPAIGN_DATASET_METADATA_AUDIT_20261208.md) — 103/103 downloads, 2,963 dataset keys, 12,365 contribution pairs, 120,388,699 original campaign records, zero count mismatches. All have historical DOI. [Targeted citation recovery and independent readback](docs/GBIF_REGISTRY_CITATION_GAPS_20261208.md): 1,003/1,004 missing-citation keys have exact-identity current candidates; final inventory distinguishes 1,956 historical unique, 1,001 unflagged current candidates and six exceptions (two deleted/duplicate, three variants, one DOI disagreement). Campaign citation recovery closed at this level. B-specific record attribution and rights remain unresolved. No protected records transferred.
 
-**9 December original trait custody checkpoint:** [exact evidence-tier overlap](docs/B_TRAIT_TIER_OVERLAP_CUSTODY_20261209.md) — original Actions ZIP unavailable (404); matching owner-only split backup metadata verified; owner-local restore launcher synthetic CI passed. Actual union remains unknown (arithmetic bounds 2,871–3,900/6,702); no protected bytes transferred or source-rights clearance.
+**9 December original trait candidate overlap completed:** [result and custody receipt](docs/B_TRAIT_TIER_OVERLAP_CUSTODY_20261209.md) · [aggregate JSON](evidence/HISTORICAL_TRAIT_TIER_OVERLAP_AGGREGATE_20261209.json). The original owner-only split backup was restored and verified byte-for-byte; the frozen public historical checkout and prior producer gates were replayed locally. All 1,257 package/workflow cells are within the 2,871 locator cells. Exact union 2,871/6,702 (42.84%); locator-only 1,614; neither 3,831; individual-review-or-package 1,370. No private source rows, identifiers, new trait labels, biological fits or rights clearance released. The next gate is original selected-observation lineage/source rights, not another overlap audit.
 
 Article B owns rare-profile geometry, taxonomic and documented-native composition, membership sensitivity, and the general six-pair matched-marginal prediction. A owns isolation/reproduction/pollination-specific inference. FD is a separate visitor-interaction paper; numerical shared routines vendored here are code dependencies, not FD publication results. Exact old archives and source lineage remain in island custody; no raw rows, keys, credentials, permission, new biological fit, or independent external reproduction claimed. B-specific original scripts and recipes are now copied locally; some non-core historical acquisition and external diagnostic dependencies are not yet fully portable. Main core tests are independently runnable; full biological replay still requires authorized data and remaining historical dependencies.
 

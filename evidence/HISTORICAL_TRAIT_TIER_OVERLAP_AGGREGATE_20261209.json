@@ -1,0 +1,150 @@
+{
+  "any_locator_or_package_workflow_candidate": {
+    "all_three_species": 339,
+    "by_trait": {
+      "floral_form": 839,
+      "floral_symmetry": 1270,
+      "flower_primary_color": 762
+    },
+    "cells": 2871
+  },
+  "archive_artifact": 10058653212,
+  "candidate_coverage_fraction": 0.42837958818263205,
+  "exact_prior_tier_counts_reproduced": true,
+  "five_frozen_hashes_verified": true,
+  "historical_commit": "82ea5608a70d9b76ff9619f66dc5cbaaa4f2573b",
+  "individual_review_and_package_workflow": {
+    "all_three_species": 10,
+    "by_trait": {
+      "floral_form": 32,
+      "floral_symmetry": 109,
+      "flower_primary_color": 31
+    },
+    "cells": 172
+  },
+  "individual_review_or_package_workflow": {
+    "all_three_species": 15,
+    "by_trait": {
+      "floral_form": 101,
+      "floral_symmetry": 1206,
+      "flower_primary_color": 63
+    },
+    "cells": 1370
+  },
+  "legacy_individual_review_tier": {
+    "all_three_species": 10,
+    "by_trait": {
+      "floral_form": 101,
+      "floral_symmetry": 123,
+      "flower_primary_color": 61
+    },
+    "cells": 285
+  },
+  "legacy_locator_tier": {
+    "all_three_species": 339,
+    "by_trait": {
+      "floral_form": 839,
+      "floral_symmetry": 1270,
+      "flower_primary_color": 762
+    },
+    "cells": 2871
+  },
+  "new_biological_fits": 0,
+  "new_trait_origin_labels": 0,
+  "no_historical_api_requests": true,
+  "notes": "The exact union counts cells with at least one qualifying candidate under either original tier. Neither tier establishes which original observation was selected; permission remains unverified. No repeated source discovery or biological fit.",
+  "offline_chain_receipt_git_blob": "5fe281bdc05b183c894c8919d690c306a849f00f",
+  "offline_exact_archive_restored": true,
+  "old_dispatch_boundary": 31666705636,
+  "original_archive_crc_verified": true,
+  "original_archive_sha256": "b7d7f357d9d4d93062abc4671f27434725f6e0da07c48c1c574c2b601c64f999",
+  "original_selected_lineage_cells_certified": 0,
+  "package_manifest_overlap_with_locators": {
+    "all_three_species": 2,
+    "by_trait": {
+      "floral_form": 6,
+      "floral_symmetry": 1155,
+      "flower_primary_color": 3
+    },
+    "cells": 1164
+  },
+  "package_workflow_tier": {
+    "all_three_species": 11,
+    "by_trait": {
+      "floral_form": 32,
+      "floral_symmetry": 1192,
+      "flower_primary_color": 33
+    },
+    "cells": 1257
+  },
+  "partition": {
+    "both_tiers": {
+      "all_three_species": 11,
+      "by_trait": {
+        "floral_form": 32,
+        "floral_symmetry": 1192,
+        "flower_primary_color": 33
+      },
+      "cells": 1257
+    },
+    "locator_only": {
+      "all_three_species": 39,
+      "by_trait": {
+        "floral_form": 807,
+        "floral_symmetry": 78,
+        "flower_primary_color": 729
+      },
+      "cells": 1614
+    },
+    "neither_tier": {
+      "all_three_species": 486,
+      "by_trait": {
+        "floral_form": 1395,
+        "floral_symmetry": 964,
+        "flower_primary_color": 1472
+      },
+      "cells": 3831
+    },
+    "package_workflow_only": {
+      "all_three_species": 0,
+      "by_trait": {
+        "floral_form": 0,
+        "floral_symmetry": 0,
+        "flower_primary_color": 0
+      },
+      "cells": 0
+    }
+  },
+  "prior_legacy_run": 47759367983,
+  "prior_package_run": 47761715052,
+  "producer_blob_sha": {
+    "run_island_b_historical_legacy_schema_recovery.py": "11805b28e22b8d541257a7b4060a97596a76a89c",
+    "run_island_b_historical_package_membership.py": "1e518bb57796f1845277f39a580fb8d5cf1f6955",
+    "run_island_b_historical_trait_packet_audit.py": "93c8c4f4dfe2937db3da3426048318be9b201e67",
+    "run_island_b_native_status_budget.py": "ab10e03b4c39e0182b221ffedca8382fc08a74af",
+    "run_island_b_upstream_metadata_audit.py": "65534735da8c2c9072b0591de126993f51b240b2"
+  },
+  "protected_identifiers_exported": false,
+  "redistribution_permission_cells_certified": 0,
+  "reference_cells": 6702,
+  "reference_species": 2234,
+  "scope": "cell-level candidate intersection; no original source selection or rights certification",
+  "workflow_curated_overlap_with_locators": {
+    "all_three_species": 9,
+    "by_trait": {
+      "floral_form": 26,
+      "floral_symmetry": 37,
+      "flower_primary_color": 26
+    },
+    "cells": 89
+  },
+  "workflow_package_overlap_with_locators": {
+    "all_three_species": 0,
+    "by_trait": {
+      "floral_form": 0,
+      "floral_symmetry": 0,
+      "flower_primary_color": 7
+    },
+    "cells": 7
+  }
+}
