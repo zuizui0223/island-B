@@ -56,3 +56,7 @@ The bounded 67-species alternative coding check is added to the manuscript by de
 ## 10 December — S21 source-level verification completed
 
 [Original full prediction panel readback](B_PREDICTION_PANEL_READBACK_20261210.md) and [receipt](../provenance/B_PREDICTION_PANEL_READBACK_20261210.json): actual 120 internal +30 external panel CSVs recovered and authenticated in source custody; 88 fitted, 62 unsupported; all S21 and S22 rows and Figure 5 numerical source agree, plus 3,735 internal comparator arithmetic checks. No original biological refit or rights clearance. The immutable standalone kit alone still checks S21 against prior manuscript text; the additional owner-local verifier completes source-level coverage of all 24 SI tables. Full panel files remain held, not transferred; reviewer access and complete external nested semantics remain unresolved. No need to regenerate unchanged manuscript or kit.
+
+## 10 December — administrative approval checkpoint
+
+[Author approval and EOI routing](ER_AUTHOR_APPROVAL_CHECKPOINT_20261210.md) records privately reviewed participant evidence, the pre-submission EOI/office-contact requirement and unconfirmed EOI completion. The formal manuscript author/routing, source permissions and code licence remain open. A private EOI-ready memo and unsent provider inquiries were prepared; no external messages or form submission. Scientific target, manuscript and figures remain fixed.

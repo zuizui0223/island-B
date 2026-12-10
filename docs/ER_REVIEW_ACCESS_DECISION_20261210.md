@@ -67,3 +67,7 @@ The [standalone CI and independent readback](B_REVIEW_KIT_READBACK_20261210.md) 
 ## 10 December — bounded A-Islands source-text case review completed
 
 [18-case audit](B_A_ISLANDS_PRIMARY_REVIEW_20261210.md) and [aggregate](../provenance/B_A_ISLANDS_PRIMARY_REVIEW_20261210.json): exact previous 212-row queue reproduced. Four strict new candidates have explicit original island-list introduced codes; one local weed plus regional introduced corroboration; four native candidates have presence/regional-native support only. All nine broader discordances retain the same original binomial plus authorship. Six oppose the official Queensland introduced list (cited Stephens article unavailable); three original census codes indicate mixed or uncertain origin/establishment. No adoption, rights or fit. Source text obtained for 11/18; PDF page-image checks unsuccessful. Close this targeted review; do not claim zero taxonomic error or native gate passage.
+
+## 10 December — administrative approval checkpoint
+
+[Author approval and EOI routing](ER_AUTHOR_APPROVAL_CHECKPOINT_20261210.md) records privately reviewed participant evidence, the pre-submission EOI/office-contact requirement and unconfirmed EOI completion. The formal manuscript author/routing, source permissions and code licence remain open. A private EOI-ready memo and unsent provider inquiries were prepared; no external messages or form submission. Scientific target, manuscript and figures remain fixed.
