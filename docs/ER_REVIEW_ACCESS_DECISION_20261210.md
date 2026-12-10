@@ -1,0 +1,41 @@
+# Article B — review-access decision and author approval draft (10 December 2026)
+
+**Author review only. No data release, external correspondence, permission or submission.** Keep the corrected manuscript and existing five figures frozen.
+
+## Verified material versus restricted inputs
+
+The standalone kit uses existing Git-pinned source, aggregate tables and local analysis code. All 24 numerical SI tables are exported as text-preserving CSVs. S1–S20 match archived reports, S22 matches its figure input, S23–S24 are regenerated from the sensitivity aggregate. S21 is checked against the previous manuscript, not independently regenerated from the held full 150 panels. The existing corrected Word/PDF archive remains separate. No new source or biological computation is claimed.
+
+| Component | Established | Remaining decision |
+|---|---|---|
+| Original traits | 2,871 historical state/quality locator candidates among 6,702; historical-or-later atomic state/quality pointers 6,407 | Exact selected observations and source-specific access/rights not certified; no later substitute |
+| Pladias | 1,588 matching atomic feature/state/quality candidates; six opportunistic current-page matches | Coordinate with A's unsent provider request; confirm exact feature/version and permitted scope |
+| BIOLFLOR/FloraWeb | 80 form candidates; 61 state/quality; unrelated symmetry pointers excluded | Original raw snapshot not obtained; establish product/source and terms |
+| GBIF | 103 downloads and 2,963 campaign dataset keys; 81,635 focal pairs traced | Retained-record dataset attribution and historical licence decisions; no derived DOI from campaign counts |
+| GIFT | 321 donor lists linked to 74 references, version 3.2 | Primary references, historical island-origin identity and provider permissions |
+| Prediction | S21/S22 summary and original panel hashes | Full 120 internal +30 external panels held in island; exact ancillary data and authorized access |
+
+ER [author guidance](https://esj-journals.onlinelibrary.wiley.com/hub/journal/14401703/homepage/forauthors) and [Wiley policy](https://authors.wiley.com/author-resources/Journal-Authors/open-access/data-sharing-citation/data-sharing-policy.html) expect data sharing and require an availability statement explaining applicable restrictions. They do not establish that the present kit satisfies editorial requirements. [GBIF terms](https://www.gbif.org/terms/data-user) and [citation guidance](https://www.gbif.org/citation-guidelines), [GIFT access/citation](https://gift.uni-goettingen.de/about), and [Pladias access rules](https://pladias.org/en/homepage/rules) distinguish source attribution and permitted access. Public visibility is not a general licence.
+
+## Proposed two-layer access (not established)
+
+After author and code/data rights review, archive only approved aggregate/code materials in a permanent versioned repository. Keep immutable original inputs with the authorized custodian. If provider terms, institution and editor allow, controlled verification could use read-only inputs, the pinned entrypoints, separate outputs, scope-limited access and output review without uncontrolled downloads. The local runner's authorization flag is not permission. If exact data cannot be supplied, identify affected claims and state missing provenance explicitly; obtain editorial guidance rather than substitute newer data. No DOI or access invitation has been issued.
+
+## Author decision
+
+Confirm corresponding author, coauthors, participant/invitation status, contributions, funding, conflicts, AI-use disclosure and companion-paper disclosure. Approve the actual custodian and scope of any provider or editor inquiry; obtain component-specific code/data and reviewer-access permissions. Do not send private records as attachments. The former JBI-specific instructions are historical.
+
+## Updated editorial inquiry (draft, not sent)
+
+Dear Ecological Research Editorial Office and IB2026 Special Issue Editors,
+
+We are preparing the Research Article “Joint trait structure and the representation of floral repertoires in island floras.” Could you confirm submission routing and any participant invitation requirements for the special issue?
+
+Our study uses a frozen compilation of third-party occurrence, checklist and floral-trait records. We have prepared versioned code and aggregate evidence with source-linked supplementary tables. Some historical observation identities and provider-specific redistribution conditions remain unresolved. The original inputs remain with the project custodian; this preservation does not establish the right to share them. We are assessing controlled verification subject to provider and institutional approval.
+
+Could you advise which materials must be accessible for review and publication, whether a documented restricted-access arrangement may be considered where legal terms preclude public distribution, and how to disclose remaining historical provenance limitations? We will not presume an exception or share restricted data without approval.
+
+Sincerely,
+[Corresponding author — confirm]
+
+**Unsent.** No provider or editor permission has been obtained; no deposit or submission.

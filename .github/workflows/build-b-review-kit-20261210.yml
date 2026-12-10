@@ -1,0 +1,50 @@
+name: Article B standalone author-review reproducibility kit
+on:
+  push:
+    branches: [docs/er-review-reproducibility-kit-20261210]
+    paths:
+      - 'scripts/build_b_review_kit_20261210.py'
+      - 'scripts/verify_b_review_kit_20261210.py'
+      - 'provenance/B_REVIEW_KIT_SPEC_20261210.json'
+      - 'docs/ER_REVIEW_ACCESS_DECISION_20261210.md'
+      - '.github/workflows/build-b-review-kit-20261210.yml'
+permissions:
+  contents: read
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Build pinned source-only review kit
+        run: python scripts/build_b_review_kit_20261210.py --out "$RUNNER_TEMP/kit" --zip "$RUNNER_TEMP/B_AUTHOR_REVIEW_REPRODUCIBILITY_KIT.zip"
+      - name: Unpack and verify without Git
+        run: |
+          mkdir "$RUNNER_TEMP/standalone"
+          unzip -q "$RUNNER_TEMP/B_AUTHOR_REVIEW_REPRODUCIBILITY_KIT.zip" -d "$RUNNER_TEMP/standalone"
+          cd "$RUNNER_TEMP/standalone"
+          test ! -e .git
+          python verify_kit.py --output "$RUNNER_TEMP/kit-readback.json"
+      - name: Standalone synthetic and import tests
+        run: |
+          cd "$RUNNER_TEMP/standalone"
+          python -m pip install -r analysis/portable/requirements-replay.txt
+          python analysis/run_core_checks.py
+          python analysis/run_replay_checks.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-author-review-reproducibility-kit
+          path: |
+            ${{ runner.temp }}/B_AUTHOR_REVIEW_REPRODUCIBILITY_KIT.zip
+            ${{ runner.temp }}/kit-readback.json
+          if-no-files-found: error
+          retention-days: 30
