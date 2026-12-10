@@ -1,0 +1,39 @@
+{
+  "cited_original_source_text_read_pairs": 11,
+  "cited_original_source_text_unavailable_pairs": 7,
+  "discordance_dispositions": {
+    "original_mixed_origin": 1,
+    "original_uncertain_establishment": 2,
+    "regional_introduced_opposes_provider_native": 6
+  },
+  "discordant_pairs_reviewed": 9,
+  "discordant_raw_binomial_exact_with_authorship_suffix": 9,
+  "exact_previous_queue_reconstructed": true,
+  "historical_origin_source_ids_recovered": 0,
+  "manual_source_observations_not_automated": true,
+  "new_biological_fits": 0,
+  "new_candidate_dispositions": {
+    "later_island_presence_and_regional_native": 1,
+    "original_explicit_introduced": 4,
+    "original_island_presence_and_regional_native": 3,
+    "original_island_weed_and_regional_introduced": 1
+  },
+  "new_candidate_pairs_reviewed": 9,
+  "new_candidate_region_counts": {
+    "southern_extratropical": 8,
+    "tropical": 1
+  },
+  "new_candidates_tropical": 1,
+  "new_labels_adopted": 0,
+  "one_public_reference_all_rows": 2435,
+  "primary_pdf_page_image_verification_complete": false,
+  "private_manual_review_sha256": "fe2b817a433d0895aa4525893c36dced437c46b397d8d5cb2efcf0c9d5bdaaa3",
+  "protected_case_rows_exported_to_git": false,
+  "regional_introduced_contradicts_provider_native_pairs": 6,
+  "reviewed_pairs": 18,
+  "reviewer_access_approved": false,
+  "rights_cleared": false,
+  "same_reference_native_but_APC_introduced_rows": 230,
+  "source_public_zip_sha256": "043edabc43682b5bd149a50b324c634473774dc49a73430ac7cd90f99568907b",
+  "source_queue_sha256": "41c8ebb831da3a92cc2fb1533e02deff40d2d4730a224cc7f810ff4155089654"
+}

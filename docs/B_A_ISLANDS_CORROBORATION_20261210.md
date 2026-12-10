@@ -48,3 +48,7 @@ python analysis/source_audit/audit_b_a_islands_20261210.py \
 ```
 
 No original selected origin reference was recovered. Zero new labels, new biological fits, native support-gate changes, historical source-rights clearance, reviewer-access approval or submission. A-Islands is a material new source for review, not a replacement of the manuscript's documented-origin frame. Next review the nine strict candidate primary assertions and taxonomic identities underlying the nine broader disagreements, keeping unresolved and adverse evidence separate. Do not repeat the same download or assume the native gate has passed.
+
+## 10 December — bounded A-Islands source-text case review completed
+
+[18-case audit](B_A_ISLANDS_PRIMARY_REVIEW_20261210.md) and [aggregate](../provenance/B_A_ISLANDS_PRIMARY_REVIEW_20261210.json): exact previous 212-row queue reproduced. Four strict new candidates have explicit original island-list introduced codes; one local weed plus regional introduced corroboration; four native candidates have presence/regional-native support only. All nine broader discordances retain the same original binomial plus authorship. Six oppose the official Queensland introduced list (cited Stephens article unavailable); three original census codes indicate mixed or uncertain origin/establishment. No adoption, rights or fit. Source text obtained for 11/18; PDF page-image checks unsuccessful. Close this targeted review; do not claim zero taxonomic error or native gate passage.
