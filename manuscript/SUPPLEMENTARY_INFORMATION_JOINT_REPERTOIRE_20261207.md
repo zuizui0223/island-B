@@ -4,7 +4,7 @@ Companion to *Joint trait structure and the representation of floral repertoires
 
 ## Reading guide and conventions
 
-Main Figures 1–4 retain the geometry, prospective same-genus, documented-native frame and disputed-membership analyses respectively; Figure 5 and Note S14 add the retrospective transferred matched-marginal prediction family. Supplementary Notes S1–S10 provide definitions and 20 supporting tables; Note S11 retains additional archived diagnostics and adverse outcomes. Note S12 documents trait-state concordance, two visitor-based diagnostics and DoPI source-method feasibility; Note S13 contains the exploratory reproductive/floral common-carrier checks. Intervals in the source reports are conditional cluster-resampling intervals; they are not simultaneous bounds unless explicitly identified as deterministic membership envelopes. Different cohorts, endpoint units and rarity definitions cannot be pooled. Source groups and geographic blocks are alternative weighting/grouping schemes, not independent biological replicates. The original same-five-genus family failed both planned slots. The actual ≥50% tropical resolved-status gate remains unmet (17/8/9 on the original frame; 15/8/9 after withholding disputes). The 30/10/10 rule is an analysis eligibility criterion, not a test of biological nativeness.
+Main Figures 1–4 retain the geometry, prospective same-genus, documented-native frame and disputed-membership analyses respectively; Figure 5 and Note S14 add the retrospective transferred matched-marginal prediction family. Supplementary Notes S1–S10 provide definitions and 20 supporting tables; Note S11 retains additional archived diagnostics and adverse outcomes. Note S12 documents trait-state concordance, two visitor-based diagnostics and DoPI source-method feasibility; Note S13 contains the exploratory reproductive/floral common-carrier checks. Note S15 reports the bounded head-coding sensitivity and Tables S23–S24, whose entries are rounded to three decimal places in percentage points; the source aggregate retains six decimal places. Intervals in the source reports are conditional cluster-resampling intervals; they are not simultaneous bounds unless explicitly identified as deterministic membership envelopes. Different cohorts, endpoint units and rarity definitions cannot be pooled. Source groups and geographic blocks are alternative weighting/grouping schemes, not independent biological replicates. The original same-five-genus family failed both planned slots. The actual ≥50% tropical resolved-status gate remains unmet (17/8/9 on the original frame; 15/8/9 after withholding disputes). The 30/10/10 rule is an analysis eligibility criterion, not a test of biological nativeness.
 
 ## Note S1. Original carrier and source eligibility
 
@@ -425,6 +425,56 @@ Conditional composition skill and environmental-gradient transport are distinct 
 
 
 Source bibliography as recorded in A: Araujo AC, Hartley B, Brummit N (2026), *Angiosperm functional traits extracted from botanical descriptions* (NHM, doi:10.5519/p3dm31kc); Wang et al. (2023), *Global distribution and evolutionary transitions of floral symmetry in angiosperms*, Science Advances 9 eadg2555 (doi:10.1126/sciadv.adg2555). The dataset citation is Wang et al. (2023), Dryad, doi:10.5061/dryad.ghx3ffbrh (27 June 2023 version). The [accessed Zenodo mirror](https://zenodo.org/records/6547106) displays the same DOI and the file AngSplist_Symmetry20230625_Updated.rdata (MD5 548c12e053d348696f4481d7d2c7104f), matching the archived input receipt; the [Dryad catalogue](https://datadryad.org/dataset/doi%3A10.5061%2Fdryad.ghx3ffbrh) lists the same dated version and filename. This catalogue-level reconciliation, checked on 8 December 2026, does not constitute a new download or independent dataset. The NHM catalogue confirms the cited author spelling and dataset DOI. Other source-specific attribution and rights gates remain open; see the [submission close-out](../docs/SUBMISSION_CLOSEOUT_20261208.md). The external diagnostic is a supporting comparison, not a new FD result, new replication or a new external-only acquisition.
+
+## Note S15. Sensitivity to the observation unit of floral form (post-result)
+
+The [source-statement and coding audit](../docs/B_COLOUR_FORM_GAP_REVIEW_20261209.md) identified 67 of the 132 form cells lacking a qualifying historical locator or later exact-state pointer that have a later atomic composite_head alternative: 51 originally other_described, 16 tubular. Selected public botanical descriptions demonstrate why a tubular floret and a head can both describe the same taxon at different observation units. The 67 alternatives are not adjudicated corrections or a random error sample. No original value was changed. A temporary reference copy retained the same 2,234 species and exactly the same 100 occupied profile types. Under the unchanged <=2/ >=26 thresholds, re-estimation moved species-count rare/common profile counts from 29/25 to 28/27 and genus-count counts from 37/11 to 36/11; 18 species changed genus-count rarity bin. See the [reference-only result](../docs/B_HEAD_REFERENCE_SENSITIVITY_20261209.md).
+
+We repeated the broad all-recorded 15-genus island-minus-donor comparison only, with identical rosters, five original donors, focal-name exclusion, expected coverage arithmetic and geometry correction. Both fixed original bins and re-estimated bins were evaluated for each rarity definition and radius. The two 1,000-draw seeds (20261206, 20261207) used common genus/species indices within each pair of scenarios; paired differences used 1,999 common cluster resamples within each weighting scheme. All 927 matched pairs were retained: tropical 106 islands/42 blocks/36 first-source groups; northern midlatitude 742/52/65; southern extratropical 26/13/11; northern high latitude 53/7/3. The last remains nonestimable under the original minimum of five source signatures, not a zero effect.
+
+All five frozen input hashes, the private queue hash and the archived baseline geometry ZIP and JSON hashes were verified. The 72 raw estimate/interval sets reproduced exactly; the other 72 adjusted sets had maximum absolute difference 7.5464 × 10^-7 in proportion units (0.000075464 percentage points), and maximum point-estimate difference 2.2852 × 10^-7 in proportion units. The initial strict 10^-10 full replay criterion did not pass. The separate verifier applied a post-diagnosis raw tolerance of 10^-10 and adjusted tolerance of 10^-6 in proportion units; both passed this limited numerical-equivalence check. The present Python/NumPy/pandas environment differs from the archived recipe; the exact source of the difference was not isolated. This was not a preregistered tolerance, bit-identical full replay or independent biological replication.
+
+**Table S23.** Adjusted rare-minus-common island-minus-donor score, by rarity definition, radius, and cluster weighting, for the three coding/bin scenarios. Values are percentage points [conditional 95% cluster bootstrap interval]. Radius zero is exact and radius one includes at most one categorical mismatch. Block and source indicate the alternative block-equal and first-source-equal summaries. The northern high-latitude slot is nonestimable as described above. Source: [rounded aggregate](../evidence/B_HEAD_ISLAND_SENSITIVITY_AGGREGATE_20261209.json).
+
+| Region | Rarity | Radius | Cluster | Frozen | Head, fixed bins | Head, re-estimated bins |
+| --- | --- | --- | --- | --- | --- | --- |
+| Tropical | Species | 0 | Block | -0.888 [-1.833, 0.063] | -0.155 [-1.137, 0.814] | -0.948 [-1.770, -0.131] |
+| Tropical | Species | 0 | Source | -0.910 [-2.078, 0.146] | -0.205 [-1.426, 0.870] | -0.843 [-1.800, -0.004] |
+| Tropical | Species | 1 | Block | -3.456 [-5.011, -1.680] | -3.275 [-4.797, -1.525] | -3.484 [-5.078, -1.660] |
+| Tropical | Species | 1 | Source | -3.454 [-5.131, -1.723] | -3.246 [-4.934, -1.559] | -3.451 [-5.216, -1.650] |
+| Tropical | Genus | 0 | Block | -6.003 [-8.107, -3.989] | -5.582 [-7.797, -3.524] | -5.802 [-7.924, -3.839] |
+| Tropical | Genus | 0 | Source | -6.105 [-8.455, -3.733] | -5.629 [-8.070, -3.192] | -5.821 [-8.165, -3.497] |
+| Tropical | Genus | 1 | Block | -3.594 [-4.986, -2.243] | -3.422 [-4.789, -2.068] | -3.568 [-4.982, -2.163] |
+| Tropical | Genus | 1 | Source | -3.555 [-5.069, -1.981] | -3.357 [-4.873, -1.749] | -3.503 [-5.064, -1.865] |
+| Northern midlatitude | Species | 0 | Block | 0.013 [-0.952, 0.942] | 1.289 [0.249, 2.344] | -0.120 [-1.073, 0.767] |
+| Northern midlatitude | Species | 0 | Source | -0.565 [-1.336, 0.213] | 0.970 [0.119, 1.820] | -0.698 [-1.467, 0.045] |
+| Northern midlatitude | Species | 1 | Block | -2.627 [-4.244, -1.089] | -2.382 [-3.812, -0.967] | -2.583 [-4.061, -1.102] |
+| Northern midlatitude | Species | 1 | Source | -2.442 [-3.791, -1.123] | -2.245 [-3.465, -1.039] | -2.547 [-3.808, -1.300] |
+| Northern midlatitude | Genus | 0 | Block | 1.209 [-0.631, 3.038] | 2.170 [0.343, 4.188] | 1.670 [-0.123, 3.610] |
+| Northern midlatitude | Genus | 0 | Source | 1.142 [-0.312, 2.699] | 2.426 [0.775, 4.229] | 1.775 [0.225, 3.495] |
+| Northern midlatitude | Genus | 1 | Block | -3.666 [-5.218, -2.184] | -3.513 [-4.982, -2.068] | -3.612 [-5.118, -2.170] |
+| Northern midlatitude | Genus | 1 | Source | -2.931 [-4.296, -1.623] | -2.991 [-4.266, -1.739] | -3.132 [-4.429, -1.847] |
+| Southern extratropical | Species | 0 | Block | 0.700 [-1.154, 2.777] | 4.874 [2.884, 7.170] | -0.796 [-2.335, 0.865] |
+| Southern extratropical | Species | 0 | Source | 0.139 [-1.865, 2.236] | 4.139 [2.234, 6.333] | -1.325 [-3.051, 0.476] |
+| Southern extratropical | Species | 1 | Block | -1.205 [-3.824, 1.406] | -0.216 [-2.802, 2.437] | -0.687 [-3.362, 2.034] |
+| Southern extratropical | Species | 1 | Source | -1.267 [-3.735, 1.136] | -0.293 [-2.797, 2.190] | -0.846 [-3.403, 1.642] |
+| Southern extratropical | Genus | 0 | Block | 2.829 [-1.105, 7.647] | 5.640 [1.333, 11.268] | 3.867 [-0.382, 9.373] |
+| Southern extratropical | Genus | 0 | Source | 2.395 [-2.406, 8.309] | 5.301 [-0.164, 12.327] | 3.587 [-1.820, 10.439] |
+| Southern extratropical | Genus | 1 | Block | -1.141 [-3.521, 1.069] | -0.522 [-2.733, 1.590] | -0.679 [-3.007, 1.515] |
+| Southern extratropical | Genus | 1 | Source | -2.241 [-4.492, 0.022] | -1.639 [-3.685, 0.488] | -1.852 [-4.050, 0.386] |
+
+**Table S24.** Paired change in the adjusted genus-count radius-one score between each head-coding scenario and the frozen scenario. Values are percentage points [conditional 95% interval]; a positive difference weakens a negative deficit. These intervals are computed from paired cluster resampling, not subtraction of the limits in Table S23.
+
+| Region | Cluster | Fixed bins − frozen | Re-estimated bins − frozen |
+| --- | --- | --- | --- |
+| Tropical | Block | 0.172 [0.002, 0.347] | 0.026 [-0.163, 0.206] |
+| Tropical | Source | 0.198 [0.012, 0.379] | 0.052 [-0.149, 0.244] |
+| Northern midlatitude | Block | 0.153 [-0.104, 0.420] | 0.054 [-0.199, 0.315] |
+| Northern midlatitude | Source | -0.061 [-0.281, 0.187] | -0.201 [-0.418, 0.035] |
+| Southern extratropical | Block | 0.619 [0.351, 0.955] | 0.462 [0.213, 0.740] |
+| Southern extratropical | Source | 0.603 [0.309, 0.948] | 0.389 [0.137, 0.668] |
+
+The negative adjusted neighborhood result persists in the tropical and northern midlatitude broad recorded floras for both bin conditions, both rarity definitions and both weights. Fixed-bin tropical changes are small but positive, and the southern extratropical effect attenuates without becoming determinate. Exact-match contrasts are sensitive to coding and bin choice (Table S23). These are bounded coding sensitivities, not validated changes in floral phenotypes, estimates of functional equivalence, or proof of robustness to all trait uncertainty. The native-status, prospective matching, visitor and prediction endpoints were not recomputed. Original figures and primary estimates remain unchanged. The [complete diagnostic and replay report](../docs/B_HEAD_ISLAND_SENSITIVITY_20261209.md) documents the executed code, the full local aggregate digest, numerical tolerances and source boundary. Underlying private rows and queue remain under source custody.
 
 ## Figure and reproducibility index
 

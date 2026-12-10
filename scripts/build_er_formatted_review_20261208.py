@@ -80,7 +80,7 @@ def derivative():
     # fixed methods/results, figures and SI. The derivative is compared to
     # the current canonical prose below.
     call("python","scripts/check_er_target_20261208.py")
-    for rel in (SI,CAP,REFMETA,*previous.FIGS,previous.CSV5):
+    for rel in (CAP,REFMETA,*previous.FIGS,previous.CSV5):
         require((ROOT/rel).read_bytes()==pinned(rel),"frozen file changed: "+rel)
     front,refs=src.split("## References (author-review format)\n\n",1)
     # Strip the working-draft banner only in the derivative. Retain title page
@@ -151,7 +151,8 @@ def paragraph_format(doc):
         if paragraph.style.name.startswith("Heading") or paragraph.style.name=="Title":
             paragraph.paragraph_format.keep_with_next=True
         if paragraph.text.strip()=="Introduction":
-            paragraph.paragraph_format.page_break_before=True
+            # Do not strand keywords on a nearly empty preceding page.
+            paragraph.paragraph_format.page_break_before=False
     for run in doc.element.body.iter(qn("w:r")):
         rp=run.get_or_add_rPr()
         fonts=rp.find(qn("w:rFonts"))
@@ -196,6 +197,11 @@ def paragraph_format(doc):
         footer.paragraph_format.line_spacing=1
         footer.paragraph_format.space_before=Pt(0)
         footer.paragraph_format.space_after=Pt(0)
+        # LibreOffice also numbers footer lines unless explicitly suppressed.
+        pr=footer._p.get_or_add_pPr()
+        for old in pr.findall(qn("w:suppressLineNumbers")):
+            pr.remove(old)
+        pr.insert_element_before(OxmlElement("w:suppressLineNumbers"),"w:spacing","w:ind","w:contextualSpacing","w:mirrorIndents","w:suppressOverlap","w:jc","w:textDirection","w:textAlignment","w:textboxTightWrap","w:outlineLvl","w:divId","w:cnfStyle","w:rPr","w:sectPr","w:pPrChange")
         def field_char(kind):
             r=OxmlElement("w:r")
             el=OxmlElement("w:fldChar")
@@ -234,18 +240,25 @@ def main_word(md,out,qa,work,commit):
     with fitz.open(pdf) as d:
         line_counts=[]
         footer_pages=[]
+        footer_digits=[]
+        keyword_page_body_chars=[]
         for page in d:
             words=page.get_text("words")
-            line_counts.append(sum(w[2]<80 and w[4].isdigit() for w in words))
+            line_counts.append(sum(w[2]<80 and w[4].isdigit() and w[1]<page.rect.height-65 for w in words))
             # Check the centered footer, not incidental digits in the line
             # number margin or the last paragraph. Keep diagnostics if it fails.
             found=[w[4] for w in words if w[1]>page.rect.height-65
                    and abs((w[0]+w[2])/2-page.rect.width/2)<60]
-            footer_pages.append(str(page.number+1) in found)
-            print("ER_PAGE_FOOTER",page.number+1,repr(found),flush=True)
-    (qa/"MAIN_NUMBERING_QA.json").write_text(json.dumps({"line_counts":line_counts,"footer_pages":footer_pages},indent=2)+"\n")
+            digits=[w[4] for w in words if w[1]>page.rect.height-65 and w[4].isdigit()]
+            footer_digits.append(digits)
+            footer_pages.append(str(page.number+1) in found and digits==[str(page.number+1)])
+            if "Keywords:" in page.get_text():
+                keyword_page_body_chars.append(sum(len(w[4]) for w in words if w[1]<page.rect.height-65 and w[0]>80))
+            print("ER_PAGE_FOOTER",page.number+1,repr(found),repr(digits),flush=True)
+    (qa/"MAIN_NUMBERING_QA.json").write_text(json.dumps({"line_counts":line_counts,"footer_pages":footer_pages,"footer_digits":footer_digits,"keyword_page_body_chars":keyword_page_body_chars},indent=2)+"\n")
     require(sum(line_counts)>100 and sum(x>5 for x in line_counts)>=len(pages)//2,"rendered line numbering not observed")
-    require(all(footer_pages),"rendered page numbering not observed")
+    require(all(footer_pages),"rendered page numbering missing or duplicated")
+    require(len(keyword_page_body_chars)==1 and keyword_page_body_chars[0]>=300,"isolated keywords page")
     return pages,line_counts
 
 def individual_figures(out,qa,work):
@@ -289,13 +302,18 @@ def build(out,qa,commit):
         main_pages,line_counts=main_word(md,out,qa,work,commit)
         si_pdf,n=previous.convert(SI,"ER_Supporting_Information",out,work,commit,True)
         si_pages=previous.raster(si_pdf,qa/"SI")
-        require(n==23,"SI empirical tables plus editorial index")
+        require(n==25,"24 numerical SI tables plus editorial index")
         figs=individual_figures(out,qa,work)
     require(not any(p["outside_text_spans"] or not p["text_chars"] for p in main_pages+si_pages),"page layout flags")
+    # Bundle the already verified non-identifying sensitivity source and integration receipt.
+    source=out/"SOURCE";source.mkdir()
+    for rel in ("evidence/B_HEAD_ISLAND_SENSITIVITY_AGGREGATE_20261209.json","provenance/B_HEAD_CODING_EDITORIAL_INTEGRATION_20261209.json"):
+        dest=source/rel;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/rel,dest)
     (out/"AUTHOR_REVIEW_ONLY.txt").write_text("Ecological Research IB2026 candidate. Main 12 point, 1.5 spacing, native continuous line numbering and automatic page numbers. Bibliography formatted from the verified 22-record ledger; full authors and prior citation sources remain in the repository. SI is separate landscape review material to preserve wide-table legibility. Five individual vector PDF figures; only editorial draft kickers removed. Author placeholders, special issue eligibility/invitation, permissions, source attribution, human page proof, final copyediting and submission approval remain open. Do not submit this package as-is.\n")
     record.update(source_commit=commit,scientific_source_pin=PIN,main_pages=len(main_pages),si_pages=len(si_pages),
         si_word_tables=n,main_rendered_line_number_counts=line_counts,main_font=FONT,main_font_points=12,
         main_line_spacing=1.5,automatic_page_numbers=True,figures=figs,
+        head_coding_addendum=True,original_SI_numerical_tables_preserved=22,new_SI_tables=["S23","S24"],
         biological_refit=False,human_visual_proof=False,ready_to_submit=False)
     (qa/"FORMAT_QA.json").write_text(json.dumps(record,indent=2)+"\n")
     manifest={"audit":record,"files":{p.relative_to(out).as_posix():{"sha256":sha(p.read_bytes()),"bytes":p.stat().st_size} for p in sorted(out.rglob("*")) if p.is_file()}}
