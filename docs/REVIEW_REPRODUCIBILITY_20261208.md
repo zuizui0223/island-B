@@ -36,3 +36,7 @@ The known [historical dispatch run 31666705636](https://github.com/zuizui0223/is
 Blocked components in the inventory remain under source-first custody. The full 150 panel rows, original biological inputs and protected computation are not bundled. The artifact and inventory cannot replace a lawful anonymous reviewer-access arrangement or a permanent archive of approved materials. No Dryad deposit, data release, permission or DOI.
 
 [JBI instructions](https://onlinelibrary.wiley.com/page/journal/13652699/homepage/forauthors.html) also require double-anonymous review and a separate title page. Current author-review files and account-identifying repository links are **not anonymous submission files**. After access and author declarations are resolved, prepare neutral review links and separate title page, check identifying metadata and companion disclosure. See [close-out decision](SUBMISSION_CLOSEOUT_20261208.md). No author approval or submission.
+
+## Current 10 December kit
+
+The previous inventory and journal-specific instructions above are historical. The [current verified standalone kit](B_REVIEW_KIT_READBACK_20261210.md) includes all 24 numerical SI tables and the head sensitivity; [ER access decision](ER_REVIEW_ACCESS_DECISION_20261210.md) is the active author-approval proposal. Full prediction panels and biological reproduction remain blocked by exact source access and permissions.

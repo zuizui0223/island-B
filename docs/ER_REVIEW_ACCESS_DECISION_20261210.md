@@ -39,3 +39,7 @@ Sincerely,
 [Corresponding author — confirm]
 
 **Unsent.** No provider or editor permission has been obtained; no deposit or submission.
+
+## Completed technical validation
+
+The [standalone CI and independent readback](B_REVIEW_KIT_READBACK_20261210.md) passed and PR10 is merged. The author-review kit is available as the exact CI artifact; it is not an access grant or permanent data deposit. The permission and editor decision gates above remain open.
