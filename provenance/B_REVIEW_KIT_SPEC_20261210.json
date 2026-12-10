@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "source_commit": "b3ad855e8efb6a412da2d0425b4a39f0c5e077bf",
+  "scope": "Author review only; already committed source and aggregate evidence, no new release authorization",
+  "rights_cleared": false,
+  "reviewer_access_verified": false,
+  "biological_reestimation_verified": false,
+  "submitted": false,
+  "direct_link_roots": [
+    "manuscript/MANUSCRIPT_JOINT_REPERTOIRE_20261207.md",
+    "manuscript/SUPPLEMENTARY_INFORMATION_JOINT_REPERTOIRE_20261207.md",
+    "manuscript/FIGURE_CAPTIONS_JOINT_REPERTOIRE_20261207.md"
+  ],
+  "extra_files": [
+    "README.md",
+    "submission/TARGET.json",
+    "docs/SUBMISSION_TARGET_ER_IB2026_20261208.md",
+    "docs/ER_HEAD_CODING_REVIEW_READBACK_20261210.md",
+    "docs/B_HEAD_ISLAND_SENSITIVITY_20261209.md",
+    "docs/B_HEAD_REFERENCE_SENSITIVITY_20261209.md",
+    "docs/B_COLOUR_FORM_GAP_REVIEW_20261209.md",
+    "docs/B_TRAIT_TIER_OVERLAP_CUSTODY_20261209.md",
+    "docs/B_TRAIT_LATER_LINEAGE_TRIAGE_20261209.md",
+    "docs/B_PLADIAS_FEATURE_SCOPE_20261209.md",
+    "docs/B_BIOLFLOR_FEATURE_SCOPE_20261209.md",
+    "docs/B_WANG_ARCHIVED_SOURCE_ROWS_20261209.md",
+    "docs/GBIF_CAMPAIGN_DATASET_METADATA_AUDIT_20261208.md",
+    "docs/GBIF_REGISTRY_CITATION_GAPS_20261208.md",
+    "docs/ANALYSIS_SEPARATION_20261208.md",
+    "docs/REVIEW_REPRODUCIBILITY_20261208.md",
+    "manuscript/MANUSCRIPT_JOINT_REPERTOIRE_20261207.md",
+    "manuscript/SUPPLEMENTARY_INFORMATION_JOINT_REPERTOIRE_20261207.md",
+    "manuscript/FIGURE_CAPTIONS_JOINT_REPERTOIRE_20261207.md",
+    "manuscript/DETAILED_RESULTS_EVIDENCE_APPENDIX.md",
+    "evidence/B_HEAD_ISLAND_SENSITIVITY_AGGREGATE_20261209.json",
+    "evidence/B_HEAD_REFERENCE_SENSITIVITY_AGGREGATE_20261209.json",
+    "evidence/B_COLOUR_FORM_GAP_AGGREGATE_20261209.json",
+    "evidence/HISTORICAL_TRAIT_TIER_OVERLAP_AGGREGATE_20261209.json",
+    "evidence/HISTORICAL_TRAIT_LATER_LINEAGE_TRIAGE_AGGREGATE_20261209.json",
+    "evidence/B_PLADIAS_FEATURE_SCOPE_AGGREGATE_20261209.json",
+    "evidence/B_BIOLFLOR_FEATURE_SCOPE_AGGREGATE_20261209.json",
+    "evidence/B_WANG_ARCHIVED_SOURCE_ROWS_AGGREGATE_20261209.json",
+    "provenance/B_HEAD_CODING_EDITORIAL_INTEGRATION_20261209.json",
+    "provenance/ER_HEAD_CODING_REVIEW_READBACK_20261210.json",
+    "provenance/GBIF_CAMPAIGN_READBACK_20261208.json",
+    "provenance/GBIF_REGISTRY_READBACK_20261209.json",
+    "scripts/check_b_head_coding_integration_20261209.py",
+    "scripts/check_er_target_20261208.py"
+  ],
+  "blocked": [
+    {
+      "component": "Frozen floral traits",
+      "scope": "6702 cells, 2234 species",
+      "remaining": "Original selected source identity and applicable source permissions; no later-ledger substitution."
+    },
+    {
+      "component": "GBIF incidence",
+      "scope": "81635 focal pairs, 103 acquisition DOIs, 2963 campaign dataset keys",
+      "remaining": "Exact retained-record publisher attribution and original applicable licences."
+    },
+    {
+      "component": "GIFT and native origin",
+      "scope": "321 donor lists, 74 references, GIFT 3.2",
+      "remaining": "Primary-reference citation, island-origin provenance, restricted-contributor permissions."
+    },
+    {
+      "component": "Full prediction tables",
+      "scope": "120 internal and 30 external slots",
+      "remaining": "Authorized access to complete panel tables and exact ancillary inputs; S21 prior manuscript identity only."
+    },
+    {
+      "component": "Historical and external dependencies",
+      "remaining": "Missing old WCVP ledger, some legacy acquisitions and external diagnostic dependencies; not complete empirical portability."
+    },
+    {
+      "component": "Author and journal approval",
+      "remaining": "Author declarations, code/data permissions, controlled reviewer access and special issue eligibility/invitation; no deposit."
+    }
+  ]
+}
