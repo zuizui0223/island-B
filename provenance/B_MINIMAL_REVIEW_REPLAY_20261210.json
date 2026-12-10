@@ -1,0 +1,187 @@
+{
+  "adjusted_estimate_interval_sets": 18,
+  "adjusted_max_abs_error": 6.51279483440681e-07,
+  "adjusted_tolerance_prior_post_diagnosis": 1e-06,
+  "all_36_sets_verified": true,
+  "biological_input_replay_scope": "broad genus-count radius-one n15 only",
+  "bootstrap_draws": 1999,
+  "cluster_vectors_exported": false,
+  "cluster_vectors_verified": 36,
+  "eligible_islands": 928,
+  "executed_code_git_blob_sha1": "f3192cd24b72c3af2cc9d1afb0eb20d67ea61883",
+  "executed_code_sha256": "38f4941c57315a93be77e164654f687852103c04e1eb48af32d50a4b820ac3e0",
+  "independent_biological_replication": false,
+  "island_origin_labels_used": false,
+  "mainland_native_roster_still_required": true,
+  "matched_pairs": 927,
+  "new_biological_hypothesis_test": false,
+  "not_all_claims_reestimated": true,
+  "numeric_environment": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "python": "3.13.5"
+  },
+  "original_labels_changed": 0,
+  "panel_estimate_units": "percentage points; rounded 6 decimals; errors and tolerances above remain proportions",
+  "panels": {
+    "northern_high_latitude": {
+      "estimable": false,
+      "estimates": {},
+      "support": {
+        "blocks": 7,
+        "islands": 53,
+        "sources": 3
+      }
+    },
+    "northern_midlatitude": {
+      "estimable": true,
+      "estimates": {
+        "adjusted_gap": {
+          "block": [
+            -3.666391,
+            -5.217523,
+            -2.184132
+          ],
+          "source": [
+            -2.93087,
+            -4.295993,
+            -1.623391
+          ]
+        },
+        "raw_gap": {
+          "block": [
+            -3.761945,
+            -5.298635,
+            -2.23653
+          ],
+          "source": [
+            -2.992179,
+            -4.422724,
+            -1.584249
+          ]
+        }
+      },
+      "support": {
+        "blocks": 52,
+        "islands": 742,
+        "sources": 65
+      }
+    },
+    "southern_extratropical": {
+      "estimable": true,
+      "estimates": {
+        "adjusted_gap": {
+          "block": [
+            -1.140732,
+            -3.520981,
+            1.068589
+          ],
+          "source": [
+            -2.241173,
+            -4.491508,
+            0.022375
+          ]
+        },
+        "raw_gap": {
+          "block": [
+            -1.589086,
+            -3.886483,
+            0.748994
+          ],
+          "source": [
+            -2.577343,
+            -4.856968,
+            -0.479139
+          ]
+        }
+      },
+      "support": {
+        "blocks": 13,
+        "islands": 26,
+        "sources": 11
+      }
+    },
+    "tropical": {
+      "estimable": true,
+      "estimates": {
+        "adjusted_gap": {
+          "block": [
+            -3.593868,
+            -4.985578,
+            -2.243246
+          ],
+          "source": [
+            -3.55544,
+            -5.069268,
+            -1.981329
+          ]
+        },
+        "raw_gap": {
+          "block": [
+            -3.774371,
+            -5.307812,
+            -2.223128
+          ],
+          "source": [
+            -3.693735,
+            -5.344315,
+            -2.072522
+          ]
+        }
+      },
+      "support": {
+        "blocks": 42,
+        "islands": 106,
+        "sources": 36
+      }
+    }
+  },
+  "prior_geometry_json_sha256": "9cc4ef3bb751f4f8b6c918e8840602fa13f80aa019dd280e443174196aed163e",
+  "prior_geometry_zip_sha256": "4f3d7f8bd0555b631bb854c0865193fd4891227929d78eafa46224aabfd4ea2f",
+  "private_capsule_bytes": 48491,
+  "private_capsule_retention": "owner-local only; no external access or release permission",
+  "private_capsule_sha256": "715b72cd12be99ab01f1160a89083edc09904607994e4aac484533994a0137bc",
+  "raw_estimate_interval_sets": 18,
+  "raw_max_abs_error": 0.0,
+  "raw_tolerance": 1e-10,
+  "reference_profiles": 100,
+  "reference_species": 2234,
+  "reviewer_access_authorized": false,
+  "scalar_cluster_means": 1314,
+  "source_archive_sha256": "b7d7f357d9d4d93062abc4671f27434725f6e0da07c48c1c574c2b601c64f999",
+  "source_rights_cleared": false,
+  "stage_and_standalone_receipts_equal_except_mode": true,
+  "stage_full_receipt_sha256": "e73f525268963b0e58283813dee5d9dfff778adbd1d763fa474bdb34e1231a60",
+  "standalone_full_receipt_sha256": "c2f3a81f17d471d3f6f2d4b6c895044bcf0cc052ed62c012f3b021a6ffe7d6f3",
+  "status": "origin_blind_broad_endpoint_cluster_replay",
+  "tampered_capsule_rejected_with_old_and_recomputed_digest": true,
+  "verified_from_capsule_without_raw_input": true,
+  "verified_input_columns": {
+    "fixed/canonical/input/chapter1_status_flora.csv.gz": [
+      "island_id",
+      "accepted_species"
+    ],
+    "fixed/isolation/results/purpose_shortest_island_data.csv": [
+      "island_id",
+      "analysis_regime",
+      "spatial_block"
+    ],
+    "fixed/source/current/evidence/direct_only_trait_ledger.csv.gz": [
+      "accepted_species",
+      "trait_name",
+      "normalized_value",
+      "evidence_scope",
+      "evidence_quality"
+    ],
+    "fixed/source/result/island_source_assignments.csv.gz": [
+      "island_id",
+      "source_mode",
+      "source_rank",
+      "entity_ID"
+    ],
+    "fixed/source/source/gift_native_mainland_flora.csv.gz": [
+      "entity_ID",
+      "work_species"
+    ]
+  }
+}
