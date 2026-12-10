@@ -2,7 +2,7 @@
 
 **One paper, one repository.** Article B is the research, code and editorial home of *Joint trait structure and the representation of floral repertoires in island floras* (Ecological Research — Island Biology 2026 special issue, Research Article candidate). This is an author-review workspace, not a submitted paper or approval to distribute protected data.
 
-## Current work — 9 December 2026
+## Current work — 10 December 2026
 
 **Active journal target:** [ER / IB2026 special issue](docs/SUBMISSION_TARGET_ER_IB2026_20261208.md) · [machine-readable target](submission/TARGET.json). Deadline July 2027; participant eligibility and any invitation require confirmation. JBI-specific preparation is historical.
 
@@ -10,7 +10,7 @@
 |---|---|
 | Current paper | [Five-figure main manuscript (repertoire-focused prose revision)](manuscript/MANUSCRIPT_JOINT_REPERTOIRE_20261207.md) |
 | Supporting information | [Current SI](manuscript/SUPPLEMENTARY_INFORMATION_JOINT_REPERTOIRE_20261207.md) and [five-figure captions](manuscript/FIGURE_CAPTIONS_JOINT_REPERTOIRE_20261207.md) |
-| Review files | [Previous 8 December ER formatted Word/PDF and five individual figures](https://github.com/zuizui0223/island-B/actions/runs/48041894251/artifacts/16159990813), [page QA](https://github.com/zuizui0223/island-B/actions/runs/48041894251/artifacts/16159506078); [previous verified formatted archive](https://github.com/zuizui0223/island-B/actions/runs/48041351360/artifacts/16159111365) retained |
+| Review files | [Current verified 10 December ER Word/PDF, SI and five individual figures](https://github.com/zuizui0223/island-B/actions/runs/48451235755/artifacts/16357162416), [page QA](https://github.com/zuizui0223/island-B/actions/runs/48451235755/artifacts/16356831722); [previous 8 December package](https://github.com/zuizui0223/island-B/actions/runs/48041894251/artifacts/16159990813) retained |
 | Analysis | [Local analysis code and instructions](analysis/README.md), [71 scripts + 57 disabled recipes, exact original inventory](analysis/legacy/SOURCE_INVENTORY.json) |
 | Verification | [Post-merge local replay checks](https://github.com/zuizui0223/island-B/actions/runs/48013992292) and [ER target/body preservation and build](https://github.com/zuizui0223/island-B/actions/runs/48014971745) passed; no biological input opened or refit |
 | Remaining work | [ER submission gates](docs/SUBMISSION_TARGET_ER_IB2026_20261208.md), [historical source-access inventory](docs/SUBMISSION_CLOSEOUT_20261208.md), [reproducibility receipts](docs/REVIEW_REPRODUCIBILITY_20261208.md) |
@@ -35,7 +35,7 @@
 
 **9 December head-coding island-level sensitivity completed:** [report](docs/B_HEAD_ISLAND_SENSITIVITY_20261209.md) · [aggregate](evidence/B_HEAD_ISLAND_SENSITIVITY_AGGREGATE_20261209.json). Original 927 matched 15-genus recorded-flora pairs retained. Temporary recode of 67 head alternatives: genus-count radius-one adjusted block contrast tropical -3.59→-3.42 (fixed bins) / -3.57 (re-estimated), northern midlatitude -3.67→-3.51 / -3.61 pp; both cluster schemes remain negative. South uncertain and attenuated. Raw baseline 72 sets exactly match; 72 adjusted sets within post-diagnosis numerical tolerance (strict full replay not exact). No adjudicated correction, source rights or replacement of manuscript results.
 
-**9 December manuscript addendum:** bounded head-coding sensitivity integrated by declared insertions only, with Note S15 and source-linked Tables S23–S24 (30 new rows). Existing 22 numerical tables, figure index, five figures/captions and prior estimates preserved. The 8 December formatted archive remains the previous version until a fresh exact-head format run succeeds. No label change, new biological refit, permission, author approval or submission.
+**9 December manuscript addendum:** bounded head-coding sensitivity integrated by declared insertions only, with Note S15 and source-linked Tables S23–S24 (30 new rows). Existing 22 numerical tables, figure index, five figures/captions and prior estimates preserved. The corrected 10 December exact-head build and independent ZIP/Word/PDF readback passed; [verification report](docs/ER_HEAD_CODING_REVIEW_READBACK_20261210.md). No label change, new biological refit, permission, author approval or submission.
 
 Article B owns rare-profile geometry, taxonomic and documented-native composition, membership sensitivity, and the general six-pair matched-marginal prediction. A owns isolation/reproduction/pollination-specific inference. FD is a separate visitor-interaction paper; numerical shared routines vendored here are code dependencies, not FD publication results. Exact old archives and source lineage remain in island custody; no raw rows, keys, credentials, permission, new biological fit, or independent external reproduction claimed. B-specific original scripts and recipes are now copied locally; some non-core historical acquisition and external diagnostic dependencies are not yet fully portable. Main core tests are independently runnable; full biological replay still requires authorized data and remaining historical dependencies.
 

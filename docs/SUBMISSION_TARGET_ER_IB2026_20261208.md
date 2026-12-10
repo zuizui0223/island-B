@@ -48,3 +48,7 @@ Do not send until the authors approve.
 ## 9 December — head-coding sensitivity manuscript integration
 
 The bounded 67-species alternative coding check is added to the manuscript by declared insertions and to Note S15 / Tables S23–S24. The original 22 numerical tables and five figures/captions remain exact; no original label or estimate is replaced. Source-linked table verification and new formatted review build are required before the new review archive is pinned. Prior 8 December packages remain available; author, data rights and special-issue eligibility gates remain open.
+
+## 10 December — PR9 merged and corrected review package verified
+
+[Independent readback and layout repair](ER_HEAD_CODING_REVIEW_READBACK_20261210.md) confirms the current author-review derivative. 23 main pages, 21 SI pages, five individual figures, 24 numerical SI tables. The initial automated check missed an isolated keyword page and duplicate page numbers; both fixed and independently confirmed in the actual corrected archive. Human author review, permissions, eligibility and submission remain open.

@@ -1,0 +1,52 @@
+{
+  "source_commit": "a35a487755041161781c6addb4cd3b37d542904a",
+  "merge_commit": "39fc19880a4958dcd395e0c8cd6f4d5061b78799",
+  "pr": 9,
+  "run": 48451235755,
+  "job": 148827684735,
+  "artifact": 16357162416,
+  "outer_sha256": "5780cb100600203163bb3f54f522c0c9ca61aef93ae998ec776d0864640c098f",
+  "inner_sha256": "d32eaffc39e1468246c3053a879431e81f8e524be5cf5124ea45123f9bacfb4a",
+  "manifest_members_verified": 13,
+  "page_qa_artifact": 16356831722,
+  "page_qa_digest_reported": "c32a36de79636889f505b7c751a6ce4a10a15d82e98df0353dad2e61863a6e8f",
+  "original_initial_run": 48325978510,
+  "initial_artifact": 16295967546,
+  "initial_artifact_independently_verified": true,
+  "initial_layout_defects": [
+    "keyword-only page 2",
+    "duplicated page number from footer line numbering"
+  ],
+  "layout_fixes": [
+    "remove forced Introduction page break",
+    "suppress footer line numbering",
+    "check exactly one numeric footer per page and minimum keyword-page body text"
+  ],
+  "abstract_words": 218,
+  "main_body_words_approx": 6005,
+  "keywords": 5,
+  "main_pages": 23,
+  "si_pages": 21,
+  "figures": 5,
+  "word_tables": 25,
+  "numerical_tables": 24,
+  "original_numerical_tables_preserved": 22,
+  "word_tables_exact_vs_initial_derivative": 25,
+  "new_source_rows_verified": [
+    24,
+    6
+  ],
+  "main_markdown_and_word_paragraphs_unchanged_vs_initial_derivative": true,
+  "empty_pages": 0,
+  "outside_text_spans": 0,
+  "unique_footer_all_main_pages": true,
+  "keyword_page_body_chars": 2322,
+  "assistant_targeted_visual_check": true,
+  "full_human_visual_proof": false,
+  "author_approval": false,
+  "rights_cleared": false,
+  "eligibility_confirmed": false,
+  "submitted": false,
+  "biological_refit": false,
+  "ready_to_submit": false
+}
