@@ -1,0 +1,359 @@
+{
+  "all_five_frozen_input_hashes_verified": true,
+  "archive_sha256": "b7d7f357d9d4d93062abc4671f27434725f6e0da07c48c1c574c2b601c64f999",
+  "coarse_australian_bbox_focal_islands": 20,
+  "focal_matched_islands": 7,
+  "focal_pairs_on_matched_islands": 429,
+  "frozen_origin_counts_on_matched_islands": {
+    "introduced": 76,
+    "native": 87,
+    "unresolved": 266
+  },
+  "geometry_zip_sha256": "b60c9c746f6f0b20758193e0fbe067958ab6309dc6ab1fae56b80c29e2be80b3",
+  "historical_source_independence_established": false,
+  "matched_geometry_min_bidirectional_overlap": 0.9359716010259662,
+  "matched_geometry_min_iou": 0.9254359581335324,
+  "max_relative_geo_area_error": 3.290595124823252e-16,
+  "native_support_gate_retested": false,
+  "new_biological_fits": 0,
+  "new_origin_labels_adopted": 0,
+  "original_selected_origin_sources_recovered": 0,
+  "private_review_rows": 212,
+  "private_review_sha256": "41c8ebb831da3a92cc2fb1533e02deff40d2d4730a224cc7f810ff4155089654",
+  "protected_focal_keys_exported_to_git": false,
+  "provider_list_islands": 843,
+  "provider_polygons": 887,
+  "provider_spatial_status_counts": {
+    "accepted": 77,
+    "insufficient_overlap": 36,
+    "no_intersection": 730
+  },
+  "provider_zip_sha256": "043edabc43682b5bd149a50b324c634473774dc49a73430ac7cd90f99568907b",
+  "public_geometry_receipt": {
+    "bbox": [
+      110,
+      -46,
+      157,
+      -8
+    ],
+    "focal_private_keys_used": false,
+    "global_islands": 8265,
+    "historical_code_commit": "4f298029ce83a1a8c8573f7db48d3a54878aa0d6",
+    "license": "GNU Lesser General Public License",
+    "public_geometry_rows": 437,
+    "sha256": "623f872bb16c2090fabd3f7ce98fa7f2581c652bc20f1bea089a1c36ae6bcc2a",
+    "source": "https://www.soest.hawaii.edu/wessel/gshhg/",
+    "source_policy": {
+      "area_threshold_sensitivity_km2": [
+        1.0,
+        5.0,
+        20.0
+      ],
+      "conservative_sensitivity_threshold_km2": 20.0,
+      "gshhg_attempt_error": null,
+      "mainland_area_threshold_km2": 7000000.0,
+      "min_area_km2": 5.0,
+      "n_islands": 8265,
+      "natural_earth_fallback_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_land.geojson",
+      "primary_operational_threshold_km2": 5.0,
+      "resolution": "h",
+      "shoreline_level": "L1",
+      "small_island_sensitivity_threshold_km2": 1.0,
+      "source_backend": "gshhg",
+      "source_file_sha256": "8dbbe7e071e77e9e75f2d639239099ebca8d5c16d6a07df8169729d49f15cf41",
+      "source_name": "GSHHG",
+      "source_url": "https://www.soest.hawaii.edu/pwessel/gshhg/gshhg-shp-2.3.7.zip",
+      "source_url_used": "https://www.soest.hawaii.edu/pwessel/gshhg/gshhg-shp-2.3.7.zip",
+      "source_version": "2.3.7"
+    }
+  },
+  "public_source": {
+    "conceptdoi": "10.5281/zenodo.10775809",
+    "doi": "10.5281/zenodo.10775810",
+    "files": [
+      {
+        "bytes": 7196,
+        "name": "A-Island_shape.shx",
+        "provider_checksum": "md5:79f8e6fd7e3c6c5efaf1c0b9a7bebe2b",
+        "sha256": "3d5a60a0057cf4476a25ae2e69fc12146a082f82dc9c8b798300544026312d4d"
+      },
+      {
+        "bytes": 2067452,
+        "name": "A-Island_shape.shp",
+        "provider_checksum": "md5:70ec59c6a44013a8d13cec38fa242220",
+        "sha256": "5d79c86181abd3db43690e0832962ca518339b350465c5d87bb066695711d251"
+      },
+      {
+        "bytes": 145,
+        "name": "A-Island_shape.prj",
+        "provider_checksum": "md5:c742bee3d4edfc2948a2ad08de1790a5",
+        "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+      },
+      {
+        "bytes": 21585,
+        "name": "reference_data.csv",
+        "provider_checksum": "md5:119be7971b53f84b24e325ea6adc81fa",
+        "sha256": "f53f28d784e9093cefd1ccf86212ebf3cd1d64fbba790a09976e6ffc3e7e5356"
+      },
+      {
+        "bytes": 5051055,
+        "name": "species_data.csv",
+        "provider_checksum": "md5:c9322a1ed392a2fbe7d2e679477b9d1a",
+        "sha256": "43e7d2e8deb1d1d635c8db44a7fe68cfb79c2a059a2207914413a62431eb7b0c"
+      },
+      {
+        "bytes": 64881,
+        "name": "A-Island_shape.dbf",
+        "provider_checksum": "md5:874496230f1585d0ab0b601941234ec3",
+        "sha256": "75210dad46b516a3ff93168e9569910169dd5f0c946da4666970792d46b5e4ee"
+      },
+      {
+        "bytes": 22614,
+        "name": "island_data.csv",
+        "provider_checksum": "md5:ca27f73d4c224bd2ec4732dea4c0f857",
+        "sha256": "d26ae154aeae1e6eab268f22268342077f7e8e7ef000d18a1f052f65866d5bde"
+      }
+    ],
+    "focal_keys_sent": false,
+    "license": "cc-by-4.0",
+    "private_source_opened": false,
+    "record_id": 10775810,
+    "record_sha256": "20eb077d85f752a73f98436065eedd1319daa4f698dc07d95323cf49cae40545",
+    "title": "A-Islands: A vascular plant dataset for biodiversity research and species monitoring on Australian continental islands",
+    "version": "Version 1.0"
+  },
+  "raw_and_updated_binomial_exact_tier": {
+    "all": {
+      "explicit_nonconflicting_pairs": 66,
+      "known_agreement": 57,
+      "known_disagreement": 0,
+      "matched_islands": 4,
+      "matched_pairs": 69,
+      "new_candidate_islands": 3,
+      "new_candidate_pairs": 9,
+      "new_candidates_with_old_unresolved_source": 1,
+      "new_candidates_without_old_source": 8,
+      "new_introduced_candidates": 5,
+      "new_native_candidates": 4,
+      "old_by_provider": {
+        "introduced": {
+          "introduced": 18,
+          "native": 0,
+          "unresolved": 3
+        },
+        "native": {
+          "introduced": 0,
+          "native": 39,
+          "unresolved": 0
+        },
+        "unresolved": {
+          "introduced": 5,
+          "native": 4,
+          "unresolved": 0
+        }
+      },
+      "provider_state_counts": {
+        "introduced": 23,
+        "native": 43,
+        "unresolved": 3
+      }
+    },
+    "by_region": {
+      "southern_extratropical": {
+        "explicit_nonconflicting_pairs": 31,
+        "known_agreement": 23,
+        "known_disagreement": 0,
+        "matched_islands": 2,
+        "matched_pairs": 31,
+        "new_candidate_islands": 2,
+        "new_candidate_pairs": 8,
+        "new_candidates_with_old_unresolved_source": 0,
+        "new_candidates_without_old_source": 8,
+        "new_introduced_candidates": 5,
+        "new_native_candidates": 3,
+        "old_by_provider": {
+          "introduced": {
+            "introduced": 14,
+            "native": 0
+          },
+          "native": {
+            "introduced": 0,
+            "native": 9
+          },
+          "unresolved": {
+            "introduced": 5,
+            "native": 3
+          }
+        },
+        "provider_state_counts": {
+          "introduced": 19,
+          "native": 12
+        }
+      },
+      "tropical": {
+        "explicit_nonconflicting_pairs": 35,
+        "known_agreement": 34,
+        "known_disagreement": 0,
+        "matched_islands": 2,
+        "matched_pairs": 38,
+        "new_candidate_islands": 1,
+        "new_candidate_pairs": 1,
+        "new_candidates_with_old_unresolved_source": 1,
+        "new_candidates_without_old_source": 0,
+        "new_introduced_candidates": 0,
+        "new_native_candidates": 1,
+        "old_by_provider": {
+          "introduced": {
+            "introduced": 4,
+            "native": 0,
+            "unresolved": 3
+          },
+          "native": {
+            "introduced": 0,
+            "native": 30,
+            "unresolved": 0
+          },
+          "unresolved": {
+            "introduced": 0,
+            "native": 1,
+            "unresolved": 0
+          }
+        },
+        "provider_state_counts": {
+          "introduced": 4,
+          "native": 31,
+          "unresolved": 3
+        }
+      }
+    },
+    "lists": 5,
+    "references": 5,
+    "rows": 78,
+    "source_row_state_counts": {
+      "introduced": 23,
+      "native": 49,
+      "unresolved": 6
+    }
+  },
+  "reconstructed_geo_ids_match_frozen": 437,
+  "reviewer_access_approved": false,
+  "rights_for_frozen_inputs_cleared": false,
+  "source_data_artifact": 16375299731,
+  "source_geometry_artifact": 16375647655,
+  "source_run": 48493742614,
+  "status": "new_published_source_corroboration_not_historical_recovery",
+  "strict_explicit_with_expanded_tier_conflict": 0,
+  "updated_name_exact_tier": {
+    "all": {
+      "explicit_nonconflicting_pairs": 189,
+      "known_agreement": 127,
+      "known_disagreement": 9,
+      "matched_islands": 7,
+      "matched_pairs": 192,
+      "new_candidate_islands": 7,
+      "new_candidate_pairs": 53,
+      "new_candidates_with_old_unresolved_source": 25,
+      "new_candidates_without_old_source": 28,
+      "new_introduced_candidates": 28,
+      "new_native_candidates": 25,
+      "old_by_provider": {
+        "introduced": {
+          "introduced": 55,
+          "native": 7,
+          "unresolved": 3
+        },
+        "native": {
+          "introduced": 2,
+          "native": 72,
+          "unresolved": 0
+        },
+        "unresolved": {
+          "introduced": 28,
+          "native": 25,
+          "unresolved": 0
+        }
+      },
+      "provider_state_counts": {
+        "introduced": 85,
+        "native": 104,
+        "unresolved": 3
+      }
+    },
+    "by_region": {
+      "southern_extratropical": {
+        "explicit_nonconflicting_pairs": 143,
+        "known_agreement": 88,
+        "known_disagreement": 9,
+        "matched_islands": 5,
+        "matched_pairs": 143,
+        "new_candidate_islands": 5,
+        "new_candidate_pairs": 46,
+        "new_candidates_with_old_unresolved_source": 18,
+        "new_candidates_without_old_source": 28,
+        "new_introduced_candidates": 28,
+        "new_native_candidates": 18,
+        "old_by_provider": {
+          "introduced": {
+            "introduced": 50,
+            "native": 7
+          },
+          "native": {
+            "introduced": 2,
+            "native": 38
+          },
+          "unresolved": {
+            "introduced": 28,
+            "native": 18
+          }
+        },
+        "provider_state_counts": {
+          "introduced": 80,
+          "native": 63
+        }
+      },
+      "tropical": {
+        "explicit_nonconflicting_pairs": 46,
+        "known_agreement": 39,
+        "known_disagreement": 0,
+        "matched_islands": 2,
+        "matched_pairs": 49,
+        "new_candidate_islands": 2,
+        "new_candidate_pairs": 7,
+        "new_candidates_with_old_unresolved_source": 7,
+        "new_candidates_without_old_source": 0,
+        "new_introduced_candidates": 0,
+        "new_native_candidates": 7,
+        "old_by_provider": {
+          "introduced": {
+            "introduced": 5,
+            "native": 0,
+            "unresolved": 3
+          },
+          "native": {
+            "introduced": 0,
+            "native": 34,
+            "unresolved": 0
+          },
+          "unresolved": {
+            "introduced": 0,
+            "native": 7,
+            "unresolved": 0
+          }
+        },
+        "provider_state_counts": {
+          "introduced": 5,
+          "native": 41,
+          "unresolved": 3
+        }
+      }
+    },
+    "lists": 8,
+    "references": 7,
+    "rows": 212,
+    "source_row_state_counts": {
+      "introduced": 86,
+      "native": 119,
+      "unresolved": 7
+    }
+  }
+}

@@ -59,3 +59,7 @@ The [standalone CI and independent readback](B_REVIEW_KIT_READBACK_20261210.md) 
 ## Follow-up — full-universe recovery gate executed
 
 [Custody reconciliation verifier and result](B_ORIGIN_CUSTODY_RECONCILIATION_20261210.md). The original GIFT and canonical workflow commits use the identical GBIF occurrence Git blob. The full compact frame has 198,559 matched status pairs (28,586 sourced-unresolved), of which 12,446 belong to B. Archive census and synthetic conflict/rejected-mismatch checks passed. Optional full-roster and raw-to-resolved reconciliation are implemented, but actual original ledgers remain missing; no new original-source identities or rights. No additional same-source audit is justified without an authenticated new input.
+
+## 10 December — new A-Islands origin corroboration executed
+
+[New-source audit](B_A_ISLANDS_CORROBORATION_20261210.md) and [aggregate](../provenance/B_A_ISLANDS_CORROBORATION_20261210.json): actual public version 1.0 (CC BY 4.0) bytes and rebuilt public GSHHG geometry authenticated; seven focal islands matched. Standardized name exact: 189 explicit pairs, 127 agreements, nine disagreements, 53 new candidates. Strict original + standardized binomial exact: 66 explicit pairs, 57 agreements, no disagreement, nine new candidates (four native, five introduced; only one tropical). No original-source identity or independence certified, no new labels, native support-gate change, fit or rights clearance. Prior frozen results remain intact.
