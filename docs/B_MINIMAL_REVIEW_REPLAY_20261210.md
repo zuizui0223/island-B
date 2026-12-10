@@ -65,3 +65,7 @@ python analysis/source_audit/b_minimal_review.py \
 ```
 
 Do not upload the private capsule to Git, hosted CI or an external archive merely because identifiers were omitted. No source permissions, reviewer access, external communication, EOI submission, final author approval, new labels, new hypothesis test or manuscript revision.
+
+## 10 December — structural disclosure and output-only gate completed
+
+[Actual disclosure audit and output gate](B_CLUSTER_DISCLOSURE_20261210.md): with the two exact cluster memberships known, 77/874 reportable island coordinates are identifiable from the private cluster means (62 singleton-exposed, 15 additional). No actual individual values reconstructed. Graph/SVD agree and four synthetic fixtures pass. Do not distribute the vector capsule. The owner-local output gate verifies 36 numerical sets and emits only the already reported 12 regional estimate/interval sets, with exact summary equality and six negative tests rejected. This is not a deployed reviewer sandbox or rights clearance. Maintain source/author/editor approvals and disclose limitations; no further identical numerical audit required.

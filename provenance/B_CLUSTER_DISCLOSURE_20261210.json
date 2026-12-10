@@ -1,0 +1,137 @@
+{
+  "all_five_input_hashes_verified": true,
+  "capsule_vectors_exported": false,
+  "group_membership_assumed_known_for_identifiability": true,
+  "individual_score_values_reconstructed": false,
+  "matched_pairs": 927,
+  "new_biological_fits": 0,
+  "panels": {
+    "northern_high_latitude": {
+      "support": {
+        "blocks": 7,
+        "islands": 53,
+        "sources": 3
+      },
+      "vectors_present": false
+    },
+    "northern_midlatitude": {
+      "additional_identifiable_beyond_singletons": 4,
+      "conditionally_identifiable_island_coordinates": 29,
+      "constraint_rank": 93,
+      "graph_svd_agree": true,
+      "groups": {
+        "block": {
+          "groups": 52,
+          "groups_lt3": 22,
+          "groups_lt5": 28,
+          "islands_in_groups_lt3": 30,
+          "islands_in_groups_lt5": 50,
+          "singleton_groups": 14
+        },
+        "source": {
+          "groups": 65,
+          "groups_lt3": 27,
+          "groups_lt5": 39,
+          "islands_in_groups_lt3": 38,
+          "islands_in_groups_lt5": 79,
+          "singleton_groups": 16
+        }
+      },
+      "islands": 742,
+      "islands_in_any_singleton_group": 25,
+      "islands_in_both_singleton_groups": 5,
+      "support": {
+        "blocks": 52,
+        "islands": 742,
+        "sources": 65
+      },
+      "underdetermined_dimensions": 649,
+      "vectors_present": true
+    },
+    "southern_extratropical": {
+      "additional_identifiable_beyond_singletons": 1,
+      "conditionally_identifiable_island_coordinates": 12,
+      "constraint_rank": 17,
+      "graph_svd_agree": true,
+      "groups": {
+        "block": {
+          "groups": 13,
+          "groups_lt3": 9,
+          "groups_lt5": 12,
+          "islands_in_groups_lt3": 10,
+          "islands_in_groups_lt5": 20,
+          "singleton_groups": 8
+        },
+        "source": {
+          "groups": 11,
+          "groups_lt3": 8,
+          "groups_lt5": 8,
+          "islands_in_groups_lt3": 9,
+          "islands_in_groups_lt5": 9,
+          "singleton_groups": 7
+        }
+      },
+      "islands": 26,
+      "islands_in_any_singleton_group": 11,
+      "islands_in_both_singleton_groups": 4,
+      "support": {
+        "blocks": 13,
+        "islands": 26,
+        "sources": 11
+      },
+      "underdetermined_dimensions": 9,
+      "vectors_present": true
+    },
+    "tropical": {
+      "additional_identifiable_beyond_singletons": 10,
+      "conditionally_identifiable_island_coordinates": 36,
+      "constraint_rank": 56,
+      "graph_svd_agree": true,
+      "groups": {
+        "block": {
+          "groups": 42,
+          "groups_lt3": 33,
+          "groups_lt5": 37,
+          "islands_in_groups_lt3": 49,
+          "islands_in_groups_lt5": 62,
+          "singleton_groups": 17
+        },
+        "source": {
+          "groups": 36,
+          "groups_lt3": 21,
+          "groups_lt5": 31,
+          "islands_in_groups_lt3": 26,
+          "islands_in_groups_lt5": 58,
+          "singleton_groups": 16
+        }
+      },
+      "islands": 106,
+      "islands_in_any_singleton_group": 26,
+      "islands_in_both_singleton_groups": 7,
+      "support": {
+        "blocks": 42,
+        "islands": 106,
+        "sources": 36
+      },
+      "underdetermined_dimensions": 50,
+      "vectors_present": true
+    }
+  },
+  "private_capsule_sha256": "715b72cd12be99ab01f1160a89083edc09904607994e4aac484533994a0137bc",
+  "public_vector_release_recommended": false,
+  "reportable_islands": 874,
+  "reviewer_access_authorized": false,
+  "rights_cleared": false,
+  "schema_version": 1,
+  "source_archive_sha256": "b7d7f357d9d4d93062abc4671f27434725f6e0da07c48c1c574c2b601c64f999",
+  "synthetic_graph_tests_passed": 4,
+  "totals": {
+    "additional_identifiable_beyond_singletons": 15,
+    "conditionally_identifiable_island_coordinates": 77,
+    "constraint_rank": 166,
+    "islands": 874,
+    "islands_in_any_singleton_group": 62,
+    "islands_in_both_singleton_groups": 16,
+    "underdetermined_dimensions": 708
+  }
+}
