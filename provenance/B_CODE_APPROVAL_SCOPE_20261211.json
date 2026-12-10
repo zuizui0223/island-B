@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "source_commit": "8971f8270beae4c61dc167679f82dd3d711ca954",
+  "review_kit_source_commit": "b3ad855e8efb6a412da2d0425b4a39f0c5e077bf",
+  "review_kit_sha256": "55a8ffa41d86a1c5d66c7837f342b2be4ae58b431482e6508b5a65101e8c8365",
+  "manifest_members_verified": 304,
+  "code_config_files": 180,
+  "origin_counts": {
+    "exact_migrated": 151,
+    "extracted_or_adapted": 5,
+    "no_separate_source_map_in_selected_inventories": 24
+  },
+  "mapped_origin_repository_counts": {
+    "zuizui0223/fd": 10,
+    "zuizui0223/island": 146
+  },
+  "role_counts": {
+    "code_or_configuration_not_inert_archive": 115,
+    "dependency_declaration": 2,
+    "inert_archival_recipe_or_source_copy": 63
+  },
+  "files_with_detected_explicit_notice": 0,
+  "notice_scan_is_bounded_regex_not_legal_review": true,
+  "direct_requirements_count": 16,
+  "pinned_direct_requirements": 10,
+  "unpinned_direct_requirements": 6,
+  "transitive_dependency_licences_reviewed": false,
+  "inventory_sha256": "35dd86def0e8ee596e608d75c137be49e2983f74554e270539a6bf6fe8bba708",
+  "inventory_scope": "Exact existing standalone review kit; later code, manuscript, figures and source data outside this scan",
+  "executed_code_sha256": "e6f71d57b7a62d170ca696de765eafe14af1174f85e706ca0c7ea481aecbca83",
+  "executed_code_git_blob_sha1": "c5d58af3693acc44339a19ec2c2690a83c88dd4d",
+  "original_biological_inputs_opened": false,
+  "biological_refit": false,
+  "code_licence_selected": false,
+  "file_level_rights_review_complete": false,
+  "code_redistribution_authorized": false,
+  "source_data_rights_cleared": false,
+  "reviewer_access_authorized": false,
+  "author_approval": false,
+  "external_messages_sent": false,
+  "eoi_completion_confirmed": false,
+  "submitted": false
+}
