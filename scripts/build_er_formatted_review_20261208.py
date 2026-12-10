@@ -151,7 +151,8 @@ def paragraph_format(doc):
         if paragraph.style.name.startswith("Heading") or paragraph.style.name=="Title":
             paragraph.paragraph_format.keep_with_next=True
         if paragraph.text.strip()=="Introduction":
-            paragraph.paragraph_format.page_break_before=True
+            # Do not strand keywords on a nearly empty preceding page.
+            paragraph.paragraph_format.page_break_before=False
     for run in doc.element.body.iter(qn("w:r")):
         rp=run.get_or_add_rPr()
         fonts=rp.find(qn("w:rFonts"))
@@ -196,6 +197,11 @@ def paragraph_format(doc):
         footer.paragraph_format.line_spacing=1
         footer.paragraph_format.space_before=Pt(0)
         footer.paragraph_format.space_after=Pt(0)
+        # LibreOffice also numbers footer lines unless explicitly suppressed.
+        pr=footer._p.get_or_add_pPr()
+        for old in pr.findall(qn("w:suppressLineNumbers")):
+            pr.remove(old)
+        pr.insert_element_before(OxmlElement("w:suppressLineNumbers"),"w:spacing","w:ind","w:contextualSpacing","w:mirrorIndents","w:suppressOverlap","w:jc","w:textDirection","w:textAlignment","w:textboxTightWrap","w:outlineLvl","w:divId","w:cnfStyle","w:rPr","w:sectPr","w:pPrChange")
         def field_char(kind):
             r=OxmlElement("w:r")
             el=OxmlElement("w:fldChar")
@@ -234,18 +240,25 @@ def main_word(md,out,qa,work,commit):
     with fitz.open(pdf) as d:
         line_counts=[]
         footer_pages=[]
+        footer_digits=[]
+        keyword_page_body_chars=[]
         for page in d:
             words=page.get_text("words")
-            line_counts.append(sum(w[2]<80 and w[4].isdigit() for w in words))
+            line_counts.append(sum(w[2]<80 and w[4].isdigit() and w[1]<page.rect.height-65 for w in words))
             # Check the centered footer, not incidental digits in the line
             # number margin or the last paragraph. Keep diagnostics if it fails.
             found=[w[4] for w in words if w[1]>page.rect.height-65
                    and abs((w[0]+w[2])/2-page.rect.width/2)<60]
-            footer_pages.append(str(page.number+1) in found)
-            print("ER_PAGE_FOOTER",page.number+1,repr(found),flush=True)
-    (qa/"MAIN_NUMBERING_QA.json").write_text(json.dumps({"line_counts":line_counts,"footer_pages":footer_pages},indent=2)+"\n")
+            digits=[w[4] for w in words if w[1]>page.rect.height-65 and w[4].isdigit()]
+            footer_digits.append(digits)
+            footer_pages.append(str(page.number+1) in found and digits==[str(page.number+1)])
+            if "Keywords:" in page.get_text():
+                keyword_page_body_chars.append(sum(len(w[4]) for w in words if w[1]<page.rect.height-65 and w[0]>80))
+            print("ER_PAGE_FOOTER",page.number+1,repr(found),repr(digits),flush=True)
+    (qa/"MAIN_NUMBERING_QA.json").write_text(json.dumps({"line_counts":line_counts,"footer_pages":footer_pages,"footer_digits":footer_digits,"keyword_page_body_chars":keyword_page_body_chars},indent=2)+"\n")
     require(sum(line_counts)>100 and sum(x>5 for x in line_counts)>=len(pages)//2,"rendered line numbering not observed")
-    require(all(footer_pages),"rendered page numbering not observed")
+    require(all(footer_pages),"rendered page numbering missing or duplicated")
+    require(len(keyword_page_body_chars)==1 and keyword_page_body_chars[0]>=300,"isolated keywords page")
     return pages,line_counts
 
 def individual_figures(out,qa,work):
