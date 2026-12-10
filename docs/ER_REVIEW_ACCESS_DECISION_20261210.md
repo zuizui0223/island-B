@@ -43,3 +43,7 @@ Sincerely,
 ## Completed technical validation
 
 The [standalone CI and independent readback](B_REVIEW_KIT_READBACK_20261210.md) passed and PR10 is merged. The author-review kit is available as the exact CI artifact; it is not an access grant or permanent data deposit. The permission and editor decision gates above remain open.
+
+## 10 December — S21 source-level verification completed
+
+[Original full prediction panel readback](B_PREDICTION_PANEL_READBACK_20261210.md) and [receipt](../provenance/B_PREDICTION_PANEL_READBACK_20261210.json): actual 120 internal +30 external panel CSVs recovered and authenticated in source custody; 88 fitted, 62 unsupported; all S21 and S22 rows and Figure 5 numerical source agree, plus 3,735 internal comparator arithmetic checks. No original biological refit or rights clearance. The immutable standalone kit alone still checks S21 against prior manuscript text; the additional owner-local verifier completes source-level coverage of all 24 SI tables. Full panel files remain held, not transferred; reviewer access and complete external nested semantics remain unresolved. No need to regenerate unchanged manuscript or kit.

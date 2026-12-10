@@ -1,0 +1,168 @@
+{
+  "S21_all_rows_exact": 5,
+  "S22_all_rows_exact": 4,
+  "aggregate_verification_not_refit": true,
+  "all_planned_slots_and_support_checked": 150,
+  "cross_repo_release_approved": false,
+  "external_complete_nested_semantics_verified": false,
+  "external_n5_reported_support_and_sign_exact": true,
+  "external_primary_fit": 1,
+  "external_primary_reported_values_exact": true,
+  "figure5_matches_source": true,
+  "inner_sha256": "c8a96396cfe8b6a3df6ebe70511911b4e4a5a6578b00c6ef3a9c7194c764a226",
+  "internal_comparator_algebra_checks": 3735,
+  "kit_manifest_members_verified": 304,
+  "kit_sha256": "55a8ffa41d86a1c5d66c7837f342b2be4ae58b431482e6508b5a65101e8c8365",
+  "manifest_members_verified": 4,
+  "max_abs_algebra_error": 4.339410775155983e-15,
+  "original_summary": {
+    "axis": {
+      "both_lower_positive": 9,
+      "both_positive": 12,
+      "slope_improved": 9
+    },
+    "high": {
+      "both_lower_positive": 9,
+      "both_positive": 11,
+      "slope_improved": 11
+    },
+    "native": {
+      "both_lower_positive": 4,
+      "both_positive": 7,
+      "slope_improved": 5
+    },
+    "strict": {
+      "both_lower_positive": 10,
+      "both_positive": 13,
+      "slope_improved": 9
+    },
+    "strict_n30": {
+      "both_lower_positive": 11,
+      "both_positive": 11,
+      "slope_improved": 8
+    }
+  },
+  "outer_sha256": "8f3bd4e30c1401b2372e719454c3257d095120957603f2e3639b3a380fea3ad2",
+  "protected_biological_inputs_opened": false,
+  "reviewer_access_verified": false,
+  "rights_cleared": false,
+  "scope_summary": {
+    "axis": {
+      "fit": 19,
+      "matched_slope_improved": 9,
+      "positive_both_and_lower_ranges_positive": [
+        [
+          10,
+          8
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          11,
+          9
+        ]
+      ]
+    },
+    "high": {
+      "fit": 18,
+      "matched_slope_improved": 11,
+      "positive_both_and_lower_ranges_positive": [
+        [
+          7,
+          7
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          10,
+          8
+        ]
+      ]
+    },
+    "native": {
+      "fit": 10,
+      "matched_slope_improved": 5,
+      "positive_both_and_lower_ranges_positive": [
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    "strict": {
+      "fit": 19,
+      "matched_slope_improved": 10,
+      "positive_both_and_lower_ranges_positive": [
+        [
+          10,
+          8
+        ],
+        [
+          16,
+          13
+        ],
+        [
+          13,
+          10
+        ]
+      ]
+    },
+    "strict_n30": {
+      "fit": 17,
+      "matched_slope_improved": 9,
+      "positive_both_and_lower_ranges_positive": [
+        [
+          10,
+          9
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          11,
+          9
+        ]
+      ]
+    }
+  },
+  "source_artifact": 16038274549,
+  "source_companion_bytes_verified": true,
+  "source_panel_status": {
+    "external": {
+      "fit": 5,
+      "insufficient_target_support": 25
+    },
+    "internal": {
+      "fit": 83,
+      "insufficient_target_support": 37
+    }
+  },
+  "source_panel_tables_exported": false,
+  "source_run": 47774068840,
+  "source_table_hashes": {
+    "Table_S11d_joint_prediction_all_panels.csv": "d555269f572e065eeb51a5e87550da310dfb3b484d5090cb5bba015937694516",
+    "Table_S11e_external_prediction_all_panels.csv": "ecf7e8cb2e11e7e65d02d03ed80a35326bf8d188a04c55616efff5eb5492781b"
+  },
+  "strict_colour_symmetry_genus_equal_negative_brier": 3,
+  "strict_colour_symmetry_pooled_brier_share_percent_range": [
+    78.7,
+    97.6
+  ],
+  "strict_colour_symmetry_wrong_slope_sign": 3,
+  "strict_genus_equal_joint_vs_common_both_positive": 11,
+  "strict_stratified_vs_pooled_both_positive": 4,
+  "submitted": false
+}
