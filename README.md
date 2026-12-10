@@ -4,7 +4,7 @@
 
 ## Current work — 10 December 2026
 
-**Active journal target:** [ER / IB2026 special issue](docs/SUBMISSION_TARGET_ER_IB2026_20261208.md) · [machine-readable target](submission/TARGET.json). Deadline July 2027; [author approval checkpoint](docs/ER_AUTHOR_APPROVAL_CHECKPOINT_20261210.md): author-side participant evidence reviewed, EOI/office-contact route identified; prior EOI completion, formal manuscript routing and author/source approvals remain unresolved. JBI-specific preparation is historical.
+**Active journal target:** [ER / IB2026 special issue](docs/SUBMISSION_TARGET_ER_IB2026_20261208.md) · [machine-readable target](submission/TARGET.json). Deadline July 2027; [author approval checkpoint](docs/ER_AUTHOR_APPROVAL_CHECKPOINT_20261210.md): author-side participant evidence reviewed, EOI/office-contact route identified; EOI not yet submitted (author-confirmed 11 December); [EOI preparation checkpoint](submission/EOI_PREPARATION_20261211.json). Formal manuscript routing and author/source approvals remain unresolved. JBI-specific preparation is historical.
 
 | Material | Entry point |
 |---|---|

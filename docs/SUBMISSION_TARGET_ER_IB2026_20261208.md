@@ -60,3 +60,7 @@ The bounded 67-species alternative coding check is added to the manuscript by de
 ## 10 December — administrative approval checkpoint
 
 [Author approval and EOI routing](ER_AUTHOR_APPROVAL_CHECKPOINT_20261210.md) records privately reviewed participant evidence, the pre-submission EOI/office-contact requirement and unconfirmed EOI completion. The formal manuscript author/routing, source permissions and code licence remain open. A private EOI-ready memo and unsent provider inquiries were prepared; no external messages or form submission. Scientific target, manuscript and figures remain fixed.
+
+## 11 December — EOI submission preparation
+
+The author confirmed that the EOI has not been submitted. The pre-submission EOI form or editorial-office contact route is retained. An English expression-of-interest text with the exact current title, 218-word abstract and five keywords was prepared for the author to review and use. The form fields could not be inspected; no form response or email was submitted. Gmail draft saving was not authorized, so no saved draft is asserted. Author list, affiliations, corresponding author, source/code rights and formal manuscript routing remain unconfirmed. See [administrative checkpoint](../submission/EOI_PREPARATION_20261211.json). Scientific manuscript, SI, figures and previous target contract remain unchanged. The next action is the author's review and submission of the EOI or approved office contact, not another technical audit.
