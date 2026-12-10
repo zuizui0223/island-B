@@ -113,3 +113,7 @@ The Wang floral symmetry file in the transferred prediction appendix has its dat
 ## 9 December — paired island-level head-coding sensitivity completed
 
 [Actual paired sensitivity and replay receipt](B_HEAD_ISLAND_SENSITIVITY_20261209.md): 67 temporary recodes, 927 matched 15-genus recorded-flora pairs, 72 raw estimate/interval sets exactly equal to the archived result; 72 adjusted sets numerically equivalent within a documented post-diagnosis 1e-6 proportion tolerance (max 7.55e-7). Strict 1e-10 full replay did not pass; exact numerical cause not isolated. Tropical and northern midlatitude radius-one deficits persist for both bin definitions and both cluster schemes; south attenuates and remains uncertain. No accepted trait correction or new rights; frozen manuscript results preserved. No same-input repetition needed.
+
+## 10 December — GIFT mainland donor access-flag and bibliography inventory completed
+
+[Actual source audit](B_GIFT_REFERENCE_ACCESS_READBACK_20261210.md) and [aggregate](../provenance/B_GIFT_REFERENCE_ACCESS_READBACK_20261210.json): 74 reference IDs, 321 lists and all 36,689 donor carrier rows join current public GIFT 3.2 metadata at the exact normalized keys. Both reference and list flags are 0; no disagreements. The 74 IDs have 72 distinct bibliography texts, including two duplicate-text pairs. A private author-review citation inventory was created, not transferred to Git. No historical flag/text identity or source-specific licence certified; no reviewer access or source release. Island-origin provenance remains separate.

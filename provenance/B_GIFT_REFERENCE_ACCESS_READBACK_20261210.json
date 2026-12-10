@@ -1,0 +1,105 @@
+{
+  "all_seven_historical_member_hashes_verified": true,
+  "carrier_list_restricted_flags": {
+    "0": 36689
+  },
+  "carrier_reference_restricted_flags": {
+    "0": 36689
+  },
+  "distinct_literal_bibliography_texts": 72,
+  "distinct_reference_ids": 74,
+  "donor_carrier_rows": 36689,
+  "donor_lists": 321,
+  "duplicate_text_groups": 2,
+  "eligible_islands": 928,
+  "extended_list_matches_after_historical_normalization": 321,
+  "focal_ids_sent_to_provider": false,
+  "focal_pairs": 81635,
+  "frozen_reference_species": 2234,
+  "historical_reference_text_byte_identity_verified": false,
+  "list_reference_flag_disagreements": 0,
+  "list_restricted_flags": {
+    "0": 321
+  },
+  "new_biological_fits": 0,
+  "original_archive_contains_restriction_flags": false,
+  "primary_source_review_complete": false,
+  "private_author_bibliography_rows": 74,
+  "private_author_bibliography_sha256": "55cdee0f496787398cdd8e79c3b79fab88ffeae29c051e90157745373c5232e5",
+  "protected_identifiers_exported_to_git": false,
+  "public_metadata": {
+    "lists.json": {
+      "bytes": 569479,
+      "fields": [
+        "list_ID",
+        "entity_ID",
+        "ref_ID",
+        "taxon_ID",
+        "type",
+        "subset",
+        "geo_entity",
+        "restricted"
+      ],
+      "original_response_sha256": "7fc5cd6e1375c99a5ced62093247388d8fa2b5d091c2eec9235a1b6f7c386a33",
+      "prior_20261206_sha256": "7fc5cd6e1375c99a5ced62093247388d8fa2b5d091c2eec9235a1b6f7c386a33",
+      "prior_response_exact": true,
+      "public_endpoint": "https://gift.uni-goettingen.de/api/extended/index3.2.php?query=lists",
+      "restriction_field_present": 3859,
+      "rows": 3859,
+      "sha256": "81bf90dda0eb5e95b48c41a9c00f1eb3fa316474547c30ddc021c7a4a8a505a5"
+    },
+    "references.json": {
+      "bytes": 202317,
+      "fields": [
+        "ref_ID",
+        "ref_long",
+        "restricted",
+        "taxon_ID"
+      ],
+      "original_response_sha256": "98da2d6cdc5af8e2ea193bc56b01eec90d9acf707138bca6ba090cb14c4f9894",
+      "prior_20261206_sha256": "98da2d6cdc5af8e2ea193bc56b01eec90d9acf707138bca6ba090cb14c4f9894",
+      "prior_response_exact": true,
+      "public_endpoint": "https://gift.uni-goettingen.de/api/extended/index3.2.php?query=references",
+      "restriction_field_present": 951,
+      "rows": 951,
+      "sha256": "05965ad25bd95b9a4edf68f33923dcfc991020442ec67b2cf13b5daa68f3926e"
+    }
+  },
+  "public_response_exact_20261206": true,
+  "raw_pre_normalization_mismatches": {
+    "entity_ID": 0,
+    "geo_entity": 1,
+    "ref_ID": 0,
+    "reference_type": 0,
+    "subset": 0,
+    "taxon_ID": 0
+  },
+  "reference_ids_in_duplicate_text_groups": 4,
+  "reference_ids_with_doi_token": 0,
+  "reference_ids_with_url_token": 26,
+  "reference_restricted_flags": {
+    "0": 74
+  },
+  "reference_taxon_exact_list_matches": 321,
+  "reference_type_counts": {
+    "Account": 1,
+    "Catalogue": 2,
+    "Checklist": 41,
+    "Flora": 2,
+    "Red list": 1,
+    "Report": 2,
+    "Species Database": 25
+  },
+  "reviewer_access_approved": false,
+  "rights_cleared": false,
+  "source_archive_sha256": "b7d7f357d9d4d93062abc4671f27434725f6e0da07c48c1c574c2b601c64f999",
+  "source_assignment_rows": 4640,
+  "source_entities": 300,
+  "source_licences_verified": 0,
+  "source_transport_artifact": 16372390785,
+  "source_transport_run": 48484649942,
+  "species_records_retrieved_from_provider": false,
+  "status": "owner_local_same_version_citation_and_access_flag_inventory",
+  "submitted": false,
+  "transport_zip_sha256": "2692aab1dcf57a6f48a1e140c1fd0ec3cb78566f33041681014856dcb806d2d1"
+}
