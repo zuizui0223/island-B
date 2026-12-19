@@ -1,0 +1,22 @@
+name: GloNAF 2.02 public data verification
+on:
+  push:
+    branches: [analysis/b-origin-sensitivity-20261219]
+    paths: ['.github/workflows/b-glonaf.yml', 'analysis/origin_v13/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 analysis/origin_v13/source.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: glonaf-verified
+          path: verified/
+          retention-days: 2
