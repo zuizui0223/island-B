@@ -4,6 +4,8 @@ import json
 from pathlib import Path
 data=json.loads(Path(__file__).with_name("counts.json").read_text())
 assert len(data)==8
+extra=Path(__file__).with_name("extra.json")
+if extra.exists():data+=json.loads(extra.read_text())
 print("tree rule geography islands delta p_far p_two spatial_p_two")
 for r in data:
     n,hi,lo=r["counts"]
