@@ -1,0 +1,20 @@
+name: B tropical origin sensitivity
+on:
+  push:
+    branches: [analysis/b-origin-sensitivity-20261219]
+    paths: ['analysis/origin_v12/**', '.github/workflows/b-origin-v12.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bounds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compute aggregate bounds and mismatch rates
+        run: |
+          python3 analysis/origin_v12/bounds.py | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
