@@ -1,0 +1,20 @@
+name: GloNAF tropical attribution
+on:
+  push:
+    branches: [analysis/b-origin-sensitivity-20261219]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bounds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compute aggregate bounds and mismatch rates
+        run: |
+          python3 analysis/glonaf_bounds/sensitivity.py | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+
