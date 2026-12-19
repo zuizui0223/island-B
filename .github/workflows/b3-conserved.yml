@@ -1,0 +1,20 @@
+name: B3 conserved floral profiles
+on:
+  push:
+    branches: [analysis/b3-conservatism-20261219]
+    paths: ['analysis/b3_conserved/**', '.github/workflows/b3-conserved.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Enumerate 65536 flip patterns and verify conditional ranks
+        shell: bash
+        run: |
+          python3 analysis/b3_conserved/infer.py | tee -a "$GITHUB_STEP_SUMMARY"
