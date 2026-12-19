@@ -1,0 +1,19 @@
+name: GloNAF coastline reference
+on:
+  push:
+    branches: [analysis/b-origin-sensitivity-20261219]
+    paths: ['.github/workflows/b-shore.yml']
+permissions: {}
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -fsSL --retry 2 https://github.com/GenericMappingTools/gshhg-gmt/releases/download/2.3.7/gshhg-shp-2.3.7.zip -o coast.zip
+          unzip -j coast.zip '*GSHHS_h_L1.*' '*LICENSE*' -d reference || test -s reference/GSHHS_h_L1.shp
+          sha256sum reference/*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coastline
+          path: reference/
+          retention-days: 1
