@@ -1,0 +1,22 @@
+name: B3 reference phylogeny
+on:
+  push:
+    branches: [analysis/b3-phylo-20261219]
+    paths: ['.github/workflows/b3-tree.yml']
+permissions:
+  contents: read
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: jinyizju/V.PhyloMaker2
+          ref: 7af3fb5152f691af2e4ec9d5e2e467d1b50505e9
+          persist-credentials: false
+      - run: sha256sum data/GBOTB.extended.WP.rda
+      - uses: actions/upload-artifact@v4
+        with:
+          name: WP-reference
+          path: data/GBOTB.extended.WP.rda
+          retention-days: 1
