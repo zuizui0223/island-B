@@ -1,0 +1,122 @@
+[
+ {
+  "tree": "event",
+  "rule": "tagged",
+  "geo": "all",
+  "counts": [
+   24,
+   4,
+   22
+  ],
+  "islands": 4,
+  "blocks": 3,
+  "pos": 3,
+  "neg": 0,
+  "diff": 52.79133
+ },
+ {
+  "tree": "event",
+  "rule": "strict",
+  "geo": "all",
+  "counts": [
+   72,
+   4,
+   70
+  ],
+  "islands": 5,
+  "blocks": 4,
+  "pos": 4,
+  "neg": 0,
+  "diff": 48.32796
+ },
+ {
+  "tree": "event",
+  "rule": "explicit",
+  "geo": "all",
+  "counts": [
+   24,
+   4,
+   22
+  ],
+  "islands": 4,
+  "blocks": 3,
+  "pos": 3,
+  "neg": 0,
+  "diff": 52.79133
+ },
+ {
+  "tree": "proxy",
+  "rule": "tagged",
+  "geo": "all",
+  "counts": [
+   79626240,
+   4710714,
+   74915532
+  ],
+  "islands": 9,
+  "blocks": 4,
+  "pos": 4,
+  "neg": 0,
+  "diff": 15.12837
+ },
+ {
+  "tree": "proxy",
+  "rule": "strict",
+  "geo": "all",
+  "counts": [
+   3185049600,
+   21829328,
+   3163220278
+  ],
+  "islands": 11,
+  "blocks": 6,
+  "pos": 6,
+  "neg": 0,
+  "diff": 33.57578
+ },
+ {
+  "tree": "proxy",
+  "rule": "strict",
+  "geo": "noHAW",
+  "counts": [
+   480,
+   10,
+   471
+  ],
+  "islands": 5,
+  "blocks": 4,
+  "pos": 4,
+  "neg": 0,
+  "diff": 58.36166
+ },
+ {
+  "tree": "proxy",
+  "rule": "explicit",
+  "geo": "all",
+  "counts": [
+   1061683200,
+   17943402,
+   1043739804
+  ],
+  "islands": 10,
+  "blocks": 5,
+  "pos": 5,
+  "neg": 0,
+  "diff": 33.37972
+ },
+ {
+  "tree": "proxy",
+  "rule": "explicit",
+  "geo": "noHAW",
+  "counts": [
+   160,
+   10,
+   151
+  ],
+  "islands": 4,
+  "blocks": 3,
+  "pos": 3,
+  "neg": 0,
+  "diff": 64.06801
+ }
+]
