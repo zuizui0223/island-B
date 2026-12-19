@@ -1,0 +1,17 @@
+name: B3 origin distance comparison
+on:
+  push:
+    branches: [analysis/b3-origin-20261220]
+    paths: ['analysis/b3_origin/**', '.github/workflows/b3-origin.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - shell: bash
+        run: python3 analysis/b3_origin/test.py | tee -a "$GITHUB_STEP_SUMMARY"
