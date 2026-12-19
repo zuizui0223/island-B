@@ -1,0 +1,197 @@
+[
+ {
+  "tree": "filler_exact",
+  "rule": "tagged",
+  "geo": "all",
+  "counts": [
+   24,
+   4,
+   22
+  ],
+  "islands": 4,
+  "blocks": 3,
+  "pos": 3,
+  "neg": 0,
+  "diff": 52.79133
+ },
+ {
+  "tree": "filler_exact",
+  "rule": "strict",
+  "geo": "all",
+  "counts": [
+   72,
+   4,
+   70
+  ],
+  "islands": 5,
+  "blocks": 4,
+  "pos": 4,
+  "neg": 0,
+  "diff": 48.32796
+ },
+ {
+  "tree": "filler_exact",
+  "rule": "explicit",
+  "geo": "all",
+  "counts": [
+   24,
+   4,
+   22
+  ],
+  "islands": 4,
+  "blocks": 3,
+  "pos": 3,
+  "neg": 0,
+  "diff": 52.79133
+ },
+ {
+  "tree": "mainland_exact",
+  "rule": "tagged",
+  "geo": "all",
+  "counts": [
+   79626240,
+   576,
+   79625952
+  ],
+  "islands": 9,
+  "blocks": 4,
+  "pos": 3,
+  "neg": 0,
+  "diff": 28.03951
+ },
+ {
+  "tree": "mainland_exact",
+  "rule": "strict",
+  "geo": "all",
+  "counts": [
+   3185049600,
+   1203372,
+   3183846660
+  ],
+  "islands": 11,
+  "blocks": 6,
+  "pos": 6,
+  "neg": 0,
+  "diff": 41.18424
+ },
+ {
+  "tree": "mainland_exact",
+  "rule": "strict",
+  "geo": "noHAW",
+  "counts": [
+   480,
+   42,
+   447
+  ],
+  "islands": 5,
+  "blocks": 4,
+  "pos": 4,
+  "neg": 0,
+  "diff": 47.83213
+ },
+ {
+  "tree": "mainland_exact",
+  "rule": "explicit",
+  "geo": "all",
+  "counts": [
+   1061683200,
+   1070076,
+   1060613556
+  ],
+  "islands": 10,
+  "blocks": 5,
+  "pos": 5,
+  "neg": 0,
+  "diff": 42.25521
+ },
+ {
+  "tree": "mainland_exact",
+  "rule": "explicit",
+  "geo": "noHAW",
+  "counts": [
+   160,
+   27,
+   142
+  ],
+  "islands": 4,
+  "blocks": 3,
+  "pos": 3,
+  "neg": 0,
+  "diff": 52.17155
+ },
+ {
+  "tree": "all_genus",
+  "rule": "tagged",
+  "geo": "all",
+  "counts": [
+   79626240,
+   4716168,
+   74910084
+  ],
+  "islands": 9,
+  "blocks": 4,
+  "pos": 4,
+  "neg": 0,
+  "diff": 15.12383
+ },
+ {
+  "tree": "all_genus",
+  "rule": "strict",
+  "geo": "all",
+  "counts": [
+   3185049600,
+   21858576,
+   3163191042
+  ],
+  "islands": 11,
+  "blocks": 6,
+  "pos": 6,
+  "neg": 0,
+  "diff": 33.59212
+ },
+ {
+  "tree": "all_genus",
+  "rule": "strict",
+  "geo": "noHAW",
+  "counts": [
+   480,
+   12,
+   471
+  ],
+  "islands": 5,
+  "blocks": 4,
+  "pos": 4,
+  "neg": 0,
+  "diff": 58.39762
+ },
+ {
+  "tree": "all_genus",
+  "rule": "explicit",
+  "geo": "all",
+  "counts": [
+   1061683200,
+   17964672,
+   1043718546
+  ],
+  "islands": 10,
+  "blocks": 5,
+  "pos": 5,
+  "neg": 0,
+  "diff": 33.3977
+ },
+ {
+  "tree": "all_genus",
+  "rule": "explicit",
+  "geo": "noHAW",
+  "counts": [
+   160,
+   12,
+   151
+  ],
+  "islands": 4,
+  "blocks": 3,
+  "pos": 3,
+  "neg": 0,
+  "diff": 64.11294
+ }
+]
