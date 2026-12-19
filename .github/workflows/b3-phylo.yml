@@ -1,0 +1,20 @@
+name: B3 replacement distance tests
+on:
+  push:
+    branches: [analysis/b3-phylo-20261219]
+    paths: ['analysis/b3_phylo/**', '.github/workflows/b3-phylo.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Recompute Monte Carlo tests and shared-tip sensitivity
+        shell: bash
+        run: |
+          python3 analysis/b3_phylo/infer.py | tee -a "$GITHUB_STEP_SUMMARY"
