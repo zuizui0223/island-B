@@ -1,0 +1,24 @@
+name: B v35 FD external visitation validation
+on:
+  push:
+    branches: [analysis/b-functional-redundancy-v35]
+    paths: ['analysis/b_functional_redundancy_v35/**', '.github/workflows/b-functional-redundancy-v35.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  aggregate-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install scipy==1.14.1
+      - run: python analysis/b_functional_redundancy_v35/score.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b-v35-aggregate-results
+          path: analysis/b_functional_redundancy_v35/results.json
