@@ -1,0 +1,17 @@
+name: B3 expanded flora out of block prediction
+on:
+  push:
+    branches: [analysis/b3-pool-validation-20261220]
+    paths: ['analysis/b3_pool_validation/**', '.github/workflows/b3-pool-validation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - shell: bash
+        run: python3 analysis/b3_pool_validation/check.py | tee -a "$GITHUB_STEP_SUMMARY"
