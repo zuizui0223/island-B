@@ -1,0 +1,17 @@
+name: B3 voucher checks and conditional island contrasts
+on:
+  push:
+    branches: [analysis/b3-vouchers-20261220]
+    paths: ['analysis/b3_vouchers/**', '.github/workflows/b3-vouchers.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - shell: bash
+        run: python3 analysis/b3_vouchers/check.py --live | tee -a "$GITHUB_STEP_SUMMARY"
