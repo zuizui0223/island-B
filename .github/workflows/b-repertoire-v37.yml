@@ -1,0 +1,29 @@
+name: B v37 manuscript and figure integrity
+on:
+  push:
+    branches: [editorial/b-repertoire-v37]
+    paths: ['manuscript/*B_V37.md', 'figures/repertoire_v37/**', '.github/workflows/b-repertoire-v37.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install matplotlib==3.10.0 numpy==2.2.6
+      - run: python figures/repertoire_v37/render.py
+      - run: python figures/repertoire_v37/check.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v37-editorial-review
+          path: |
+            manuscript/*B_V37.md
+            figures/repertoire_v37/*.csv
+            figures/repertoire_v37/*.svg
+            figures/repertoire_v37/*.png
