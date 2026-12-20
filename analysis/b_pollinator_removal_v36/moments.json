@@ -1,0 +1,4289 @@
+{
+  "audit": {
+    "emln": {
+      "60": {
+        "links": 969,
+        "plants": 39,
+        "matched_exact": 1,
+        "rare3": 0,
+        "rare6": 0
+      },
+      "71": {
+        "links": 1953,
+        "plants": 82,
+        "matched_exact": 0,
+        "rare3": 0,
+        "rare6": 0
+      }
+    },
+    "full_network_rows": 312380,
+    "species": 1266,
+    "matched_species": 252
+  },
+  "direct_pollen_coverage": {
+    "source_plants": 23,
+    "exact_matched": 2,
+    "legacy_rare": 0,
+    "six_rare": 0
+  },
+  "removal": [
+    {
+      "model": "legacy",
+      "scope": "all",
+      "geo": "island",
+      "degree_matched": false,
+      "rare_rows": 6,
+      "rare_species": 2,
+      "rare_lands": 1,
+      "rare_sources": 1,
+      "contrast_webs": 5,
+      "metrics": {
+        "degree": {
+          "n": 1,
+          "sum": -1.0657142857142856,
+          "ss": 1.13574693877551,
+          "positive": 0,
+          "negative": 1
+        },
+        "random_loss": {
+          "n": 1,
+          "sum": 0.08497941513353444,
+          "ss": 0.007221500996437581,
+          "positive": 1,
+          "negative": 0
+        },
+        "low_degree_loss": {
+          "n": 1,
+          "sum": -0.022527472527472527,
+          "ss": 0.0005074870184760295,
+          "positive": 0,
+          "negative": 1
+        },
+        "high_weight_loss": {
+          "n": 1,
+          "sum": -0.2825641025641026,
+          "ss": 0.07984247205785669,
+          "positive": 0,
+          "negative": 1
+        },
+        "low_excess": {
+          "n": 1,
+          "sum": -0.10750688766100698,
+          "ss": 0.011557730894556376,
+          "positive": 0,
+          "negative": 1
+        },
+        "high_excess": {
+          "n": 1,
+          "sum": -0.36754351769763705,
+          "ss": 0.13508823740155324,
+          "positive": 0,
+          "negative": 1
+        },
+        "order_excess": {
+          "n": 1,
+          "sum": -0.07126226174234503,
+          "ss": 0.005078309948634492,
+          "positive": 0,
+          "negative": 1
+        },
+        "order_loss": {
+          "n": 1,
+          "sum": -0.0382857142857143,
+          "ss": 0.0014657959183673479,
+          "positive": 0,
+          "negative": 1
+        }
+      },
+      "rare_mean": {
+        "degree": 1.8333333333333333,
+        "random_loss": 0.3340819978181822,
+        "low_degree_loss": 0.1149425287356322,
+        "high_weight_loss": 0.5111111111111112,
+        "low_excess": -0.21913946908255003,
+        "high_excess": 0.17702911329292892,
+        "order_excess": -0.02029214176564166,
+        "order_loss": 0.12222222222222223
+      }
+    },
+    {
+      "model": "legacy",
+      "scope": "all",
+      "geo": "mainland",
+      "degree_matched": false,
+      "rare_rows": 16,
+      "rare_species": 6,
+      "rare_lands": 1,
+      "rare_sources": 6,
+      "contrast_webs": 15,
+      "metrics": {
+        "degree": {
+          "n": 6,
+          "sum": -14.425396825396826,
+          "ss": 55.686359284454525,
+          "positive": 0,
+          "negative": 6
+        },
+        "random_loss": {
+          "n": 6,
+          "sum": 0.5361466552094201,
+          "ss": 0.1738400942448495,
+          "positive": 4,
+          "negative": 2
+        },
+        "low_degree_loss": {
+          "n": 6,
+          "sum": -0.2924155773420479,
+          "ss": 0.04190745084541321,
+          "positive": 0,
+          "negative": 3
+        },
+        "high_weight_loss": {
+          "n": 6,
+          "sum": 1.1252568620040608,
+          "ss": 0.8721341054404348,
+          "positive": 5,
+          "negative": 1
+        },
+        "low_excess": {
+          "n": 6,
+          "sum": -0.8285622325514679,
+          "ss": 0.2631112625029657,
+          "positive": 2,
+          "negative": 4
+        },
+        "high_excess": {
+          "n": 6,
+          "sum": 0.5891102067946408,
+          "ss": 0.4901628264016303,
+          "positive": 4,
+          "negative": 2
+        },
+        "order_excess": {
+          "n": 6,
+          "sum": 0.15155107402322324,
+          "ss": 0.08312037921018699,
+          "positive": 2,
+          "negative": 4
+        },
+        "order_loss": {
+          "n": 6,
+          "sum": 0.6188783846872082,
+          "ss": 0.120382718753351,
+          "positive": 4,
+          "negative": 1
+        }
+      },
+      "rare_mean": {
+        "degree": 2.25,
+        "random_loss": 0.3271400111760343,
+        "low_degree_loss": 0.0661764705882353,
+        "high_weight_loss": 0.607638888888889,
+        "low_excess": -0.260963540587799,
+        "high_excess": 0.2804988777128546,
+        "order_excess": 0.06203118409614966,
+        "order_loss": 0.3611111111111111
+      }
+    },
+    {
+      "model": "legacy",
+      "scope": "all",
+      "geo": "island",
+      "degree_matched": true,
+      "rare_rows": 6,
+      "rare_species": 2,
+      "rare_lands": 1,
+      "rare_sources": 1,
+      "contrast_webs": 3,
+      "metrics": {
+        "degree": {
+          "n": 1,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "random_loss": {
+          "n": 1,
+          "sum": -1.850371707708594e-17,
+          "ss": 3.423875456688419e-34,
+          "positive": 0,
+          "negative": 1
+        },
+        "low_degree_loss": {
+          "n": 1,
+          "sum": -0.052564102564102565,
+          "ss": 0.002762984878369494,
+          "positive": 0,
+          "negative": 1
+        },
+        "high_weight_loss": {
+          "n": 1,
+          "sum": -0.21111111111111114,
+          "ss": 0.044567901234567914,
+          "positive": 0,
+          "negative": 1
+        },
+        "low_excess": {
+          "n": 1,
+          "sum": -0.052564102564102565,
+          "ss": 0.002762984878369494,
+          "positive": 0,
+          "negative": 1
+        },
+        "high_excess": {
+          "n": 1,
+          "sum": -0.2111111111111111,
+          "ss": 0.0445679012345679,
+          "positive": 0,
+          "negative": 1
+        },
+        "order_excess": {
+          "n": 1,
+          "sum": -0.06666666666666667,
+          "ss": 0.0044444444444444444,
+          "positive": 0,
+          "negative": 1
+        },
+        "order_loss": {
+          "n": 1,
+          "sum": -0.06666666666666667,
+          "ss": 0.0044444444444444444,
+          "positive": 0,
+          "negative": 1
+        }
+      }
+    },
+    {
+      "model": "legacy",
+      "scope": "all",
+      "geo": "mainland",
+      "degree_matched": true,
+      "rare_rows": 16,
+      "rare_species": 6,
+      "rare_lands": 1,
+      "rare_sources": 6,
+      "contrast_webs": 9,
+      "metrics": {
+        "degree": {
+          "n": 3,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "random_loss": {
+          "n": 3,
+          "sum": 2.7755575615628914e-17,
+          "ss": 7.703719777548943e-34,
+          "positive": 1,
+          "negative": 0
+        },
+        "low_degree_loss": {
+          "n": 3,
+          "sum": -0.6081905657886051,
+          "ss": 0.1328515751458913,
+          "positive": 0,
+          "negative": 3
+        },
+        "high_weight_loss": {
+          "n": 3,
+          "sum": 0.6378968253968255,
+          "ss": 0.1765882857772739,
+          "positive": 3,
+          "negative": 0
+        },
+        "low_excess": {
+          "n": 3,
+          "sum": -0.6081905657886051,
+          "ss": 0.13285157514589133,
+          "positive": 0,
+          "negative": 3
+        },
+        "high_excess": {
+          "n": 3,
+          "sum": 0.6378968253968255,
+          "ss": 0.1765882857772739,
+          "positive": 3,
+          "negative": 0
+        },
+        "order_excess": {
+          "n": 3,
+          "sum": -1.811822297131332e-17,
+          "ss": 1.6955911007298118e-34,
+          "positive": 0,
+          "negative": 3
+        },
+        "order_loss": {
+          "n": 3,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      }
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "geo": "island",
+      "degree_matched": false,
+      "rare_rows": 6,
+      "rare_species": 2,
+      "rare_lands": 1,
+      "rare_sources": 1,
+      "contrast_webs": 5,
+      "metrics": {
+        "degree": {
+          "n": 1,
+          "sum": -1.0657142857142856,
+          "ss": 1.13574693877551,
+          "positive": 0,
+          "negative": 1
+        },
+        "random_loss": {
+          "n": 1,
+          "sum": 0.08497941513353444,
+          "ss": 0.007221500996437581,
+          "positive": 1,
+          "negative": 0
+        },
+        "low_degree_loss": {
+          "n": 1,
+          "sum": -0.022527472527472527,
+          "ss": 0.0005074870184760295,
+          "positive": 0,
+          "negative": 1
+        },
+        "high_weight_loss": {
+          "n": 1,
+          "sum": -0.2825641025641026,
+          "ss": 0.07984247205785669,
+          "positive": 0,
+          "negative": 1
+        },
+        "low_excess": {
+          "n": 1,
+          "sum": -0.10750688766100698,
+          "ss": 0.011557730894556376,
+          "positive": 0,
+          "negative": 1
+        },
+        "high_excess": {
+          "n": 1,
+          "sum": -0.36754351769763705,
+          "ss": 0.13508823740155324,
+          "positive": 0,
+          "negative": 1
+        },
+        "order_excess": {
+          "n": 1,
+          "sum": -0.07126226174234503,
+          "ss": 0.005078309948634492,
+          "positive": 0,
+          "negative": 1
+        },
+        "order_loss": {
+          "n": 1,
+          "sum": -0.0382857142857143,
+          "ss": 0.0014657959183673479,
+          "positive": 0,
+          "negative": 1
+        }
+      },
+      "rare_mean": {
+        "degree": 1.8333333333333333,
+        "random_loss": 0.3340819978181822,
+        "low_degree_loss": 0.1149425287356322,
+        "high_weight_loss": 0.5111111111111112,
+        "low_excess": -0.21913946908255003,
+        "high_excess": 0.17702911329292892,
+        "order_excess": -0.02029214176564166,
+        "order_loss": 0.12222222222222223
+      }
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "geo": "mainland",
+      "degree_matched": false,
+      "rare_rows": 4,
+      "rare_species": 2,
+      "rare_lands": 1,
+      "rare_sources": 1,
+      "contrast_webs": 3,
+      "metrics": {
+        "degree": {
+          "n": 1,
+          "sum": -6.311111111111111,
+          "ss": 39.83012345679012,
+          "positive": 0,
+          "negative": 1
+        },
+        "random_loss": {
+          "n": 1,
+          "sum": -0.006312228380936892,
+          "ss": 3.984422713310518e-05,
+          "positive": 0,
+          "negative": 1
+        },
+        "low_degree_loss": {
+          "n": 1,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "high_weight_loss": {
+          "n": 1,
+          "sum": 0.17857142857142858,
+          "ss": 0.03188775510204082,
+          "positive": 1,
+          "negative": 0
+        },
+        "low_excess": {
+          "n": 1,
+          "sum": 0.006312228380936892,
+          "ss": 3.984422713310518e-05,
+          "positive": 1,
+          "negative": 0
+        },
+        "high_excess": {
+          "n": 1,
+          "sum": 0.1848836569523655,
+          "ss": 0.03418196660807997,
+          "positive": 1,
+          "negative": 0
+        },
+        "order_excess": {
+          "n": 1,
+          "sum": -0.03522488729716003,
+          "ss": 0.0012407926850976259,
+          "positive": 0,
+          "negative": 1
+        },
+        "order_loss": {
+          "n": 1,
+          "sum": -0.04097222222222222,
+          "ss": 0.0016787229938271604,
+          "positive": 0,
+          "negative": 1
+        }
+      },
+      "rare_mean": {
+        "degree": 6.0,
+        "random_loss": 0.0454946528627683,
+        "low_degree_loss": 0.0,
+        "high_weight_loss": 0.25,
+        "low_excess": -0.0454946528627683,
+        "high_excess": 0.2045053471372317,
+        "order_excess": -0.016746576803625693,
+        "order_loss": 0.0
+      }
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "geo": "island",
+      "degree_matched": true,
+      "rare_rows": 6,
+      "rare_species": 2,
+      "rare_lands": 1,
+      "rare_sources": 1,
+      "contrast_webs": 3,
+      "metrics": {
+        "degree": {
+          "n": 1,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "random_loss": {
+          "n": 1,
+          "sum": -1.850371707708594e-17,
+          "ss": 3.423875456688419e-34,
+          "positive": 0,
+          "negative": 1
+        },
+        "low_degree_loss": {
+          "n": 1,
+          "sum": -0.052564102564102565,
+          "ss": 0.002762984878369494,
+          "positive": 0,
+          "negative": 1
+        },
+        "high_weight_loss": {
+          "n": 1,
+          "sum": -0.21111111111111114,
+          "ss": 0.044567901234567914,
+          "positive": 0,
+          "negative": 1
+        },
+        "low_excess": {
+          "n": 1,
+          "sum": -0.052564102564102565,
+          "ss": 0.002762984878369494,
+          "positive": 0,
+          "negative": 1
+        },
+        "high_excess": {
+          "n": 1,
+          "sum": -0.2111111111111111,
+          "ss": 0.0445679012345679,
+          "positive": 0,
+          "negative": 1
+        },
+        "order_excess": {
+          "n": 1,
+          "sum": -0.06666666666666667,
+          "ss": 0.0044444444444444444,
+          "positive": 0,
+          "negative": 1
+        },
+        "order_loss": {
+          "n": 1,
+          "sum": -0.06666666666666667,
+          "ss": 0.0044444444444444444,
+          "positive": 0,
+          "negative": 1
+        }
+      }
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "geo": "mainland",
+      "degree_matched": true,
+      "rare_rows": 4,
+      "rare_species": 2,
+      "rare_lands": 1,
+      "rare_sources": 1,
+      "contrast_webs": 0,
+      "metrics": {
+        "degree": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "random_loss": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "low_degree_loss": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "high_weight_loss": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "low_excess": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "high_excess": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "order_excess": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "order_loss": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      }
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "geo": "island",
+      "degree_matched": false,
+      "rare_rows": 26,
+      "rare_species": 8,
+      "rare_lands": 5,
+      "rare_sources": 5,
+      "contrast_webs": 21,
+      "metrics": {
+        "degree": {
+          "n": 5,
+          "sum": -7.762380952380953,
+          "ss": 55.29976439909298,
+          "positive": 2,
+          "negative": 3
+        },
+        "random_loss": {
+          "n": 5,
+          "sum": 0.3999885973551438,
+          "ss": 0.24694034414532381,
+          "positive": 3,
+          "negative": 2
+        },
+        "low_degree_loss": {
+          "n": 5,
+          "sum": -0.6030359962618027,
+          "ss": 0.12130230741408767,
+          "positive": 0,
+          "negative": 4
+        },
+        "high_weight_loss": {
+          "n": 5,
+          "sum": 0.6844479330193616,
+          "ss": 0.7424847961935651,
+          "positive": 3,
+          "negative": 1
+        },
+        "low_excess": {
+          "n": 5,
+          "sum": -1.0030245936169466,
+          "ss": 0.3197638219320748,
+          "positive": 1,
+          "negative": 4
+        },
+        "high_excess": {
+          "n": 5,
+          "sum": 0.2844593356642178,
+          "ss": 0.4108361884922835,
+          "positive": 4,
+          "negative": 1
+        },
+        "order_excess": {
+          "n": 5,
+          "sum": 0.14706914733947302,
+          "ss": 0.08468583792622858,
+          "positive": 2,
+          "negative": 3
+        },
+        "order_loss": {
+          "n": 5,
+          "sum": 0.2417460317460318,
+          "ss": 0.061239468379944574,
+          "positive": 3,
+          "negative": 2
+        }
+      },
+      "rare_mean": {
+        "degree": 2.726666666666667,
+        "random_loss": 0.2783724716808579,
+        "low_degree_loss": 0.024635278514588858,
+        "high_weight_loss": 0.5937641723356009,
+        "low_excess": -0.25373719316626897,
+        "high_excess": 0.31539170065474303,
+        "order_excess": 0.03844367432902627,
+        "order_loss": 0.26055555555555554
+      }
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "geo": "mainland",
+      "degree_matched": false,
+      "rare_rows": 187,
+      "rare_species": 24,
+      "rare_lands": 1,
+      "rare_sources": 15,
+      "contrast_webs": 153,
+      "metrics": {
+        "degree": {
+          "n": 15,
+          "sum": 6.171712001039735,
+          "ss": 324.241586989344,
+          "positive": 5,
+          "negative": 10
+        },
+        "random_loss": {
+          "n": 15,
+          "sum": 0.2649757444253371,
+          "ss": 0.30524318027622716,
+          "positive": 8,
+          "negative": 7
+        },
+        "low_degree_loss": {
+          "n": 15,
+          "sum": -1.1021898374200836,
+          "ss": 0.319360080049026,
+          "positive": 2,
+          "negative": 10
+        },
+        "high_weight_loss": {
+          "n": 15,
+          "sum": 2.559560878643615,
+          "ss": 1.2016480519943973,
+          "positive": 12,
+          "negative": 2
+        },
+        "low_excess": {
+          "n": 15,
+          "sum": -1.3671655818454205,
+          "ss": 0.34884763418047826,
+          "positive": 3,
+          "negative": 12
+        },
+        "high_excess": {
+          "n": 15,
+          "sum": 2.2945851342182775,
+          "ss": 0.6330535771450393,
+          "positive": 13,
+          "negative": 2
+        },
+        "order_excess": {
+          "n": 13,
+          "sum": 0.16745337361417653,
+          "ss": 0.05267051896249959,
+          "positive": 6,
+          "negative": 7
+        },
+        "order_loss": {
+          "n": 13,
+          "sum": 0.5588292752998635,
+          "ss": 0.1694482742013443,
+          "positive": 9,
+          "negative": 4
+        }
+      },
+      "rare_mean": {
+        "degree": 4.8679388128416985,
+        "random_loss": 0.2407794486554914,
+        "low_degree_loss": 0.03964399491452765,
+        "high_weight_loss": 0.5309295999342019,
+        "low_excess": -0.20113545374096375,
+        "high_excess": 0.2901501512787105,
+        "order_excess": 0.03317953036631099,
+        "order_loss": 0.29471899453965444
+      }
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "geo": "island",
+      "degree_matched": true,
+      "rare_rows": 26,
+      "rare_species": 8,
+      "rare_lands": 5,
+      "rare_sources": 5,
+      "contrast_webs": 10,
+      "metrics": {
+        "degree": {
+          "n": 3,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "random_loss": {
+          "n": 3,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "low_degree_loss": {
+          "n": 3,
+          "sum": -0.05657692307692308,
+          "ss": 0.0032009482248520713,
+          "positive": 0,
+          "negative": 1
+        },
+        "high_weight_loss": {
+          "n": 3,
+          "sum": -0.16666666666666669,
+          "ss": 0.23611111111111113,
+          "positive": 1,
+          "negative": 1
+        },
+        "low_excess": {
+          "n": 3,
+          "sum": -0.056576923076923066,
+          "ss": 0.0032009482248520696,
+          "positive": 0,
+          "negative": 1
+        },
+        "high_excess": {
+          "n": 3,
+          "sum": -0.16666666666666669,
+          "ss": 0.23611111111111113,
+          "positive": 1,
+          "negative": 1
+        },
+        "order_excess": {
+          "n": 3,
+          "sum": -0.039999999999999994,
+          "ss": 0.0015999999999999994,
+          "positive": 0,
+          "negative": 1
+        },
+        "order_loss": {
+          "n": 3,
+          "sum": -0.04,
+          "ss": 0.0016,
+          "positive": 0,
+          "negative": 1
+        }
+      }
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "geo": "mainland",
+      "degree_matched": true,
+      "rare_rows": 187,
+      "rare_species": 24,
+      "rare_lands": 1,
+      "rare_sources": 15,
+      "contrast_webs": 89,
+      "metrics": {
+        "degree": {
+          "n": 12,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "random_loss": {
+          "n": 12,
+          "sum": 5.046468293750712e-18,
+          "ss": 2.546684223983122e-35,
+          "positive": 1,
+          "negative": 0
+        },
+        "low_degree_loss": {
+          "n": 12,
+          "sum": -1.385652379133638,
+          "ss": 0.48377665607859466,
+          "positive": 2,
+          "negative": 8
+        },
+        "high_weight_loss": {
+          "n": 12,
+          "sum": 2.1958552982690605,
+          "ss": 1.1317614951536505,
+          "positive": 7,
+          "negative": 4
+        },
+        "low_excess": {
+          "n": 12,
+          "sum": -1.385652379133638,
+          "ss": 0.48377665607859466,
+          "positive": 2,
+          "negative": 8
+        },
+        "high_excess": {
+          "n": 12,
+          "sum": 2.1958552982690605,
+          "ss": 1.1317614951536503,
+          "positive": 7,
+          "negative": 4
+        },
+        "order_excess": {
+          "n": 10,
+          "sum": 0.14166666666666666,
+          "ss": 0.03513117283950617,
+          "positive": 4,
+          "negative": 3
+        },
+        "order_loss": {
+          "n": 10,
+          "sum": 0.14166666666666666,
+          "ss": 0.03513117283950617,
+          "positive": 2,
+          "negative": 1
+        }
+      }
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "geo": "island",
+      "degree_matched": false,
+      "rare_rows": 14,
+      "rare_species": 6,
+      "rare_lands": 3,
+      "rare_sources": 3,
+      "contrast_webs": 9,
+      "metrics": {
+        "degree": {
+          "n": 3,
+          "sum": -7.56904761904762,
+          "ss": 54.569053287981866,
+          "positive": 1,
+          "negative": 2
+        },
+        "random_loss": {
+          "n": 3,
+          "sum": 0.4168298233560337,
+          "ss": 0.22863424804451296,
+          "positive": 2,
+          "negative": 1
+        },
+        "low_degree_loss": {
+          "n": 3,
+          "sum": -0.32426976249556894,
+          "ss": 0.07952964526382811,
+          "positive": 0,
+          "negative": 2
+        },
+        "high_weight_loss": {
+          "n": 3,
+          "sum": 0.24560439560439568,
+          "ss": 0.621737880556562,
+          "positive": 1,
+          "negative": 1
+        },
+        "low_excess": {
+          "n": 3,
+          "sum": -0.7410995858516026,
+          "ss": 0.24982075305337387,
+          "positive": 0,
+          "negative": 3
+        },
+        "high_excess": {
+          "n": 3,
+          "sum": -0.17122542775163813,
+          "ss": 0.3065450544418145,
+          "positive": 2,
+          "negative": 1
+        },
+        "order_excess": {
+          "n": 3,
+          "sum": -0.17538317339716145,
+          "ss": 0.011077129732895978,
+          "positive": 0,
+          "negative": 3
+        },
+        "order_loss": {
+          "n": 3,
+          "sum": 0.006190476190476211,
+          "ss": 0.033407369614512475,
+          "positive": 1,
+          "negative": 2
+        }
+      },
+      "rare_mean": {
+        "degree": 3.277777777777778,
+        "random_loss": 0.28338820545680427,
+        "low_degree_loss": 0.04105879752431476,
+        "high_weight_loss": 0.5018518518518519,
+        "low_excess": -0.2423294079324895,
+        "high_excess": 0.21846364639504756,
+        "order_excess": -0.005399240688360011,
+        "order_loss": 0.1175925925925926
+      }
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "geo": "mainland",
+      "degree_matched": false,
+      "rare_rows": 16,
+      "rare_species": 12,
+      "rare_lands": 1,
+      "rare_sources": 6,
+      "contrast_webs": 14,
+      "metrics": {
+        "degree": {
+          "n": 6,
+          "sum": -5.527777777777778,
+          "ss": 118.12706790123455,
+          "positive": 2,
+          "negative": 4
+        },
+        "random_loss": {
+          "n": 6,
+          "sum": -0.13024361783004418,
+          "ss": 0.23371249090483906,
+          "positive": 2,
+          "negative": 4
+        },
+        "low_degree_loss": {
+          "n": 6,
+          "sum": -0.9073762223762223,
+          "ss": 0.2828880756568771,
+          "positive": 1,
+          "negative": 4
+        },
+        "high_weight_loss": {
+          "n": 6,
+          "sum": 1.2125880226095744,
+          "ss": 0.7951007051058355,
+          "positive": 4,
+          "negative": 1
+        },
+        "low_excess": {
+          "n": 6,
+          "sum": -0.7771326045461782,
+          "ss": 0.21970421313909128,
+          "positive": 2,
+          "negative": 4
+        },
+        "high_excess": {
+          "n": 6,
+          "sum": 1.3428316404396186,
+          "ss": 0.379366314024463,
+          "positive": 6,
+          "negative": 0
+        },
+        "order_excess": {
+          "n": 6,
+          "sum": 0.37170939862976343,
+          "ss": 0.07982207441735688,
+          "positive": 4,
+          "negative": 2
+        },
+        "order_loss": {
+          "n": 6,
+          "sum": 0.4190277777777778,
+          "ss": 0.1518620563271605,
+          "positive": 4,
+          "negative": 2
+        }
+      },
+      "rare_mean": {
+        "degree": 3.7916666666666665,
+        "random_loss": 0.21663819588388922,
+        "low_degree_loss": 0.041666666666666664,
+        "high_weight_loss": 0.46367521367521364,
+        "low_excess": -0.17497152921722256,
+        "high_excess": 0.24703701779132445,
+        "order_excess": 0.08890008694082685,
+        "order_loss": 0.2861111111111111
+      }
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "geo": "island",
+      "degree_matched": true,
+      "rare_rows": 14,
+      "rare_species": 6,
+      "rare_lands": 3,
+      "rare_sources": 3,
+      "contrast_webs": 5,
+      "metrics": {
+        "degree": {
+          "n": 1,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "random_loss": {
+          "n": 1,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "low_degree_loss": {
+          "n": 1,
+          "sum": -0.05657692307692308,
+          "ss": 0.0032009482248520713,
+          "positive": 0,
+          "negative": 1
+        },
+        "high_weight_loss": {
+          "n": 1,
+          "sum": -0.4166666666666667,
+          "ss": 0.17361111111111113,
+          "positive": 0,
+          "negative": 1
+        },
+        "low_excess": {
+          "n": 1,
+          "sum": -0.056576923076923066,
+          "ss": 0.0032009482248520696,
+          "positive": 0,
+          "negative": 1
+        },
+        "high_excess": {
+          "n": 1,
+          "sum": -0.4166666666666667,
+          "ss": 0.17361111111111113,
+          "positive": 0,
+          "negative": 1
+        },
+        "order_excess": {
+          "n": 1,
+          "sum": -0.039999999999999994,
+          "ss": 0.0015999999999999994,
+          "positive": 0,
+          "negative": 1
+        },
+        "order_loss": {
+          "n": 1,
+          "sum": -0.04,
+          "ss": 0.0016,
+          "positive": 0,
+          "negative": 1
+        }
+      }
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "geo": "mainland",
+      "degree_matched": true,
+      "rare_rows": 16,
+      "rare_species": 12,
+      "rare_lands": 1,
+      "rare_sources": 6,
+      "contrast_webs": 5,
+      "metrics": {
+        "degree": {
+          "n": 4,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "random_loss": {
+          "n": 4,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "low_degree_loss": {
+          "n": 4,
+          "sum": -0.8006756756756757,
+          "ss": 0.3404058619430241,
+          "positive": 0,
+          "negative": 2
+        },
+        "high_weight_loss": {
+          "n": 4,
+          "sum": 0.5320512820512822,
+          "ss": 0.738206771860618,
+          "positive": 2,
+          "negative": 1
+        },
+        "low_excess": {
+          "n": 4,
+          "sum": -0.8006756756756757,
+          "ss": 0.3404058619430241,
+          "positive": 0,
+          "negative": 2
+        },
+        "high_excess": {
+          "n": 4,
+          "sum": 0.5320512820512822,
+          "ss": 0.738206771860618,
+          "positive": 2,
+          "negative": 1
+        },
+        "order_excess": {
+          "n": 4,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "order_loss": {
+          "n": 4,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      }
+    }
+  ],
+  "turnover": [
+    {
+      "model": "legacy",
+      "scope": "all",
+      "geo": "island",
+      "degree_matched": false,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_lands": 0,
+      "rare_sources": 0,
+      "contrast_webs": 0,
+      "metrics": {
+        "partner_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "all_partners_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "new_partner": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      },
+      "rare_mean": {}
+    },
+    {
+      "model": "legacy",
+      "scope": "all",
+      "geo": "mainland",
+      "degree_matched": false,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_lands": 0,
+      "rare_sources": 0,
+      "contrast_webs": 0,
+      "metrics": {
+        "partner_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "all_partners_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "new_partner": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      },
+      "rare_mean": {}
+    },
+    {
+      "model": "legacy",
+      "scope": "all",
+      "geo": "island",
+      "degree_matched": true,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_lands": 0,
+      "rare_sources": 0,
+      "contrast_webs": 0,
+      "metrics": {
+        "partner_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "all_partners_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "new_partner": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      }
+    },
+    {
+      "model": "legacy",
+      "scope": "all",
+      "geo": "mainland",
+      "degree_matched": true,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_lands": 0,
+      "rare_sources": 0,
+      "contrast_webs": 0,
+      "metrics": {
+        "partner_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "all_partners_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "new_partner": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      }
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "geo": "island",
+      "degree_matched": false,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_lands": 0,
+      "rare_sources": 0,
+      "contrast_webs": 0,
+      "metrics": {
+        "partner_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "all_partners_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "new_partner": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      },
+      "rare_mean": {}
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "geo": "mainland",
+      "degree_matched": false,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_lands": 0,
+      "rare_sources": 0,
+      "contrast_webs": 0,
+      "metrics": {
+        "partner_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "all_partners_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "new_partner": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      },
+      "rare_mean": {}
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "geo": "island",
+      "degree_matched": true,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_lands": 0,
+      "rare_sources": 0,
+      "contrast_webs": 0,
+      "metrics": {
+        "partner_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "all_partners_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "new_partner": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      }
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "geo": "mainland",
+      "degree_matched": true,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_lands": 0,
+      "rare_sources": 0,
+      "contrast_webs": 0,
+      "metrics": {
+        "partner_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "all_partners_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "new_partner": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      }
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "geo": "island",
+      "degree_matched": false,
+      "rare_rows": 1,
+      "rare_species": 1,
+      "rare_lands": 1,
+      "rare_sources": 1,
+      "contrast_webs": 1,
+      "metrics": {
+        "partner_missing": {
+          "n": 1,
+          "sum": -1.0,
+          "ss": 1.0,
+          "positive": 0,
+          "negative": 1
+        },
+        "all_partners_missing": {
+          "n": 1,
+          "sum": -1.0,
+          "ss": 1.0,
+          "positive": 0,
+          "negative": 1
+        },
+        "new_partner": {
+          "n": 1,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      },
+      "rare_mean": {
+        "partner_missing": 0.0,
+        "all_partners_missing": 0.0,
+        "new_partner": 1.0
+      }
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "geo": "mainland",
+      "degree_matched": false,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_lands": 0,
+      "rare_sources": 0,
+      "contrast_webs": 0,
+      "metrics": {
+        "partner_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "all_partners_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "new_partner": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      },
+      "rare_mean": {}
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "geo": "island",
+      "degree_matched": true,
+      "rare_rows": 1,
+      "rare_species": 1,
+      "rare_lands": 1,
+      "rare_sources": 1,
+      "contrast_webs": 1,
+      "metrics": {
+        "partner_missing": {
+          "n": 1,
+          "sum": -1.0,
+          "ss": 1.0,
+          "positive": 0,
+          "negative": 1
+        },
+        "all_partners_missing": {
+          "n": 1,
+          "sum": -1.0,
+          "ss": 1.0,
+          "positive": 0,
+          "negative": 1
+        },
+        "new_partner": {
+          "n": 1,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      }
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "geo": "mainland",
+      "degree_matched": true,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_lands": 0,
+      "rare_sources": 0,
+      "contrast_webs": 0,
+      "metrics": {
+        "partner_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "all_partners_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "new_partner": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      }
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "geo": "island",
+      "degree_matched": false,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_lands": 0,
+      "rare_sources": 0,
+      "contrast_webs": 0,
+      "metrics": {
+        "partner_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "all_partners_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "new_partner": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      },
+      "rare_mean": {}
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "geo": "mainland",
+      "degree_matched": false,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_lands": 0,
+      "rare_sources": 0,
+      "contrast_webs": 0,
+      "metrics": {
+        "partner_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "all_partners_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "new_partner": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      },
+      "rare_mean": {}
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "geo": "island",
+      "degree_matched": true,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_lands": 0,
+      "rare_sources": 0,
+      "contrast_webs": 0,
+      "metrics": {
+        "partner_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "all_partners_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "new_partner": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      }
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "geo": "mainland",
+      "degree_matched": true,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_lands": 0,
+      "rare_sources": 0,
+      "contrast_webs": 0,
+      "metrics": {
+        "partner_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "all_partners_missing": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "new_partner": {
+          "n": 0,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        }
+      }
+    }
+  ],
+  "matched_species": [
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "all",
+      "shared_rare": 1
+    },
+    {
+      "kind": "turnover",
+      "model": "legacy",
+      "scope": "all",
+      "shared_rare": 0
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "broad",
+      "shared_rare": 0
+    },
+    {
+      "kind": "turnover",
+      "model": "legacy",
+      "scope": "broad",
+      "shared_rare": 0
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "all",
+      "shared_rare": 4
+    },
+    {
+      "kind": "turnover",
+      "model": "six",
+      "scope": "all",
+      "shared_rare": 0
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "broad",
+      "shared_rare": 0
+    },
+    {
+      "kind": "turnover",
+      "model": "six",
+      "scope": "broad",
+      "shared_rare": 0
+    }
+  ],
+  "interaction": [
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "degree",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -1.0657142857142856,
+        "ss": 1.13574693877551,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 6,
+        "sum": -14.425396825396826,
+        "ss": 55.686359284454525,
+        "positive": 0,
+        "negative": 6
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "random_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": 0.08497941513353444,
+        "ss": 0.007221500996437581,
+        "positive": 1,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 6,
+        "sum": 0.5361466552094201,
+        "ss": 0.1738400942448495,
+        "positive": 4,
+        "negative": 2
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "low_degree_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.022527472527472527,
+        "ss": 0.0005074870184760295,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 6,
+        "sum": -0.2924155773420479,
+        "ss": 0.04190745084541321,
+        "positive": 0,
+        "negative": 3
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "high_weight_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.2825641025641026,
+        "ss": 0.07984247205785669,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 6,
+        "sum": 1.1252568620040608,
+        "ss": 0.8721341054404348,
+        "positive": 5,
+        "negative": 1
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "low_excess",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.10750688766100698,
+        "ss": 0.011557730894556376,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 6,
+        "sum": -0.8285622325514679,
+        "ss": 0.2631112625029657,
+        "positive": 2,
+        "negative": 4
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "high_excess",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.36754351769763705,
+        "ss": 0.13508823740155324,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 6,
+        "sum": 0.5891102067946408,
+        "ss": 0.4901628264016303,
+        "positive": 4,
+        "negative": 2
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "order_excess",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.07126226174234503,
+        "ss": 0.005078309948634492,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 6,
+        "sum": 0.15155107402322324,
+        "ss": 0.08312037921018699,
+        "positive": 2,
+        "negative": 4
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "order_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.0382857142857143,
+        "ss": 0.0014657959183673479,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 6,
+        "sum": 0.6188783846872082,
+        "ss": 0.120382718753351,
+        "positive": 4,
+        "negative": 1
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "degree",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 3,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "random_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -1.850371707708594e-17,
+        "ss": 3.423875456688419e-34,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 3,
+        "sum": 2.7755575615628914e-17,
+        "ss": 7.703719777548943e-34,
+        "positive": 1,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "low_degree_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.052564102564102565,
+        "ss": 0.002762984878369494,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 3,
+        "sum": -0.6081905657886051,
+        "ss": 0.1328515751458913,
+        "positive": 0,
+        "negative": 3
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "high_weight_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.21111111111111114,
+        "ss": 0.044567901234567914,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 3,
+        "sum": 0.6378968253968255,
+        "ss": 0.1765882857772739,
+        "positive": 3,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "low_excess",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.052564102564102565,
+        "ss": 0.002762984878369494,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 3,
+        "sum": -0.6081905657886051,
+        "ss": 0.13285157514589133,
+        "positive": 0,
+        "negative": 3
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "high_excess",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.2111111111111111,
+        "ss": 0.0445679012345679,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 3,
+        "sum": 0.6378968253968255,
+        "ss": 0.1765882857772739,
+        "positive": 3,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "order_excess",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.06666666666666667,
+        "ss": 0.0044444444444444444,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 3,
+        "sum": -1.811822297131332e-17,
+        "ss": 1.6955911007298118e-34,
+        "positive": 0,
+        "negative": 3
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "order_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.06666666666666667,
+        "ss": 0.0044444444444444444,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 3,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "partner_missing",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "all_partners_missing",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "new_partner",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "partner_missing",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "all_partners_missing",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "legacy",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "new_partner",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "degree",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -1.0657142857142856,
+        "ss": 1.13574693877551,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 1,
+        "sum": -6.311111111111111,
+        "ss": 39.83012345679012,
+        "positive": 0,
+        "negative": 1
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "random_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": 0.08497941513353444,
+        "ss": 0.007221500996437581,
+        "positive": 1,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 1,
+        "sum": -0.006312228380936892,
+        "ss": 3.984422713310518e-05,
+        "positive": 0,
+        "negative": 1
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "low_degree_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.022527472527472527,
+        "ss": 0.0005074870184760295,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 1,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "high_weight_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.2825641025641026,
+        "ss": 0.07984247205785669,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 1,
+        "sum": 0.17857142857142858,
+        "ss": 0.03188775510204082,
+        "positive": 1,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "low_excess",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.10750688766100698,
+        "ss": 0.011557730894556376,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 1,
+        "sum": 0.006312228380936892,
+        "ss": 3.984422713310518e-05,
+        "positive": 1,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "high_excess",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.36754351769763705,
+        "ss": 0.13508823740155324,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 1,
+        "sum": 0.1848836569523655,
+        "ss": 0.03418196660807997,
+        "positive": 1,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "order_excess",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.07126226174234503,
+        "ss": 0.005078309948634492,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 1,
+        "sum": -0.03522488729716003,
+        "ss": 0.0012407926850976259,
+        "positive": 0,
+        "negative": 1
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "order_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.0382857142857143,
+        "ss": 0.0014657959183673479,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 1,
+        "sum": -0.04097222222222222,
+        "ss": 0.0016787229938271604,
+        "positive": 0,
+        "negative": 1
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "degree",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "random_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -1.850371707708594e-17,
+        "ss": 3.423875456688419e-34,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "low_degree_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.052564102564102565,
+        "ss": 0.002762984878369494,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "high_weight_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.21111111111111114,
+        "ss": 0.044567901234567914,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "low_excess",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.052564102564102565,
+        "ss": 0.002762984878369494,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "high_excess",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.2111111111111111,
+        "ss": 0.0445679012345679,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "order_excess",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.06666666666666667,
+        "ss": 0.0044444444444444444,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "order_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.06666666666666667,
+        "ss": 0.0044444444444444444,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "partner_missing",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "all_partners_missing",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "new_partner",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "partner_missing",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "all_partners_missing",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "legacy",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "new_partner",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "degree",
+      "paired": {
+        "n": 1,
+        "sum": 1.4933162153750388,
+        "ss": 2.229993319102029,
+        "positive": 1,
+        "negative": 0
+      },
+      "island": {
+        "n": 4,
+        "sum": -8.262380952380953,
+        "ss": 55.04976439909298,
+        "positive": 1,
+        "negative": 3
+      },
+      "mainland": {
+        "n": 14,
+        "sum": 7.165028216414772,
+        "ss": 323.254909885617,
+        "positive": 5,
+        "negative": 9
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "random_loss",
+      "paired": {
+        "n": 1,
+        "sum": -0.17299342662273642,
+        "ss": 0.029926725654676092,
+        "positive": 0,
+        "negative": 1
+      },
+      "island": {
+        "n": 4,
+        "sum": 0.5037094796474546,
+        "ss": 0.2361823227218284,
+        "positive": 3,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 14,
+        "sum": 0.1957032000949116,
+        "ss": 0.3004444948782164,
+        "positive": 7,
+        "negative": 7
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "low_degree_loss",
+      "paired": {
+        "n": 1,
+        "sum": 0.04615030829620337,
+        "ss": 0.0021298509558346176,
+        "positive": 1,
+        "negative": 0
+      },
+      "island": {
+        "n": 4,
+        "sum": -0.5018455200713265,
+        "ss": 0.11106279494243233,
+        "positive": 0,
+        "negative": 3
+      },
+      "mainland": {
+        "n": 14,
+        "sum": -0.9548490529334039,
+        "ss": 0.2976507732758758,
+        "positive": 2,
+        "negative": 9
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "high_weight_loss",
+      "paired": {
+        "n": 1,
+        "sum": -0.20691818125260797,
+        "ss": 0.042815133732887124,
+        "positive": 0,
+        "negative": 1
+      },
+      "island": {
+        "n": 4,
+        "sum": 0.5756043956043957,
+        "ss": 0.730637880556562,
+        "positive": 2,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 14,
+        "sum": 2.2437991599760414,
+        "ss": 1.101942589018497,
+        "positive": 11,
+        "negative": 2
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "low_excess",
+      "paired": {
+        "n": 1,
+        "sum": 0.21914373491893982,
+        "ss": 0.04802397655422257,
+        "positive": 1,
+        "negative": 0
+      },
+      "island": {
+        "n": 4,
+        "sum": -1.0055549997187812,
+        "ss": 0.3197574189770346,
+        "positive": 0,
+        "negative": 4
+      },
+      "mainland": {
+        "n": 14,
+        "sum": -1.1505522530283154,
+        "ss": 0.3019262999592511,
+        "positive": 3,
+        "negative": 11
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "high_excess",
+      "paired": {
+        "n": 1,
+        "sum": -0.0339247546298716,
+        "ss": 0.0011508889766969946,
+        "positive": 0,
+        "negative": 1
+      },
+      "island": {
+        "n": 4,
+        "sum": 0.07189491595694092,
+        "ss": 0.36565255596679214,
+        "positive": 3,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 14,
+        "sum": 2.0480959598811292,
+        "ss": 0.5722966640796301,
+        "positive": 12,
+        "negative": 2
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "order_excess",
+      "paired": {
+        "n": 1,
+        "sum": 0.31710187515392957,
+        "ss": 0.10055359922613834,
+        "positive": 1,
+        "negative": 0
+      },
+      "island": {
+        "n": 4,
+        "sum": -0.11813046786014218,
+        "ss": 0.014355002024204614,
+        "positive": 1,
+        "negative": 3
+      },
+      "mainland": {
+        "n": 12,
+        "sum": 0.21935563356849092,
+        "ss": 0.04997667437413437,
+        "positive": 6,
+        "negative": 6
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "order_loss",
+      "paired": {
+        "n": 1,
+        "sum": 0.07608363858363859,
+        "ss": 0.005788720060125739,
+        "positive": 1,
+        "negative": 0
+      },
+      "island": {
+        "n": 4,
+        "sum": 0.13063492063492066,
+        "ss": 0.048893789367598896,
+        "positive": 2,
+        "negative": 2
+      },
+      "mainland": {
+        "n": 12,
+        "sum": 0.523801802772391,
+        "ss": 0.16822135036968147,
+        "positive": 8,
+        "negative": 4
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "degree",
+      "paired": {
+        "n": 1,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 2,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 11,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "random_loss",
+      "paired": {
+        "n": 1,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 2,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 11,
+        "sum": 5.046468293750712e-18,
+        "ss": 2.546684223983122e-35,
+        "positive": 1,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "low_degree_loss",
+      "paired": {
+        "n": 1,
+        "sum": 0.2290746735367937,
+        "ss": 0.05247520605598861,
+        "positive": 1,
+        "negative": 0
+      },
+      "island": {
+        "n": 2,
+        "sum": -0.05657692307692308,
+        "ss": 0.0032009482248520713,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 11,
+        "sum": -1.1565777055968443,
+        "ss": 0.4313014500226061,
+        "positive": 2,
+        "negative": 7
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "high_weight_loss",
+      "paired": {
+        "n": 1,
+        "sum": 0.007969276261329927,
+        "ss": 6.35093641293967e-05,
+        "positive": 1,
+        "negative": 0
+      },
+      "island": {
+        "n": 2,
+        "sum": -0.4166666666666667,
+        "ss": 0.17361111111111113,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 11,
+        "sum": 1.9538245745303906,
+        "ss": 1.073182623920186,
+        "positive": 6,
+        "negative": 4
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "low_excess",
+      "paired": {
+        "n": 1,
+        "sum": 0.2290746735367937,
+        "ss": 0.05247520605598861,
+        "positive": 1,
+        "negative": 0
+      },
+      "island": {
+        "n": 2,
+        "sum": -0.056576923076923066,
+        "ss": 0.0032009482248520696,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 11,
+        "sum": -1.1565777055968443,
+        "ss": 0.4313014500226061,
+        "positive": 2,
+        "negative": 7
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "high_excess",
+      "paired": {
+        "n": 1,
+        "sum": 0.007969276261329927,
+        "ss": 6.35093641293967e-05,
+        "positive": 1,
+        "negative": 0
+      },
+      "island": {
+        "n": 2,
+        "sum": -0.4166666666666667,
+        "ss": 0.17361111111111113,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 11,
+        "sum": 1.9538245745303906,
+        "ss": 1.0731826239201858,
+        "positive": 6,
+        "negative": 4
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "order_excess",
+      "paired": {
+        "n": 1,
+        "sum": 2.135044278125301e-18,
+        "ss": 4.5584140695555884e-36,
+        "positive": 1,
+        "negative": 0
+      },
+      "island": {
+        "n": 2,
+        "sum": -0.039999999999999994,
+        "ss": 0.0015999999999999994,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 9,
+        "sum": 0.14166666666666666,
+        "ss": 0.03513117283950617,
+        "positive": 4,
+        "negative": 2
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "order_loss",
+      "paired": {
+        "n": 1,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 2,
+        "sum": -0.04,
+        "ss": 0.0016,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 9,
+        "sum": 0.14166666666666666,
+        "ss": 0.03513117283950617,
+        "positive": 2,
+        "negative": 1
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "partner_missing",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -1.0,
+        "ss": 1.0,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "all_partners_missing",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -1.0,
+        "ss": 1.0,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": false,
+      "metric": "new_partner",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "partner_missing",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -1.0,
+        "ss": 1.0,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "all_partners_missing",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -1.0,
+        "ss": 1.0,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "six",
+      "scope": "all",
+      "degree_matched": true,
+      "metric": "new_partner",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "degree",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 3,
+        "sum": -7.56904761904762,
+        "ss": 54.569053287981866,
+        "positive": 1,
+        "negative": 2
+      },
+      "mainland": {
+        "n": 6,
+        "sum": -5.527777777777778,
+        "ss": 118.12706790123455,
+        "positive": 2,
+        "negative": 4
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "random_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 3,
+        "sum": 0.4168298233560337,
+        "ss": 0.22863424804451296,
+        "positive": 2,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 6,
+        "sum": -0.13024361783004418,
+        "ss": 0.23371249090483906,
+        "positive": 2,
+        "negative": 4
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "low_degree_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 3,
+        "sum": -0.32426976249556894,
+        "ss": 0.07952964526382811,
+        "positive": 0,
+        "negative": 2
+      },
+      "mainland": {
+        "n": 6,
+        "sum": -0.9073762223762223,
+        "ss": 0.2828880756568771,
+        "positive": 1,
+        "negative": 4
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "high_weight_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 3,
+        "sum": 0.24560439560439568,
+        "ss": 0.621737880556562,
+        "positive": 1,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 6,
+        "sum": 1.2125880226095744,
+        "ss": 0.7951007051058355,
+        "positive": 4,
+        "negative": 1
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "low_excess",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 3,
+        "sum": -0.7410995858516026,
+        "ss": 0.24982075305337387,
+        "positive": 0,
+        "negative": 3
+      },
+      "mainland": {
+        "n": 6,
+        "sum": -0.7771326045461782,
+        "ss": 0.21970421313909128,
+        "positive": 2,
+        "negative": 4
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "high_excess",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 3,
+        "sum": -0.17122542775163813,
+        "ss": 0.3065450544418145,
+        "positive": 2,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 6,
+        "sum": 1.3428316404396186,
+        "ss": 0.379366314024463,
+        "positive": 6,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "order_excess",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 3,
+        "sum": -0.17538317339716145,
+        "ss": 0.011077129732895978,
+        "positive": 0,
+        "negative": 3
+      },
+      "mainland": {
+        "n": 6,
+        "sum": 0.37170939862976343,
+        "ss": 0.07982207441735688,
+        "positive": 4,
+        "negative": 2
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "order_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 3,
+        "sum": 0.006190476190476211,
+        "ss": 0.033407369614512475,
+        "positive": 1,
+        "negative": 2
+      },
+      "mainland": {
+        "n": 6,
+        "sum": 0.4190277777777778,
+        "ss": 0.1518620563271605,
+        "positive": 4,
+        "negative": 2
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "degree",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 4,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "random_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 4,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "low_degree_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.05657692307692308,
+        "ss": 0.0032009482248520713,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 4,
+        "sum": -0.8006756756756757,
+        "ss": 0.3404058619430241,
+        "positive": 0,
+        "negative": 2
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "high_weight_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.4166666666666667,
+        "ss": 0.17361111111111113,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 4,
+        "sum": 0.5320512820512822,
+        "ss": 0.738206771860618,
+        "positive": 2,
+        "negative": 1
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "low_excess",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.056576923076923066,
+        "ss": 0.0032009482248520696,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 4,
+        "sum": -0.8006756756756757,
+        "ss": 0.3404058619430241,
+        "positive": 0,
+        "negative": 2
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "high_excess",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.4166666666666667,
+        "ss": 0.17361111111111113,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 4,
+        "sum": 0.5320512820512822,
+        "ss": 0.738206771860618,
+        "positive": 2,
+        "negative": 1
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "order_excess",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.039999999999999994,
+        "ss": 0.0015999999999999994,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 4,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "removal",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "order_loss",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 1,
+        "sum": -0.04,
+        "ss": 0.0016,
+        "positive": 0,
+        "negative": 1
+      },
+      "mainland": {
+        "n": 4,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "partner_missing",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "all_partners_missing",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": false,
+      "metric": "new_partner",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "partner_missing",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "all_partners_missing",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    {
+      "kind": "turnover",
+      "model": "six",
+      "scope": "broad",
+      "degree_matched": true,
+      "metric": "new_partner",
+      "paired": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "island": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      },
+      "mainland": {
+        "n": 0,
+        "sum": 0.0,
+        "ss": 0.0,
+        "positive": 0,
+        "negative": 0
+      }
+    }
+  ]
+}
