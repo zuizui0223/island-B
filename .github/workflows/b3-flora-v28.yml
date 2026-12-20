@@ -1,0 +1,19 @@
+name: B3 island flora and holdout sensitivity
+on:
+  push:
+    branches: [analysis/b3-flora-v28]
+    paths: ['analysis/b3_flora_v28/**', '.github/workflows/b3-flora-v28.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - shell: bash
+        run: |
+          python3 analysis/b3_flora_v28/check.py > results.csv
+          grep -E 'partial.json|^panel|^ALLMB/base/(old|near)/islands/thin' results.csv >> "$GITHUB_STEP_SUMMARY"
