@@ -14,4 +14,4 @@ jobs:
         with:
           persist-credentials: false
       - shell: bash
-        run: python3 analysis/b3_relative_pools/check.py | tee results.csv | grep -E 'panel|review/purge' >> "$GITHUB_STEP_SUMMARY"
+        run: python3 analysis/b3_relative_pools/check.py | tee results.csv | grep -E 'panel|(wide|review)/purge' >> "$GITHUB_STEP_SUMMARY"
