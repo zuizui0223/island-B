@@ -1,0 +1,23 @@
+name: B3 independent island pool predictions
+on:
+  push:
+    branches: [analysis/b3-predict-v33]
+    paths: ['analysis/b3_predict_v33/**', '.github/workflows/b3-predict-v33.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - shell: bash
+        run: |
+          python3 analysis/b3_predict_v33/score.py > results.csv
+          cat results.csv >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B3-pool-predictions
+          path: results.csv
