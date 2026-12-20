@@ -1,0 +1,19 @@
+name: B3 floral structure scoring
+on:
+  push:
+    branches: [analysis/b3-floral-structure-v31]
+    paths: ['analysis/b3_structure_v31/**', '.github/workflows/b3-structure-v31.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - shell: bash
+        run: |
+          python3 analysis/b3_structure_v31/check.py > results.csv
+          cat results.csv >> "$GITHUB_STEP_SUMMARY"
