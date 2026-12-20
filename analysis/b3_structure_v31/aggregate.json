@@ -1,0 +1,394 @@
+{
+ "regional/ALLMB/original": [
+  63,
+  17,
+  8,
+  9,
+  192.0066985
+ ],
+ "regional/ALLMB/petal": [
+  60,
+  16,
+  7,
+  9,
+  245.0474023
+ ],
+ "regional/ALLMB/display": [
+  31,
+  12,
+  6,
+  5,
+  -63.93658
+ ],
+ "regional/ALLMB/fusion": [
+  32,
+  8,
+  4,
+  3,
+  25.4376241
+ ],
+ "regional/ALLMB/strict": [
+  1,
+  1,
+  0,
+  1,
+  9.5933115
+ ],
+ "regional/ALLMB/individual": [
+  7,
+  4,
+  0,
+  2,
+  43.5766819
+ ],
+ "regional/ALLMB/detail": [
+  0,
+  0,
+  0,
+  0,
+  0.0
+ ],
+ "regional/ALLMB/leea_short": [
+  4,
+  4,
+  3,
+  1,
+  -444.2544983
+ ],
+ "regional/ALLMB/leea_free": [
+  10,
+  7,
+  0,
+  2,
+  43.5761179
+ ],
+ "regional/ALLMB/brush_equal": [
+  2,
+  2,
+  1,
+  1,
+  5.077534
+ ],
+ "regional/ALLMB/no_Solanum": [
+  0,
+  0,
+  0,
+  0,
+  0.0
+ ],
+ "regional/ALLMB/complete": [
+  0,
+  0,
+  0,
+  0,
+  0.0
+ ],
+ "regional/ALLMB/color_check": [
+  1,
+  1,
+  0,
+  1,
+  9.5933115
+ ],
+ "regional/ALLMB/individual_color": [
+  5,
+  3,
+  0,
+  1,
+  9.5926875
+ ],
+ "regional/ALLOTB/original": [
+  63,
+  17,
+  8,
+  9,
+  113.2339851
+ ],
+ "regional/ALLOTB/petal": [
+  60,
+  16,
+  7,
+  9,
+  150.7268472
+ ],
+ "regional/ALLOTB/display": [
+  31,
+  12,
+  6,
+  5,
+  -135.0254192
+ ],
+ "regional/ALLOTB/fusion": [
+  32,
+  8,
+  4,
+  3,
+  25.4376464
+ ],
+ "regional/ALLOTB/strict": [
+  1,
+  1,
+  0,
+  1,
+  9.5933447
+ ],
+ "regional/ALLOTB/individual": [
+  7,
+  4,
+  0,
+  2,
+  43.576648
+ ],
+ "regional/ALLOTB/detail": [
+  0,
+  0,
+  0,
+  0,
+  0.0
+ ],
+ "regional/ALLOTB/leea_short": [
+  4,
+  4,
+  3,
+  1,
+  -488.3976771
+ ],
+ "regional/ALLOTB/leea_free": [
+  10,
+  7,
+  0,
+  2,
+  43.576036
+ ],
+ "regional/ALLOTB/brush_equal": [
+  2,
+  2,
+  1,
+  1,
+  -44.0141538
+ ],
+ "regional/ALLOTB/no_Solanum": [
+  0,
+  0,
+  0,
+  0,
+  0.0
+ ],
+ "regional/ALLOTB/complete": [
+  0,
+  0,
+  0,
+  0,
+  0.0
+ ],
+ "regional/ALLOTB/color_check": [
+  1,
+  1,
+  0,
+  1,
+  9.5933447
+ ],
+ "regional/ALLOTB/individual_color": [
+  5,
+  3,
+  0,
+  1,
+  9.5926627
+ ],
+ "explicit/ALLMB/original": [
+  48,
+  9,
+  4,
+  5,
+  127.5385033
+ ],
+ "explicit/ALLMB/petal": [
+  48,
+  9,
+  4,
+  5,
+  122.9789334
+ ],
+ "explicit/ALLMB/display": [
+  23,
+  6,
+  1,
+  4,
+  141.5158682
+ ],
+ "explicit/ALLMB/fusion": [
+  29,
+  7,
+  4,
+  2,
+  -24.2043695
+ ],
+ "explicit/ALLMB/strict": [
+  0,
+  0,
+  0,
+  0,
+  0.0
+ ],
+ "explicit/ALLMB/individual": [
+  6,
+  3,
+  0,
+  1,
+  33.9833704
+ ],
+ "explicit/ALLMB/detail": [
+  0,
+  0,
+  0,
+  0,
+  0.0
+ ],
+ "explicit/ALLMB/leea_short": [
+  0,
+  0,
+  0,
+  0,
+  0.0
+ ],
+ "explicit/ALLMB/leea_free": [
+  6,
+  3,
+  0,
+  1,
+  33.9833704
+ ],
+ "explicit/ALLMB/brush_equal": [
+  1,
+  1,
+  1,
+  0,
+  -4.515777
+ ],
+ "explicit/ALLMB/no_Solanum": [
+  0,
+  0,
+  0,
+  0,
+  0.0
+ ],
+ "explicit/ALLMB/complete": [
+  0,
+  0,
+  0,
+  0,
+  0.0
+ ],
+ "explicit/ALLMB/color_check": [
+  0,
+  0,
+  0,
+  0,
+  0.0
+ ],
+ "explicit/ALLMB/individual_color": [
+  4,
+  2,
+  0,
+  0,
+  -0.000624
+ ],
+ "explicit/ALLOTB/original": [
+  48,
+  9,
+  4,
+  5,
+  78.5346191
+ ],
+ "explicit/ALLOTB/petal": [
+  48,
+  9,
+  4,
+  5,
+  73.9750481
+ ],
+ "explicit/ALLOTB/display": [
+  23,
+  6,
+  1,
+  4,
+  92.5119383
+ ],
+ "explicit/ALLOTB/fusion": [
+  29,
+  7,
+  4,
+  2,
+  -24.2043984
+ ],
+ "explicit/ALLOTB/strict": [
+  0,
+  0,
+  0,
+  0,
+  0.0
+ ],
+ "explicit/ALLOTB/individual": [
+  6,
+  3,
+  0,
+  1,
+  33.9833033
+ ],
+ "explicit/ALLOTB/detail": [
+  0,
+  0,
+  0,
+  0,
+  0.0
+ ],
+ "explicit/ALLOTB/leea_short": [
+  0,
+  0,
+  0,
+  0,
+  0.0
+ ],
+ "explicit/ALLOTB/leea_free": [
+  6,
+  3,
+  0,
+  1,
+  33.9833033
+ ],
+ "explicit/ALLOTB/brush_equal": [
+  1,
+  1,
+  1,
+  0,
+  -53.607498
+ ],
+ "explicit/ALLOTB/no_Solanum": [
+  0,
+  0,
+  0,
+  0,
+  0.0
+ ],
+ "explicit/ALLOTB/complete": [
+  0,
+  0,
+  0,
+  0,
+  0.0
+ ],
+ "explicit/ALLOTB/color_check": [
+  0,
+  0,
+  0,
+  0,
+  0.0
+ ],
+ "explicit/ALLOTB/individual_color": [
+  4,
+  2,
+  0,
+  0,
+  -0.000682
+ ]
+}
