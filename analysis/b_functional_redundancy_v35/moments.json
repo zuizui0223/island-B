@@ -1,0 +1,1262 @@
+{
+  "pair": [
+    {
+      "model": "legacy",
+      "scope": "all",
+      "mode": "all",
+      "metric": "jaccard",
+      "pairs": 5159,
+      "webs": 280,
+      "plants": 216,
+      "moments": {
+        "n": 23,
+        "sum": -0.5313820669172318,
+        "ss": 0.04845426002264239,
+        "positive": 4,
+        "negative": 19
+      },
+      "genus_range": null
+    },
+    {
+      "model": "legacy",
+      "scope": "all",
+      "mode": "all",
+      "metric": "adjusted",
+      "pairs": 5159,
+      "webs": 280,
+      "plants": 216,
+      "moments": {
+        "n": 23,
+        "sum": -0.5021618988936939,
+        "ss": 0.048110242072108934,
+        "positive": 4,
+        "negative": 19
+      },
+      "genus_range": null
+    },
+    {
+      "model": "legacy",
+      "scope": "all",
+      "mode": "all",
+      "metric": "family",
+      "pairs": 5159,
+      "webs": 280,
+      "plants": 216,
+      "moments": {
+        "n": 23,
+        "sum": -1.0190254258533498,
+        "ss": 0.19974555311500505,
+        "positive": 4,
+        "negative": 18
+      },
+      "genus_range": null
+    },
+    {
+      "model": "legacy",
+      "scope": "all",
+      "mode": "noncongeneric",
+      "metric": "jaccard",
+      "pairs": 5094,
+      "webs": 280,
+      "plants": 216,
+      "moments": {
+        "n": 22,
+        "sum": -0.3451971907333307,
+        "ss": 0.014834895262320092,
+        "positive": 4,
+        "negative": 18
+      },
+      "genus_range": null
+    },
+    {
+      "model": "legacy",
+      "scope": "all",
+      "mode": "noncongeneric",
+      "metric": "adjusted",
+      "pairs": 5094,
+      "webs": 280,
+      "plants": 216,
+      "moments": {
+        "n": 22,
+        "sum": -0.3185555675166074,
+        "ss": 0.01426055058704047,
+        "positive": 4,
+        "negative": 18
+      },
+      "genus_range": null
+    },
+    {
+      "model": "legacy",
+      "scope": "all",
+      "mode": "noncongeneric",
+      "metric": "family",
+      "pairs": 5094,
+      "webs": 280,
+      "plants": 216,
+      "moments": {
+        "n": 22,
+        "sum": -0.7973412591216971,
+        "ss": 0.16411891220281014,
+        "positive": 4,
+        "negative": 17
+      },
+      "genus_range": null
+    },
+    {
+      "model": "legacy",
+      "scope": "all",
+      "mode": "phylo",
+      "metric": "jaccard",
+      "pairs": 4288,
+      "webs": 280,
+      "plants": 206,
+      "moments": {
+        "n": 21,
+        "sum": -0.23113541718818736,
+        "ss": 0.012413543757446993,
+        "positive": 5,
+        "negative": 16
+      },
+      "genus_range": null
+    },
+    {
+      "model": "legacy",
+      "scope": "all",
+      "mode": "phylo",
+      "metric": "adjusted",
+      "pairs": 4288,
+      "webs": 280,
+      "plants": 206,
+      "moments": {
+        "n": 21,
+        "sum": -0.21803895501021728,
+        "ss": 0.01515743330279378,
+        "positive": 5,
+        "negative": 16
+      },
+      "genus_range": [
+        -0.017954939656303293,
+        -0.0037970557902803977
+      ]
+    },
+    {
+      "model": "legacy",
+      "scope": "all",
+      "mode": "phylo",
+      "metric": "family",
+      "pairs": 4288,
+      "webs": 280,
+      "plants": 206,
+      "moments": {
+        "n": 21,
+        "sum": -0.6285507589741448,
+        "ss": 0.13264416018475922,
+        "positive": 5,
+        "negative": 15
+      },
+      "genus_range": null
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "mode": "all",
+      "metric": "jaccard",
+      "pairs": 703,
+      "webs": 36,
+      "plants": 99,
+      "moments": {
+        "n": 9,
+        "sum": -0.27731867226643964,
+        "ss": 0.035165032365303515,
+        "positive": 1,
+        "negative": 8
+      },
+      "genus_range": null
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "mode": "all",
+      "metric": "adjusted",
+      "pairs": 703,
+      "webs": 36,
+      "plants": 99,
+      "moments": {
+        "n": 9,
+        "sum": -0.258707637978129,
+        "ss": 0.03524878884831318,
+        "positive": 1,
+        "negative": 8
+      },
+      "genus_range": null
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "mode": "all",
+      "metric": "family",
+      "pairs": 703,
+      "webs": 36,
+      "plants": 99,
+      "moments": {
+        "n": 9,
+        "sum": -0.3234562327506409,
+        "ss": 0.06277882217005926,
+        "positive": 2,
+        "negative": 7
+      },
+      "genus_range": null
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "mode": "noncongeneric",
+      "metric": "jaccard",
+      "pairs": 695,
+      "webs": 36,
+      "plants": 99,
+      "moments": {
+        "n": 8,
+        "sum": -0.09550417047789425,
+        "ss": 0.0017275534407444663,
+        "positive": 1,
+        "negative": 7
+      },
+      "genus_range": null
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "mode": "noncongeneric",
+      "metric": "adjusted",
+      "pairs": 695,
+      "webs": 36,
+      "plants": 99,
+      "moments": {
+        "n": 8,
+        "sum": -0.07685299937353915,
+        "ss": 0.0015526045430230228,
+        "positive": 1,
+        "negative": 7
+      },
+      "genus_range": null
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "mode": "noncongeneric",
+      "metric": "family",
+      "pairs": 695,
+      "webs": 36,
+      "plants": 99,
+      "moments": {
+        "n": 8,
+        "sum": -0.10567937827707125,
+        "ss": 0.018759628340555338,
+        "positive": 2,
+        "negative": 6
+      },
+      "genus_range": null
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "mode": "phylo",
+      "metric": "jaccard",
+      "pairs": 652,
+      "webs": 36,
+      "plants": 95,
+      "moments": {
+        "n": 8,
+        "sum": -0.043829539379969445,
+        "ss": 0.0046133724795724765,
+        "positive": 2,
+        "negative": 6
+      },
+      "genus_range": null
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "mode": "phylo",
+      "metric": "adjusted",
+      "pairs": 652,
+      "webs": 36,
+      "plants": 95,
+      "moments": {
+        "n": 8,
+        "sum": -0.026016443522231567,
+        "ss": 0.006248285691973836,
+        "positive": 2,
+        "negative": 6
+      },
+      "genus_range": [
+        -0.01729546057299062,
+        0.012632368750396718
+      ]
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "mode": "phylo",
+      "metric": "family",
+      "pairs": 652,
+      "webs": 36,
+      "plants": 95,
+      "moments": {
+        "n": 8,
+        "sum": -0.12348178945936057,
+        "ss": 0.02702757227366205,
+        "positive": 3,
+        "negative": 5
+      },
+      "genus_range": null
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "mode": "all",
+      "metric": "jaccard",
+      "pairs": 5159,
+      "webs": 280,
+      "plants": 216,
+      "moments": {
+        "n": 23,
+        "sum": -0.34659550032041153,
+        "ss": 0.03909932931223774,
+        "positive": 5,
+        "negative": 18
+      },
+      "genus_range": null
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "mode": "all",
+      "metric": "adjusted",
+      "pairs": 5159,
+      "webs": 280,
+      "plants": 216,
+      "moments": {
+        "n": 23,
+        "sum": -0.3261969328752217,
+        "ss": 0.03931898278764637,
+        "positive": 5,
+        "negative": 18
+      },
+      "genus_range": null
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "mode": "all",
+      "metric": "family",
+      "pairs": 5159,
+      "webs": 280,
+      "plants": 216,
+      "moments": {
+        "n": 23,
+        "sum": -0.7113507973425274,
+        "ss": 0.10083885400922818,
+        "positive": 4,
+        "negative": 18
+      },
+      "genus_range": null
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "mode": "noncongeneric",
+      "metric": "jaccard",
+      "pairs": 5094,
+      "webs": 280,
+      "plants": 216,
+      "moments": {
+        "n": 22,
+        "sum": -0.16081858757472176,
+        "ss": 0.005545662720414921,
+        "positive": 5,
+        "negative": 17
+      },
+      "genus_range": null
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "mode": "noncongeneric",
+      "metric": "adjusted",
+      "pairs": 5094,
+      "webs": 280,
+      "plants": 216,
+      "moments": {
+        "n": 22,
+        "sum": -0.14201639994074183,
+        "ss": 0.005490286430719708,
+        "positive": 5,
+        "negative": 17
+      },
+      "genus_range": null
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "mode": "noncongeneric",
+      "metric": "family",
+      "pairs": 5094,
+      "webs": 280,
+      "plants": 216,
+      "moments": {
+        "n": 22,
+        "sum": -0.4658149175213653,
+        "ss": 0.05215493315694786,
+        "positive": 4,
+        "negative": 17
+      },
+      "genus_range": null
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "mode": "phylo",
+      "metric": "jaccard",
+      "pairs": 4288,
+      "webs": 280,
+      "plants": 206,
+      "moments": {
+        "n": 21,
+        "sum": -0.13388857233510365,
+        "ss": 0.009624973663149872,
+        "positive": 8,
+        "negative": 13
+      },
+      "genus_range": null
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "mode": "phylo",
+      "metric": "adjusted",
+      "pairs": 4288,
+      "webs": 280,
+      "plants": 206,
+      "moments": {
+        "n": 21,
+        "sum": -0.09969525265931857,
+        "ss": 0.008530912367898586,
+        "positive": 8,
+        "negative": 13
+      },
+      "genus_range": [
+        -0.009347016194893656,
+        -0.0019067098084709474
+      ]
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "mode": "phylo",
+      "metric": "family",
+      "pairs": 4288,
+      "webs": 280,
+      "plants": 206,
+      "moments": {
+        "n": 21,
+        "sum": -0.3456585716956979,
+        "ss": 0.06596380103935229,
+        "positive": 7,
+        "negative": 13
+      },
+      "genus_range": null
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "mode": "all",
+      "metric": "jaccard",
+      "pairs": 703,
+      "webs": 36,
+      "plants": 99,
+      "moments": {
+        "n": 9,
+        "sum": -0.22229021457152118,
+        "ss": 0.034339124126331756,
+        "positive": 2,
+        "negative": 7
+      },
+      "genus_range": null
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "mode": "all",
+      "metric": "adjusted",
+      "pairs": 703,
+      "webs": 36,
+      "plants": 99,
+      "moments": {
+        "n": 9,
+        "sum": -0.21115174311012436,
+        "ss": 0.0347530128449207,
+        "positive": 2,
+        "negative": 7
+      },
+      "genus_range": null
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "mode": "all",
+      "metric": "family",
+      "pairs": 703,
+      "webs": 36,
+      "plants": 99,
+      "moments": {
+        "n": 9,
+        "sum": -0.27150529915655397,
+        "ss": 0.05245366551912451,
+        "positive": 1,
+        "negative": 8
+      },
+      "genus_range": null
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "mode": "noncongeneric",
+      "metric": "jaccard",
+      "pairs": 695,
+      "webs": 36,
+      "plants": 99,
+      "moments": {
+        "n": 8,
+        "sum": -0.040252384963133506,
+        "ss": 0.0008707315435385909,
+        "positive": 2,
+        "negative": 6
+      },
+      "genus_range": null
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "mode": "noncongeneric",
+      "metric": "adjusted",
+      "pairs": 695,
+      "webs": 36,
+      "plants": 99,
+      "moments": {
+        "n": 8,
+        "sum": -0.028887879181406666,
+        "ss": 0.0010082439627565156,
+        "positive": 2,
+        "negative": 6
+      },
+      "genus_range": null
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "mode": "noncongeneric",
+      "metric": "family",
+      "pairs": 695,
+      "webs": 36,
+      "plants": 99,
+      "moments": {
+        "n": 8,
+        "sum": -0.055161555477402875,
+        "ss": 0.008634319133418266,
+        "positive": 1,
+        "negative": 7
+      },
+      "genus_range": null
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "mode": "phylo",
+      "metric": "jaccard",
+      "pairs": 652,
+      "webs": 36,
+      "plants": 95,
+      "moments": {
+        "n": 8,
+        "sum": 0.03925574024790515,
+        "ss": 0.0021238584930443616,
+        "positive": 5,
+        "negative": 3
+      },
+      "genus_range": null
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "mode": "phylo",
+      "metric": "adjusted",
+      "pairs": 652,
+      "webs": 36,
+      "plants": 95,
+      "moments": {
+        "n": 8,
+        "sum": 0.05399586814210072,
+        "ss": 0.0027207585390274704,
+        "positive": 5,
+        "negative": 3
+      },
+      "genus_range": [
+        -0.0005255577233162,
+        0.013769746928345053
+      ]
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "mode": "phylo",
+      "metric": "family",
+      "pairs": 652,
+      "webs": 36,
+      "plants": 95,
+      "moments": {
+        "n": 8,
+        "sum": 0.025852506729825413,
+        "ss": 0.010096186423825374,
+        "positive": 3,
+        "negative": 5
+      },
+      "genus_range": null
+    }
+  ],
+  "rare": [
+    {
+      "model": "legacy",
+      "scope": "all",
+      "geo": "island",
+      "n": 3,
+      "plants": 2,
+      "lands": 1,
+      "webs": 2,
+      "components": 1,
+      "means": {
+        "degree": 2.3333333333333335,
+        "near": 1.3333333333333333,
+        "alternatives": 0.3333333333333333,
+        "shared": 0.3333333333333333,
+        "standardized": 0.125,
+        "any_shared": 0.3333333333333333,
+        "family_redundancy": 0.16666666666666666
+      }
+    },
+    {
+      "model": "legacy",
+      "scope": "all",
+      "geo": "mainland",
+      "n": 16,
+      "plants": 6,
+      "lands": 1,
+      "webs": 15,
+      "components": 6,
+      "means": {
+        "degree": 3.027777777777778,
+        "near": 1.2333333333333334,
+        "alternatives": 0.387582671957672,
+        "shared": 0.3016865079365079,
+        "standardized": 0.1469817604829422,
+        "any_shared": 0.4005621693121693,
+        "family_redundancy": 0.2681051587301587
+      }
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "geo": "island",
+      "n": 3,
+      "plants": 2,
+      "lands": 1,
+      "webs": 2,
+      "components": 1,
+      "means": {
+        "degree": 2.3333333333333335,
+        "near": 1.3333333333333333,
+        "alternatives": 0.3333333333333333,
+        "shared": 0.3333333333333333,
+        "standardized": 0.125,
+        "any_shared": 0.3333333333333333,
+        "family_redundancy": 0.16666666666666666
+      }
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "geo": "mainland",
+      "n": 4,
+      "plants": 2,
+      "lands": 1,
+      "webs": 3,
+      "components": 1,
+      "means": {
+        "degree": 6.0,
+        "near": 0.5,
+        "alternatives": 0.09375,
+        "shared": 0.0625,
+        "standardized": 0.0318080357142857,
+        "any_shared": 0.5763888888888888,
+        "family_redundancy": 0.5451388888888888
+      }
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "geo": "island",
+      "n": 14,
+      "plants": 7,
+      "lands": 4,
+      "webs": 9,
+      "components": 4,
+      "means": {
+        "degree": 2.0357142857142856,
+        "near": 0.24285714285714285,
+        "alternatives": 0.03333333333333333,
+        "shared": 0.03333333333333333,
+        "standardized": 0.025,
+        "any_shared": 0.6083333333333334,
+        "family_redundancy": 0.43214285714285716
+      }
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "geo": "mainland",
+      "n": 137,
+      "plants": 24,
+      "lands": 1,
+      "webs": 102,
+      "components": 14,
+      "means": {
+        "degree": 4.362540209882402,
+        "near": 0.5016835416337078,
+        "alternatives": 0.13780669844534343,
+        "shared": 0.09779198778071584,
+        "standardized": 0.06853695006329825,
+        "any_shared": 0.6051989172124436,
+        "family_redundancy": 0.32633145404710423
+      }
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "geo": "island",
+      "n": 8,
+      "plants": 5,
+      "lands": 2,
+      "webs": 3,
+      "components": 2,
+      "means": {
+        "degree": 1.5714285714285714,
+        "near": 0.2857142857142857,
+        "alternatives": 0.0,
+        "shared": 0.0,
+        "standardized": 0.0,
+        "any_shared": 0.6,
+        "family_redundancy": 0.0642857142857143
+      }
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "geo": "mainland",
+      "n": 10,
+      "plants": 8,
+      "lands": 1,
+      "webs": 8,
+      "components": 5,
+      "means": {
+        "degree": 2.9,
+        "near": 0.2,
+        "alternatives": 0.01875,
+        "shared": 0.0125,
+        "standardized": 0.006361607142857139,
+        "any_shared": 0.7236111111111111,
+        "family_redundancy": 0.3173611111111111
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "model": "legacy",
+      "scope": "all",
+      "geo": "island",
+      "components": 1,
+      "metrics": {
+        "degree": {
+          "n": 1,
+          "sum": -0.16428571428571426,
+          "ss": 0.026989795918367337,
+          "positive": 0,
+          "negative": 1
+        },
+        "near": {
+          "n": 1,
+          "sum": -0.2142857142857143,
+          "ss": 0.045918367346938785,
+          "positive": 0,
+          "negative": 1
+        },
+        "alternatives": {
+          "n": 1,
+          "sum": 0.10857142857142858,
+          "ss": 0.011787755102040819,
+          "positive": 1,
+          "negative": 0
+        },
+        "shared": {
+          "n": 1,
+          "sum": 0.10857142857142858,
+          "ss": 0.011787755102040819,
+          "positive": 1,
+          "negative": 0
+        },
+        "standardized": {
+          "n": 1,
+          "sum": 0.024964285714285717,
+          "ss": 0.0006232155612244899,
+          "positive": 1,
+          "negative": 0
+        },
+        "any_shared": {
+          "n": 1,
+          "sum": -0.12166666666666667,
+          "ss": 0.01480277777777778,
+          "positive": 0,
+          "negative": 1
+        },
+        "family_redundancy": {
+          "n": 1,
+          "sum": -0.002619047619047618,
+          "ss": 6.859410430838997e-06,
+          "positive": 0,
+          "negative": 1
+        }
+      }
+    },
+    {
+      "model": "legacy",
+      "scope": "all",
+      "geo": "mainland",
+      "components": 6,
+      "metrics": {
+        "degree": {
+          "n": 6,
+          "sum": -12.49047619047619,
+          "ss": 53.30663391282439,
+          "positive": 1,
+          "negative": 5
+        },
+        "near": {
+          "n": 6,
+          "sum": -3.421045751633987,
+          "ss": 7.2825685591012,
+          "positive": 1,
+          "negative": 5
+        },
+        "alternatives": {
+          "n": 6,
+          "sum": 0.3143989394392066,
+          "ss": 0.6605336831658568,
+          "positive": 2,
+          "negative": 3
+        },
+        "shared": {
+          "n": 6,
+          "sum": 0.22529459506531074,
+          "ss": 0.5441589586480556,
+          "positive": 2,
+          "negative": 3
+        },
+        "standardized": {
+          "n": 6,
+          "sum": 0.00195164208377141,
+          "ss": 0.17251150916937885,
+          "positive": 2,
+          "negative": 3
+        },
+        "any_shared": {
+          "n": 6,
+          "sum": -0.17122917122740894,
+          "ss": 0.5393310606179842,
+          "positive": 2,
+          "negative": 3
+        },
+        "family_redundancy": {
+          "n": 6,
+          "sum": -0.6438951249797978,
+          "ss": 0.3855584402286274,
+          "positive": 3,
+          "negative": 3
+        }
+      }
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "geo": "island",
+      "components": 1,
+      "metrics": {
+        "degree": {
+          "n": 1,
+          "sum": -0.16428571428571426,
+          "ss": 0.026989795918367337,
+          "positive": 0,
+          "negative": 1
+        },
+        "near": {
+          "n": 1,
+          "sum": -0.2142857142857143,
+          "ss": 0.045918367346938785,
+          "positive": 0,
+          "negative": 1
+        },
+        "alternatives": {
+          "n": 1,
+          "sum": 0.10857142857142858,
+          "ss": 0.011787755102040819,
+          "positive": 1,
+          "negative": 0
+        },
+        "shared": {
+          "n": 1,
+          "sum": 0.10857142857142858,
+          "ss": 0.011787755102040819,
+          "positive": 1,
+          "negative": 0
+        },
+        "standardized": {
+          "n": 1,
+          "sum": 0.024964285714285717,
+          "ss": 0.0006232155612244899,
+          "positive": 1,
+          "negative": 0
+        },
+        "any_shared": {
+          "n": 1,
+          "sum": -0.12166666666666667,
+          "ss": 0.01480277777777778,
+          "positive": 0,
+          "negative": 1
+        },
+        "family_redundancy": {
+          "n": 1,
+          "sum": -0.002619047619047618,
+          "ss": 6.859410430838997e-06,
+          "positive": 0,
+          "negative": 1
+        }
+      }
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "geo": "mainland",
+      "components": 1,
+      "metrics": {
+        "degree": {
+          "n": 1,
+          "sum": -6.311111111111111,
+          "ss": 39.83012345679012,
+          "positive": 0,
+          "negative": 1
+        },
+        "near": {
+          "n": 1,
+          "sum": -1.011111111111111,
+          "ss": 1.0223456790123455,
+          "positive": 0,
+          "negative": 1
+        },
+        "alternatives": {
+          "n": 1,
+          "sum": -0.27282541752650147,
+          "ss": 0.07443370844850986,
+          "positive": 0,
+          "negative": 1
+        },
+        "shared": {
+          "n": 1,
+          "sum": -0.24265922569364298,
+          "ss": 0.05888349981423836,
+          "positive": 0,
+          "negative": 1
+        },
+        "standardized": {
+          "n": 1,
+          "sum": -0.12932190937944057,
+          "ss": 0.01672415624554424,
+          "positive": 0,
+          "negative": 1
+        },
+        "any_shared": {
+          "n": 1,
+          "sum": 0.0394818155752964,
+          "ss": 0.0015588137611217171,
+          "positive": 1,
+          "negative": 0
+        },
+        "family_redundancy": {
+          "n": 1,
+          "sum": 0.05280687334908796,
+          "ss": 0.002788565872906616,
+          "positive": 1,
+          "negative": 0
+        }
+      }
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "geo": "island",
+      "components": 4,
+      "metrics": {
+        "degree": {
+          "n": 4,
+          "sum": -6.885000000000001,
+          "ss": 55.33644722222223,
+          "positive": 2,
+          "negative": 2
+        },
+        "near": {
+          "n": 4,
+          "sum": -0.9699999999999999,
+          "ss": 0.7668999999999998,
+          "positive": 0,
+          "negative": 2
+        },
+        "alternatives": {
+          "n": 4,
+          "sum": -0.11111111111111112,
+          "ss": 0.01234567901234568,
+          "positive": 0,
+          "negative": 1
+        },
+        "shared": {
+          "n": 4,
+          "sum": -0.08611111111111111,
+          "ss": 0.007415123456790123,
+          "positive": 0,
+          "negative": 1
+        },
+        "standardized": {
+          "n": 4,
+          "sum": -0.06944444444444445,
+          "ss": 0.0048225308641975315,
+          "positive": 0,
+          "negative": 1
+        },
+        "any_shared": {
+          "n": 4,
+          "sum": 0.6024264705882354,
+          "ss": 0.7393149155372933,
+          "positive": 2,
+          "negative": 2
+        },
+        "family_redundancy": {
+          "n": 4,
+          "sum": 0.5512581699346406,
+          "ss": 0.8479068117497545,
+          "positive": 3,
+          "negative": 1
+        }
+      }
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "geo": "mainland",
+      "components": 14,
+      "metrics": {
+        "degree": {
+          "n": 14,
+          "sum": -10.782450107082461,
+          "ss": 163.852237925682,
+          "positive": 3,
+          "negative": 11
+        },
+        "near": {
+          "n": 14,
+          "sum": -10.808870622841212,
+          "ss": 15.954683257837706,
+          "positive": 1,
+          "negative": 13
+        },
+        "alternatives": {
+          "n": 14,
+          "sum": -2.7993325166790193,
+          "ss": 1.4936814658420965,
+          "positive": 2,
+          "negative": 12
+        },
+        "shared": {
+          "n": 14,
+          "sum": -2.5124085457106298,
+          "ss": 0.8456074924599105,
+          "positive": 3,
+          "negative": 11
+        },
+        "standardized": {
+          "n": 14,
+          "sum": -1.4853737889176477,
+          "ss": 0.406120678289488,
+          "positive": 3,
+          "negative": 11
+        },
+        "any_shared": {
+          "n": 14,
+          "sum": 0.6544544506942409,
+          "ss": 0.9508641393995714,
+          "positive": 9,
+          "negative": 5
+        },
+        "family_redundancy": {
+          "n": 14,
+          "sum": -1.3781695856135325,
+          "ss": 0.8671485547085771,
+          "positive": 4,
+          "negative": 10
+        }
+      }
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "geo": "island",
+      "components": 2,
+      "metrics": {
+        "degree": {
+          "n": 2,
+          "sum": -7.158333333333334,
+          "ss": 53.808402777777786,
+          "positive": 1,
+          "negative": 1
+        },
+        "near": {
+          "n": 2,
+          "sum": -0.09999999999999998,
+          "ss": 0.009999999999999995,
+          "positive": 0,
+          "negative": 1
+        },
+        "alternatives": {
+          "n": 2,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "shared": {
+          "n": 2,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "standardized": {
+          "n": 2,
+          "sum": 0.0,
+          "ss": 0.0,
+          "positive": 0,
+          "negative": 0
+        },
+        "any_shared": {
+          "n": 2,
+          "sum": 0.476593137254902,
+          "ss": 0.6886197766484045,
+          "positive": 1,
+          "negative": 1
+        },
+        "family_redundancy": {
+          "n": 2,
+          "sum": -0.3656862745098039,
+          "ss": 0.14647154940407534,
+          "positive": 1,
+          "negative": 1
+        }
+      }
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "geo": "mainland",
+      "components": 5,
+      "metrics": {
+        "degree": {
+          "n": 5,
+          "sum": -18.677777777777777,
+          "ss": 82.70956790123455,
+          "positive": 0,
+          "negative": 5
+        },
+        "near": {
+          "n": 5,
+          "sum": -4.783333333333333,
+          "ss": 8.08361111111111,
+          "positive": 0,
+          "negative": 5
+        },
+        "alternatives": {
+          "n": 5,
+          "sum": -1.2593639820600604,
+          "ss": 0.5744595210080873,
+          "positive": 0,
+          "negative": 5
+        },
+        "shared": {
+          "n": 5,
+          "sum": -1.1320183030477147,
+          "ss": 0.4152026679897177,
+          "positive": 0,
+          "negative": 5
+        },
+        "standardized": {
+          "n": 5,
+          "sum": -0.7536572996720055,
+          "ss": 0.23527630085301343,
+          "positive": 0,
+          "negative": 5
+        },
+        "any_shared": {
+          "n": 5,
+          "sum": 1.2171694057628866,
+          "ss": 0.7763705302482982,
+          "positive": 4,
+          "negative": 1
+        },
+        "family_redundancy": {
+          "n": 5,
+          "sum": -0.18478331424109962,
+          "ss": 0.2789606011087946,
+          "positive": 3,
+          "negative": 2
+        }
+      }
+    }
+  ],
+  "matched_species": [
+    {
+      "model": "legacy",
+      "scope": "all",
+      "n": 1
+    },
+    {
+      "model": "legacy",
+      "scope": "broad",
+      "n": 0
+    },
+    {
+      "model": "six",
+      "scope": "all",
+      "n": 4
+    },
+    {
+      "model": "six",
+      "scope": "broad",
+      "n": 0
+    }
+  ]
+}
