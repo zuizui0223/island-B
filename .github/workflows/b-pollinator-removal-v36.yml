@@ -1,0 +1,25 @@
+name: B v36 observed-network visitor removal
+on:
+  push:
+    branches: [analysis/b-pollinator-removal-v36]
+    paths: ['analysis/b_pollinator_removal_v36/**', '.github/workflows/b-pollinator-removal-v36.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  aggregate-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install scipy==1.14.1
+      - run: python analysis/b_pollinator_removal_v36/score.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b-v36-aggregate-results
+          path: analysis/b_pollinator_removal_v36/results.json
+          if-no-files-found: error
