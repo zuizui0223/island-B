@@ -1,0 +1,19 @@
+name: B3 taxonomic coverage and missingness
+on:
+  push:
+    branches: [analysis/b3-taxonomic-coverage-v27]
+    paths: ['analysis/b3_taxonomic_v27/**', '.github/workflows/b3-taxonomic-v27.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - shell: bash
+        run: |
+          python3 analysis/b3_taxonomic_v27/check.py > results.csv
+          grep -E '^rank|^family|^genus|^panel|/(raw|equal_rate|Jeffreys_1_1),' results.csv >> "$GITHUB_STEP_SUMMARY"
