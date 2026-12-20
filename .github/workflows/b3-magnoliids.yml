@@ -1,0 +1,17 @@
+name: B3 origin by magnoliid richness
+on:
+  push:
+    branches: [analysis/b3-magnoliids-20261220]
+    paths: ['analysis/b3_magnoliids/**', '.github/workflows/b3-magnoliids.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - shell: bash
+        run: python3 analysis/b3_magnoliids/check.py | tee -a "$GITHUB_STEP_SUMMARY"
