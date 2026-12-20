@@ -1,0 +1,23 @@
+name: B3 regional candidate distance
+on:
+  push:
+    branches: [analysis/b3-regional-distance-v34]
+    paths: ['analysis/b3_regional_distance_v34/**', '.github/workflows/b3-regional-distance-v34.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - shell: bash
+        run: |
+          python3 analysis/b3_regional_distance_v34/score.py > results.csv
+          cat results.csv >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B3-regional-distance
+          path: results.csv
