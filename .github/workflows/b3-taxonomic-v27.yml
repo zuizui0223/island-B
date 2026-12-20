@@ -17,3 +17,4 @@ jobs:
         run: |
           python3 analysis/b3_taxonomic_v27/check.py > results.csv
           grep -E '^rank|^family|^genus|^panel|/(raw|equal_rate|Jeffreys_1_1),' results.csv >> "$GITHUB_STEP_SUMMARY"
+          python3 analysis/b3_taxonomic_v27/tails.py >> "$GITHUB_STEP_SUMMARY"
