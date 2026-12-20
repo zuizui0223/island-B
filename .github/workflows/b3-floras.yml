@@ -1,0 +1,17 @@
+name: B3 island flora review and disjoint cells
+on:
+  push:
+    branches: [analysis/b3-island-floras-20261220]
+    paths: ['analysis/b3_floras/**', '.github/workflows/b3-floras.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - shell: bash
+        run: python3 analysis/b3_floras/check.py | tee -a "$GITHUB_STEP_SUMMARY"
