@@ -1,0 +1,33 @@
+name: B3 rebuild floral neighbourhoods 2214
+on:
+  push:
+    branches: [analysis/b3-rebuild-v32]
+    paths: ['analysis/b3_rebuild_v32/**', '.github/workflows/b3-rebuild-v32.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Rebuild rare targets and graph then evaluate origin contrasts
+        run: |
+          python3 analysis/b3_rebuild_v32/score.py | tee stress.txt
+          {
+            echo '~~~'
+            cat graphs.csv
+            grep -E '^panel|^six/' origin.csv
+            cat stress.txt
+            echo '~~~'
+          } >> "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B3-v32-aggregate
+          path: |
+            graphs.csv
+            origin.csv
+            stress.txt
