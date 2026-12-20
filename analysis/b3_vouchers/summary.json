@@ -1,0 +1,86 @@
+{
+  "ALLMB/Ambon": {
+    "n": 10,
+    "total": 10,
+    "native": 271.82527859999993,
+    "introduced": 247.2533022,
+    "nearest_gap": 40.25268,
+    "loo": [
+      22.829615444444396,
+      27.26794877777773
+    ],
+    "positive": 10,
+    "ties": 0,
+    "drop_legume": null
+  },
+  "ALLMB/Mindanao": {
+    "n": 3,
+    "total": 3,
+    "native": 271.824933,
+    "introduced": 182.00368966666667,
+    "nearest_gap": 220.75141799999994,
+    "loo": [
+      24.355997999999943,
+      122.55386599999997
+    ],
+    "positive": 3,
+    "ties": 0,
+    "drop_legume": 24.355997999999943
+  },
+  "ALLOTB/Ambon": {
+    "n": 10,
+    "total": 10,
+    "native": 271.82535472999996,
+    "introduced": 247.25337833000003,
+    "nearest_gap": 40.252669300000036,
+    "loo": [
+      22.82961544444443,
+      27.267948777777754
+    ],
+    "positive": 10,
+    "ties": 0,
+    "drop_legume": null
+  },
+  "ALLOTB/Mindanao": {
+    "n": 3,
+    "total": 3,
+    "native": 271.8249436666666,
+    "introduced": 182.00367033333336,
+    "nearest_gap": 220.75129999999996,
+    "loo": [
+      24.356007999999946,
+      122.55390599999996
+    ],
+    "positive": 3,
+    "ties": 0,
+    "drop_legume": 24.356007999999946
+  },
+  "WP/Ambon": {
+    "n": 6,
+    "total": 10,
+    "native": 271.82437400000003,
+    "introduced": 248.82685933313334,
+    "nearest_gap": 40.25324400019994,
+    "loo": [
+      19.546368800199986,
+      27.53536880019997
+    ],
+    "positive": 6,
+    "ties": 0,
+    "drop_legume": null
+  },
+  "WP/Mindanao": {
+    "n": 2,
+    "total": 3,
+    "native": 271.8243739999999,
+    "introduced": 149.270956,
+    "nearest_gap": 220.7509359999999,
+    "loo": [
+      24.355899999999906,
+      220.7509359999999
+    ],
+    "positive": 2,
+    "ties": 0,
+    "drop_legume": 24.355899999999906
+  }
+}
