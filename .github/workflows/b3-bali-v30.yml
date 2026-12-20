@@ -1,0 +1,19 @@
+name: B3 Bali donor and species checks
+on:
+  push:
+    branches: [analysis/b3-bali-v30]
+    paths: ['analysis/b3_bali_v30/**', '.github/workflows/b3-bali-v30.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - shell: bash
+        run: |
+          python3 analysis/b3_bali_v30/check.py > results.csv
+          grep -E '^panel|/direct/(no_Solanum|no_both),' results.csv >> "$GITHUB_STEP_SUMMARY"
