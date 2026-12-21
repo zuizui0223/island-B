@@ -505,6 +505,7 @@ See the [source and accessibility register](../docs/B_DATA_ACCESSIBILITY_GATE_20
 [Full aggregate source table](../figures/repertoire_v37/THINNING_AGGREGATES_V37.csv) and [direct regional contrasts](../figures/repertoire_v37/REGIONAL_CONTRASTS_V37.csv). Source owner archive Island_B_redundancy_v9.zip, SHA256 443f11e46ef0c04c251e0ec857f3b686847a00cb3208e6010f45c8ac66b499c7; original analysis README and scripts retained in the owner archive. The provenance-sensitive output has only regional aggregates. The v9 cohort is 848, not the full 928. For each profile with mainland one-mismatch support, the probability of zero supporting species among n sampled from N, of which K support the profile, is C(N−K,n)/C(N,n). Under strata the product of probabilities is used. Marginally rare combinations can still be covered at their exact centre; the exactly-one-mismatch score does not count such hits. Model labels main/noSalix/ten/climate reflect original frozen rarity and alternate donors. The regional mean and covariate-adjusted distance slopes are distinct endpoints. Intervals are approximate as specified in Methods. Genus conditioning is not a causal intervention.
 
 **Table S25.** Mean rare-minus-common empty-neighbourhood gap, percentage points (approximate 95% interval).
+
 | Benchmark | Northern midlatitudes | Tropics |
 |---|---:|---:|
 | Observed shared species | 18.97 [15.46, 22.49] | 29.15 [23.98, 34.33] |
@@ -516,6 +517,7 @@ See the [source and accessibility register](../docs/B_DATA_ACCESSIBILITY_GATE_20
 | Gap reduction | 3.76 [1.64, 5.88] | 13.17 [7.09, 19.25] |
 
 **Table S26.** Sensitivity of key tropical contrasts (mean and interval, pp).
+
 | Candidate specification | Islands | Uniform residual | Genus-conditioned residual | Gap reduction |
 |---|---:|---:|---:|---:|
 | Five nearest | 106 | 4.42 [1.99,6.85] | −0.14 [−0.56,0.28] | 13.17 [7.09,19.25] |
