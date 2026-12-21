@@ -44,7 +44,9 @@ def build(name, landscape=False):
     if fonts is not None:
      for attr in ('asciiTheme','hAnsiTheme','eastAsiaTheme','cstheme'):fonts.attrib.pop(qn('w:'+attr),None)
  for name2,size in [('Title',18),('Heading 1',18),('Heading 2',15),('Heading 3',13),('Heading 4',12)]:
-  st=doc.styles[name2];st.font.size=Pt(size);st.font.bold=True;st.paragraph_format.keep_with_next=True
+  st=next((x for x in doc.styles if x.name.lower()==name2.lower()),None);
+  if st is None:continue
+  st.font.size=Pt(size);st.font.bold=True;st.paragraph_format.keep_with_next=True
  normal=doc.styles['Normal'];normal.paragraph_format.line_spacing=1.15 if landscape else 1.5;normal.paragraph_format.space_after=Pt(5)
  for p in doc.paragraphs:
   if p.style.name in ('Body Text','First Paragraph','Normal'):p.paragraph_format.line_spacing=1.15 if landscape else 1.5
