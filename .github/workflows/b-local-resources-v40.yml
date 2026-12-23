@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install scipy==1.14.1 openpyxl==3.1.5
+      - run: pip install scipy==1.14.1 openpyxl==3.1.5 xlrd==2.0.1
       - name: Verify pinned public trait extraction
         run: |
           curl --fail --location --retry 2 --max-time 90 -o /tmp/nhm.csv https://raw.githubusercontent.com/NaturalHistoryMuseum/plant-traits/4843c22bb2fc91018d9828dcddebf067c83b1097/output/raw/ocr-traits/combined.csv
