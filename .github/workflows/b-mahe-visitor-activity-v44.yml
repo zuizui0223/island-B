@@ -1,0 +1,33 @@
+name: B v44 Mahe visitor activity and coflower resources
+on:
+  push:
+    branches: [analysis/b-mahe-visitor-activity-v44]
+    paths: ['analysis/b_mahe_visitor_activity_v44/**','.github/workflows/b-mahe-visitor-activity-v44.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  actual-public-reanalysis:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 openpyxl==3.1.5
+      - name: Download pinned original public workbook
+        run: curl --fail --location --retry 2 --max-time 90 -o /tmp/mahe.xlsx https://www.ecologia.ib.usp.br/iwdb/data/plant_pollinator/excel/Kaiser_Bunbury_et_al_2017.xlsx
+      - name: Refit cross-fitted functional neighbourhood and verify
+        working-directory: analysis/b_mahe_visitor_activity_v44
+        run: |
+          python analyze.py /tmp/mahe.xlsx --out /tmp/mahe-results.json
+          python verify.py results.json /tmp/mahe-results.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v44-mahe-visitor-activity
+          path: /tmp/mahe-results.json
+          if-no-files-found: error
