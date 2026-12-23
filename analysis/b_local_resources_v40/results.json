@@ -1,0 +1,1363 @@
+{
+  "coverage": {
+    "nlp_validation": {
+      "flower_primary_color": {
+        "overlap": 5505,
+        "agree": 5362,
+        "agreement": 0.9740236148955494,
+        "accepted": true
+      },
+      "floral_form": {
+        "overlap": 368,
+        "agree": 339,
+        "agreement": 0.9211956521739131,
+        "accepted": true
+      },
+      "floral_symmetry": {
+        "overlap": 78,
+        "agree": 76,
+        "agreement": 0.9743589743589743,
+        "accepted": true
+      }
+    },
+    "archived_complete": 2214,
+    "manual_entries": 5,
+    "manual_added": 5,
+    "inputs": {
+      "direct_ledger.csv.gz": "7e86170218814abe2845da9a0282aecfdc930819b9d0c439bae8df4a0679c577",
+      "nhm.csv": "7548836b788ad5c9a3a6eaf382c05646ac2b0be73d889092228a3fba9dea5e0b",
+      "manual.csv": "b9f73d706440309b82fdab4cdce270b09678a11a1c82352cb66697d9ff9e029a"
+    },
+    "baseline": {
+      "island_census_rows_with_all_axes": 394,
+      "positive_rows_with_all_axes": 85,
+      "species_in_island_censuses": 54,
+      "all_species_with_all_axes": 2214
+    },
+    "manual": {
+      "island_census_rows_with_all_axes": 1180,
+      "positive_rows_with_all_axes": 347,
+      "species_in_island_censuses": 144,
+      "all_species_with_all_axes": 4577
+    },
+    "nlp": {
+      "island_census_rows_with_all_axes": 1183,
+      "positive_rows_with_all_axes": 350,
+      "species_in_island_censuses": 145,
+      "all_species_with_all_axes": 4592
+    }
+  },
+  "results": [
+    {
+      "panel": "baseline",
+      "geo": "all",
+      "gate": "primary",
+      "contexts": 52,
+      "census_rows": 235,
+      "coded_mean": 0.5502282941644643,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_sources": 0,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 235,
+      "unresolved_rows": 0,
+      "possible_rare_rows": 0,
+      "paired_contexts": 0,
+      "paired_components": 0,
+      "bounds": {},
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "baseline",
+      "geo": "all",
+      "gate": "sensitivity25",
+      "contexts": 504,
+      "census_rows": 2385,
+      "coded_mean": 0.34034050672692645,
+      "rare_rows": 10,
+      "rare_species": 3,
+      "rare_sources": 5,
+      "rare_positive": 2,
+      "rare_compatible": 0,
+      "nonrare_rows": 2375,
+      "unresolved_rows": 0,
+      "possible_rare_rows": 10,
+      "paired_contexts": 10,
+      "paired_components": 5,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            0.15305555555555556,
+            0.15305555555555556
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -0.8126218252458033,
+            1.1187329363569145
+          ],
+          "upper_endpoint_exploratory_ci": [
+            -0.8126218252458033,
+            1.1187329363569145
+          ]
+        },
+        "share": {
+          "identification_bounds": [
+            0.01671840784131718,
+            0.01671840784131718
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -0.016924211213974652,
+            0.05036102689660901
+          ],
+          "upper_endpoint_exploratory_ci": [
+            -0.016924211213974652,
+            0.05036102689660901
+          ]
+        },
+        "full": {
+          "identification_bounds": [
+            -0.8287055232711014,
+            0.8839621439959323
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -1.0111768518104312,
+            -0.6462341947317716
+          ],
+          "upper_endpoint_exploratory_ci": [
+            0.7371625484269143,
+            1.0307617395649502
+          ]
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "baseline",
+      "geo": "all",
+      "gate": "min2",
+      "contexts": 1320,
+      "census_rows": 6952,
+      "coded_mean": 0.24186781760220188,
+      "rare_rows": 23,
+      "rare_species": 3,
+      "rare_sources": 6,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 6929,
+      "unresolved_rows": 0,
+      "possible_rare_rows": 23,
+      "paired_contexts": 23,
+      "paired_components": 6,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            0.20231481481481484,
+            0.20231481481481484
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -0.2329804989058049,
+            0.6376101285354345
+          ],
+          "upper_endpoint_exploratory_ci": [
+            -0.2329804989058049,
+            0.6376101285354345
+          ]
+        },
+        "share": {
+          "identification_bounds": [
+            0.03318428804229171,
+            0.03318428804229171
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -0.04907515722664272,
+            0.11544373331122615
+          ],
+          "upper_endpoint_exploratory_ci": [
+            -0.04907515722664272,
+            0.11544373331122615
+          ]
+        },
+        "full": {
+          "identification_bounds": [
+            -0.8444717034365046,
+            0.92100034712267
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -0.9943959207929938,
+            -0.6945474860800154
+          ],
+          "upper_endpoint_exploratory_ci": [
+            0.8386945964292049,
+            1.0033060978161352
+          ]
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "baseline",
+      "geo": "island",
+      "gate": "primary",
+      "contexts": 7,
+      "census_rows": 30,
+      "coded_mean": 0.5713624338624339,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_sources": 0,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 30,
+      "unresolved_rows": 0,
+      "possible_rare_rows": 0,
+      "paired_contexts": 0,
+      "paired_components": 0,
+      "bounds": {},
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "baseline",
+      "geo": "island",
+      "gate": "sensitivity25",
+      "contexts": 49,
+      "census_rows": 247,
+      "coded_mean": 0.36459202803763924,
+      "rare_rows": 4,
+      "rare_species": 1,
+      "rare_sources": 1,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 243,
+      "unresolved_rows": 0,
+      "possible_rare_rows": 4,
+      "paired_contexts": 4,
+      "paired_components": 1,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            0.3208333333333333,
+            0.3208333333333333
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "share": {
+          "identification_bounds": [
+            0.0470838850734184,
+            0.0470838850734184
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "full": {
+          "identification_bounds": [
+            -0.8942375377185445,
+            0.9799105882570087
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "baseline",
+      "geo": "island",
+      "gate": "min2",
+      "contexts": 81,
+      "census_rows": 373,
+      "coded_mean": 0.3103214687669653,
+      "rare_rows": 8,
+      "rare_species": 1,
+      "rare_sources": 2,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 365,
+      "unresolved_rows": 0,
+      "possible_rare_rows": 8,
+      "paired_contexts": 8,
+      "paired_components": 2,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            0.5083333333333333,
+            0.5083333333333333
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "share": {
+          "identification_bounds": [
+            0.0927915935897742,
+            0.0927915935897742
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "full": {
+          "identification_bounds": [
+            -0.8265407148359598,
+            0.9844239879167078
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "baseline",
+      "geo": "mainland",
+      "gate": "primary",
+      "contexts": 41,
+      "census_rows": 186,
+      "coded_mean": 0.5489480352383578,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_sources": 0,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 186,
+      "unresolved_rows": 0,
+      "possible_rare_rows": 0,
+      "paired_contexts": 0,
+      "paired_components": 0,
+      "bounds": {},
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "baseline",
+      "geo": "mainland",
+      "gate": "sensitivity25",
+      "contexts": 416,
+      "census_rows": 1938,
+      "coded_mean": 0.33639601632389327,
+      "rare_rows": 6,
+      "rare_species": 3,
+      "rare_sources": 4,
+      "rare_positive": 2,
+      "rare_compatible": 0,
+      "nonrare_rows": 1932,
+      "unresolved_rows": 0,
+      "possible_rare_rows": 6,
+      "paired_contexts": 6,
+      "paired_components": 4,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            0.11111111111111113,
+            0.11111111111111113
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "share": {
+          "identification_bounds": [
+            0.009127038533291876,
+            0.009127038533291876
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "full": {
+          "identification_bounds": [
+            -0.8123225196592406,
+            0.8599750329306632
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "baseline",
+      "geo": "mainland",
+      "gate": "min2",
+      "contexts": 1135,
+      "census_rows": 6042,
+      "coded_mean": 0.2376882919676666,
+      "rare_rows": 15,
+      "rare_species": 3,
+      "rare_sources": 4,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 6027,
+      "unresolved_rows": 0,
+      "possible_rare_rows": 15,
+      "paired_contexts": 15,
+      "paired_components": 4,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            0.049305555555555595,
+            0.049305555555555595
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "share": {
+          "identification_bounds": [
+            0.003380635268550479,
+            0.003380635268550479
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "full": {
+          "identification_bounds": [
+            -0.853437197736777,
+            0.8892885267256512
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "manual",
+      "geo": "all",
+      "gate": "primary",
+      "contexts": 1490,
+      "census_rows": 19723,
+      "coded_mean": 0.7088661238110475,
+      "rare_rows": 21,
+      "rare_species": 3,
+      "rare_sources": 5,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 17063,
+      "unresolved_rows": 2639,
+      "possible_rare_rows": 2090,
+      "paired_contexts": 21,
+      "paired_components": 5,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            -3.4905028449362816,
+            3.953120686271962
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -6.785670487755081,
+            -0.1953352021174819
+          ],
+          "upper_endpoint_exploratory_ci": [
+            1.6609367066901917,
+            6.245304665853732
+          ]
+        },
+        "share": {
+          "identification_bounds": [
+            -0.10504145934848394,
+            0.3025520161170875
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -0.4023630409778659,
+            0.192280122280898
+          ],
+          "upper_endpoint_exploratory_ci": [
+            0.1127620711378568,
+            0.49234196109631817
+          ]
+        },
+        "full": {
+          "identification_bounds": [
+            -0.3102247650099317,
+            0.5006261340121253
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -0.7641577862723065,
+            0.1437082562524431
+          ],
+          "upper_endpoint_exploratory_ci": [
+            0.319954602143846,
+            0.6812976658804046
+          ]
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "manual",
+      "geo": "all",
+      "gate": "sensitivity25",
+      "contexts": 1806,
+      "census_rows": 22851,
+      "coded_mean": 0.6732178103858796,
+      "rare_rows": 22,
+      "rare_species": 3,
+      "rare_sources": 5,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 19775,
+      "unresolved_rows": 3054,
+      "possible_rare_rows": 2417,
+      "paired_contexts": 22,
+      "paired_components": 5,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            -3.3037341311938833,
+            3.851972024991722
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -6.340503682715504,
+            -0.2669645796722633
+          ],
+          "upper_endpoint_exploratory_ci": [
+            1.6451237350526018,
+            6.058820314930842
+          ]
+        },
+        "share": {
+          "identification_bounds": [
+            -0.0907604887190058,
+            0.29641147316644034
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -0.3687989379157879,
+            0.1872779604777763
+          ],
+          "upper_endpoint_exploratory_ci": [
+            0.11623544099048205,
+            0.47658750534239863
+          ]
+        },
+        "full": {
+          "identification_bounds": [
+            -0.31283960158029034,
+            0.5097918833531907
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -0.767543041334259,
+            0.14186383817367837
+          ],
+          "upper_endpoint_exploratory_ci": [
+            0.3272364301262366,
+            0.6923473365801448
+          ]
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "manual",
+      "geo": "all",
+      "gate": "min2",
+      "contexts": 1861,
+      "census_rows": 23010,
+      "coded_mean": 0.6699518225071818,
+      "rare_rows": 24,
+      "rare_species": 3,
+      "rare_sources": 6,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 19923,
+      "unresolved_rows": 3063,
+      "possible_rare_rows": 2422,
+      "paired_contexts": 24,
+      "paired_components": 6,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            -2.732278442661569,
+            3.230810020826435
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -5.457707246476714,
+            -0.006849638846424533
+          ],
+          "upper_endpoint_exploratory_ci": [
+            0.9215320442447026,
+            5.540087997408168
+          ]
+        },
+        "share": {
+          "identification_bounds": [
+            -0.07604880173185641,
+            0.24659449983934867
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -0.2896088041951443,
+            0.13751120073143147
+          ],
+          "upper_endpoint_exploratory_ci": [
+            0.05964298999000625,
+            0.43354600968869106
+          ]
+        },
+        "full": {
+          "identification_bounds": [
+            -0.41228383267673957,
+            0.5847608820923152
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -0.8406538371276191,
+            0.016086171774140012
+          ],
+          "upper_endpoint_exploratory_ci": [
+            0.347729753389565,
+            0.8217920107950655
+          ]
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "manual",
+      "geo": "island",
+      "gate": "primary",
+      "contexts": 86,
+      "census_rows": 1087,
+      "coded_mean": 0.8223776320114009,
+      "rare_rows": 6,
+      "rare_species": 1,
+      "rare_sources": 1,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 908,
+      "unresolved_rows": 173,
+      "possible_rare_rows": 124,
+      "paired_contexts": 6,
+      "paired_components": 1,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            -6.136904980983928,
+            5.140203144808408
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "share": {
+          "identification_bounds": [
+            -0.33516665427759235,
+            0.46511511578989523
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "full": {
+          "identification_bounds": [
+            -0.3744533872877939,
+            0.5016644164348665
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "manual",
+      "geo": "island",
+      "gate": "sensitivity25",
+      "contexts": 104,
+      "census_rows": 1151,
+      "coded_mean": 0.7992091814515736,
+      "rare_rows": 7,
+      "rare_species": 1,
+      "rare_sources": 1,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 957,
+      "unresolved_rows": 187,
+      "possible_rare_rows": 138,
+      "paired_contexts": 7,
+      "paired_components": 1,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            -5.203061412271938,
+            4.634459838407207
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "share": {
+          "identification_bounds": [
+            -0.2637618011302016,
+            0.4344124010366593
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "full": {
+          "identification_bounds": [
+            -0.3875275701395871,
+            0.547493163140193
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "manual",
+      "geo": "island",
+      "gate": "min2",
+      "contexts": 109,
+      "census_rows": 1167,
+      "coded_mean": 0.7911996963397936,
+      "rare_rows": 9,
+      "rare_species": 1,
+      "rare_sources": 2,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 969,
+      "unresolved_rows": 189,
+      "possible_rare_rows": 141,
+      "paired_contexts": 9,
+      "paired_components": 2,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            -2.539030706135969,
+            2.3797299192036037
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "share": {
+          "identification_bounds": [
+            -0.13312608396315553,
+            0.2159610171202749
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "full": {
+          "identification_bounds": [
+            -0.6485162791492866,
+            0.7535495194640656
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "manual",
+      "geo": "mainland",
+      "gate": "primary",
+      "contexts": 1270,
+      "census_rows": 17137,
+      "coded_mean": 0.6976318539396568,
+      "rare_rows": 15,
+      "rare_species": 3,
+      "rare_sources": 4,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 14851,
+      "unresolved_rows": 2271,
+      "possible_rare_rows": 1809,
+      "paired_contexts": 15,
+      "paired_components": 4,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            -2.8289023109243696,
+            3.656350071637851
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "share": {
+          "identification_bounds": [
+            -0.04751016061620685,
+            0.2619112411988856
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "full": {
+          "identification_bounds": [
+            -0.29416760944046616,
+            0.50036656340644
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "manual",
+      "geo": "mainland",
+      "gate": "sensitivity25",
+      "contexts": 1516,
+      "census_rows": 19727,
+      "coded_mean": 0.6654903201933914,
+      "rare_rows": 15,
+      "rare_species": 3,
+      "rare_sources": 4,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 17113,
+      "unresolved_rows": 2599,
+      "possible_rare_rows": 2067,
+      "paired_contexts": 15,
+      "paired_components": 4,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            -2.8289023109243696,
+            3.656350071637851
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "share": {
+          "identification_bounds": [
+            -0.04751016061620685,
+            0.2619112411988856
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "full": {
+          "identification_bounds": [
+            -0.29416760944046616,
+            0.50036656340644
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "manual",
+      "geo": "mainland",
+      "gate": "min2",
+      "contexts": 1546,
+      "census_rows": 19814,
+      "coded_mean": 0.6634346950647793,
+      "rare_rows": 15,
+      "rare_species": 3,
+      "rare_sources": 4,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 17196,
+      "unresolved_rows": 2603,
+      "possible_rare_rows": 2068,
+      "paired_contexts": 15,
+      "paired_components": 4,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            -2.8289023109243696,
+            3.656350071637851
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "share": {
+          "identification_bounds": [
+            -0.04751016061620685,
+            0.2619112411988856
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "full": {
+          "identification_bounds": [
+            -0.29416760944046616,
+            0.50036656340644
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "nlp",
+      "geo": "all",
+      "gate": "primary",
+      "contexts": 1501,
+      "census_rows": 19941,
+      "coded_mean": 0.7097537798952652,
+      "rare_rows": 21,
+      "rare_species": 3,
+      "rare_sources": 5,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 17259,
+      "unresolved_rows": 2661,
+      "possible_rare_rows": 2106,
+      "paired_contexts": 21,
+      "paired_components": 5,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            -3.4905028449362816,
+            3.953120686271962
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -6.785670487755081,
+            -0.1953352021174819
+          ],
+          "upper_endpoint_exploratory_ci": [
+            1.6609367066901917,
+            6.245304665853732
+          ]
+        },
+        "share": {
+          "identification_bounds": [
+            -0.10504145934848394,
+            0.3025520161170875
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -0.4023630409778659,
+            0.192280122280898
+          ],
+          "upper_endpoint_exploratory_ci": [
+            0.1127620711378568,
+            0.49234196109631817
+          ]
+        },
+        "full": {
+          "identification_bounds": [
+            -0.3102247650099317,
+            0.5006261340121253
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -0.7641577862723065,
+            0.1437082562524431
+          ],
+          "upper_endpoint_exploratory_ci": [
+            0.319954602143846,
+            0.6812976658804046
+          ]
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "nlp",
+      "geo": "all",
+      "gate": "sensitivity25",
+      "contexts": 1815,
+      "census_rows": 23015,
+      "coded_mean": 0.6749872071093549,
+      "rare_rows": 22,
+      "rare_species": 3,
+      "rare_sources": 5,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 19933,
+      "unresolved_rows": 3060,
+      "possible_rare_rows": 2418,
+      "paired_contexts": 22,
+      "paired_components": 5,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            -3.3037341311938833,
+            3.851972024991722
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -6.340503682715504,
+            -0.2669645796722633
+          ],
+          "upper_endpoint_exploratory_ci": [
+            1.6451237350526018,
+            6.058820314930842
+          ]
+        },
+        "share": {
+          "identification_bounds": [
+            -0.0907604887190058,
+            0.29641147316644034
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -0.3687989379157879,
+            0.1872779604777763
+          ],
+          "upper_endpoint_exploratory_ci": [
+            0.11623544099048205,
+            0.47658750534239863
+          ]
+        },
+        "full": {
+          "identification_bounds": [
+            -0.31283960158029034,
+            0.5097918833531907
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -0.767543041334259,
+            0.14186383817367837
+          ],
+          "upper_endpoint_exploratory_ci": [
+            0.3272364301262366,
+            0.6923473365801448
+          ]
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "nlp",
+      "geo": "all",
+      "gate": "min2",
+      "contexts": 1862,
+      "census_rows": 23147,
+      "coded_mean": 0.6722766530836229,
+      "rare_rows": 24,
+      "rare_species": 3,
+      "rare_sources": 6,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 20056,
+      "unresolved_rows": 3067,
+      "possible_rare_rows": 2422,
+      "paired_contexts": 24,
+      "paired_components": 6,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            -2.732278442661569,
+            3.230810020826435
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -5.457707246476714,
+            -0.006849638846424533
+          ],
+          "upper_endpoint_exploratory_ci": [
+            0.9215320442447026,
+            5.540087997408168
+          ]
+        },
+        "share": {
+          "identification_bounds": [
+            -0.07604880173185641,
+            0.24659449983934867
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -0.2896088041951443,
+            0.13751120073143147
+          ],
+          "upper_endpoint_exploratory_ci": [
+            0.05964298999000625,
+            0.43354600968869106
+          ]
+        },
+        "full": {
+          "identification_bounds": [
+            -0.41228383267673957,
+            0.5847608820923152
+          ],
+          "lower_endpoint_exploratory_ci": [
+            -0.8406538371276191,
+            0.016086171774140012
+          ],
+          "upper_endpoint_exploratory_ci": [
+            0.347729753389565,
+            0.8217920107950655
+          ]
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "nlp",
+      "geo": "island",
+      "gate": "primary",
+      "contexts": 87,
+      "census_rows": 1091,
+      "coded_mean": 0.8214575621284208,
+      "rare_rows": 6,
+      "rare_species": 1,
+      "rare_sources": 1,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 910,
+      "unresolved_rows": 175,
+      "possible_rare_rows": 126,
+      "paired_contexts": 6,
+      "paired_components": 1,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            -6.136904980983928,
+            5.140203144808408
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "share": {
+          "identification_bounds": [
+            -0.33516665427759235,
+            0.46511511578989523
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "full": {
+          "identification_bounds": [
+            -0.3744533872877939,
+            0.5016644164348665
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "nlp",
+      "geo": "island",
+      "gate": "sensitivity25",
+      "contexts": 104,
+      "census_rows": 1154,
+      "coded_mean": 0.7992826003396342,
+      "rare_rows": 7,
+      "rare_species": 1,
+      "rare_sources": 1,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 960,
+      "unresolved_rows": 187,
+      "possible_rare_rows": 138,
+      "paired_contexts": 7,
+      "paired_components": 1,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            -5.203061412271938,
+            4.634459838407207
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "share": {
+          "identification_bounds": [
+            -0.2637618011302016,
+            0.4344124010366593
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "full": {
+          "identification_bounds": [
+            -0.3875275701395871,
+            0.547493163140193
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "nlp",
+      "geo": "island",
+      "gate": "min2",
+      "contexts": 109,
+      "census_rows": 1170,
+      "coded_mean": 0.7912926483501842,
+      "rare_rows": 9,
+      "rare_species": 1,
+      "rare_sources": 2,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 972,
+      "unresolved_rows": 189,
+      "possible_rare_rows": 141,
+      "paired_contexts": 9,
+      "paired_components": 2,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            -2.539030706135969,
+            2.3797299192036037
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "share": {
+          "identification_bounds": [
+            -0.13312608396315553,
+            0.2159610171202749
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "full": {
+          "identification_bounds": [
+            -0.6485162791492866,
+            0.7535495194640656
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "nlp",
+      "geo": "mainland",
+      "gate": "primary",
+      "contexts": 1279,
+      "census_rows": 17317,
+      "coded_mean": 0.6987789329890174,
+      "rare_rows": 15,
+      "rare_species": 3,
+      "rare_sources": 4,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 15015,
+      "unresolved_rows": 2287,
+      "possible_rare_rows": 1820,
+      "paired_contexts": 15,
+      "paired_components": 4,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            -2.8289023109243696,
+            3.656350071637851
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "share": {
+          "identification_bounds": [
+            -0.04751016061620685,
+            0.2619112411988856
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "full": {
+          "identification_bounds": [
+            -0.29416760944046616,
+            0.50036656340644
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "nlp",
+      "geo": "mainland",
+      "gate": "sensitivity25",
+      "contexts": 1521,
+      "census_rows": 19854,
+      "coded_mean": 0.6675531911794104,
+      "rare_rows": 15,
+      "rare_species": 3,
+      "rare_sources": 4,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 17235,
+      "unresolved_rows": 2604,
+      "possible_rare_rows": 2068,
+      "paired_contexts": 15,
+      "paired_components": 4,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            -2.8289023109243696,
+            3.656350071637851
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "share": {
+          "identification_bounds": [
+            -0.04751016061620685,
+            0.2619112411988856
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "full": {
+          "identification_bounds": [
+            -0.29416760944046616,
+            0.50036656340644
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    },
+    {
+      "panel": "nlp",
+      "geo": "mainland",
+      "gate": "min2",
+      "contexts": 1546,
+      "census_rows": 19922,
+      "coded_mean": 0.6659341180305923,
+      "rare_rows": 15,
+      "rare_species": 3,
+      "rare_sources": 4,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 17301,
+      "unresolved_rows": 2606,
+      "possible_rare_rows": 2068,
+      "paired_contexts": 15,
+      "paired_components": 4,
+      "bounds": {
+        "near": {
+          "identification_bounds": [
+            -2.8289023109243696,
+            3.656350071637851
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "share": {
+          "identification_bounds": [
+            -0.04751016061620685,
+            0.2619112411988856
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        },
+        "full": {
+          "identification_bounds": [
+            -0.29416760944046616,
+            0.50036656340644
+          ],
+          "lower_endpoint_exploratory_ci": null,
+          "upper_endpoint_exploratory_ci": null
+        }
+      },
+      "visitation_rate": "nonestimable_no_plant_time",
+      "rare_visitor_compatibility": "nonestimable"
+    }
+  ]
+}
