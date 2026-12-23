@@ -1,0 +1,101 @@
+{
+  "reference": {
+    "species": 2214,
+    "profiles": 102,
+    "rare_profiles": 37
+  },
+  "mallorca_join": {
+    "census_rows": 472,
+    "census_contexts": 132,
+    "sites": 20,
+    "positive_plant_contexts": 713,
+    "matched_positive_plant_contexts": 312,
+    "identical_merger": 0,
+    "exact_date_rescued": 312,
+    "total_matched_visits": 7560,
+    "complete_visited_species_census_contexts": 20,
+    "static_gps_sites": 14
+  },
+  "frozen_site_id_sensitivity": {
+    "rare_positive_contexts": 16,
+    "rare_positive_species": 2,
+    "rare_positive_visits": 27,
+    "rare_matched_contexts": 10,
+    "rare_matched_species": 1,
+    "rare_matched_visits": 16,
+    "rare_census_rows": 12,
+    "primary_rare_positive_rows": 0,
+    "primary_rare_positive_sites": 0,
+    "primary_rare_positive_species": 0,
+    "descriptive": {}
+  },
+  "frozen": {
+    "rare_positive_contexts": 12,
+    "rare_positive_species": 2,
+    "rare_positive_visits": 19,
+    "rare_matched_contexts": 8,
+    "rare_matched_species": 1,
+    "rare_matched_visits": 12,
+    "rare_census_rows": 8,
+    "primary_rare_positive_rows": 0,
+    "primary_rare_positive_sites": 0,
+    "primary_rare_positive_species": 0,
+    "descriptive": {}
+  },
+  "botanical_audit": {
+    "blackstonia_frozen_genera": 2,
+    "blackstonia_corrected_genera": [
+      66,
+      10
+    ],
+    "centaurea_excluded_for_uncertain_display_vs_floret": true
+  },
+  "audited_site_id_sensitivity": {
+    "rare_positive_contexts": 0,
+    "rare_positive_species": 0,
+    "rare_positive_visits": 0,
+    "rare_matched_contexts": 0,
+    "rare_matched_species": 0,
+    "rare_matched_visits": 0,
+    "rare_census_rows": 0,
+    "primary_rare_positive_rows": 0,
+    "primary_rare_positive_sites": 0,
+    "primary_rare_positive_species": 0,
+    "descriptive": {}
+  },
+  "audited": {
+    "rare_positive_contexts": 0,
+    "rare_positive_species": 0,
+    "rare_positive_visits": 0,
+    "rare_matched_contexts": 0,
+    "rare_matched_species": 0,
+    "rare_matched_visits": 0,
+    "rare_census_rows": 0,
+    "primary_rare_positive_rows": 0,
+    "primary_rare_positive_sites": 0,
+    "primary_rare_positive_species": 0,
+    "descriptive": {}
+  },
+  "mahe_public": {
+    "rows": 503,
+    "networks": 64,
+    "sites": 8,
+    "months": 8,
+    "plants": 38,
+    "visits": 12235,
+    "zero_visit_rows": 39,
+    "positive_denominator_rows": 503,
+    "zero_rate_rows": 39,
+    "pollinator_columns": 144,
+    "unmapped_plant_codes": 3,
+    "unmapped_rows": 9,
+    "unmapped_positive_rows": 0
+  },
+  "mahe_trait_overlap": {
+    "complete_species": 1,
+    "complete_rows": 4,
+    "definitely_rare_species": 0,
+    "definitely_rare_rows": 0,
+    "nonrare_species": 1
+  }
+}
