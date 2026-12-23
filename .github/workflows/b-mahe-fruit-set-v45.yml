@@ -1,0 +1,39 @@
+name: B v45 Mahe fruit set and functional neighbourhood
+on:
+  push:
+    branches: [analysis/b-mahe-fruit-set-v45]
+    paths: ['analysis/b_mahe_fruit_set_v45/**','.github/workflows/b-mahe-fruit-set-v45.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  actual-source-fruit-reanalysis:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 openpyxl==3.1.5
+      - name: Download original interaction and publisher fruit source tables
+        run: |
+          curl --fail --location --retry 2 --max-time 90 -o /tmp/mahe.xlsx https://www.ecologia.ib.usp.br/iwdb/data/plant_pollinator/excel/Kaiser_Bunbury_et_al_2017.xlsx
+          for num in 93 94; do
+            curl --fail --location --retry 2 --max-time 90 -o "/tmp/fig${num}.xlsx" "https://static-content.springer.com/esm/art%3A10.1038%2Fnature21071/MediaObjects/41586_2017_BFnature21071_MOESM${num}_ESM.xlsx"
+          done
+      - name: Reconstruct inferred linkage and fit group-level fruit models
+        working-directory: analysis/b_mahe_fruit_set_v45
+        run: |
+          python fruit.py /tmp/mahe.xlsx /tmp/fig93.xlsx /tmp/fig94.xlsx --out /tmp/mahe-fruit.json
+          python verify.py results.json /tmp/mahe-fruit.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v45-mahe-fruit-set
+          path: |
+            /tmp/mahe-fruit.json
+            /tmp/linkage_audit.json
+          if-no-files-found: error
