@@ -1,0 +1,698 @@
+{
+  "source": {
+    "rows": 503,
+    "networks": 64,
+    "sites": 8,
+    "months": 8,
+    "plants": 38,
+    "visits": 12235,
+    "zero_visit_rows": 39,
+    "positive_denominator_rows": 503,
+    "zero_rate_rows": 39,
+    "pollinator_columns": 144,
+    "unmapped_plant_codes": 3,
+    "unmapped_rows": 9,
+    "unmapped_positive_rows": 0
+  },
+  "design": "site AND month held out; empirical visitor overlap (sum of minima of normalized visitor distributions); context-equal weights; primary fraction of known coflower resource weighted by overlap; coverage >=80%; at least 2 positive training sites and months for each plant; descriptive, not causal",
+  "analyses": {
+    "primary": {
+      "eligible": {
+        "rows": 423,
+        "species": 19,
+        "sites": 8,
+        "networks": 64,
+        "zero_visits": 25,
+        "median_coverage": 0.9371069182389937,
+        "median_overlap": 0.4344775529285747
+      },
+      "primary_gate": {
+        "rows": 358,
+        "species": 19,
+        "sites": 8,
+        "networks": 55,
+        "zero_visits": 21,
+        "median_coverage": 0.9624338624336637,
+        "median_overlap": 0.42814116855523054
+      },
+      "pair_bridge": {
+        "unique_pairs": 103,
+        "spearman_rho": 0.2783350560208344,
+        "interpretation": "descriptive only; species pairs not independent"
+      },
+      "models": {
+        "network_FE": {
+          "n": 358,
+          "sites": 8,
+          "species": 19,
+          "networks": 55,
+          "beta": 0.6325140633741433,
+          "cluster_site_ci": [
+            -0.5824429689668127,
+            1.8474710957150993
+          ],
+          "cluster_site_species_ci": [
+            -1.0012400342261059,
+            2.266268160974392
+          ],
+          "p_site_cluster": 0.25806207336967896,
+          "leave_site": {
+            "n": 8,
+            "positive": 8,
+            "min": 0.41091492052443457,
+            "max": 1.0517673086705854
+          },
+          "leave_species": {
+            "n": 19,
+            "positive": 19,
+            "min": 0.3642930253217398,
+            "max": 1.2020410597330915
+          }
+        },
+        "site_month_FE": {
+          "n": 358,
+          "sites": 8,
+          "species": 19,
+          "networks": 55,
+          "beta": 0.5568630026919839,
+          "cluster_site_ci": [
+            -0.4138687437304396,
+            1.5275947491144073
+          ],
+          "cluster_site_species_ci": [
+            -0.6599324643811735,
+            1.7736584697651412
+          ],
+          "p_site_cluster": 0.2170700615525596,
+          "leave_site": {
+            "n": 8,
+            "positive": 8,
+            "min": 0.35198624246716814,
+            "max": 0.7916057681484745
+          },
+          "leave_species": {
+            "n": 19,
+            "positive": 19,
+            "min": 0.30115074047824075,
+            "max": 0.9026886637357432
+          }
+        },
+        "coverage50": {
+          "n": 415,
+          "sites": 8,
+          "species": 19,
+          "networks": 63,
+          "beta": 0.6050197328787338,
+          "cluster_site_ci": [
+            -0.797631651494597,
+            2.0076711172520647
+          ],
+          "cluster_site_species_ci": [
+            -0.9992543515479796,
+            2.209293817305447
+          ],
+          "p_site_cluster": 0.3416987271362366,
+          "leave_site": {
+            "n": 8,
+            "positive": 8,
+            "min": 0.41427503787650233,
+            "max": 1.1125741125890314
+          },
+          "leave_species": {
+            "n": 19,
+            "positive": 19,
+            "min": 0.3775958572745248,
+            "max": 1.1122274502599503
+          }
+        },
+        "coverage95": {
+          "n": 198,
+          "sites": 8,
+          "species": 18,
+          "networks": 30,
+          "beta": 0.2993708172685413,
+          "cluster_site_ci": [
+            -0.7398527815723926,
+            1.3385944161094754
+          ],
+          "cluster_site_species_ci": [
+            -1.3910945666478978,
+            1.9898362011849802
+          ],
+          "p_site_cluster": 0.5176495904005294,
+          "leave_site": {
+            "n": 8,
+            "positive": 8,
+            "min": 0.07392097958946453,
+            "max": 0.5379812372932905
+          },
+          "leave_species": {
+            "n": 18,
+            "positive": 16,
+            "min": -0.04824671508987555,
+            "max": 0.8910747038601601
+          }
+        },
+        "complete": {
+          "n": 137,
+          "sites": 6,
+          "species": 17,
+          "networks": 20,
+          "beta": -0.18784089655920688,
+          "cluster_site_ci": [
+            -2.0892763700322305,
+            1.713594576913817
+          ],
+          "cluster_site_species_ci": [
+            -2.449003745750256,
+            2.0733219526318423
+          ],
+          "p_site_cluster": 0.809650153639088,
+          "leave_site": {
+            "n": 6,
+            "positive": 2,
+            "min": -0.7874995700107877,
+            "max": 0.13486373541325092
+          },
+          "leave_species": {
+            "n": 17,
+            "positive": 5,
+            "min": -0.8280347937515414,
+            "max": 0.8173541658645302
+          }
+        },
+        "lower": {
+          "n": 358,
+          "sites": 8,
+          "species": 19,
+          "networks": 55,
+          "beta": 0.6365871451219638,
+          "cluster_site_ci": [
+            -0.5429579792447354,
+            1.816132269488663
+          ],
+          "cluster_site_species_ci": [
+            -1.0100102807861555,
+            2.283184571030083
+          ],
+          "p_site_cluster": 0.24260700325442433,
+          "leave_site": {
+            "n": 8,
+            "positive": 8,
+            "min": 0.41000720193345086,
+            "max": 1.0379165217373905
+          },
+          "leave_species": {
+            "n": 19,
+            "positive": 19,
+            "min": 0.328870897971847,
+            "max": 1.2470583387478342
+          }
+        },
+        "upper": {
+          "n": 358,
+          "sites": 8,
+          "species": 19,
+          "networks": 55,
+          "beta": 0.5407687376697656,
+          "cluster_site_ci": [
+            -0.6893077975285338,
+            1.770845272868065
+          ],
+          "cluster_site_species_ci": [
+            -1.0834864788847594,
+            2.1650239542242904
+          ],
+          "p_site_cluster": 0.3331214743681689,
+          "leave_site": {
+            "n": 8,
+            "positive": 8,
+            "min": 0.34067084333473496,
+            "max": 0.9770547254935449
+          },
+          "leave_species": {
+            "n": 19,
+            "positive": 19,
+            "min": 0.28443641777724116,
+            "max": 1.102699364062537
+          }
+        },
+        "log_shared": {
+          "n": 358,
+          "sites": 8,
+          "species": 19,
+          "networks": 55,
+          "beta": 0.15884683348408468,
+          "cluster_site_ci": [
+            -0.3814785053020069,
+            0.6991721722701763
+          ],
+          "cluster_site_species_ci": [
+            -0.8254701364219806,
+            1.14316380339015
+          ],
+          "p_site_cluster": 0.5093652280598688,
+          "leave_site": {
+            "n": 8,
+            "positive": 8,
+            "min": 0.00985263262127034,
+            "max": 0.3065920567065794
+          },
+          "leave_species": {
+            "n": 19,
+            "positive": 18,
+            "min": -0.026378956530628828,
+            "max": 0.7861196586505825
+          }
+        },
+        "morph_common": {
+          "n": 261,
+          "sites": 8,
+          "species": 16,
+          "networks": 45,
+          "beta": -0.0353910268998171,
+          "cluster_site_ci": [
+            -1.496434615996062,
+            1.425652562196428
+          ],
+          "cluster_site_species_ci": [
+            -1.376545868305099,
+            1.3057638145054646
+          ],
+          "p_site_cluster": 0.9559240259940939,
+          "leave_site": {
+            "n": 8,
+            "positive": 5,
+            "min": -0.5906105202388258,
+            "max": 0.20346306271359282
+          },
+          "leave_species": {
+            "n": 16,
+            "positive": 4,
+            "min": -0.2776702196065359,
+            "max": 0.17221687886117276
+          }
+        },
+        "share_common": {
+          "n": 261,
+          "sites": 8,
+          "species": 16,
+          "networks": 45,
+          "beta": 0.8125202484624388,
+          "cluster_site_ci": [
+            -0.7860743622519226,
+            2.4111148591768004
+          ],
+          "cluster_site_species_ci": [
+            -1.2565044035602897,
+            2.881544900485167
+          ],
+          "p_site_cluster": 0.26849085496375247,
+          "leave_site": {
+            "n": 8,
+            "positive": 8,
+            "min": 0.4114975394713829,
+            "max": 1.2299458135610273
+          },
+          "leave_species": {
+            "n": 16,
+            "positive": 16,
+            "min": 0.5238797085782507,
+            "max": 1.5737254000359593
+          }
+        },
+        "joint_shared": {
+          "n": 261,
+          "sites": 8,
+          "species": 16,
+          "networks": 45,
+          "beta": 0.8287324827755256,
+          "cluster_site_ci": [
+            -0.7020110301375349,
+            2.359475995688586
+          ],
+          "cluster_site_species_ci": [
+            -1.2033251255401687,
+            2.8607900910912196
+          ],
+          "p_site_cluster": 0.24126679936600096,
+          "leave_site": {
+            "n": 8,
+            "positive": 8,
+            "min": 0.4209785683509565,
+            "max": 1.2166171475031897
+          },
+          "leave_species": {
+            "n": 16,
+            "positive": 16,
+            "min": 0.5360337383798575,
+            "max": 1.617732265962475
+          }
+        },
+        "joint_morph": {
+          "n": 261,
+          "sites": 8,
+          "species": 16,
+          "networks": 45,
+          "beta": -0.11017806598016744,
+          "cluster_site_ci": [
+            -1.4627883870444496,
+            1.2424322550841147
+          ],
+          "cluster_site_species_ci": [
+            -1.2959554654249024,
+            1.0755993334645675
+          ],
+          "p_site_cluster": 0.8527313929912487,
+          "leave_site": {
+            "n": 8,
+            "positive": 3,
+            "min": -0.6016505999412461,
+            "max": 0.10884659089167958
+          },
+          "leave_species": {
+            "n": 16,
+            "positive": 3,
+            "min": -0.3781112624648698,
+            "max": 0.154625878728905
+          }
+        }
+      },
+      "common_panel": {
+        "rows": 261,
+        "species": 16,
+        "sites": 8,
+        "networks": 45,
+        "zero_visits": 16,
+        "median_coverage": 0.9912023460410556,
+        "median_overlap": 0.4459507672398205
+      }
+    },
+    "pooled_counts": {
+      "eligible": {
+        "rows": 423,
+        "species": 19,
+        "sites": 8,
+        "networks": 64,
+        "zero_visits": 25,
+        "median_coverage": 0.9371069182389937,
+        "median_overlap": 0.4217622924029487
+      },
+      "primary_gate": {
+        "rows": 358,
+        "species": 19,
+        "sites": 8,
+        "networks": 55,
+        "zero_visits": 21,
+        "median_coverage": 0.9624338624336637,
+        "median_overlap": 0.4143850320183574
+      },
+      "pair_bridge": {
+        "unique_pairs": 103,
+        "spearman_rho": 0.2100915310932899,
+        "interpretation": "descriptive only; species pairs not independent"
+      },
+      "models": {
+        "network_FE": {
+          "n": 358,
+          "sites": 8,
+          "species": 19,
+          "networks": 55,
+          "beta": 0.321933289390105,
+          "cluster_site_ci": [
+            -0.8529050661631941,
+            1.496771644943404
+          ],
+          "cluster_site_species_ci": [
+            -1.0314046136278368,
+            1.6752711924080468
+          ],
+          "p_site_cluster": 0.5376743389439224,
+          "leave_site": {
+            "n": 8,
+            "positive": 8,
+            "min": 0.08770593711030117,
+            "max": 0.7129594346580053
+          },
+          "leave_species": {
+            "n": 19,
+            "positive": 19,
+            "min": 0.12804259943511942,
+            "max": 0.8053460368464722
+          }
+        },
+        "site_month_FE": {
+          "n": 358,
+          "sites": 8,
+          "species": 19,
+          "networks": 55,
+          "beta": 0.3041230477096124,
+          "cluster_site_ci": [
+            -0.694482103444925,
+            1.3027281988641497
+          ],
+          "cluster_site_species_ci": [
+            -0.8652627805483728,
+            1.4735088759675976
+          ],
+          "p_site_cluster": 0.4947756399339218,
+          "leave_site": {
+            "n": 8,
+            "positive": 8,
+            "min": 0.09244735651087221,
+            "max": 0.5801317351672177
+          },
+          "leave_species": {
+            "n": 19,
+            "positive": 19,
+            "min": 0.054346014591807545,
+            "max": 0.6111300216629392
+          }
+        }
+      }
+    },
+    "leave_site_only": {
+      "eligible": {
+        "rows": 430,
+        "species": 21,
+        "sites": 8,
+        "networks": 64,
+        "zero_visits": 26,
+        "median_coverage": 0.9555335968379447,
+        "median_overlap": 0.44484588489229
+      },
+      "primary_gate": {
+        "rows": 380,
+        "species": 21,
+        "sites": 8,
+        "networks": 58,
+        "zero_visits": 23,
+        "median_coverage": 0.9749655345281363,
+        "median_overlap": 0.43717325782311917
+      },
+      "pair_bridge": {
+        "unique_pairs": 123,
+        "spearman_rho": 0.22214694896628234,
+        "interpretation": "descriptive only; species pairs not independent"
+      },
+      "models": {
+        "network_FE": {
+          "n": 380,
+          "sites": 8,
+          "species": 21,
+          "networks": 58,
+          "beta": 0.9762970103525581,
+          "cluster_site_ci": [
+            -0.5601455071035379,
+            2.5127395278086544
+          ],
+          "cluster_site_species_ci": [
+            -0.5411318932662128,
+            2.4937259139713293
+          ],
+          "p_site_cluster": 0.17665661171095712,
+          "leave_site": {
+            "n": 8,
+            "positive": 8,
+            "min": 0.6152141828999508,
+            "max": 1.4355057195434362
+          },
+          "leave_species": {
+            "n": 21,
+            "positive": 21,
+            "min": 0.659812364693501,
+            "max": 1.365363104369372
+          }
+        },
+        "site_month_FE": {
+          "n": 380,
+          "sites": 8,
+          "species": 21,
+          "networks": 58,
+          "beta": 0.5362940032583933,
+          "cluster_site_ci": [
+            -0.6945889973820932,
+            1.7671770038988797
+          ],
+          "cluster_site_species_ci": [
+            -0.7163044454276027,
+            1.7888924519443892
+          ],
+          "p_site_cluster": 0.33716338540728213,
+          "leave_site": {
+            "n": 8,
+            "positive": 8,
+            "min": 0.3197436368185096,
+            "max": 1.0594218461876561
+          },
+          "leave_species": {
+            "n": 21,
+            "positive": 21,
+            "min": 0.23795613046555852,
+            "max": 0.7799301265561255
+          }
+        }
+      }
+    },
+    "strong_training": {
+      "eligible": {
+        "rows": 386,
+        "species": 15,
+        "sites": 8,
+        "networks": 64,
+        "zero_visits": 15,
+        "median_coverage": 0.868872816439199,
+        "median_overlap": 0.45538066975967584
+      },
+      "primary_gate": {
+        "rows": 254,
+        "species": 15,
+        "sites": 8,
+        "networks": 44,
+        "zero_visits": 10,
+        "median_coverage": 0.9260311447811448,
+        "median_overlap": 0.45265427923368706
+      },
+      "pair_bridge": {
+        "unique_pairs": 73,
+        "spearman_rho": 0.29118728988392983,
+        "interpretation": "descriptive only; species pairs not independent"
+      },
+      "models": {
+        "network_FE": {
+          "n": 254,
+          "sites": 8,
+          "species": 15,
+          "networks": 44,
+          "beta": 1.8560501533092695,
+          "cluster_site_ci": [
+            -0.17410600544020793,
+            3.886206312058747
+          ],
+          "cluster_site_species_ci": [
+            -0.43016966872622,
+            4.1422699753447585
+          ],
+          "p_site_cluster": 0.06742507424111993,
+          "leave_site": {
+            "n": 8,
+            "positive": 8,
+            "min": 1.3581556847166474,
+            "max": 2.348632739730319
+          },
+          "leave_species": {
+            "n": 15,
+            "positive": 15,
+            "min": 1.4694393309394513,
+            "max": 2.53690804828549
+          }
+        },
+        "site_month_FE": {
+          "n": 254,
+          "sites": 8,
+          "species": 15,
+          "networks": 44,
+          "beta": 1.3341422718574039,
+          "cluster_site_ci": [
+            0.08100276754981262,
+            2.5872817761649953
+          ],
+          "cluster_site_species_ci": [
+            -0.008341210429692492,
+            2.6766257541445
+          ],
+          "p_site_cluster": 0.039957867683841145,
+          "leave_site": {
+            "n": 8,
+            "positive": 8,
+            "min": 1.0809704026045264,
+            "max": 1.6749666989069836
+          },
+          "leave_species": {
+            "n": 15,
+            "positive": 15,
+            "min": 0.9985468140048893,
+            "max": 1.595983121037666
+          }
+        }
+      }
+    }
+  },
+  "nested_site_prediction": {
+    "sites": 8,
+    "rows": 346,
+    "baseline_rmse": 0.5278028412041622,
+    "overlap_rmse": 0.5276421757994152,
+    "sites_improved": 5,
+    "folds": [
+      {
+        "site": "Bernica",
+        "n": 43,
+        "baseline_mse": 0.22579669904608501,
+        "overlap_mse": 0.22238229400397036
+      },
+      {
+        "site": "Casse Dent",
+        "n": 48,
+        "baseline_mse": 0.3688545854265675,
+        "overlap_mse": 0.3708505515846426
+      },
+      {
+        "site": "Copolia",
+        "n": 50,
+        "baseline_mse": 0.28998756462803843,
+        "overlap_mse": 0.27548183088138845
+      },
+      {
+        "site": "Reserve, La",
+        "n": 16,
+        "baseline_mse": 0.3357706539399993,
+        "overlap_mse": 0.33268409600811594
+      },
+      {
+        "site": "Rosebelle",
+        "n": 34,
+        "baseline_mse": 0.20507858866937026,
+        "overlap_mse": 0.1986455424464224
+      },
+      {
+        "site": "Salazie",
+        "n": 49,
+        "baseline_mse": 0.30192764271225914,
+        "overlap_mse": 0.2960233967381367
+      },
+      {
+        "site": "Tea Plantation",
+        "n": 59,
+        "baseline_mse": 0.20729095599575076,
+        "overlap_mse": 0.21083300064226118
+      },
+      {
+        "site": "Trois Freres",
+        "n": 47,
+        "baseline_mse": 0.32136086366117034,
+        "overlap_mse": 0.3440430597109924
+      }
+    ]
+  }
+}
