@@ -1,0 +1,32 @@
+name: B v39 local flowering resource aggregate verification
+on:
+  push:
+    branches: [analysis/b-local-flower-resources-v39]
+    paths: ['analysis/b_local_resources_v39/**','.github/workflows/b-local-resources-v39.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install scipy==1.14.1
+      - name: Verify pinned open flower census source
+        run: |
+          curl --fail --location --retry 2 --max-time 120 -o /tmp/Flower_counts.csv https://raw.githubusercontent.com/joseblanuza/EuPPollNet/31716d21d5aad8c27c1d91dd0620149ef42e8836/Data/3_Final_data/Flower_counts.csv
+          python -c "import hashlib; b=open('/tmp/Flower_counts.csv','rb').read(); assert len(b)==20315455 and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()=='8543e446a53f3b7cffece76e1699489e7169f7fd'; print('Pinned original flower census verified')"
+      - run: python analysis/b_local_resources_v39/replay.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v39-local-flower-resource-aggregate
+          path: |
+            analysis/b_local_resources_v39/moments.json
+            analysis/b_local_resources_v39/results.json
+            analysis/b_local_resources_v39/README.md
+          if-no-files-found: error
