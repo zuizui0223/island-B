@@ -1,0 +1,1453 @@
+{
+  "coverage": {
+    "nlp_validation": {
+      "flower_primary_color": {
+        "overlap": 5505,
+        "agree": 5362,
+        "agreement": 0.9740236148955494,
+        "accepted": true
+      },
+      "floral_form": {
+        "overlap": 368,
+        "agree": 339,
+        "agreement": 0.9211956521739131,
+        "accepted": true
+      },
+      "floral_symmetry": {
+        "overlap": 78,
+        "agree": 76,
+        "agreement": 0.9743589743589743,
+        "accepted": true
+      }
+    },
+    "archived_complete": 2214,
+    "manual_entries": 5,
+    "manual_added": 5,
+    "inputs": {
+      "direct_ledger.csv.gz": "7e86170218814abe2845da9a0282aecfdc930819b9d0c439bae8df4a0679c577",
+      "nhm.csv": "7548836b788ad5c9a3a6eaf382c05646ac2b0be73d889092228a3fba9dea5e0b",
+      "manual.csv": "b9f73d706440309b82fdab4cdce270b09678a11a1c82352cb66697d9ff9e029a"
+    },
+    "baseline": {
+      "island_census_rows_with_all_axes": 394,
+      "positive_rows_with_all_axes": 85,
+      "species_in_island_censuses": 54,
+      "all_species_with_all_axes": 2214
+    },
+    "manual": {
+      "island_census_rows_with_all_axes": 1180,
+      "positive_rows_with_all_axes": 347,
+      "species_in_island_censuses": 144,
+      "all_species_with_all_axes": 4577
+    },
+    "nlp": {
+      "island_census_rows_with_all_axes": 1183,
+      "positive_rows_with_all_axes": 350,
+      "species_in_island_censuses": 145,
+      "all_species_with_all_axes": 4592
+    }
+  },
+  "analysis": [
+    {
+      "panel": "baseline",
+      "geo": "all",
+      "gate": "primary",
+      "contexts": 52,
+      "census_rows": 235,
+      "coded_mean": 0.5502282941644643,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_sources": 0,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 235,
+      "unresolved_rows": 0,
+      "possible_rare_rows": 0,
+      "paired_contexts": 0,
+      "paired_components": 0,
+      "moments": {}
+    },
+    {
+      "panel": "baseline",
+      "geo": "all",
+      "gate": "sensitivity25",
+      "contexts": 504,
+      "census_rows": 2385,
+      "coded_mean": 0.34034050672692645,
+      "rare_rows": 10,
+      "rare_species": 3,
+      "rare_sources": 5,
+      "rare_positive": 2,
+      "rare_compatible": 0,
+      "nonrare_rows": 2375,
+      "unresolved_rows": 0,
+      "possible_rare_rows": 10,
+      "paired_contexts": 10,
+      "paired_components": 5,
+      "moments": {
+        "near_lo": {
+          "n": 5,
+          "sum": 0.7652777777777778,
+          "ss": 2.53657600308642,
+          "negative_components": 2
+        },
+        "near_hi": {
+          "n": 5,
+          "sum": 0.7652777777777778,
+          "ss": 2.53657600308642,
+          "negative_components": 2
+        },
+        "share_lo": {
+          "n": 5,
+          "sum": 0.08359203920658591,
+          "ss": 0.004334035297336904,
+          "negative_components": 2
+        },
+        "share_hi": {
+          "n": 5,
+          "sum": 0.08359203920658591,
+          "ss": 0.004334035297336904,
+          "negative_components": 2
+        },
+        "full_lo": {
+          "n": 5,
+          "sum": -4.143527616355507,
+          "ss": 3.5201497672785704,
+          "negative_components": 5
+        },
+        "full_hi": {
+          "n": 5,
+          "sum": 4.419810719979662,
+          "ss": 3.962856910012518,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "baseline",
+      "geo": "all",
+      "gate": "min2",
+      "contexts": 1320,
+      "census_rows": 6952,
+      "coded_mean": 0.24186781760220188,
+      "rare_rows": 23,
+      "rare_species": 3,
+      "rare_sources": 6,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 6929,
+      "unresolved_rows": 0,
+      "possible_rare_rows": 23,
+      "paired_contexts": 23,
+      "paired_components": 6,
+      "moments": {
+        "near_lo": {
+          "n": 6,
+          "sum": 1.213888888888889,
+          "ss": 1.1058410493827162,
+          "negative_components": 2
+        },
+        "near_hi": {
+          "n": 6,
+          "sum": 1.213888888888889,
+          "ss": 1.1058410493827162,
+          "negative_components": 2
+        },
+        "share_lo": {
+          "n": 6,
+          "sum": 0.19910572825375028,
+          "ss": 0.037327799184961284,
+          "negative_components": 3
+        },
+        "share_hi": {
+          "n": 6,
+          "sum": 0.19910572825375028,
+          "ss": 0.037327799184961284,
+          "negative_components": 3
+        },
+        "full_lo": {
+          "n": 6,
+          "sum": -5.066830220619027,
+          "ss": 4.380842152748923,
+          "negative_components": 6
+        },
+        "full_hi": {
+          "n": 6,
+          "sum": 5.52600208273602,
+          "ss": 5.120205049936107,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "baseline",
+      "geo": "island",
+      "gate": "primary",
+      "contexts": 7,
+      "census_rows": 30,
+      "coded_mean": 0.5713624338624339,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_sources": 0,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 30,
+      "unresolved_rows": 0,
+      "possible_rare_rows": 0,
+      "paired_contexts": 0,
+      "paired_components": 0,
+      "moments": {}
+    },
+    {
+      "panel": "baseline",
+      "geo": "island",
+      "gate": "sensitivity25",
+      "contexts": 49,
+      "census_rows": 247,
+      "coded_mean": 0.36459202803763924,
+      "rare_rows": 4,
+      "rare_species": 1,
+      "rare_sources": 1,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 243,
+      "unresolved_rows": 0,
+      "possible_rare_rows": 4,
+      "paired_contexts": 4,
+      "paired_components": 1,
+      "moments": {
+        "near_lo": {
+          "n": 1,
+          "sum": 0.3208333333333333,
+          "ss": 0.10293402777777776,
+          "negative_components": 0
+        },
+        "near_hi": {
+          "n": 1,
+          "sum": 0.3208333333333333,
+          "ss": 0.10293402777777776,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 1,
+          "sum": 0.0470838850734184,
+          "ss": 0.0022168922336068724,
+          "negative_components": 0
+        },
+        "share_hi": {
+          "n": 1,
+          "sum": 0.0470838850734184,
+          "ss": 0.0022168922336068724,
+          "negative_components": 0
+        },
+        "full_lo": {
+          "n": 1,
+          "sum": -0.8942375377185445,
+          "ss": 0.7996607738649254,
+          "negative_components": 1
+        },
+        "full_hi": {
+          "n": 1,
+          "sum": 0.9799105882570087,
+          "ss": 0.9602247609781969,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "baseline",
+      "geo": "island",
+      "gate": "min2",
+      "contexts": 81,
+      "census_rows": 373,
+      "coded_mean": 0.3103214687669653,
+      "rare_rows": 8,
+      "rare_species": 1,
+      "rare_sources": 2,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 365,
+      "unresolved_rows": 0,
+      "possible_rare_rows": 8,
+      "paired_contexts": 8,
+      "paired_components": 2,
+      "moments": {
+        "near_lo": {
+          "n": 2,
+          "sum": 1.0166666666666666,
+          "ss": 0.5169444444444444,
+          "negative_components": 0
+        },
+        "near_hi": {
+          "n": 2,
+          "sum": 1.0166666666666666,
+          "ss": 0.5169444444444444,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 2,
+          "sum": 0.1855831871795484,
+          "ss": 0.03640984223801552,
+          "negative_components": 1
+        },
+        "share_hi": {
+          "n": 2,
+          "sum": 0.1855831871795484,
+          "ss": 0.03640984223801552,
+          "negative_components": 1
+        },
+        "full_lo": {
+          "n": 2,
+          "sum": -1.6530814296719196,
+          "ss": 1.4154294136460703,
+          "negative_components": 2
+        },
+        "full_hi": {
+          "n": 2,
+          "sum": 1.9688479758334156,
+          "ss": 1.9382108040090251,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "baseline",
+      "geo": "mainland",
+      "gate": "primary",
+      "contexts": 41,
+      "census_rows": 186,
+      "coded_mean": 0.5489480352383578,
+      "rare_rows": 0,
+      "rare_species": 0,
+      "rare_sources": 0,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 186,
+      "unresolved_rows": 0,
+      "possible_rare_rows": 0,
+      "paired_contexts": 0,
+      "paired_components": 0,
+      "moments": {}
+    },
+    {
+      "panel": "baseline",
+      "geo": "mainland",
+      "gate": "sensitivity25",
+      "contexts": 416,
+      "census_rows": 1938,
+      "coded_mean": 0.33639601632389327,
+      "rare_rows": 6,
+      "rare_species": 3,
+      "rare_sources": 4,
+      "rare_positive": 2,
+      "rare_compatible": 0,
+      "nonrare_rows": 1932,
+      "unresolved_rows": 0,
+      "possible_rare_rows": 6,
+      "paired_contexts": 6,
+      "paired_components": 4,
+      "moments": {
+        "near_lo": {
+          "n": 4,
+          "sum": 0.44444444444444453,
+          "ss": 2.4336419753086425,
+          "negative_components": 2
+        },
+        "near_hi": {
+          "n": 4,
+          "sum": 0.44444444444444453,
+          "ss": 2.4336419753086425,
+          "negative_components": 2
+        },
+        "share_lo": {
+          "n": 4,
+          "sum": 0.036508154133167506,
+          "ss": 0.0021171430637300314,
+          "negative_components": 2
+        },
+        "share_hi": {
+          "n": 4,
+          "sum": 0.036508154133167506,
+          "ss": 0.0021171430637300314,
+          "negative_components": 2
+        },
+        "full_lo": {
+          "n": 4,
+          "sum": -3.2492900786369625,
+          "ss": 2.720488993413645,
+          "negative_components": 4
+        },
+        "full_hi": {
+          "n": 4,
+          "sum": 3.439900131722653,
+          "ss": 3.0026321490343215,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "baseline",
+      "geo": "mainland",
+      "gate": "min2",
+      "contexts": 1135,
+      "census_rows": 6042,
+      "coded_mean": 0.2376882919676666,
+      "rare_rows": 15,
+      "rare_species": 3,
+      "rare_sources": 4,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 6027,
+      "unresolved_rows": 0,
+      "possible_rare_rows": 15,
+      "paired_contexts": 15,
+      "paired_components": 4,
+      "moments": {
+        "near_lo": {
+          "n": 4,
+          "sum": 0.19722222222222238,
+          "ss": 0.5888966049382717,
+          "negative_components": 2
+        },
+        "near_hi": {
+          "n": 4,
+          "sum": 0.19722222222222238,
+          "ss": 0.5888966049382717,
+          "negative_components": 2
+        },
+        "share_lo": {
+          "n": 4,
+          "sum": 0.013522541074201916,
+          "ss": 0.0009179569469457673,
+          "negative_components": 2
+        },
+        "share_hi": {
+          "n": 4,
+          "sum": 0.013522541074201916,
+          "ss": 0.0009179569469457673,
+          "negative_components": 2
+        },
+        "full_lo": {
+          "n": 4,
+          "sum": -3.413748790947108,
+          "ss": 2.965412739102853,
+          "negative_components": 4
+        },
+        "full_hi": {
+          "n": 4,
+          "sum": 3.5571541069026047,
+          "ss": 3.1819942459270822,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "manual",
+      "geo": "all",
+      "gate": "primary",
+      "contexts": 1490,
+      "census_rows": 19723,
+      "coded_mean": 0.7088661238110475,
+      "rare_rows": 21,
+      "rare_species": 3,
+      "rare_sources": 5,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 17063,
+      "unresolved_rows": 2639,
+      "possible_rare_rows": 2090,
+      "paired_contexts": 21,
+      "paired_components": 5,
+      "moments": {
+        "near_lo": {
+          "n": 5,
+          "sum": -17.45251422468141,
+          "ss": 89.08934753790501,
+          "negative_components": 4
+        },
+        "near_hi": {
+          "n": 5,
+          "sum": 19.76560343135981,
+          "ss": 91.76753900368864,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 5,
+          "sum": -0.5252072967424197,
+          "ss": 0.2845216765804564,
+          "negative_components": 4
+        },
+        "share_hi": {
+          "n": 5,
+          "sum": 1.5127600805854375,
+          "ss": 0.5511426807916436,
+          "negative_components": 0
+        },
+        "full_lo": {
+          "n": 5,
+          "sum": -1.5511238250496584,
+          "ss": 1.0158049170751795,
+          "negative_components": 4
+        },
+        "full_hi": {
+          "n": 5,
+          "sum": 2.5031306700606266,
+          "ss": 1.3378224614262049,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "manual",
+      "geo": "all",
+      "gate": "sensitivity25",
+      "contexts": 1806,
+      "census_rows": 22851,
+      "coded_mean": 0.6732178103858796,
+      "rare_rows": 22,
+      "rare_species": 3,
+      "rare_sources": 5,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 19775,
+      "unresolved_rows": 3054,
+      "possible_rare_rows": 2417,
+      "paired_contexts": 22,
+      "paired_components": 5,
+      "moments": {
+        "near_lo": {
+          "n": 5,
+          "sum": -16.518670655969416,
+          "ss": 78.49959285215292,
+          "negative_components": 4
+        },
+        "near_hi": {
+          "n": 5,
+          "sum": 19.25986012495861,
+          "ss": 86.82406862759976,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 5,
+          "sum": -0.45380244359502897,
+          "ss": 0.2417552781762693,
+          "negative_components": 4
+        },
+        "share_hi": {
+          "n": 5,
+          "sum": 1.4820573658322016,
+          "ss": 0.5235247440298313,
+          "negative_components": 0
+        },
+        "full_lo": {
+          "n": 5,
+          "sum": -1.5641980079014517,
+          "ss": 1.0257671954421697,
+          "negative_components": 4
+        },
+        "full_hi": {
+          "n": 5,
+          "sum": 2.5489594167659533,
+          "ss": 1.3859040383945238,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "manual",
+      "geo": "all",
+      "gate": "min2",
+      "contexts": 1861,
+      "census_rows": 23010,
+      "coded_mean": 0.6699518225071818,
+      "rare_rows": 24,
+      "rare_species": 3,
+      "rare_sources": 6,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 19923,
+      "unresolved_rows": 3063,
+      "possible_rare_rows": 2422,
+      "paired_contexts": 24,
+      "paired_components": 6,
+      "moments": {
+        "near_lo": {
+          "n": 6,
+          "sum": -16.393670655969416,
+          "ss": 78.51521785215292,
+          "negative_components": 4
+        },
+        "near_hi": {
+          "n": 6,
+          "sum": 19.38486012495861,
+          "ss": 86.83969362759976,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 6,
+          "sum": -0.45629281039113845,
+          "ss": 0.24176148010304846,
+          "negative_components": 5
+        },
+        "share_hi": {
+          "n": 6,
+          "sum": 1.479566999036092,
+          "ss": 0.5235309459566104,
+          "negative_components": 1
+        },
+        "full_lo": {
+          "n": 6,
+          "sum": -2.4737029960604375,
+          "ss": 1.852966518928247,
+          "negative_components": 5
+        },
+        "full_hi": {
+          "n": 6,
+          "sum": 3.5085652925538913,
+          "ss": 2.3067474752412593,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "manual",
+      "geo": "island",
+      "gate": "primary",
+      "contexts": 86,
+      "census_rows": 1087,
+      "coded_mean": 0.8223776320114009,
+      "rare_rows": 6,
+      "rare_species": 1,
+      "rare_sources": 1,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 908,
+      "unresolved_rows": 173,
+      "possible_rare_rows": 124,
+      "paired_contexts": 6,
+      "paired_components": 1,
+      "moments": {
+        "near_lo": {
+          "n": 1,
+          "sum": -6.136904980983928,
+          "ss": 37.66160274562535,
+          "negative_components": 1
+        },
+        "near_hi": {
+          "n": 1,
+          "sum": 5.140203144808408,
+          "ss": 26.42168836989824,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 1,
+          "sum": -0.33516665427759235,
+          "ss": 0.11233668613963511,
+          "negative_components": 1
+        },
+        "share_hi": {
+          "n": 1,
+          "sum": 0.46511511578989523,
+          "ss": 0.21633207093624765,
+          "negative_components": 0
+        },
+        "full_lo": {
+          "n": 1,
+          "sum": -0.3744533872877939,
+          "ss": 0.14021533925130258,
+          "negative_components": 1
+        },
+        "full_hi": {
+          "n": 1,
+          "sum": 0.5016644164348665,
+          "ss": 0.2516671867169351,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "manual",
+      "geo": "island",
+      "gate": "sensitivity25",
+      "contexts": 104,
+      "census_rows": 1151,
+      "coded_mean": 0.7992091814515736,
+      "rare_rows": 7,
+      "rare_species": 1,
+      "rare_sources": 1,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 957,
+      "unresolved_rows": 187,
+      "possible_rare_rows": 138,
+      "paired_contexts": 7,
+      "paired_components": 1,
+      "moments": {
+        "near_lo": {
+          "n": 1,
+          "sum": -5.203061412271938,
+          "ss": 27.071848059873258,
+          "negative_components": 1
+        },
+        "near_hi": {
+          "n": 1,
+          "sum": 4.634459838407207,
+          "ss": 21.47821799380936,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 1,
+          "sum": -0.2637618011302016,
+          "ss": 0.06957028773544802,
+          "negative_components": 1
+        },
+        "share_hi": {
+          "n": 1,
+          "sum": 0.4344124010366593,
+          "ss": 0.1887141341744353,
+          "negative_components": 0
+        },
+        "full_lo": {
+          "n": 1,
+          "sum": -0.3875275701395871,
+          "ss": 0.1501776176182926,
+          "negative_components": 1
+        },
+        "full_hi": {
+          "n": 1,
+          "sum": 0.547493163140193,
+          "ss": 0.299748763685254,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "manual",
+      "geo": "island",
+      "gate": "min2",
+      "contexts": 109,
+      "census_rows": 1167,
+      "coded_mean": 0.7911996963397936,
+      "rare_rows": 9,
+      "rare_species": 1,
+      "rare_sources": 2,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 969,
+      "unresolved_rows": 189,
+      "possible_rare_rows": 141,
+      "paired_contexts": 9,
+      "paired_components": 2,
+      "moments": {
+        "near_lo": {
+          "n": 2,
+          "sum": -5.078061412271938,
+          "ss": 27.087473059873258,
+          "negative_components": 1
+        },
+        "near_hi": {
+          "n": 2,
+          "sum": 4.759459838407207,
+          "ss": 21.49384299380936,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 2,
+          "sum": -0.26625216792631107,
+          "ss": 0.06957648966222718,
+          "negative_components": 2
+        },
+        "share_hi": {
+          "n": 2,
+          "sum": 0.4319220342405498,
+          "ss": 0.18872033610121447,
+          "negative_components": 1
+        },
+        "full_lo": {
+          "n": 2,
+          "sum": -1.2970325582985731,
+          "ss": 0.97737694110437,
+          "negative_components": 2
+        },
+        "full_hi": {
+          "n": 2,
+          "sum": 1.5070990389281311,
+          "ss": 1.2205922005319894,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "manual",
+      "geo": "mainland",
+      "gate": "primary",
+      "contexts": 1270,
+      "census_rows": 17137,
+      "coded_mean": 0.6976318539396568,
+      "rare_rows": 15,
+      "rare_species": 3,
+      "rare_sources": 4,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 14851,
+      "unresolved_rows": 2271,
+      "possible_rare_rows": 1809,
+      "paired_contexts": 15,
+      "paired_components": 4,
+      "moments": {
+        "near_lo": {
+          "n": 4,
+          "sum": -11.315609243697478,
+          "ss": 51.427744792279654,
+          "negative_components": 3
+        },
+        "near_hi": {
+          "n": 4,
+          "sum": 14.625400286551404,
+          "ss": 65.3458506337904,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 4,
+          "sum": -0.1900406424648274,
+          "ss": 0.17218499044082128,
+          "negative_components": 3
+        },
+        "share_hi": {
+          "n": 4,
+          "sum": 1.0476449647955424,
+          "ss": 0.33481060985539596,
+          "negative_components": 0
+        },
+        "full_lo": {
+          "n": 4,
+          "sum": -1.1766704377618646,
+          "ss": 0.8755895778238769,
+          "negative_components": 3
+        },
+        "full_hi": {
+          "n": 4,
+          "sum": 2.00146625362576,
+          "ss": 1.0861552747092698,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "manual",
+      "geo": "mainland",
+      "gate": "sensitivity25",
+      "contexts": 1516,
+      "census_rows": 19727,
+      "coded_mean": 0.6654903201933914,
+      "rare_rows": 15,
+      "rare_species": 3,
+      "rare_sources": 4,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 17113,
+      "unresolved_rows": 2599,
+      "possible_rare_rows": 2067,
+      "paired_contexts": 15,
+      "paired_components": 4,
+      "moments": {
+        "near_lo": {
+          "n": 4,
+          "sum": -11.315609243697478,
+          "ss": 51.427744792279654,
+          "negative_components": 3
+        },
+        "near_hi": {
+          "n": 4,
+          "sum": 14.625400286551404,
+          "ss": 65.3458506337904,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 4,
+          "sum": -0.1900406424648274,
+          "ss": 0.17218499044082128,
+          "negative_components": 3
+        },
+        "share_hi": {
+          "n": 4,
+          "sum": 1.0476449647955424,
+          "ss": 0.33481060985539596,
+          "negative_components": 0
+        },
+        "full_lo": {
+          "n": 4,
+          "sum": -1.1766704377618646,
+          "ss": 0.8755895778238769,
+          "negative_components": 3
+        },
+        "full_hi": {
+          "n": 4,
+          "sum": 2.00146625362576,
+          "ss": 1.0861552747092698,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "manual",
+      "geo": "mainland",
+      "gate": "min2",
+      "contexts": 1546,
+      "census_rows": 19814,
+      "coded_mean": 0.6634346950647793,
+      "rare_rows": 15,
+      "rare_species": 3,
+      "rare_sources": 4,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 17196,
+      "unresolved_rows": 2603,
+      "possible_rare_rows": 2068,
+      "paired_contexts": 15,
+      "paired_components": 4,
+      "moments": {
+        "near_lo": {
+          "n": 4,
+          "sum": -11.315609243697478,
+          "ss": 51.427744792279654,
+          "negative_components": 3
+        },
+        "near_hi": {
+          "n": 4,
+          "sum": 14.625400286551404,
+          "ss": 65.3458506337904,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 4,
+          "sum": -0.1900406424648274,
+          "ss": 0.17218499044082128,
+          "negative_components": 3
+        },
+        "share_hi": {
+          "n": 4,
+          "sum": 1.0476449647955424,
+          "ss": 0.33481060985539596,
+          "negative_components": 0
+        },
+        "full_lo": {
+          "n": 4,
+          "sum": -1.1766704377618646,
+          "ss": 0.8755895778238769,
+          "negative_components": 3
+        },
+        "full_hi": {
+          "n": 4,
+          "sum": 2.00146625362576,
+          "ss": 1.0861552747092698,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "nlp",
+      "geo": "all",
+      "gate": "primary",
+      "contexts": 1501,
+      "census_rows": 19941,
+      "coded_mean": 0.7097537798952652,
+      "rare_rows": 21,
+      "rare_species": 3,
+      "rare_sources": 5,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 17259,
+      "unresolved_rows": 2661,
+      "possible_rare_rows": 2106,
+      "paired_contexts": 21,
+      "paired_components": 5,
+      "moments": {
+        "near_lo": {
+          "n": 5,
+          "sum": -17.45251422468141,
+          "ss": 89.08934753790501,
+          "negative_components": 4
+        },
+        "near_hi": {
+          "n": 5,
+          "sum": 19.76560343135981,
+          "ss": 91.76753900368864,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 5,
+          "sum": -0.5252072967424197,
+          "ss": 0.2845216765804564,
+          "negative_components": 4
+        },
+        "share_hi": {
+          "n": 5,
+          "sum": 1.5127600805854375,
+          "ss": 0.5511426807916436,
+          "negative_components": 0
+        },
+        "full_lo": {
+          "n": 5,
+          "sum": -1.5511238250496584,
+          "ss": 1.0158049170751795,
+          "negative_components": 4
+        },
+        "full_hi": {
+          "n": 5,
+          "sum": 2.5031306700606266,
+          "ss": 1.3378224614262049,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "nlp",
+      "geo": "all",
+      "gate": "sensitivity25",
+      "contexts": 1815,
+      "census_rows": 23015,
+      "coded_mean": 0.6749872071093549,
+      "rare_rows": 22,
+      "rare_species": 3,
+      "rare_sources": 5,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 19933,
+      "unresolved_rows": 3060,
+      "possible_rare_rows": 2418,
+      "paired_contexts": 22,
+      "paired_components": 5,
+      "moments": {
+        "near_lo": {
+          "n": 5,
+          "sum": -16.518670655969416,
+          "ss": 78.49959285215292,
+          "negative_components": 4
+        },
+        "near_hi": {
+          "n": 5,
+          "sum": 19.25986012495861,
+          "ss": 86.82406862759976,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 5,
+          "sum": -0.45380244359502897,
+          "ss": 0.2417552781762693,
+          "negative_components": 4
+        },
+        "share_hi": {
+          "n": 5,
+          "sum": 1.4820573658322016,
+          "ss": 0.5235247440298313,
+          "negative_components": 0
+        },
+        "full_lo": {
+          "n": 5,
+          "sum": -1.5641980079014517,
+          "ss": 1.0257671954421697,
+          "negative_components": 4
+        },
+        "full_hi": {
+          "n": 5,
+          "sum": 2.5489594167659533,
+          "ss": 1.3859040383945238,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "nlp",
+      "geo": "all",
+      "gate": "min2",
+      "contexts": 1862,
+      "census_rows": 23147,
+      "coded_mean": 0.6722766530836229,
+      "rare_rows": 24,
+      "rare_species": 3,
+      "rare_sources": 6,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 20056,
+      "unresolved_rows": 3067,
+      "possible_rare_rows": 2422,
+      "paired_contexts": 24,
+      "paired_components": 6,
+      "moments": {
+        "near_lo": {
+          "n": 6,
+          "sum": -16.393670655969416,
+          "ss": 78.51521785215292,
+          "negative_components": 4
+        },
+        "near_hi": {
+          "n": 6,
+          "sum": 19.38486012495861,
+          "ss": 86.83969362759976,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 6,
+          "sum": -0.45629281039113845,
+          "ss": 0.24176148010304846,
+          "negative_components": 5
+        },
+        "share_hi": {
+          "n": 6,
+          "sum": 1.479566999036092,
+          "ss": 0.5235309459566104,
+          "negative_components": 1
+        },
+        "full_lo": {
+          "n": 6,
+          "sum": -2.4737029960604375,
+          "ss": 1.852966518928247,
+          "negative_components": 5
+        },
+        "full_hi": {
+          "n": 6,
+          "sum": 3.5085652925538913,
+          "ss": 2.3067474752412593,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "nlp",
+      "geo": "island",
+      "gate": "primary",
+      "contexts": 87,
+      "census_rows": 1091,
+      "coded_mean": 0.8214575621284208,
+      "rare_rows": 6,
+      "rare_species": 1,
+      "rare_sources": 1,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 910,
+      "unresolved_rows": 175,
+      "possible_rare_rows": 126,
+      "paired_contexts": 6,
+      "paired_components": 1,
+      "moments": {
+        "near_lo": {
+          "n": 1,
+          "sum": -6.136904980983928,
+          "ss": 37.66160274562535,
+          "negative_components": 1
+        },
+        "near_hi": {
+          "n": 1,
+          "sum": 5.140203144808408,
+          "ss": 26.42168836989824,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 1,
+          "sum": -0.33516665427759235,
+          "ss": 0.11233668613963511,
+          "negative_components": 1
+        },
+        "share_hi": {
+          "n": 1,
+          "sum": 0.46511511578989523,
+          "ss": 0.21633207093624765,
+          "negative_components": 0
+        },
+        "full_lo": {
+          "n": 1,
+          "sum": -0.3744533872877939,
+          "ss": 0.14021533925130258,
+          "negative_components": 1
+        },
+        "full_hi": {
+          "n": 1,
+          "sum": 0.5016644164348665,
+          "ss": 0.2516671867169351,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "nlp",
+      "geo": "island",
+      "gate": "sensitivity25",
+      "contexts": 104,
+      "census_rows": 1154,
+      "coded_mean": 0.7992826003396342,
+      "rare_rows": 7,
+      "rare_species": 1,
+      "rare_sources": 1,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 960,
+      "unresolved_rows": 187,
+      "possible_rare_rows": 138,
+      "paired_contexts": 7,
+      "paired_components": 1,
+      "moments": {
+        "near_lo": {
+          "n": 1,
+          "sum": -5.203061412271938,
+          "ss": 27.071848059873258,
+          "negative_components": 1
+        },
+        "near_hi": {
+          "n": 1,
+          "sum": 4.634459838407207,
+          "ss": 21.47821799380936,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 1,
+          "sum": -0.2637618011302016,
+          "ss": 0.06957028773544802,
+          "negative_components": 1
+        },
+        "share_hi": {
+          "n": 1,
+          "sum": 0.4344124010366593,
+          "ss": 0.1887141341744353,
+          "negative_components": 0
+        },
+        "full_lo": {
+          "n": 1,
+          "sum": -0.3875275701395871,
+          "ss": 0.1501776176182926,
+          "negative_components": 1
+        },
+        "full_hi": {
+          "n": 1,
+          "sum": 0.547493163140193,
+          "ss": 0.299748763685254,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "nlp",
+      "geo": "island",
+      "gate": "min2",
+      "contexts": 109,
+      "census_rows": 1170,
+      "coded_mean": 0.7912926483501842,
+      "rare_rows": 9,
+      "rare_species": 1,
+      "rare_sources": 2,
+      "rare_positive": 0,
+      "rare_compatible": 0,
+      "nonrare_rows": 972,
+      "unresolved_rows": 189,
+      "possible_rare_rows": 141,
+      "paired_contexts": 9,
+      "paired_components": 2,
+      "moments": {
+        "near_lo": {
+          "n": 2,
+          "sum": -5.078061412271938,
+          "ss": 27.087473059873258,
+          "negative_components": 1
+        },
+        "near_hi": {
+          "n": 2,
+          "sum": 4.759459838407207,
+          "ss": 21.49384299380936,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 2,
+          "sum": -0.26625216792631107,
+          "ss": 0.06957648966222718,
+          "negative_components": 2
+        },
+        "share_hi": {
+          "n": 2,
+          "sum": 0.4319220342405498,
+          "ss": 0.18872033610121447,
+          "negative_components": 1
+        },
+        "full_lo": {
+          "n": 2,
+          "sum": -1.2970325582985731,
+          "ss": 0.97737694110437,
+          "negative_components": 2
+        },
+        "full_hi": {
+          "n": 2,
+          "sum": 1.5070990389281311,
+          "ss": 1.2205922005319894,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "nlp",
+      "geo": "mainland",
+      "gate": "primary",
+      "contexts": 1279,
+      "census_rows": 17317,
+      "coded_mean": 0.6987789329890174,
+      "rare_rows": 15,
+      "rare_species": 3,
+      "rare_sources": 4,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 15015,
+      "unresolved_rows": 2287,
+      "possible_rare_rows": 1820,
+      "paired_contexts": 15,
+      "paired_components": 4,
+      "moments": {
+        "near_lo": {
+          "n": 4,
+          "sum": -11.315609243697478,
+          "ss": 51.427744792279654,
+          "negative_components": 3
+        },
+        "near_hi": {
+          "n": 4,
+          "sum": 14.625400286551404,
+          "ss": 65.3458506337904,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 4,
+          "sum": -0.1900406424648274,
+          "ss": 0.17218499044082128,
+          "negative_components": 3
+        },
+        "share_hi": {
+          "n": 4,
+          "sum": 1.0476449647955424,
+          "ss": 0.33481060985539596,
+          "negative_components": 0
+        },
+        "full_lo": {
+          "n": 4,
+          "sum": -1.1766704377618646,
+          "ss": 0.8755895778238769,
+          "negative_components": 3
+        },
+        "full_hi": {
+          "n": 4,
+          "sum": 2.00146625362576,
+          "ss": 1.0861552747092698,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "nlp",
+      "geo": "mainland",
+      "gate": "sensitivity25",
+      "contexts": 1521,
+      "census_rows": 19854,
+      "coded_mean": 0.6675531911794104,
+      "rare_rows": 15,
+      "rare_species": 3,
+      "rare_sources": 4,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 17235,
+      "unresolved_rows": 2604,
+      "possible_rare_rows": 2068,
+      "paired_contexts": 15,
+      "paired_components": 4,
+      "moments": {
+        "near_lo": {
+          "n": 4,
+          "sum": -11.315609243697478,
+          "ss": 51.427744792279654,
+          "negative_components": 3
+        },
+        "near_hi": {
+          "n": 4,
+          "sum": 14.625400286551404,
+          "ss": 65.3458506337904,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 4,
+          "sum": -0.1900406424648274,
+          "ss": 0.17218499044082128,
+          "negative_components": 3
+        },
+        "share_hi": {
+          "n": 4,
+          "sum": 1.0476449647955424,
+          "ss": 0.33481060985539596,
+          "negative_components": 0
+        },
+        "full_lo": {
+          "n": 4,
+          "sum": -1.1766704377618646,
+          "ss": 0.8755895778238769,
+          "negative_components": 3
+        },
+        "full_hi": {
+          "n": 4,
+          "sum": 2.00146625362576,
+          "ss": 1.0861552747092698,
+          "negative_components": 0
+        }
+      }
+    },
+    {
+      "panel": "nlp",
+      "geo": "mainland",
+      "gate": "min2",
+      "contexts": 1546,
+      "census_rows": 19922,
+      "coded_mean": 0.6659341180305923,
+      "rare_rows": 15,
+      "rare_species": 3,
+      "rare_sources": 4,
+      "rare_positive": 4,
+      "rare_compatible": 0,
+      "nonrare_rows": 17301,
+      "unresolved_rows": 2606,
+      "possible_rare_rows": 2068,
+      "paired_contexts": 15,
+      "paired_components": 4,
+      "moments": {
+        "near_lo": {
+          "n": 4,
+          "sum": -11.315609243697478,
+          "ss": 51.427744792279654,
+          "negative_components": 3
+        },
+        "near_hi": {
+          "n": 4,
+          "sum": 14.625400286551404,
+          "ss": 65.3458506337904,
+          "negative_components": 0
+        },
+        "share_lo": {
+          "n": 4,
+          "sum": -0.1900406424648274,
+          "ss": 0.17218499044082128,
+          "negative_components": 3
+        },
+        "share_hi": {
+          "n": 4,
+          "sum": 1.0476449647955424,
+          "ss": 0.33481060985539596,
+          "negative_components": 0
+        },
+        "full_lo": {
+          "n": 4,
+          "sum": -1.1766704377618646,
+          "ss": 0.8755895778238769,
+          "negative_components": 3
+        },
+        "full_hi": {
+          "n": 4,
+          "sum": 2.00146625362576,
+          "ss": 1.0861552747092698,
+          "negative_components": 0
+        }
+      }
+    }
+  ]
+}
