@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="510" viewBox="0 0 1100 510">
+<rect width="1100" height="510" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#152b37">
+<text x="30" y="35" font-size="22" font-weight="bold">A   Distinguish the rare centre from its neighbourhood</text>
+<text x="45" y="79" font-size="17" font-weight="bold">Candidate mainland pool</text>
+<text x="625" y="79" font-size="17" font-weight="bold">Recorded island subset</text>
+<g stroke="#176f87" stroke-width="2" stroke-dasharray="5 5" fill="none"><rect x="48" y="96" width="405" height="164" rx="13"/><rect x="627" y="96" width="405" height="164" rx="13"/></g>
+<g fill="#297f95" stroke="#176f87" stroke-width="1.5"><circle cx="116" cy="145" r="12"/><circle cx="354" cy="145" r="12"/><circle cx="235" cy="221" r="12"/></g>
+<g fill="#d67c30" stroke="#94511b" stroke-width="2"><path d="M235 120l19 19-19 19-19-19z"/><path d="M814 120l19 19-19 19-19-19z"/></g>
+<g stroke="#91a4ab" stroke-dasharray="3 4" stroke-width="2" fill="none"><circle cx="695" cy="145" r="12"/><circle cx="933" cy="145" r="12"/><circle cx="814" cy="221" r="12"/></g>
+<g fill="#536b77" font-size="15"><text x="69" y="187">One-axis neighbours</text><text x="654" y="187">No one-axis neighbours retained</text></g>
+<path d="M477 174h107m-13-10 13 10-13 10" stroke="#536b77" stroke-width="2.5" fill="none"/>
+<text x="478" y="153" font-size="14">Subset</text>
+<text x="45" y="286" font-size="16">Exact centre present + neighbourhood present</text>
+<text x="625" y="286" font-size="16">Exact centre present + neighbourhood empty</text>
+<line x1="30" y1="307" x2="1070" y2="307" stroke="#cbd5d8"/>
+<text x="30" y="337" font-size="22" font-weight="bold">B   Separate sparse support from departures from random thinning</text>
+<text x="45" y="372" font-size="16" font-weight="bold">Few supporting species</text>
+<text x="45" y="401" font-size="16" font-weight="bold">Many supporting species</text>
+<g fill="#297f95"> <circle cx="259" cy="366" r="7"/><circle cx="279" cy="366" r="7"/><circle cx="259" cy="395" r="7"/><circle cx="279" cy="395" r="7"/><circle cx="299" cy="395" r="7"/><circle cx="319" cy="395" r="7"/><circle cx="339" cy="395" r="7"/><circle cx="359" cy="395" r="7"/></g>
+<g fill="#d9e2e5"><circle cx="299" cy="366" r="7"/><circle cx="319" cy="366" r="7"/><circle cx="339" cy="366" r="7"/><circle cx="359" cy="366" r="7"/><circle cx="379" cy="366" r="7"/><circle cx="399" cy="366" r="7"/><circle cx="379" cy="395" r="7"/><circle cx="399" cy="395" r="7"/></g>
+<text x="440" y="372" font-size="16">Higher expected empty-neighbourhood probability</text>
+<text x="440" y="401" font-size="16">Lower expected empty-neighbourhood probability</text>
+<rect x="45" y="430" width="987" height="51" fill="#f0f5f6" rx="7"/>
+<text x="62" y="462" font-size="18" font-weight="bold">Observed gap − random-subset expectation = residual gap</text>
+<text x="702" y="462" font-size="14">Illustration only; not empirical values</text>
+</g></svg>
