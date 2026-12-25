@@ -1,0 +1,3 @@
+region,provisional_matches,islands,blocks,sources,checklists_attempted,checklists_ok,roster_recall_median,native_recall_median,trait_coverage_median,observed_coverage_median,roster_jaccard_median,native_independent,geometry_verified
+tropical,21,21,13,13,28,28,0.6785714285714286,0.4764309764309764,0.013550135501355014,0.011111111111111112,0.23212321232123212,False,False
+northern_midlatitude,44,44,19,17,68,68,0.7762832543867488,0.5192048810593854,0.07860366795848787,0.06484972190586757,0.3482301526855982,False,False
