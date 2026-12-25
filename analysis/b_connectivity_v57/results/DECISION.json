@@ -1,0 +1,16 @@
+{
+  "reference_species": 2234,
+  "taxonomy_known": 2225,
+  "fab_species": 310,
+  "fab_genera": 97,
+  "fab_profiles": 37,
+  "matched_pairs": 472,
+  "matched_draws": 112902,
+  "taxonomy_sha256": "57e231e5e4599e0335cd21668358708de0128796ba3d0e2b39babb0d32934966",
+  "decisions": {
+    "island": false,
+    "donor": false
+  },
+  "area_tested": false,
+  "tropical_tested": false
+}

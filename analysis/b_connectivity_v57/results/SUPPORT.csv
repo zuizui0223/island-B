@@ -1,0 +1,3 @@
+side,eligible_islands,islands,blocks,sources,all_draws,no_fab,remaining_lt2,control_lt3,valid,retained_draws,support
+island,472,440,23,27,15104,4247,0,2247,8610,8557,True
+donor,472,472,23,29,15104,2685,0,3629,8790,8790,True
