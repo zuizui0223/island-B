@@ -1,0 +1,13 @@
+dispersal,outcome,families,n_mode,n_other,diff_pp,lower975,upper975
+"Hydrochory, species mode",bilateral,37,66,1574,4.779,-8.893,19.671
+"Hydrochory, species mode",yellow,27,34,474,6.361,-11.046,25.4
+"Hydrochory, species mode",white,27,34,474,-1.74,-21.105,18.78
+"Zoochory, species mode",bilateral,93,1570,1058,-7.19,-12.026,-2.854
+"Zoochory, species mode",yellow,60,496,409,-1.927,-10.12,5.626
+"Zoochory, species mode",white,60,496,409,4.301,-4.08,14.069
+"Hydrochory, species or genus mode",bilateral,41,211,10032,4.441,-11.271,23.166
+"Hydrochory, species or genus mode",yellow,31,55,1247,4.224,-12.07,20.254
+"Hydrochory, species or genus mode",white,31,55,1247,4.683,-13.742,25.11
+"Zoochory, species or genus mode",bilateral,107,11361,5676,-5.735,-10.587,-1.543
+"Zoochory, species or genus mode",yellow,70,1459,965,-3.326,-10.6,3.701
+"Zoochory, species or genus mode",white,70,1459,965,1.875,-5.232,9.786
