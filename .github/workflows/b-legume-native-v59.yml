@@ -1,0 +1,28 @@
+name: B v59 native-only v58 verification
+on:
+  push:
+    branches: [analysis/b-legume-native-v59]
+    paths: ['analysis/b_legume_isolation_v58/**','.github/workflows/b-legume-native-v59.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 statsmodels==0.14.6
+      - run: python analysis/b_legume_isolation_v58/check_native.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v59-native-only-aggregates
+          path: |
+            analysis/b_legume_isolation_v58/NATIVE*.csv
+            analysis/b_legume_isolation_v58/STATUS_SUPPORT.csv
+            analysis/b_legume_isolation_v58/NATIVE_REPLAY.md
+          if-no-files-found: error
