@@ -1,0 +1,26 @@
+name: B v47 genus-structure aggregate verification
+on:
+  push:
+    branches: [analysis/b-genus-structure-v47]
+    paths: ['analysis/b_genus_structure_v47/**','.github/workflows/b-genus-structure-v47.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0
+      - run: python analysis/b_genus_structure_v47/run.py
+      - run: python analysis/b_genus_structure_v47/check.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v47-stage1-aggregate
+          path: analysis/b_genus_structure_v47/
+          if-no-files-found: error
