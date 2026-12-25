@@ -1,0 +1,3 @@
+panel,reference_species,north_total,count_eligible,coverage_count_eligible,eligible_blocks,eligible_donors,small_large_pairs,small_blocks,small_donors,large_blocks,large_donors,depth_gate,solver_status
+three_axis,2234,742,742,491,26,31,0,0,0,0,0,False,infeasible
+two_axis,4450,742,742,332,23,29,0,0,0,0,0,False,infeasible
