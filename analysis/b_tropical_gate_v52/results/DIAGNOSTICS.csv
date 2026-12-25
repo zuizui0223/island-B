@@ -1,0 +1,3 @@
+mode,targets_total,targets_valid,targets_90pct_valid,attempts,valid_draws,north_unique,tropical_blocks,tropical_sources,northern_blocks,northern_sources,validity_gate
+counts,106,106,106,6784,6784,716,42,36,47,60,True
+relative_coverage,106,106,106,6784,6784,736,42,36,51,64,True
