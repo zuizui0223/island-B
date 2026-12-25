@@ -1,0 +1,11 @@
+{
+  "eligible": 491,
+  "valid_islands": 491,
+  "validity_gate": true,
+  "primary_pass": false,
+  "primary_equiv": false,
+  "conditional_pass": false,
+  "area_gate": "failed_v54",
+  "tropical_tested": false,
+  "graph_outcomes_calculated": true
+}

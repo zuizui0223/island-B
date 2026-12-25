@@ -1,0 +1,4 @@
+mode,islands,blocks,sources,total_draws,median_draws,support,saturation,mean_spread_delta,max_spread_delta
+species30,491,26,31,251392,512.0,True,False,,
+equal_k,491,26,31,251392,512.0,True,False,,
+breadth_spread,472,23,29,112902,261.5,True,False,0.013058960127067394,0.050000000000000266
