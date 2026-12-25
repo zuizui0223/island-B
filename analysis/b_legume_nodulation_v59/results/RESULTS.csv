@@ -1,0 +1,15 @@
+test,region,unit,islands,blocks,mean_pct,estimate,lower,upper
+legume share of all native species,pooled,pp,2206,204,5.2957,-0.4805,-0.8233,-0.1377
+legume share of all native species,northern_high_latitude,pp,159,39,1.8075,-0.6734,-0.952,-0.3949
+legume share of all native species,northern_midlatitude,pp,1359,80,4.8166,-0.14,-0.4869,0.207
+legume share of all native species,tropical,pp,564,76,7.6989,-1.213,-1.9899,-0.436
+legume share of all native species,southern_extratropical,pp,124,29,4.0889,-1.68,-2.2223,-1.1377
+nod legume share of flora,tropical,log-odds,564,76,6.6344,-0.1436,-0.2478,-0.0394
+non legume share of flora,tropical,log-odds,564,76,1.001,-0.2437,-0.4121,-0.0753
+PRIMARY non-nodulating share within legumes,tropical,log-odds,454,72,14.0733,-0.085,-0.2325,0.0625
+10+ legumes,tropical,log-odds,334,66,13.221,-0.1362,-0.298,0.0256
+sea-drifted genera removed,tropical,log-odds,368,57,12.4032,-0.2173,-0.4297,-0.005
+Senna removed,tropical,log-odds,452,72,11.1103,-0.0234,-0.215,0.1681
+POST-RESULT sea-drifted share within legumes,tropical,log-odds,458,73,29.2977,0.3953,0.1859,0.6047
+POST-RESULT sea-drifted legume share of flora,tropical,log-odds,564,76,1.9444,0.1309,-0.0101,0.2718
+POST-RESULT other legume share of flora,tropical,log-odds,564,76,5.7545,-0.2726,-0.4053,-0.1399
