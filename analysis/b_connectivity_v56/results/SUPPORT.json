@@ -1,0 +1,9 @@
+{
+  "islands": 472,
+  "blocks": 23,
+  "sources": 29,
+  "matches": 112902,
+  "reference_isolation_pp": 1.116161,
+  "area_tested": false,
+  "tropical_tested": false
+}
