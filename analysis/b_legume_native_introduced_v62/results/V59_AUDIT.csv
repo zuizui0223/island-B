@@ -1,0 +1,5 @@
+check,islands,blocks,log_odds,lower95,upper95
+v59 primary as published,454,72,-0.084,-0.2318,0.0638
+corrected genus list,454,72,-0.0866,-0.2351,0.0618
+"corrected, legume-count weights",454,72,-0.0303,-0.1888,0.1283
+"corrected, islands beyond 100 km",258,52,0.0713,-0.0589,0.2016

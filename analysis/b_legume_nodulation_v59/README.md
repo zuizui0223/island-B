@@ -27,7 +27,7 @@ Genus classes were written before the estimates, from subfamily membership and t
 | Nodulating legumes in flora | -0.144 | [-0.248, -0.039] |
 | Non-nodulating legumes in flora | -0.244 | [-0.412, -0.075] |
 
-**Not supported.** Both groups decline, and every within-legume estimate has the opposite sign to the prediction. This does not show that rhizobia are irrelevant: soils were not measured, and nodulation follows phylogeny.
+**Not supported.** Both groups decline, and every within-legume estimate in this table has the opposite sign to the prediction. Correction from the v62 audit: on islands beyond 100 km the sign reverses (+0.071 [-0.059, 0.202]), and seven misclassified genera were corrected with little effect (-0.087 [-0.235, 0.062]). This does not show that rhizobia are irrelevant: soils were not measured, and nodulation follows phylogeny.
 
 ## 3. Sea dispersal (follow-up made after seeing section 2)
 The sea-drifted genus list was in the code before section 2 was run, as a sensitivity. Testing it as an explanation is post-result, and the list is hand-coded at genus level.

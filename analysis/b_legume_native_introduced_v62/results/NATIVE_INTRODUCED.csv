@@ -1,0 +1,16 @@
+contrast,term,islands,blocks,log_odds,lower975,upper975,nearest_pct,farthest_pct
+A hydrochorous share (5+5),native slope,153,49,0.4945,0.2383,0.7507,20.8033,52.7367
+A hydrochorous share (5+5),introduced slope,153,49,0.4927,-0.1485,1.134,0.9204,6.5214
+A hydrochorous share (5+5),native minus introduced,153,49,0.0018,-0.7634,0.767,,
+B non-nodulating share (5+5),native slope,204,56,-0.1936,-0.3604,-0.0268,14.7281,13.9239
+B non-nodulating share (5+5),introduced slope,204,56,-0.0532,-0.224,0.1176,26.8771,25.5669
+B non-nodulating share (5+5),native minus introduced,204,56,-0.1404,-0.313,0.0322,,
+sens A 3+3,native slope,216,59,0.4294,0.1418,0.717,21.5339,54.3994
+sens A 3+3,introduced slope,216,59,0.2309,-0.1701,0.632,4.4816,6.3169
+sens A 3+3,native minus introduced,216,59,0.1985,-0.3467,0.7437,,
+sens B 3+3,native slope,280,69,-0.139,-0.3134,0.0355,15.5954,15.6345
+sens B 3+3,introduced slope,280,69,-0.1038,-0.2611,0.0535,30.7635,25.362
+sens B 3+3,native minus introduced,280,69,-0.0352,-0.2358,0.1655,,
+sens B Senna removed 5+5,native slope,200,56,-0.1923,-0.428,0.0433,12.3578,13.1041
+sens B Senna removed 5+5,introduced slope,200,56,-0.0829,-0.3052,0.1393,18.0338,16.2713
+sens B Senna removed 5+5,native minus introduced,200,56,-0.1094,-0.3668,0.148,,
