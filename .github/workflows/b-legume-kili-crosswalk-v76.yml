@@ -34,7 +34,7 @@ jobs:
           echo 'cc2770140b6480f25761e5bf8fe1720cda2b1783398243d46f28bb39e8bbac5b  kilimanjaro.tab' | sha256sum -c
           sha256sum kilimanjaro.tab >> results/INPUT_SHA256.txt
           cat results/INPUT_SHA256.txt
-      - run: python -u analysis/b_legume_kili_crosswalk_v76/local_match.py /tmp/b70global
+      - run: python -u analysis/b_legume_kili_crosswalk_v76/date_match.py /tmp/b70global
       - name: Public companion supplement recovery
         if: always()
         run: python -u analysis/b_legume_kili_crosswalk_v76/intake.py /tmp/b70global
