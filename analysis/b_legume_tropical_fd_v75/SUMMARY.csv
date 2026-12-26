@@ -1,0 +1,9 @@
+panel,mode,network_taxa_matched,edge_records_matched,focal_sites_pass,focal_plants_pass
+strict,all_observations,1,144,0,0
+named_sensitivity,all_observations,34,300,0,0
+morph_same_plot_sensitivity,all_observations,68,514,1,0
+morph_all_plot_sensitivity,all_observations,79,551,1,0
+strict,caught_only,,,0,0
+named_sensitivity,caught_only,,,0,0
+morph_same_plot_sensitivity,caught_only,,,4,3
+morph_all_plot_sensitivity,caught_only,,,5,4
