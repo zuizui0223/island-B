@@ -1,0 +1,381 @@
+import argparse, importlib.util, json, re, hashlib
+from pathlib import Path
+import numpy as np
+import pandas as pd
+import pyreadr
+from Bio import Phylo
+from scipy.stats import t
+p67=Path(__file__).resolve().parents[1]/'b_legume_taxonomy_v67'/'run.py'
+spec=importlib.util.spec_from_file_location('v67',p67);v67=importlib.util.module_from_spec(spec);spec.loader.exec_module(v67)
+v66=v67.v66;v65=v66.v65
+
+def stage1(g,obs):
+    # LPM recording probability in a regional recorded species pool.
+    x=g[['li','la','ln']+v65.PCS].to_numpy(float)
+    z=np.column_stack([np.ones(len(g)),x,pd.get_dummies(g.l3,drop_first=True,dtype=float)])
+    y=np.asarray(obs,float)
+    if len(g)<20 or y.sum()<3 or (1-y).sum()<10 or g.loc[y==1,'spatial_block'].nunique()<2:return np.nan
+    base=z[:,[0,*range(2,z.shape[1])]]
+    r=z[:,1]-base@np.linalg.lstsq(base,z[:,1],rcond=None)[0]
+    if r@r<1e-8:return np.nan
+    return float(r@y/(r@r))
+
+def design(d,metric,controls):
+    x=d[[metric]+(['nbee'] if controls else [])].copy()
+    if controls:x['nbee']=np.log1p(x.nbee)
+    if 'disp' in controls:
+        x=x.join(pd.get_dummies(d.disp,prefix='mode',drop_first=True,dtype=float))
+    if 'dist' in controls:x['distance']=d.distance
+    if 'self' in controls or 'af' in controls:x['self']=d.self_value
+    if 'protocol' in controls and d.koch_only.nunique()>1:x['protocol']=d.koch_only
+    if 'unit' in controls and d.plant_unit.nunique()>1:x['unit']=d.plant_unit
+    if 'fam' in controls:x=x.join(pd.get_dummies(d.family,prefix='family',drop_first=True,dtype=float))
+    sd=x.std(ddof=0)
+    if sd.le(1e-10).any() or (not np.isfinite(sd).all()):return None
+    z=(x-x.mean())/sd
+    if 'moderation' in controls:z['red_by_af']=z[metric]*z['self']
+    return v66.design(*z.to_numpy().T)
+
+def fit(d,C,metric,controls,ys,bee_null=None):
+    n=len(d);g=d.genus.nunique();X=design(d,metric,controls)
+    if 'af' in controls and (n<20 or g<10):return dict(status='insufficient_measured_AF_support',species=n,genera=g,families=int(d.family.nunique()))
+    if n<12 or g<6:return dict(status='insufficient_taxa',species=n,genera=g)
+    if 'disp' in controls and (d.disp.nunique()<2 or d.disp.value_counts().min()<2):return dict(status='dispersal_balance',species=n,genera=g)
+    if 'dist' in controls and d.distance.nunique()<2:return dict(status='distance_balance',species=n,genera=g)
+    if 'af' in controls and d.self_value.nunique()<4:return dict(status='continuous_af_balance',species=n,genera=g)
+    if 'self' in controls and (d.self_value.nunique()<2 or d.self_value.value_counts().min()<3):return dict(status='selfing_balance',species=n,genera=g)
+    if X is None or n-X.shape[1]<8 or np.linalg.matrix_rank(X)<X.shape[1] or np.linalg.cond(X)>30:return dict(status='rank_or_df',species=n,genera=g)
+    out=dict(status='fit',species=n,genera=g,models={})
+    for l in [0,.5,.9]:
+        f=v66.pgls(ys,X,C,l);out['models'][str(l)]={'beta':float(f['b'][1]),'ci95':[float(f['lo'][1]),float(f['hi'][1])]}
+    if 'moderation' in controls:
+        for l in [0,.5,.9]:
+            f0=v66.pgls(ys,X,C,l);out['models'][str(l)]['red_by_af']={'beta':float(f0['b'][-1]),'ci95':[float(f0['lo'][-1]),float(f0['hi'][-1])]}
+    f=v66.pgls(ys,X,C,.5)
+    if 'af' in controls:
+        # AF coefficient position before optional protocol/unit and moderation.
+        af_i=3+('dist' in controls)+((d.disp.nunique()-1) if 'disp' in controls else 0)
+        for l in [0,.5,.9]:
+            ff=v66.pgls(ys,X,C,l);out['models'][str(l)]['af_main']={'beta':float(ff['b'][af_i]),'ci95':[float(ff['lo'][af_i]),float(ff['hi'][af_i])]}
+        reduced=design(d,metric,[k for k in controls if k not in ['af','protocol','unit','moderation']])
+        if reduced is not None and np.linalg.matrix_rank(reduced)==reduced.shape[1]:
+            z=v66.pgls(ys,reduced,C,.5);out['same_sample_dispersal_adjusted_no_AF']={'beta':float(z['b'][1]),'ci95':[float(z['lo'][1]),float(z['hi'][1])]}
+        out['AF_distinct_values']=int(d.self_value.nunique())
+        out['AF_range']=[float(d.self_value.min()),float(d.self_value.max())]
+        if 'protocol' in controls:out['supplemented_only_species']=int(d.koch_only.sum())
+    base=v66.pgls(ys,X[:,:2],C,.5);out['same_sample_unadjusted']={'beta':float(base['b'][1]),'ci95':[float(base['lo'][1]),float(base['hi'][1])]}
+    loo=[];loo_mod=[]
+    for a in sorted(d.genus.unique()):
+        m=d.genus.ne(a).to_numpy()
+        if m.sum()<=X.shape[1] or np.linalg.matrix_rank(X[m])!=X.shape[1]:continue
+        ff=v66.pgls(ys[m],X[m],C[np.ix_(m,m)],.5)
+        loo.append(float(ff['b'][1]))
+        if 'moderation' in controls:loo_mod.append(float(ff['b'][-1]))
+    out['genus_loo_n']=len(loo);out['genus_loo_range']=[min(loo),max(loo)] if loo else None
+    if loo_mod:
+        out['moderation_genus_loo_range']=[min(loo_mod),max(loo_mod)]
+        if len(loo_mod)==g:
+            z=np.array(loo_mod);se=float(np.sqrt((g-1)/g*np.sum((z-z.mean())**2)))
+            out['moderation_genus_jackknife_ci95']=[float(f['b'][-1]-t.ppf(.975,g-1)*se),float(f['b'][-1]+t.ppf(.975,g-1)*se)]
+    if len(loo)==g:
+        z=np.array(loo);se=float(np.sqrt((g-1)/g*np.sum((z-z.mean())**2)))
+        out['genus_jackknife_ci95']=[float(f['b'][1]-t.ppf(.975,g-1)*se),float(f['b'][1]+t.ppf(.975,g-1)*se)]
+    if bee_null is not None and metric=='red' and 'moderation' not in controls:
+        # Keep observed scale, controls and same taxa under the phylogenetic size null.
+        Xw=np.linalg.solve(f['L'],X);yw=np.linalg.solve(f['L'],ys)
+        base=Xw[:,[0,*range(2,X.shape[1])]]
+        ry=yw-base@np.linalg.lstsq(base,yw,rcond=None)[0]
+        nz=(bee_null-d.red.mean())/d.red.std(ddof=0)
+        nw=np.linalg.solve(f['L'],nz)
+        rn=nw-base@np.linalg.lstsq(base,nw,rcond=None)[0]
+        den=(rn*rn).sum(0);valid=den>1e-9
+        co=(rn[:,valid].T@ry)/den[valid]
+        out['bee_null_valid']=int(valid.sum());out['bee_null_p']=float((1+np.sum(np.abs(co)>=abs(f['b'][1])))/(1+len(co))) if len(co)==bee_null.shape[1] else None
+    return out
+
+def v87_source_traits(a,mapping):
+    values={};audit={}
+    if not a.raz.exists():
+        import io,zipfile,requests
+        try:
+            z=requests.get('https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5095580/supplementaryFiles',timeout=(15,90));z.raise_for_status()
+            b=zipfile.ZipFile(io.BytesIO(z.content)).read('ncomms13313-s2.xlsx')
+            if hashlib.sha256(b).hexdigest()=='cb17009ae65c4f6cb2d28b21239714782600d0904effa77c5635249d28e62fc0':a.raz.write_bytes(b)
+        except Exception as e:audit['raz_fallback']={'status':'unavailable','error':str(e)[:200]}
+    if a.raz.exists():
+        digest=hashlib.sha256(a.raz.read_bytes()).hexdigest()
+        assert digest=='cb17009ae65c4f6cb2d28b21239714782600d0904effa77c5635249d28e62fc0'
+        r=pd.read_excel(a.raz,sheet_name='Razanajatovo_etal_data')
+        assert len(r)==1890
+        r['acc']=v67.norm(r.Species.astype(str).str.replace('_',' ',regex=False)).map(mapping)
+        for k,col in [('af_fs','Autofertility_index_FS'),('af_sfl','Autofertility_index_SFL')]:
+            r['v']=pd.to_numeric(r[col],errors='coerce')
+            q=r[r.acc.notna()&r.v.ge(0)&np.isfinite(r.v)]
+            # Equal study weight, then median. Do not convert ratio to binary or mix assay endpoints.
+            q=q.groupby(['acc','Data_source'],dropna=False).v.median().groupby('acc').median()
+            values[k]=q;audit[k]={'species':len(q),'source_sha256':digest,'endpoint':col}
+    else:audit['raz']={'status':'download_unavailable'}
+    if a.floraveg.exists():
+        digest=hashlib.sha256(a.floraveg.read_bytes()).hexdigest()
+        # Verified exact header from run 51940839052; never mix natural 1-6 and anthropogenic 7.
+        assert digest=='738d29a998e14eaf9bf19c5a8d92fbdcd7ba1aa36b1baf4893881faf2105955c'
+        sh='Final';col='Taxon';dc='Dispersal distance class (1-6)'
+        x=pd.read_excel(a.floraveg,sheet_name=sh,header=0,usecols=[col,dc])
+        z=pd.DataFrame({'acc':v67.norm(x[col]).map(mapping),'v':pd.to_numeric(x[dc],errors='coerce')})
+        # Conservative: exact integer 1-6 only; subcodes such as 4.1 are left missing.
+        n_raw=int(z.v.notna().sum())
+        fractional=int((z.v.notna()&~z.v.isin(range(1,7))).sum())
+        z=z[z.v.isin(range(1,7))&z.acc.notna()].drop_duplicates()
+        q=z[~z.acc.duplicated(keep=False)].set_index('acc').v
+        assert len(q)>1000
+        values['distance']=q
+        audit['distance']={'species':len(q),'source_sha256':digest,'sheet':sh,'name_column':col,'distance_column':dc,'raw_numeric_rows':n_raw,'noninteger_or_out_of_range_rows_excluded':fractional,'classes':q.value_counts().to_dict()}
+
+    else:audit['distance']={'status':'download_unavailable'}
+    if a.pc.exists():
+        digest=hashlib.sha256(a.pc.read_bytes()).hexdigest()
+        assert digest=='38ffb9b6438e8e0f683c0f1504ff500c59603b641dcf6936e4e29f232bc66e6a'
+        pc=pd.read_csv(a.pc,encoding='latin1',low_memory=False)
+        assert len(pc)==1528
+        pc['acc']=v67.norm(pc['genus.species'].astype(str).str.replace('_',' ',regex=False)).map(mapping)
+        pc['v']=pd.to_numeric(pc['pc.comb.r'],errors='coerce')
+        q=pc[pc.acc.notna()&pc.v.between(0,1)&pc.study.notna()].groupby(['acc','study']).v.median().groupby('acc').median()
+        values['pc']=q;audit['pc']={'species':len(q),'source_sha256':digest,'endpoint':'reported PC, exclusion vs open; different from AF'}
+    else:audit['pc']={'status':'download_unavailable'}
+    # Independent published post-2015 bagging experiments, as treatment means.
+    # Preserve the reproductive unit; do not interpret seed/capsule or seed/fruit as seeds/flower.
+    # All denominators are OPEN supplemented, not strict AF.
+    tab=pd.DataFrame([
+      ('Anthriscus sylvestris',37.4,9.69,'flower','10.1002/ece3.6884','Table 3'),
+      ('Dactylorhiza maculata',235.,0.,'flower','10.1002/ece3.6884','Table 3'),
+      ('Dianthus superbus',17.7,1.93,'flower','10.1002/ece3.6884','Table 3'),
+      ('Geranium sylvaticum',.273,0.,'flower','10.1002/ece3.6884','Table 3'),
+      ('Menyanthes trifoliata',3.98,.73,'flower','10.1002/ece3.6884','Table 3'),
+      ('Ranunculus acris',11.2,.414,'flower','10.1002/ece3.6884','Table 3'),
+      ('Silene suecica',36.,3.22,'flower','10.1002/ece3.6884','Table 3'),
+      ('Vaccinium vitis-idaea',1.19,0.,'flower','10.1002/ece3.6884','Table 3'),
+      ('Campanula serrata',70.83,0.,'flower','10.1093/aobpla/ply068','Table 1'),
+      ('Cirsium erisithales',41.75,12.2,'flower','10.1093/aobpla/ply068','Table 1'),
+      ('Dianthus carthusianorum',37.5,14.83,'plant','10.1093/aobpla/ply068','Table 1'),
+      ('Helianthemum nummularium',13.5,4.1,'plant','10.1093/aobpla/ply068','Table 1'),
+      ('Hypericum perforatum',153.5,24.62,'plant','10.1093/aobpla/ply068','Table 1'),
+      ('Lotus corniculatus',2.67,0.,'fruit','10.1093/aobpla/ply068','Table 1'),
+      ('Scabiosa columbaria',45.44,41.67,'flower','10.1093/aobpla/ply068','Table 1'),
+      ('Sonchus arvensis',68.5,16.4,'plant','10.1093/aobpla/ply068','Table 1'),
+      ('Trollius europaeus',165.,0.,'flower','10.1093/aobpla/ply068','Table 1'),
+      ('Dianthus carthusianorum',28.78,3.80,'capsule','10.1002/ece3.8501','Appendix 2'),
+      ('Scabiosa ochroleuca',28.61,3.98,'head','10.1002/ece3.8501','Appendix 2')],
+      columns=['name','supplement','bagged','unit','doi','locator'])
+    tab['acc']=v67.norm(tab.name).map(mapping)
+    tab['ratio']=tab.bagged/tab.supplement
+    assert (tab.supplement>0).all() and (tab.bagged>=0).all()
+    # Unit-specific aggregation at species level, equal study weight.
+    x=tab[tab.acc.notna()]
+    for unit in ['flower','plant','fruit','capsule','head']:
+        v=x[x.unit.eq(unit)].groupby(['acc','doi']).ratio.median().groupby('acc').median()
+        values['extra_'+unit]=v
+    km=values['extra_flower']
+    strict=values.get('af_sfl',pd.Series(dtype=float))
+    values['koch_seed']=km # legacy coverage key; expanded to both flower-based post-2015 sources
+    values['af_seed_extended']=strict.combine_first(km)
+    values['koch_only']=pd.Series(values['af_seed_extended'].index.isin(km.index.difference(strict.index)).astype(float),index=values['af_seed_extended'].index)
+    # Total seed output relative to supplementation, flower and whole plant only.
+    # Keep conditional seeds per fruit/capsule/head as separate coverage; not merged.
+    whole=values['extra_plant']
+    values['open_supp_total']=km.combine_first(whole)
+    values['plant_unit']=pd.Series(values['open_supp_total'].index.isin(whole.index.difference(km.index)).astype(float),index=values['open_supp_total'].index)
+    audit['targeted_experimental']={'rows':len(tab),'mapped_species':int(x.acc.nunique()),'sources':tab.groupby(['doi','unit']).size().to_dict().__str__(),'unmapped':tab.loc[tab.acc.isna(),'name'].tolist(),'records':tab.drop(columns=['acc']).to_dict('records')}
+    audit['seed_extended']={'species':len(values['af_seed_extended']),'new_to_strict':len(km.index.difference(strict.index)),'rule':'strict AF preserved; post-2015 flower-level B/S fills only missing species; include protocol indicator when both present; sensitivity only'}
+    return values,audit
+
+def source_traits(a,mapping):
+    values,audit=v87_source_traits(a,mapping)
+    # Bartos et al 2020 DOI 10.1111/plb.13049 Table 2, p125.
+    # A = unmanipulated in mesh cages before flowering; G = hand geitonogamy;
+    # O = hand outcross from another population. Means include zero seed output.
+    # Only target FD taxa transcribed; no flowerhead rows or unverified synonyms.
+    tab=pd.DataFrame([
+      ('Campanula patula',1.5,46.33,209.17,False),
+      ('Hypericum maculatum',2.22,65.73,237.,False),
+      ('Lysimachia vulgaris',2.92,9.92,38.5,False),
+      ('Potentilla erecta',.08,.92,6.75,False),
+      ('Ranunculus acris',.64,1.27,17.55,True),
+      ('Trifolium pratense',.1,.09,.82,False),
+      ('Veronica chamaedrys',0.,.64,10.46,False),
+      ('Ajuga reptans',0.,3.,3.5,False),
+      ('Glechoma hederacea',0.,3.58,3.17,False),
+      ('Lychnis flos-cuculi',2.08,82.08,99.46,False),
+      ('Stellaria graminea',0.,2.4,3.3,False),
+      ('Filipendula ulmaria',3.64,4.64,5.,False),
+      ('Trifolium repens',2.4,.8,1.2,False),
+      ('Prunella vulgaris',1.44,2.1,3.56,False),
+      ('Ranunculus repens',4.,8.89,23.58,False)
+    ],columns=['name','A','G','O','known_apomixis'])
+    tab['acc']=v67.norm(tab.name).map(mapping)
+    assert tab.O.gt(0).all() and tab.A.ge(0).all() and tab.G.ge(0).all()
+    tab['ratio']=tab.A/tab.O
+    valid=tab[tab.acc.notna()&~tab.known_apomixis].copy()
+    assert not valid.acc.duplicated().any()
+    meadow=valid.set_index('acc').ratio
+    # No fruit in the spontaneous exclusion treatment and positive output
+    # after manual crossing: ratio exactly zero for both total seeds/flower and FS.
+    # Abdusalam et al 2021 DOI 10.1016/j.pld.2021.04.001, section 3.5 Fig 7.
+    ger=mapping.get('geranium pratense')
+    zero=pd.Series({ger:0.},dtype=float) if ger else pd.Series(dtype=float)
+    new=meadow.combine_first(zero)
+    strict=values.get('af_sfl',pd.Series(dtype=float))
+    fs=values.get('af_fs',pd.Series(dtype=float))
+    # Preserve legacy same endpoint, fill gaps only. Alternate source-priority
+    # for species shared by the older compilation and the new targeted study.
+    values['new_measured_sfl']=new
+    values['af_sfl_v88']=strict.combine_first(new)
+    values['af_sfl_new_priority']=new.combine_first(strict)
+    values['af_fs_v88']=fs.combine_first(zero)
+    values['af_sfl_v88_apo']=values['af_sfl_v88'].combine_first(tab[tab.acc.notna()&tab.known_apomixis].set_index('acc').ratio)
+    # Strict seed/flower + independent open supplemental seed/flower only.
+    # A protocol indicator distinguishes B/S from A/O, not pooled endpoints.
+    openf=values['extra_flower']
+    values['af_seed_v88_sensitivity']=values['af_sfl_v88'].combine_first(openf)
+    values['koch_only_v88']=pd.Series(values['af_seed_v88_sensitivity'].index.isin(openf.index.difference(values['af_sfl_v88'].index)).astype(float),index=values['af_seed_v88_sensitivity'].index)
+    audit['bartos_2020']={'doi':'10.1111/plb.13049','locator':'Table 2 p125, Methods p121-122','records':tab.astype(object).where(tab.notna(),None).to_dict('records'),'admitted_species':len(meadow),'known_apomixis_excluded':['Ranunculus acris'],'caveat':'apomixis not experimentally excluded; all ratios of rounded published treatment means; >1 retained; not realized selfing rate'}
+    audit['abdusalam_2021']={'doi':'10.1016/j.pld.2021.04.001','locator':'Results 3.5, Figure 7','species':'Geranium pratense','ratio':0.,'reason':'zero fruit in automatic self treatment; positive outcross fruit and seeds; no denominator imputed'}
+    audit['v88_strict_seed']={'n':len(values['af_sfl_v88']),'new_to_strict':len(new.index.difference(strict.index)),'overlap':len(new.index.intersection(strict.index))}
+    return values,audit
+
+def main():
+    p=argparse.ArgumentParser()
+    for key in ['native','geography','islands','dispersal','selfing','tree','wcvp','fd','output','raz','floraveg','baseline','pc']:p.add_argument('--'+key,type=Path,required=True)
+    a=p.parse_args();a.output.mkdir(parents=True,exist_ok=True)
+    w=pyreadr.read_r(str(a.wcvp/'wcvp_names.rda'));mapping=v67.registry(w[next(iter(w))]);del w
+    j,ja=v67.reconcile(pd.read_csv(a.dispersal,low_memory=False),'Accepted_Name','Seed_Dispersal_Category',mapping,{'Hydrochory','Zoochory','Autochory','Anemochory'})
+    traits,extra_audit=source_traits(a,mapping)
+    audit={'dispersal':ja,**extra_audit}
+    if a.selfing.exists():
+        ledger=pd.read_csv(a.selfing,dtype=str)
+        # This is the source-derived direct ledger; never infer from genus.
+        required={'accepted_species','trait_name','normalized_value','resolution_status','selected_quality'}
+        assert required<=set(ledger),list(ledger.columns)
+        l=ledger[ledger.resolution_status.eq('resolved')&ledger.selected_quality.str.lower().isin(['high','medium'])].copy()
+        audit['selfing_ledger']={'rows':len(ledger),'resolved_high_medium':len(l),'schema':'resolved direct cells, single-state only'}
+        print('SELFING_LEDGER',audit['selfing_ledger'],flush=True)
+        for key,axis,states in [('auto','autonomous_selfing_capacity',{'autonomous':1.,'delayed':1.,'absent':0.}),('sc','self_incompatibility',{'SC':1.,'SI':0.}),('mating','mating_system',{'predominantly_selfing':1.,'obligate_selfing':1.,'predominantly_outcrossing':0.})]:
+            q=l[l.trait_name.eq(axis)].copy();q['v']=q.normalized_value.map(states)
+            z,log=v67.reconcile(q,'accepted_species','v',mapping,{0.,1.})
+            traits[key]=z.set_index('accepted_species').v;audit[key]=log
+    fd=pd.read_csv(a.fd/'FD_SPECIES.csv');nn=pd.read_csv(a.fd/'FD_NULL.csv')
+    fd['acc']=v67.norm(fd.plant).map(mapping);nn['acc']=v67.norm(nn.plant).map(mapping)
+    # Drop conflicting/collapsed source names rather than average taxonomic ambiguities.
+    fd=fd[fd.acc.notna()];dup=fd[fd['mode'].eq('all')].acc.value_counts();fd=fd[fd.acc.isin(dup[dup==1].index)]
+    nn=nn[nn.acc.isin(fd.acc)]
+    prim=fd[fd['mode'].eq('all')].set_index('acc')
+    base=pd.read_csv(a.baseline/'FD_SPECIES.csv');base['acc']=v67.norm(base.plant).map(mapping)
+    base=base[base['mode'].eq('all')&base.acc.notna()];base=base[~base.acc.duplicated(keep=False)]
+    fixed=set(base.loc[base.webs.ge(3)&base.sources.ge(2),'acc'])
+    admitted=prim[prim.webs.ge(3)&prim.sources.ge(2)&prim.index.isin(fixed)]
+    alln=pd.read_pickle(a.native);alln=alln[alln.origin_status.eq('native')].dropna(subset=['acc','wfam'])
+    alln=alln.drop_duplicates(['island_id','acc'])
+    N=alln.groupby('island_id').acc.nunique()
+    geo=pd.read_csv(a.islands,usecols=['island_id','analysis_regime','spatial_block','area_km2','island_latitude','island_longitude']).drop_duplicates('island_id').set_index('island_id')
+    geo=geo.join(pd.read_csv(a.geography,usecols=['island_id','distance_to_continent_km']+v65.PCS).drop_duplicates('island_id').set_index('island_id'),how='inner').dropna().join(N.rename('N'))
+    geo=geo[geo.analysis_regime.eq('northern_midlatitude')&geo.N.ge(50)&geo.area_km2.gt(0)&geo.distance_to_continent_km.ge(0)].copy()
+    geo=geo.join(alln[['island_id','l3']].drop_duplicates().set_index('island_id'),how='inner')
+    geo['li']=np.log10(1+geo.distance_to_continent_km);geo['la']=np.log10(geo.area_km2);geo['ln']=np.log10(geo.N)
+    C0=pd.read_csv(a.tree,index_col=0)
+    assert list(C0.index)==list(C0.columns)
+    tx=pd.DataFrame({'raw':C0.index});tx['acc']=v67.norm(tx.raw).map(mapping)
+    tx=tx[tx.acc.notna()&~tx.acc.duplicated(keep=False)].set_index('acc')
+    C0=C0.loc[tx.raw,tx.raw].copy();C0.index=tx.index;C0.columns=tx.index
+    # Same FD name and exact source tree tip, then WCVP accepted-name normalization.
+    matches=set(C0.index);fmap=v67.unique_map(alln,'acc','wfam')
+    out={'source_audit':audit,'fd_species':len(prim),'fd_admitted':len(admitted),'panels':{}}
+    for panel in ['europe','north_midlatitude']:
+        h=geo.copy()
+        if panel=='europe':h=h[h.island_latitude.between(35,60)&h.island_longitude.between(-30,45)].copy()
+        reg=h.groupby('l3').li.agg(['size','nunique']);h=h[h.l3.isin(reg[(reg['size']>=5)&(reg['nunique']>=2)].index)].copy()
+        if len(h):h['li']=(h.li-h.li.mean())/h.li.std(ddof=0)
+        o=alln[alln.island_id.isin(h.index)]
+        co=o.groupby('acc').island_id.nunique()
+        overlap=prim.index.intersection(co.index);ad=admitted.index.intersection(co.index)
+        data=[];pools={}
+        for p in ad:
+            q=o[o.acc.eq(p)];hh=h[h.l3.isin(q.l3.unique())];yy=hh.index.isin(q.island_id)
+            slope=stage1(hh,yy)
+            if not np.isfinite(slope):continue
+            pools[p]=(hh,np.asarray(yy))
+            data.append({'acc':p,'score':slope,'records':len(q),'genus':p.split()[0]})
+        d=pd.DataFrame(data,columns=['acc','score','records','genus']).set_index('acc')
+        d['family']=d.index.map(fmap);d['symmetry']=d.index.map(prim.symmetry)
+        d['disp']=d.index.map(j.set_index('Accepted_Name').Seed_Dispersal_Category)
+        for k,v in traits.items():d[k]=d.index.map(v)
+        for k in ['new_measured_sfl','af_sfl_v88','af_sfl_new_priority','af_fs_v88','af_sfl_v88_apo','af_seed_v88_sensitivity','koch_only_v88','auto','sc','mating','af_fs','af_sfl','distance','pc','koch_seed','af_seed_extended','koch_only','extra_flower','extra_plant','extra_fruit','extra_capsule','extra_head','open_supp_total','plant_unit']:
+            if k not in d:d[k]=np.nan
+        d['tree']=d.index.isin(matches)
+        gap=d[d.tree][['new_measured_sfl','af_sfl_v88','af_sfl_new_priority','af_fs_v88','af_sfl_v88_apo','af_seed_v88_sensitivity','koch_only_v88','disp','auto','sc','mating','distance','af_fs','af_sfl','pc','extra_flower','extra_plant','extra_fruit','extra_capsule','extra_head','open_supp_total','af_seed_extended']].notna()
+        # Only published FD plant names and coverage flags, never island occurrence data or trait values.
+        gap.to_csv(a.output/('FD_COVERAGE_'+panel+'.csv'))
+        pp=dict(islands=len(h),blocks=h.spatial_block.nunique(),regions=h.l3.nunique(),recorded_native_species=o.acc.nunique(),exact_fd_overlap=len(overlap),admitted_overlap=len(ad),eligible_scores=len(d),tree=int(d.tree.sum()),tree_dispersal=int((d.tree&d.disp.notna()).sum()),tree_auto=int((d.tree&d.auto.notna()).sum()),tree_dispersal_auto=int((d.tree&d.disp.notna()&d.auto.notna()).sum()),tree_dispersal_sc=int((d.tree&d.disp.notna()&d.sc.notna()).sum()),tree_dispersal_mating=int((d.tree&d.disp.notna()&d.mating.notna()).sum()),tree_distance=int((d.tree&d.distance.notna()).sum()),tree_af_fs=int((d.tree&d.af_fs.notna()).sum()),tree_distance_af_fs=int((d.tree&d.distance.notna()&d.af_fs.notna()).sum()),tree_distance_auto=int((d.tree&d.distance.notna()&d.auto.notna()).sum()),tree_distance_af_sfl=int((d.tree&d.distance.notna()&d.af_sfl.notna()).sum()),tree_pc=int((d.tree&d.pc.notna()).sum()),tree_distance_pc=int((d.tree&d.distance.notna()&d.pc.notna()).sum()),tree_families=int(d.loc[d.tree,'family'].nunique()),models={})
+        for k in ['new_measured_sfl','af_sfl_v88','af_sfl_new_priority','af_fs_v88','af_sfl_v88_apo','af_seed_v88_sensitivity','koch_only_v88','koch_seed','af_seed_extended','extra_flower','extra_plant','extra_fruit','extra_capsule','extra_head','open_supp_total']:
+            pp['tree_'+k]=int((d.tree&d[k].notna()).sum());pp['tree_distance_'+k]=int((d.tree&d.distance.notna()&d[k].notna()).sum())
+        pp['tree_distance_supplemented_only']=int((d.tree&d.distance.notna()&d.koch_only.eq(1)).sum())
+        # Public FD taxon-level support exported only as counts; no island occurrence or selfing rows.
+        for mode in ['all','noBombus','no4']:
+            tab=fd[fd['mode'].eq(mode)].set_index('acc')
+            nd=nn[nn['mode'].eq(mode)].set_index('acc')
+            q=d[d.tree].join(tab[['red','red5','anyred','extra_uncovered','large_exposure','nbee']]).sort_index()
+            for label,ctrl,axis in [
+                ('distance',['rich','dist'],None),
+                ('distance_mode',['rich','dist','disp'],None),
+                ('distance_af_fs',['rich','dist','af'],'af_fs'),
+                ('distance_af_sfl',['rich','dist','af'],'af_sfl'),
+                ('distance_mode_af_fs',['rich','dist','disp','af'],'af_fs'),
+                ('distance_mode_af_sfl',['rich','dist','disp','af'],'af_sfl'),
+                ('distance_af_fs_moderation',['rich','dist','af','moderation'],'af_fs'),
+                ('distance_af_sfl_moderation',['rich','dist','af','moderation'],'af_sfl'),
+                ('v88_strict_seed',['rich','dist','af'],'af_sfl_v88'),
+                ('v88_strict_seed_mode',['rich','dist','disp','af'],'af_sfl_v88'),
+                ('v88_strict_seed_buffer',['rich','dist','af','moderation'],'af_sfl_v88'),
+                ('v88_strict_seed_mode_buffer',['rich','dist','disp','af','moderation'],'af_sfl_v88'),
+                ('v88_new_priority_buffer',['rich','dist','af','moderation'],'af_sfl_new_priority'),
+                ('v88_apo_sensitivity',['rich','dist','af','moderation'],'af_sfl_v88_apo'),
+                ('v88_fruit_buffer',['rich','dist','af','moderation'],'af_fs_v88'),
+                ('v88_protocol_buffer',['rich','dist','af','protocol','moderation'],'af_seed_v88_sensitivity'),
+                ('v88_protocol_mode_buffer',['rich','dist','disp','af','protocol','moderation'],'af_seed_v88_sensitivity'),
+                ('distance_seed_extended_sensitivity',['rich','dist','af','protocol'],'af_seed_extended'),
+                ('distance_mode_seed_extended_sensitivity',['rich','dist','disp','af','protocol'],'af_seed_extended'),
+                ('distance_open_supp_flower_audit',['rich','dist','af'],'koch_seed'),
+                ('distance_open_supp_total_sensitivity',['rich','dist','af','unit'],'open_supp_total'),
+                ('distance_pc_separate',['rich','dist','af'],'pc'),
+                ('distance_auto_categorical_separate',['rich','dist','self'],'auto')]:
+                x=q.copy();x['self_value']=x[axis] if axis else 0.
+                if axis=='af_seed_v88_sensitivity':x['koch_only']=x.koch_only_v88
+                need=['red','score']+(['nbee'] if ctrl else [])+(['disp'] if 'disp' in ctrl else [])+(['distance'] if 'dist' in ctrl else [])+(['self_value'] if axis else [])
+                x=x.dropna(subset=need)
+                if label=='distance_family':
+                    x=x[x.family.notna()];x=x[x.family.isin(x.family.value_counts()[lambda v:v>=3].index)]
+                if label=='distance_bilateral':x=x[x.symmetry.eq(1)]
+                if label=='distance_nonbilateral':x=x[x.symmetry.eq(0)]
+                C=C0.loc[x.index,x.index].to_numpy(float) if len(x) else np.zeros((0,0))
+                for metric in ['red']:
+                    y=x.score.to_numpy();null=nd.loc[x.index].filter(regex='^n[0-9]+$').to_numpy(float) if len(x) else None
+                    r=fit(x,C,metric,ctrl,y,null)
+                    if r['status']=='fit' and ('af' in ctrl or label=='distance') and metric=='red':
+                        # Delete each spatial block from stage one, holding all stage-two taxa fixed.
+                        b=sorted(set().union(*(set(pools[p][0].spatial_block) for p in x.index)))
+                        X=design(x,metric,ctrl);z=[]
+                        for block in b:
+                            slopes=[]
+                            for p in x.index:
+                                hh,yy=pools[p];m=hh.spatial_block.ne(block).to_numpy()
+                                slopes.append(stage1(hh[m],yy[m]))
+                            if np.isfinite(slopes).all():z.append(float(v66.pgls(np.array(slopes),X,C,.5)['b'][-1 if 'moderation' in ctrl else 1]))
+                        r['block_loo_n']=len(z);r['block_loo_total']=len(b)
+                        r['block_loo_range']=[min(z),max(z)] if z else None
+                        if len(z)==len(b) and len(b)>1:
+                            zz=np.array(z);se=np.sqrt((len(b)-1)/len(b)*np.sum((zz-zz.mean())**2));center=r['models']['0.5']['red_by_af']['beta'] if 'moderation' in ctrl else r['models']['0.5']['beta']
+                            r['block_moderation_jackknife_ci95' if 'moderation' in ctrl else 'block_jackknife_ci95']=[float(center-t.ppf(.975,len(b)-1)*se),float(center+t.ppf(.975,len(b)-1)*se)]
+                    pp['models'][mode+'/'+label+'/'+metric]=r
+        out['panels'][panel]=pp
+        print('PANEL',panel,json.dumps({k:v for k,v in pp.items() if k!='models'}),flush=True)
+    (a.output/'DECISION.json').write_text(json.dumps(out,indent=2,allow_nan=False))
+    print(json.dumps(out,allow_nan=False),flush=True)
+if __name__=='__main__':main()

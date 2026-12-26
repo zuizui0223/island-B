@@ -1,0 +1,14 @@
+# v88 — Targeted experimental reproductive assurance
+
+Preserve v83 fixed FD networks/species and WCVP/regional-pool outcome; do not change inference thresholds. v87 archival result must be read from its own Actions artifact, not inferred from a green setup step.
+
+Targeted literature, screened against v83 size_all northern midlatitude gap list:
+- Bartoš et al. (2020), doi:10.1111/plb.13049, Table 2 p125, Methods p121–122: 15 candidate target species; 14 admitted after known apomixis exclusion (R. acris; assay had no emasculation control). A/O ratio of seed counts per flower; geitonogamous G is not autonomous. Retain ratios >1 (e.g. T. repens). Lychnis flos-cuculi reconciled only by the fixed WCVP registry. No conversion of inflorescence counts. Source study used 46 species, not 46 overlap species.
+- Abdusalam et al. (2021), doi:10.1016/j.pld.2021.04.001, §3.5 Fig 7: Geranium pratense spontaneous treatment had zero fruit, crossed treatment positive. Exact zero AF for fruit and seeds/flower, no invented treatment mean.
+- Brys & Jacquemyn (2011), doi:10.1093/aob/mcr032: Centaurium erythraea exclusion vs supplemental SELF and percent ovules, not a strict cross-based SFL ratio; hold for separate endpoint.
+- Prunella vulgaris studies include Qu & Widrlechner (2011), PMC3138140, cross treatment promoted by honeybees, rather than hand-cross; 2022 doi source https://academic.oup.com/jpe/article/15/1/39/6304387 contains multiple populations/morphs, not yet extracted. Do not replace the verified meadow value.
+- Malva sylvestris 2014 Indian J Horticulture 71:295–297: anthesis bagging and seeds per fruit, hold separate from pre-anthesis complete seed/flower index.
+
+v83 fixed coverage shows 15 candidate accepted names, each with dispersal distance and no strict SFL data at the earlier frozen audit, including Geranium and the Lychnis/Silene synonym subject to exact WCVP mapping. Actual v88 overlap is reported by Actions. Keep v87 source and outcome untouched.
+
+Analysis: legacy strict data first, only missing filled; new-source priority and known-apomixis sensitivity, FS separate, open-supplemented flower-output sensitivity only with protocol indicator. Main effect of AF and red×AF on species isolation slope (equivalent to isolation×red×AF at second-stage interpretation); plant PGLS lambda 0/.5/.9, same-sample comparisons, genus and spatial-block deletion for moderation, visitor Bombus/no4 exclusions. Negative red×AF is hypothesized if higher selfing buffers the benefit of redundancy; positive AF main effect is consistent with reproductive assurance. These are associations with recorded regional occurrence, not experimental island colonization or seed fitness. Full gate ≥20 species and ≥10 genera, residual df≥8, full rank and balance; inadequate sample is a support stop, not zero effect. No categorical self-compatibility substitution. No manuscript changes.

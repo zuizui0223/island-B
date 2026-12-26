@@ -1,0 +1,90 @@
+name: B v88 targeted measured autofertility and all-family isolation interaction
+on:
+  push:
+    branches: [analysis/b-temperate-fd-joint-v80]
+    paths: ['.github/workflows/b-allfamily-af-v88.yml','analysis/b_allfamily_af_v88/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 statsmodels==0.14.6 pyreadr shapely biopython==1.86 requests pyproj lxml openpyxl pyshp
+      - run: python -m py_compile analysis/b_allfamily_af_v88/*.py
+      - name: Restore fixed v83 FD aggregate from successful stage
+        uses: actions/download-artifact@v4
+        with:
+          name: B-v83-FD-only-aggregates
+          run-id: 51952844655
+          github-token: ${{ github.token }}
+          path: /tmp/b83/fd
+      - run: test -s /tmp/b83/fd/FD_SUPPORT.json && test -s /tmp/b83/fd/FD_PLANT_COV.csv
+      - name: Retrieve pinned public inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/b83/wcvp/data /tmp/b83/wgsrpd/geojson /tmp/b83/results
+          dl() {
+            echo "Downloading $1 -> $2"
+            if curl --fail --location --retry 6 --retry-all-errors --retry-max-time 180 --connect-timeout 20 --max-time 180 --silent --show-error "$1" -o "$2.tmp"; then
+              mv "$2.tmp" "$2"; return 0
+            fi
+            rm -f "$2.tmp"
+            if [[ "$1" == https://raw.githubusercontent.com/* ]]; then
+              local p="${1#https://raw.githubusercontent.com/}" owner repo ref file
+              IFS=/ read -r owner repo ref file <<< "$p"
+              echo "Retrying pinned GitHub blob via github.com raw endpoint: $owner/$repo/$ref/$file"
+              if curl --fail --location --retry 3 --retry-all-errors --retry-max-time 90 --connect-timeout 20 --max-time 180 --silent --show-error "https://github.com/$owner/$repo/raw/$ref/$file" -o "$2.tmp"; then
+                mv "$2.tmp" "$2"; return 0
+              fi
+              rm -f "$2.tmp"
+            fi
+            return 1
+          }
+          b=https://raw.githubusercontent.com/zuizui0223/island/bdf7e2e4dd188463d5c90d32d863edcdc9c3154e
+          dl "$b/data/v2/staging/gbif/collected/island_species_occurrences.csv.gz" /tmp/b83/occ.csv.gz
+          dl "$b/data/v2/staging/traits/direct_llm_pilot/20260807_wfo_round2_context_gated_integrated/resolved_direct_species_trait.csv.gz" /tmp/b83/self.csv.gz
+          echo "8ce794b55c9b0fc8ce9f9a4d9bd0ecb81bd99b2ce905361ae14e48e7503efc6d  /tmp/b83/self.csv.gz" | sha256sum -c -
+          dl "$b/results/geography_20260924/corrected_geography_covariates.csv" /tmp/b83/geo.csv
+          dl "$b/results/floral_space_20261106/direct/island_metrics.csv" /tmp/b83/islands.csv
+          b=https://raw.githubusercontent.com/matildabrown/rWCVPdata/c0c0be70f7b27afcf59a253d0a374e102bee293d/data
+          dl "$b/wcvp_names.rda" /tmp/b83/wcvp/data/wcvp_names.rda
+          dl "$b/wcvp_distributions.rda" /tmp/b83/wcvp/data/wcvp_distributions.rda
+          dl https://raw.githubusercontent.com/tdwg/wgsrpd/52da7828aba9d461dd133c27b3bd7a4407161f54/geojson/level3.geojson /tmp/b83/wgsrpd/geojson/level3.geojson
+          dl https://raw.githubusercontent.com/jinlu01/Seed_dispersal_mode/1735259680abfdc6dfe71959ab77dfb85949ffe1/SeedData.csv /tmp/b83/dispersal.csv
+          dl https://api.figshare.com/v2/file/download/28041726 /tmp/b83/pc.csv || rm -f /tmp/b83/pc.csv
+          if test -f /tmp/b83/pc.csv && ! echo "38ffb9b6438e8e0f683c0f1504ff500c59603b641dcf6936e4e29f232bc66e6a  /tmp/b83/pc.csv" | sha256sum -c -; then rm -f /tmp/b83/pc.csv; fi
+          dl https://files.ibot.cas.cz/cevs/downloads/floraveg/Lososova_et_al_2023_Dispersal_version2_2024-06-14.xlsx /tmp/b83/floraveg.xlsx || rm -f /tmp/b83/floraveg.xlsx
+          if test -f /tmp/b83/floraveg.xlsx && ! echo "738d29a998e14eaf9bf19c5a8d92fbdcd7ba1aa36b1baf4893881faf2105955c  /tmp/b83/floraveg.xlsx" | sha256sum -c -; then rm -f /tmp/b83/floraveg.xlsx; fi
+          find /tmp/b83 -type f ! -path '*/results/*' -exec sha256sum {} + | sort > /tmp/b83/results/INPUT_SHA256.txt
+      - name: Recover experimental AF and audit new sources
+        run: |
+          python -u analysis/b_allfamily_af_v87/recover.py /tmp/b83 /tmp/b83/results
+          if test -f /tmp/b83/raz.xlsx; then sha256sum /tmp/b83/raz.xlsx >> /tmp/b83/results/INPUT_SHA256.txt; fi
+      - name: Rebuild WCVP regional native records
+        run: |
+          python analysis/b_legume_nodulation_v59/native.py --wcvp /tmp/b83/wcvp --wgsrpd /tmp/b83/wgsrpd --occurrence /tmp/b83/occ.csv.gz --islands /tmp/b83/islands.csv --pickle /tmp/b83/native.pkl --status /tmp/b83/status.csv
+      - name: Fit temperate regional occurrence interaction or report support stop
+        run: |
+          cp /tmp/b83/fd/FD_SUPPORT.json /tmp/b83/results/
+          for panel in size_all size_measured joint_measured; do
+            python -u analysis/b_allfamily_af_v88/run.py --native /tmp/b83/native.pkl --geography /tmp/b83/geo.csv --islands /tmp/b83/islands.csv --tree /tmp/b83/fd/FD_PLANT_COV.csv --pc /tmp/b83/pc.csv --dispersal /tmp/b83/dispersal.csv --selfing /tmp/b83/self.csv.gz --raz /tmp/b83/raz.xlsx --floraveg /tmp/b83/floraveg.xlsx --wcvp /tmp/b83/wcvp/data --fd /tmp/b83/fd/$panel --baseline /tmp/b83/fd/size_all --output /tmp/b83/results/$panel
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: B-v88-targeted-AF-results
+          path: /tmp/b83/results/
+          if-no-files-found: warn
