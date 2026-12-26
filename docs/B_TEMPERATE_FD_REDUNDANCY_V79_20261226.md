@@ -1,0 +1,14 @@
+# v79 outcome — temperate FD redundancy bridge (2026-12-26)
+Successful run [51925948696](https://github.com/zuizui0223/island-B/actions/runs/51925948696), tested commit 39d71f9c4d5578f0cedef221464a676064e7382c; artifact 17903064119 independently downloaded, SHA256 4229ba67475ef11ba3c9fb90e53dd0e6820c8b0eda5f302aea3bfaf6a52bc36c. Earlier run 51925480422 failed at direct-ledger schema; repaired according to actual documented resolved-cell schema, unchanged thresholds. Synthetic first-stage GLS and gate fixtures passed, source pins passed.
+- 39 exact mapped FD species, 20 admitted (>=3 webs and >=2 source groups). Europe 440 islands/13 spatial blocks/18 WGSRPD regions, 455 recorded Fabaceae species, 35 exact FD overlaps, 20 admitted, 20 eligible incidence slopes, 15 tree-matched in 9 genera. Northern midlatitude 1274 islands/67 blocks/48 regions, 36 exact overlaps, also 20 admitted and 15 matched (same taxon count). 
+- Tree + dispersal 15, but category balance fails; tree+dispersal+direct autonomous selfing 5, SC 8, mating system 4. All full models fail support gate; no inference adjusted for both dispersal and reproductive capacity. Source ledger 48,570 resolved high/medium direct cells; 935 mapped autonomous capacity, 3521 SC/SI, 147 strict mating-system values; taxon harmonization does not imply assay equivalence. 
+- Primary coefficient = probability-of-record slope per SD log isolation, per SD cross-genus redundancy; plant PGLS lambda .5, exploratory, nominal CI. 
+| Domain | Mode | Base beta [95% CI] | Bee null p | Richness-adjusted beta [95% CI] |
+|---|---|---|---:|---|
+| Europe | all | -.02000 [-.04509,.00508] | .220 | -.01752 [-.04517,.01013] |
+| Europe | noBombus | -.01489 [-.04079,.01101] | .595 | -.00664 [-.03677,.02349] |
+| Europe | no4 | -.01101 [-.03828,.01626] | .475 | -.00960 [-.04927,.03008] |
+| North midlat | all | -.01405 [-.03351,.00541] | .205 | -.01471 [-.03641,.00700] |
+| North midlat | noBombus | -.00837 [-.02865,.01191] | .645 | -.00406 [-.02836,.02025] |
+| North midlat | no4 | -.00882 [-.02955,.01191] | .370 | -.00644 [-.03654,.02367] |
+All base genus omission coefficients negative but jackknife intervals encompass zero; Europe block deletion only 12/13 valid, North 31/32, so no full spatial jackknife interval. lambda .9 all base estimates negative nominal CI excludes zero, not robust across lambda, bee null or richness adjustment. Wider tolerance .5 all/noBombus negative, no4 Europe near zero; extra uncovered metric not clear in any panel. Direction opposite positive buffering prediction, not evidence of reverse effect. No direct effective-pollination or establishment claim. Next outcome-blind priority: direct reproductive and dispersal measurement coverage for exact FD plants, expand source-balanced temperate networks and size+mouthpart metrics, then repeat full model on fixed complete roster. No FD or manuscript/main edit.
