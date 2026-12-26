@@ -1,0 +1,14 @@
+kind,panel,outcome,islands,blocks,estimate,lower,upper,level
+mean,all,e_world,522,83,-1.4497,-2.5645,-0.335,0.95
+mean,all,e_intro,522,83,-0.6034,-1.2917,0.0849,0.95
+mean,<=30 km,e_world,323,46,-1.0307,-2.1471,0.0858,0.95
+mean,<=30 km,e_intro,323,46,-0.4237,-1.0157,0.1683,0.95
+mean,>1000 km,e_world,28,14,-7.1993,-16.5317,2.133,0.95
+mean,>1000 km,e_intro,28,14,-2.7304,-11.1398,5.6789,0.95
+mean,tropical,e_world,76,31,-4.9812,-8.5674,-1.3949,0.95
+mean,tropical,e_intro,76,31,-2.7435,-5.654,0.1669,0.95
+mean,north,e_world,398,43,-0.7568,-1.8028,0.2892,0.95
+mean,north,e_intro,398,43,-0.3264,-0.8615,0.2088,0.95
+mean,agree on distance,e_world,515,82,-1.3361,-2.3995,-0.2726,0.95
+mean,agree on distance,e_intro,515,82,-0.5276,-1.1979,0.1427,0.95
+slope,"gain, distance agrees",gain,1506,153,0.859,-3.3793,5.0973,0.95
