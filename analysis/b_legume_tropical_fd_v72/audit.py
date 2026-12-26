@@ -105,3 +105,40 @@ v['preliminary_genus_gate']=v.webs.ge(5)&v.sources.ge(3)&v.species.ge(2)
 v.to_csv(o/'ATLANTIC_GENUS_SUPPORT.csv',index=False)
 print('PRELIMINARY_GENUS_SUPPORT\n'+v.to_string(index=False),flush=True)
 print('STOP: no island response or exposure model; primary methods, source independence, accepted plant taxa and bilateral labels remain to verify.',flush=True)
+
+# Annual/site-level audit: do not count seasonal campaigns at the same site as independent.
+# Direct flower observations only, with captures explicitly tied to primary flower-visitor survey.
+allowed={'focal plant observation','focal plant observation - active search','plant focal observation','direct observation','visitation rate','number of visits','focal plant','focal plant and focal animal'}
+capture={'animal individual caught','animals individuals caught','active search (net)','active search'}
+# Moreira 2015 primary methods confirm captured insects were encountered on flowers.
+moreira_token='moreira, e. f., d. boscolo, and b. f. viana. 2015.'
+method=norm(a.sampling_method_of_data_collection)
+itype=norm(a.data_interaction_type)
+a['direct_certain']=(method.isin(allowed)|(a.source.str.startswith(moreira_token,na=False)&method.isin(capture)))&itype.isin({'binary','quantitative'})
+# Exclude entire source-site if any bee-linked record has unverified sampling method.
+rr=[];pp=[]
+for (source,site),q in a.groupby(['source','site'],dropna=False):
+    if not q.target.any() or pd.isna(source) or pd.isna(site) or not str(source).strip() or not str(site).strip():continue
+    coords=q[['lat','lon']].drop_duplicates()
+    geo=bool(q.mainland_tropical.all() and len(coords)==1)
+    v=set(q.bee);k=v&set(full.index)
+    n=len(v);m=len(k);cover=m/max(n,1);nt=q.plant.nunique()
+    direct=bool(q.direct_certain.all())
+    gate=bool(geo and direct and m>=5 and cover>=.7 and nt>=5)
+    prim=bool(str(source).startswith(moreira_token))
+    rr.append(dict(source=source,site=site,campaigns=q.campaign.nunique(dropna=False),latitude=coords.lat.iloc[0],longitude=coords.lon.iloc[0],mainland_tropical=geo,direct_method=direct,bee_taxa=n,itd_matched=m,coverage=cover,plant_taxa=nt,preliminary_site_gate=gate,primary_method_verified=prim,primary_reference= '10.1371/journal.pone.0123628' if prim else '',target_genera='|'.join(sorted(set(norm(q[q.target].plant_genera))))))
+    for plant,h in q[q.target].groupby('plant'):
+        vis=set(h.bee);known=vis&k
+        f=bool(gate and len(known)/len(vis)>=.7 and any(i.split()[0] not in removed for i in known))
+        pp.append(dict(source=source,site=site,plant=plant,genus=plant.split()[0],bee_taxa=len(vis),itd_matched=len(known),coverage=len(known)/len(vis),preliminary_plant_gate=f,primary_method_verified=prim))
+sr=pd.DataFrame(rr);sp=pd.DataFrame(pp)
+sr.to_csv(o/'ATLANTIC_POOLED_SITE_SUPPORT.csv',index=False);sp.to_csv(o/'ATLANTIC_POOLED_PLANT_SUPPORT.csv',index=False)
+good=sr[sr.preliminary_site_gate];gp=sp[sp.preliminary_plant_gate].copy()
+print('POOLED_COUNTS',dict(candidate_sites=len(sr),tropical_mainland=int(sr.mainland_tropical.sum()),direct_tropical=int((sr.mainland_tropical&sr.direct_method).sum()),preliminary_site_pass=len(good),primary_method_pass=int(good.primary_method_verified.sum()),preliminary_plant_pass=len(gp)),flush=True)
+print('POOLED_SITE_PASS\n'+good.to_string(index=False),flush=True)
+print('AOKI_POOLED\n'+sr[sr.source.str.startswith('aoki, c.',na=False)].to_string(index=False),flush=True)
+gp['web']=gp.source+'|'+gp.site
+gv=gp.groupby('genus').agg(webs=('web','nunique'),sources=('source','nunique'),species=('plant','nunique')).reset_index()
+gv['preliminary_genus_gate']=gv.webs.ge(5)&gv.sources.ge(3)&gv.species.ge(2)
+gv.to_csv(o/'ATLANTIC_POOLED_GENUS_SUPPORT.csv',index=False)
+print('POOLED_GENUS_SUPPORT\n'+gv.to_string(index=False),flush=True)
