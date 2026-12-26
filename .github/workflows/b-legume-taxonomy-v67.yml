@@ -1,0 +1,70 @@
+name: B v67 WCVP synonym and marine/freshwater support
+on:
+  push:
+    branches: [analysis/b-legume-taxonomy-v67]
+    paths: ['analysis/b_legume_taxonomy_v67/**','.github/workflows/b-legume-taxonomy-v67.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 statsmodels==0.14.6 pyreadr shapely biopython==1.86
+      - run: python analysis/b_legume_taxonomy_v67/test.py
+      - name: Retrieve pinned public inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/b67/wcvp/data /tmp/b67/wgsrpd/geojson /tmp/b67/results
+          dl() { curl --fail --location --retry 3 --silent --show-error "$1" -o "$2"; }
+          b=https://raw.githubusercontent.com/zuizui0223/island/bdf7e2e4dd188463d5c90d32d863edcdc9c3154e
+          dl "$b/data/v2/staging/gbif/collected/island_species_occurrences.csv.gz" /tmp/b67/occ.csv.gz
+          dl "$b/data/v2/external/traits/wang_2023_symmetry/wang_2023_species_symmetry_snapshot.csv.gz" /tmp/b67/sym.csv.gz
+          dl "$b/results/geography_20260924/corrected_geography_covariates.csv" /tmp/b67/geo.csv
+          dl "$b/results/floral_space_20261106/direct/island_metrics.csv" /tmp/b67/islands.csv
+          b=https://raw.githubusercontent.com/matildabrown/rWCVPdata/c0c0be70f7b27afcf59a253d0a374e102bee293d/data
+          dl "$b/wcvp_names.rda" /tmp/b67/wcvp/data/wcvp_names.rda
+          dl "$b/wcvp_distributions.rda" /tmp/b67/wcvp/data/wcvp_distributions.rda
+          dl https://raw.githubusercontent.com/tdwg/wgsrpd/52da7828aba9d461dd133c27b3bd7a4407161f54/geojson/level3.geojson /tmp/b67/wgsrpd/geojson/level3.geojson
+          dl https://raw.githubusercontent.com/jinlu01/Seed_dispersal_mode/1735259680abfdc6dfe71959ab77dfb85949ffe1/SeedData.csv /tmp/b67/dispersal.csv
+          dl https://raw.githubusercontent.com/lmcai/Papilionoideae_phylogenomics/1831a831e71a1e52fd4744ec0cdc36dc039ec13a/3_Timetree/treePL_matK/legume_matK.BEAST_treePL.tre /tmp/b67/tree.tre
+          test "$(git hash-object /tmp/b67/tree.tre)" = 3244b2a3283e7120d5516d57ff1dcf8baf371081
+          find /tmp/b67 -type f ! -path '*/results/*' -exec sha256sum {} + | sort > /tmp/b67/results/INPUT_SHA256.txt
+      - name: Retrieve independent EuDiS version 1
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --connect-timeout 15 --max-time 60 --fail --location --retry 1 --silent --show-error https://api.figshare.com/v2/articles/22251028/versions/1 -o /tmp/b67/eudis_meta.json
+          python - <<'PY2'
+          import json
+          d=json.load(open('/tmp/b67/eudis_meta.json'))
+          f=[f for f in d['files'] if f['name'].lower().endswith('.csv')]
+          assert len(f)==1, [x['name'] for x in d['files']]
+          open('/tmp/b67/eudis_url','w').write(f[0]['downloadUrl'])
+          PY2
+          curl --connect-timeout 15 --max-time 90 --fail --location --retry 1 --silent --show-error "$(cat /tmp/b67/eudis_url)" -o /tmp/b67/eudis.tmp
+          mv /tmp/b67/eudis.tmp /tmp/b67/eudis.csv
+          sha256sum /tmp/b67/eudis.csv >> /tmp/b67/results/INPUT_SHA256.txt
+      - name: Rebuild WCVP regional native records
+        run: |
+          python analysis/b_legume_nodulation_v59/native.py --wcvp /tmp/b67/wcvp --wgsrpd /tmp/b67/wgsrpd --occurrence /tmp/b67/occ.csv.gz --islands /tmp/b67/islands.csv --pickle /tmp/b67/native.pkl --status /tmp/b67/status.csv
+      - name: Execute frozen harmonization and independent support checks
+        run: |
+          python analysis/b_legume_taxonomy_v67/run.py --native /tmp/b67/native.pkl --geography /tmp/b67/geo.csv --islands /tmp/b67/islands.csv --symmetry /tmp/b67/sym.csv.gz --tree /tmp/b67/tree.tre --dispersal /tmp/b67/dispersal.csv --wcvp /tmp/b67/wcvp/data/wcvp_names.rda --eudis /tmp/b67/eudis.csv --output /tmp/b67/results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v67-aggregate-results
+          path: /tmp/b67/results/
+          if-no-files-found: error
