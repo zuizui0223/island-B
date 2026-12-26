@@ -68,6 +68,15 @@ def main():
     z['genus']=z.index.str.split().str[0]
     z['hydro']=z.index.map(jm).map({'Hydrochory':1.,'Zoochory':0.,'Autochory':0.,'Anemochory':0.})
     z['float']=z.index.map(fm)
+    # Post-run diagnostic only: count every gate before dropping anything, not outcome values.
+    is_tree=z.index.isin(matches)
+    diag=z.assign(tree_matched=is_tree,hydro_known=z.hydro.notna(),float_known=z['float'].notna()).groupby('genus').agg(eligible_species=('score','size'),tree_species=('tree_matched','sum'),hydro_known=('hydro_known','sum'),float_known=('float_known','sum'))
+    diag.to_csv(a.output/'TROPICAL_GENUS_COVERAGE.csv')
+    fda=fd[fd['mode'].eq('all')].copy()
+    fda=fda.join(diag,on='accepted_genus')
+    print('FD_OVERLAP_STAGES\n'+fda[['genus','accepted_genus','admitted','eligible_species','tree_species','hydro_known','float_known']].to_string(index=False),flush=True)
+    fda[['genus','accepted_genus','admitted','eligible_species','tree_species','hydro_known','float_known']].to_csv(a.output/'FD_OVERLAP_STAGES.csv',index=False)
+    print('TROPICAL_TARGET_COVERAGE\n'+diag.sort_values(['tree_species','eligible_species'],ascending=False).head(25).to_string(),flush=True)
     z=z[z.index.isin(matches)]
     primary=fd[fd['mode'].eq('all')&fd.admitted].set_index('accepted_genus')
     z=z[z.genus.isin(primary.index)]
@@ -75,7 +84,7 @@ def main():
     print('GENUS_ROSTER',len(primary),'overlap',z.genus.nunique(),'species',len(z),flush=True)
     # Geography proxy queried for source-matched genera only, without seeing outcomes.
     try:
-        cs=coast.run(z.index,a.land,a.wgs,a.wcvp)
+        cs=coast.run(z.index,a.land,a.wgs,a.wcvp) if len(z) else pd.DataFrame(columns=['species','status','coast25','coast50','coast100'])
     except Exception as e:
         print('COAST_SOURCE_BLOCKER',type(e).__name__,str(e)[:500],flush=True)
         cs=pd.DataFrame({'species':z.index,'status':'source_error','coast25':np.nan,'coast50':np.nan,'coast100':np.nan})
