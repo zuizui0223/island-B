@@ -1,0 +1,3 @@
+# v83 network coverage archive (2026-12-26)
+
+Run 51938248910 succeeded; tested commit 8a84efad0763882ade6e3f4162baf6474ac09e61. WOL nominal coverage is 22/26 FD-measured temperate focal species (Europe/north); local comparator admissible in 12/14 species, 5/7 with Bombus removed; samples differ. Only 4 species in either domain pass >=3 networks and >=2 nominal reference labels. Study independence and measured effectiveness are not established. Doré author metadata returned unsupported format in pyreadr despite correct Git blob. v84 uses native R and author source code to investigate explicit geographic keys, not to assign coordinates by guesswork. Neither manuscript nor main changed.

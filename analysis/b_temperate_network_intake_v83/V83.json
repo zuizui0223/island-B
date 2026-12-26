@@ -1,0 +1,341 @@
+{
+  "scope": "Coverage only. Independent original-study overlap unverified; Europe source bounds 35-60N/-30 to45E; northern source band 23.5-66.5N. Island rosters from temperate FD v79; no island result fit.",
+  "domains": {
+    "europe": {
+      "islands": 440,
+      "roster_species": 455,
+      "flow": {
+        "all_networks": 330,
+        "pollination_networks": 179,
+        "domain_pollination_networks_with_reference": 14,
+        "domain_positive_edges": 6942,
+        "exact_botanical_bee_edges": 1799,
+        "exact_networks": 14,
+        "role_label_pairs": [
+          {
+            "plant_role": "plant",
+            "bee_role": "pollinator",
+            "rows": 1799
+          }
+        ]
+      },
+      "coverage": {
+        "temperate_roster": {
+          "counts": {
+            "plants": 25,
+            "genera": 13,
+            "bees": 45,
+            "pairs": 102,
+            "reference_labels": 10,
+            "reference_site_labels": 13
+          },
+          "units_with_3_observed_bees": 16,
+          "trait_panels": {
+            "FD_female_worker": {
+              "counts": {
+                "plants": 22,
+                "genera": 13,
+                "bees": 28,
+                "pairs": 78,
+                "reference_labels": 9,
+                "reference_site_labels": 12
+              },
+              "local_all": {
+                "flow": {
+                  "focal_plant_site_units": 44,
+                  "eligible": 12,
+                  "no_other_flower_background": 0,
+                  "insufficient_focal_measured": 30,
+                  "insufficient_background_measured": 2,
+                  "insufficient_trait_coverage": 0
+                },
+                "eligible_species": 12,
+                "eligible_reference_sites": 4,
+                "metric_summary": {
+                  "log2_size_shift": {
+                    "species_median": 0.2828984686268631,
+                    "species_mean": 0.30418331224458856
+                  },
+                  "upper_excess": {
+                    "species_median": 0.10595238095238094,
+                    "species_mean": 0.22096151924919047
+                  },
+                  "upper_share": {
+                    "species_median": 0.38095238095238093,
+                    "species_mean": 0.4801587301587302
+                  },
+                  "all_partners_above": {
+                    "species_median": 0,
+                    "species_mean": 0.25
+                  },
+                  "log2_size_span": {
+                    "species_median": 0.8604187197064623,
+                    "species_mean": 0.7809880082151922
+                  }
+                },
+                "shape_counts": {
+                  "unresolved": 12
+                }
+              },
+              "local_noBombus": {
+                "flow": {
+                  "focal_plant_site_units": 21,
+                  "eligible": 5,
+                  "no_other_flower_background": 0,
+                  "insufficient_focal_measured": 16,
+                  "insufficient_background_measured": 0,
+                  "insufficient_trait_coverage": 0
+                },
+                "eligible_species": 5,
+                "eligible_reference_sites": 1,
+                "metric_summary": {
+                  "log2_size_shift": {
+                    "species_median": 0.6052927449827068,
+                    "species_mean": 0.495172818276048
+                  },
+                  "upper_excess": {
+                    "species_median": 0.7569444444444444,
+                    "species_mean": 0.5902777777777777
+                  },
+                  "upper_share": {
+                    "species_median": 1,
+                    "species_mean": 0.8333333333333333
+                  },
+                  "all_partners_above": {
+                    "species_median": 1,
+                    "species_mean": 0.6
+                  },
+                  "log2_size_span": {
+                    "species_median": 0.42998784074481544,
+                    "species_mean": 0.545052714611054
+                  }
+                },
+                "shape_counts": {
+                  "unresolved": 5
+                }
+              }
+            },
+            "BBTD_worker_or_female": {
+              "counts": {
+                "plants": 0,
+                "genera": 0,
+                "bees": 0,
+                "pairs": 0,
+                "reference_labels": 0,
+                "reference_site_labels": 0
+              },
+              "local_all": {
+                "flow": {
+                  "focal_plant_site_units": 44,
+                  "eligible": 0,
+                  "no_other_flower_background": 0,
+                  "insufficient_focal_measured": 44,
+                  "insufficient_background_measured": 0,
+                  "insufficient_trait_coverage": 0
+                },
+                "eligible_species": 0,
+                "eligible_reference_sites": 0,
+                "metric_summary": {},
+                "shape_counts": {}
+              },
+              "local_noBombus": {
+                "flow": {
+                  "focal_plant_site_units": 21,
+                  "eligible": 0,
+                  "no_other_flower_background": 0,
+                  "insufficient_focal_measured": 21,
+                  "insufficient_background_measured": 0,
+                  "insufficient_trait_coverage": 0
+                },
+                "eligible_species": 0,
+                "eligible_reference_sites": 0,
+                "metric_summary": {},
+                "shape_counts": {}
+              }
+            }
+          }
+        }
+      },
+      "nominal_genus_and_source_support": {
+        "FD_female_worker": {
+          "species_3_networks_2_reference_labels": 4,
+          "genera": 13
+        },
+        "BBTD_worker_or_female": {
+          "species_3_networks_2_reference_labels": 0,
+          "genera": 0
+        }
+      }
+    },
+    "north_midlatitude": {
+      "islands": 1274,
+      "roster_species": 1073,
+      "flow": {
+        "all_networks": 330,
+        "pollination_networks": 179,
+        "domain_pollination_networks_with_reference": 33,
+        "domain_positive_edges": 31191,
+        "exact_botanical_bee_edges": 5375,
+        "exact_networks": 33,
+        "role_label_pairs": [
+          {
+            "plant_role": "plant",
+            "bee_role": "pollinator",
+            "rows": 5375
+          }
+        ]
+      },
+      "coverage": {
+        "temperate_roster": {
+          "counts": {
+            "plants": 61,
+            "genera": 33,
+            "bees": 129,
+            "pairs": 266,
+            "reference_labels": 19,
+            "reference_site_labels": 23
+          },
+          "units_with_3_observed_bees": 45,
+          "trait_panels": {
+            "FD_female_worker": {
+              "counts": {
+                "plants": 26,
+                "genera": 14,
+                "bees": 35,
+                "pairs": 91,
+                "reference_labels": 13,
+                "reference_site_labels": 17
+              },
+              "local_all": {
+                "flow": {
+                  "focal_plant_site_units": 88,
+                  "eligible": 14,
+                  "no_other_flower_background": 0,
+                  "insufficient_focal_measured": 72,
+                  "insufficient_background_measured": 2,
+                  "insufficient_trait_coverage": 0
+                },
+                "eligible_species": 14,
+                "eligible_reference_sites": 6,
+                "metric_summary": {
+                  "log2_size_shift": {
+                    "species_median": 0.28683667627928844,
+                    "species_mean": 0.3045472337002536
+                  },
+                  "upper_excess": {
+                    "species_median": 0.061111111111111116,
+                    "species_mean": 0.19574479427708388
+                  },
+                  "upper_share": {
+                    "species_median": 0.3333333333333333,
+                    "species_mean": 0.4496598639455782
+                  },
+                  "all_partners_above": {
+                    "species_median": 0,
+                    "species_mean": 0.21428571428571427
+                  },
+                  "log2_size_span": {
+                    "species_median": 0.7814960725891132,
+                    "species_mean": 0.7589097345470052
+                  }
+                },
+                "shape_counts": {
+                  "unresolved": 14
+                }
+              },
+              "local_noBombus": {
+                "flow": {
+                  "focal_plant_site_units": 63,
+                  "eligible": 7,
+                  "no_other_flower_background": 0,
+                  "insufficient_focal_measured": 56,
+                  "insufficient_background_measured": 0,
+                  "insufficient_trait_coverage": 0
+                },
+                "eligible_species": 7,
+                "eligible_reference_sites": 3,
+                "metric_summary": {
+                  "log2_size_shift": {
+                    "species_median": 0.3998240385749343,
+                    "species_mean": 0.44133223089267526
+                  },
+                  "upper_excess": {
+                    "species_median": 0.42361111111111105,
+                    "species_mean": 0.43432539682539684
+                  },
+                  "upper_share": {
+                    "species_median": 0.6666666666666666,
+                    "species_mean": 0.6714285714285715
+                  },
+                  "all_partners_above": {
+                    "species_median": 0,
+                    "species_mean": 0.42857142857142855
+                  },
+                  "log2_size_span": {
+                    "species_median": 0.46682004138139027,
+                    "species_mean": 0.5683062511615765
+                  }
+                },
+                "shape_counts": {
+                  "unresolved": 7
+                }
+              }
+            },
+            "BBTD_worker_or_female": {
+              "counts": {
+                "plants": 0,
+                "genera": 0,
+                "bees": 0,
+                "pairs": 0,
+                "reference_labels": 0,
+                "reference_site_labels": 0
+              },
+              "local_all": {
+                "flow": {
+                  "focal_plant_site_units": 88,
+                  "eligible": 0,
+                  "no_other_flower_background": 0,
+                  "insufficient_focal_measured": 88,
+                  "insufficient_background_measured": 0,
+                  "insufficient_trait_coverage": 0
+                },
+                "eligible_species": 0,
+                "eligible_reference_sites": 0,
+                "metric_summary": {},
+                "shape_counts": {}
+              },
+              "local_noBombus": {
+                "flow": {
+                  "focal_plant_site_units": 63,
+                  "eligible": 0,
+                  "no_other_flower_background": 0,
+                  "insufficient_focal_measured": 63,
+                  "insufficient_background_measured": 0,
+                  "insufficient_trait_coverage": 0
+                },
+                "eligible_species": 0,
+                "eligible_reference_sites": 0,
+                "metric_summary": {},
+                "shape_counts": {}
+              }
+            }
+          }
+        }
+      },
+      "nominal_genus_and_source_support": {
+        "FD_female_worker": {
+          "species_3_networks_2_reference_labels": 4,
+          "genera": 14
+        },
+        "BBTD_worker_or_female": {
+          "species_3_networks_2_reference_labels": 0,
+          "genera": 0
+        }
+      }
+    }
+  },
+  "dore_meta": {
+    "status": "blocked",
+    "error": "Invalid file, or file has unsupported features"
+  }
+}

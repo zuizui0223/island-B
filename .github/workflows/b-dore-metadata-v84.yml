@@ -1,0 +1,37 @@
+name: B v84 native R Dore metadata audit
+on:
+  push:
+    branches: [analysis/b-dore-metadata-v84]
+    paths: ['analysis/b_dore_metadata_v84/**','.github/workflows/b-dore-metadata-v84.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: r-lib/actions/setup-r@v2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Verify and read author RData
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          curl --fail --location --retry 3 --silent --show-error https://raw.githubusercontent.com/MaelDore/Pollination_networks/e87fb80d59ae66041977e70a035155d8c2ae6dc3/Data/Filtered_Datasets/aggreg.webs_full.RData -o /tmp/dore.RData
+          test "$(git hash-object /tmp/dore.RData)" = 21148eddc3c632557440091e4eb82fcf57fd7490
+          Rscript analysis/b_dore_metadata_v84/inspect.R /tmp/dore.RData | tee out/RData_schema.txt
+      - name: Locate author code connecting metadata with aggregate IDs
+        run: python analysis/b_dore_metadata_v84/author.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: B-v84-dore-metadata-evidence
+          path: out/
+          if-no-files-found: error
