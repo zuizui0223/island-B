@@ -1,0 +1,60 @@
+name: B v69 measured Fabaceae functional continuity
+on:
+  push:
+    branches: [analysis/b-fabaceae-functional-continuity-v69]
+    paths: ['analysis/b_fabaceae_continuity_v69/**','.github/workflows/b69-continuity.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 statsmodels==0.14.6 pyreadr shapely
+      - uses: actions/checkout@v4
+        with:
+          repository: zuizui0223/fd
+          ref: fae87922711321ac3e9eaff66fc7540c6d363191
+          path: fd_external
+          persist-credentials: false
+      - name: Retrieve pinned public inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/b65/wcvp/data /tmp/b65/wgsrpd/geojson /tmp/b65/results
+          dl() { curl --fail --location --retry 3 --silent --show-error "$1" -o "$2"; }
+          b=https://raw.githubusercontent.com/zuizui0223/island/bdf7e2e4dd188463d5c90d32d863edcdc9c3154e
+          dl "$b/data/v2/staging/gbif/collected/island_species_occurrences.csv.gz" /tmp/b65/occ.csv.gz
+          dl "$b/data/v2/external/traits/wang_2023_symmetry/wang_2023_species_symmetry_snapshot.csv.gz" /tmp/b65/sym.csv.gz
+          dl "$b/results/geography_20260924/corrected_geography_covariates.csv" /tmp/b65/geo.csv
+          dl "$b/results/floral_space_20261106/direct/island_metrics.csv" /tmp/b65/islands.csv
+          dl "$b/data/v2/staging/traits/direct_llm_pilot/20260807_europe_pmc_reproduction_integrated/resolved_direct_species_trait.csv.gz" /tmp/b65/traits.csv.gz
+          b=https://raw.githubusercontent.com/matildabrown/rWCVPdata/c0c0be70f7b27afcf59a253d0a374e102bee293d/data
+          dl "$b/wcvp_names.rda" /tmp/b65/wcvp/data/wcvp_names.rda
+          dl "$b/wcvp_distributions.rda" /tmp/b65/wcvp/data/wcvp_distributions.rda
+          dl https://raw.githubusercontent.com/tdwg/wgsrpd/52da7828aba9d461dd133c27b3bd7a4407161f54/geojson/level3.geojson /tmp/b65/wgsrpd/geojson/level3.geojson
+          dl https://raw.githubusercontent.com/jinlu01/Seed_dispersal_mode/1735259680abfdc6dfe71959ab77dfb85949ffe1/SeedData.csv /tmp/b65/dispersal.csv
+          find /tmp/b65 -type f ! -path '*/results/*' -exec sha256sum {} + | sort > /tmp/b65/results/INPUT_SHA256.txt
+      - name: Rebuild WCVP regional native records
+        run: |
+          python analysis/b_legume_nodulation_v59/native.py --wcvp /tmp/b65/wcvp --wgsrpd /tmp/b65/wgsrpd --occurrence /tmp/b65/occ.csv.gz --islands /tmp/b65/islands.csv --pickle /tmp/b65/native.pkl --status /tmp/b65/status.csv
+      - name: Corrected coverage and conditional continuity models
+        run: |
+          python -m py_compile analysis/b_fabaceae_continuity_v69/run.py
+          python analysis/b_fabaceae_continuity_v69/run.py --self-test
+          python analysis/b_fabaceae_continuity_v69/run.py --fd fd_external --native /tmp/b65/native.pkl --islands /tmp/b65/islands.csv --geography /tmp/b65/geo.csv --out /tmp/b65/results/V69.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v69-measured-continuity
+          path: /tmp/b65/results/
+          if-no-files-found: error
