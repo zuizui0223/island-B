@@ -46,6 +46,12 @@ def read_eudis(path):
     d.columns=[re.sub('[^a-z0-9]+','_',str(c).strip().lower()).strip('_') for c in d.columns]
     req=['species_powo','thalassochorous','freshwater_hydrochorous','further_clarification_needed']
     if not set(req).issubset(d.columns):raise ValueError('EuDiS column mismatch: '+','.join(d.columns))
+    # Schema probe confirmed POWO entries include taxonomic author strings.
+    # Restrict to species binomials; exclude infraspecific taxa and hybrids.
+    s=d.species_powo.astype('string')
+    bad=s.str.contains(r'\\b(subsp|ssp|var|forma|f)\\.\\s|×|\\s[xX]\\s',regex=True,na=False)
+    d=d[~bad].copy()
+    d['species_powo']=d.species_powo.astype('string').str.extract(r'^\\s*([A-Z][a-zA-Z-]+\\s+[a-z][a-zA-Z-]+)\\b',expand=False)
     return d
 def main():
     p=argparse.ArgumentParser()

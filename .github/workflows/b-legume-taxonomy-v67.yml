@@ -59,7 +59,21 @@ jobs:
           sha256sum /tmp/b67/eudis.csv >> /tmp/b67/results/INPUT_SHA256.txt
       - name: Rebuild WCVP regional native records
         run: |
-          python analysis/b_legume_nodulation_v59/native.py --wcvp /tmp/b67/wcvp --wgsrpd /tmp/b67/wgsrpd --occurrence /tmp/b67/occ.csv.gz --islands /tmp/b67/islands.csv --pickle /tmp/b67/native.pkl --status /tmp/b67/status.csv
+          python - <<'PY2'
+          from pathlib import Path
+          import pandas as pd
+          t=pd.DataFrame({'plant_name_id':[1,1,2,2],'area_code_l3':['A','A','B','B'],'introduced':['0','1','0','0']})
+          g=['plant_name_id','area_code_l3']
+          a=t.groupby(g).introduced.agg(lambda x:float(x.astype(float).max()))
+          t['introduced']=t.introduced.astype(float)
+          pd.testing.assert_series_equal(a,t.groupby(g).introduced.max())
+          s=Path('analysis/b_legume_nodulation_v59/native.py').read_text()
+          old="k=d.groupby(['plant_name_id','area_code_l3']).introduced.agg(lambda x:float(x.astype(float).max())).rename('intro').reset_index()"
+          new="d['introduced']=d.introduced.astype(float);k=d.groupby(['plant_name_id','area_code_l3']).introduced.max().rename('intro').reset_index()"
+          assert s.count(old)==1
+          Path('/tmp/b67/native_fast.py').write_text(s.replace(old,new))
+          PY2
+          python /tmp/b67/native_fast.py --wcvp /tmp/b67/wcvp --wgsrpd /tmp/b67/wgsrpd --occurrence /tmp/b67/occ.csv.gz --islands /tmp/b67/islands.csv --pickle /tmp/b67/native.pkl --status /tmp/b67/status.csv
       - name: Execute frozen harmonization and independent support checks
         run: |
           python analysis/b_legume_taxonomy_v67/run.py --native /tmp/b67/native.pkl --geography /tmp/b67/geo.csv --islands /tmp/b67/islands.csv --symmetry /tmp/b67/sym.csv.gz --tree /tmp/b67/tree.tre --dispersal /tmp/b67/dispersal.csv --wcvp /tmp/b67/wcvp/data/wcvp_names.rda --eudis /tmp/b67/eudis.csv --output /tmp/b67/results
