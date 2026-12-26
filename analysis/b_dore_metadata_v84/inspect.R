@@ -2,7 +2,15 @@
 args <- commandArgs(trailingOnly=TRUE)
 stopifnot(length(args)==1)
 e <- new.env(parent=emptyenv())
-objs <- load(args[1], envir=e)
+format <- "workspace"
+objs <- tryCatch(load(args[1], envir=e), error=function(err) {
+  message("Workspace load rejected: ", conditionMessage(err))
+  x <- readRDS(args[1])
+  assign("serialized_object", x, envir=e)
+  format <<- "single_RDS"
+  "serialized_object"
+})
+cat("V84_FORMAT ",format,"\n",sep="")
 cat("V84_OBJECTS ", paste(objs,collapse=" | "), "\n", sep="")
 describe <- function(x, path, depth=0) {
   cat("V84_NODE ", path, " class=", paste(class(x),collapse=","), " length=", length(x), " dim=", paste(dim(x),collapse="x"), "\n",sep="")

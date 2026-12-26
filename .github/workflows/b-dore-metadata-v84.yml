@@ -28,6 +28,7 @@ jobs:
           test "$(git hash-object /tmp/dore.RData)" = 21148eddc3c632557440091e4eb82fcf57fd7490
           Rscript analysis/b_dore_metadata_v84/inspect.R /tmp/dore.RData | tee out/RData_schema.txt
       - name: Locate author code connecting metadata with aggregate IDs
+        if: always()
         run: python analysis/b_dore_metadata_v84/author.py
       - uses: actions/upload-artifact@v4
         if: always()
