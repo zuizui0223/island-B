@@ -52,7 +52,6 @@ a['genus']=a.plant.str.split().str[0]
 a['target']=a.genus.isin(priority)&norm(a['Taxo reso plant']).eq('species')
 a['raw_bee']=norm(a.Pollinator).fillna('unknown bee')
 # Only author suffixes after confirmed species names; morphotypes stay in denominator.
-a['candidate_name']=a.raw_bee.str.extract(r'^([a-z]+ [a-z-]+)(?:$| [A-Z]| \(| [a-z-]+,|\s+\d)',expand=False)
 # norm lowercases authors; explicit taxonomic resolution gates exact extraction. No synonym or genus imputation.
 a['candidate_name']=a.raw_bee.str.extract(r'^([a-z]+ [a-z-]+)(?:$| \(| [a-z-]+(?:,|\s+\d))',expand=False)
 a['exact']=norm(a['Taxo resol pollinator']).eq('species')&a.candidate_name.notna()&~a.candidate_name.str.contains(r'\b(?:sp|aff|cf|indet|unknown)\b',na=False)

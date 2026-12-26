@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install pandas==2.2.3 numpy==2.3.5 pyreadr
+      - run: pip install pandas==2.2.3 numpy==2.3.5 pyreadr shapely
       - name: Source-pinned archive and locality manifest
         run: |
           mkdir -p /tmp/b70global/results
@@ -31,9 +31,14 @@ jobs:
           test "$(git hash-object pollimetry_dataset.rdata)" = 51ae9e1467ab033043588166fcfc8d42d49b5462
           sha256sum pollimetry_dataset.rdata >> results/INPUT_SHA256.txt
           curl --fail --location --retry 2 --silent --show-error 'https://doi.pangaea.de/10.1594/PANGAEA.911390?format=textfile' -o kilimanjaro.tab
+          echo 'cc2770140b6480f25761e5bf8fe1720cda2b1783398243d46f28bb39e8bbac5b  kilimanjaro.tab' | sha256sum -c
           sha256sum kilimanjaro.tab >> results/INPUT_SHA256.txt
           cat results/INPUT_SHA256.txt
       - run: python -u analysis/b_legume_tropical_fd_v74/audit.py /tmp/b70global
+      - name: Supplement source discovery (not part of strict gate)
+        if: always()
+        run: |
+          python -u analysis/b_legume_tropical_fd_v74/trait_intake.py /tmp/b70global
       - uses: actions/upload-artifact@v4
         if: always()
         with:
