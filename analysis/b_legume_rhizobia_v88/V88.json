@@ -1,0 +1,240 @@
+{
+  "scope": "Root nodule isolation is observed association, not experimentally verified nitrogen fixation or functional substitution. No missing-as-negative and no genus imputation. No island fit without paired measured coverage.",
+  "roster_sizes": {
+    "tropical": 2882,
+    "north_midlatitude": 1073,
+    "europe": 455
+  },
+  "source_audit": {
+    "Oahu": {
+      "paper": "10.1371/journal.pone.0291250",
+      "sha256": "30385df5476e7226a0ec26c0be7575d3e7d2d350dca127d9103de7b588e36654",
+      "isolates": 55,
+      "source_hosts": 24,
+      "matched_hosts": 18,
+      "matched_host_strain_pairs": 27,
+      "strains": 10,
+      "observed_strain_count_per_host_distribution": {
+        "1": 11,
+        "2": 5,
+        "3": 2
+      },
+      "cohort_overlap": {
+        "tropical": {
+          "hosts": 15,
+          "joint_fd_hosts": 0,
+          "size_fd_hosts": 0
+        },
+        "north_midlatitude": {
+          "hosts": 6,
+          "joint_fd_hosts": 1,
+          "size_fd_hosts": 1
+        },
+        "europe": {
+          "hosts": 1,
+          "joint_fd_hosts": 1,
+          "size_fd_hosts": 1
+        }
+      },
+      "caution": "One island, heterogeneous isolate counts, positive records only; no inference of host specificity or true redundancy."
+    },
+    "GRIN_US": {
+      "status": "blocked",
+      "error": "403 Client Error: Forbidden for url: https://npgsweb.ars-grin.gov/gringlobal/taxon/nodulation"
+    },
+    "GRIN_AU": {
+      "status": "form_inspected",
+      "sha256": "025d86334116e56a4d5a2446a088f1b35211cb3b1d17da2d83f9ba646fa9b00b",
+      "forms": [
+        {
+          "method": "post",
+          "action": "./nodulation",
+          "fields": [
+            {
+              "tag": "button",
+              "name": null,
+              "id": "btnNavUpper",
+              "type": "button",
+              "value": null,
+              "options": []
+            },
+            {
+              "tag": "input",
+              "name": "ctl00$btnLogin",
+              "id": "btnLogin",
+              "type": "button",
+              "value": "Log in",
+              "options": []
+            },
+            {
+              "tag": "input",
+              "name": "ctl00$btnRegister",
+              "id": "btnRegister",
+              "type": "button",
+              "value": "New User",
+              "options": []
+            },
+            {
+              "tag": "button",
+              "name": null,
+              "id": "btnNavLower",
+              "type": "button",
+              "value": null,
+              "options": []
+            },
+            {
+              "tag": "input",
+              "name": "ctl00$MainContent$btnFamily",
+              "id": "MainContent_btnFamily",
+              "type": "submit",
+              "value": "Select by Family",
+              "options": []
+            },
+            {
+              "tag": "input",
+              "name": "ctl00$MainContent$btnGenus",
+              "id": "MainContent_btnGenus",
+              "type": "submit",
+              "value": "Select by Genus",
+              "options": []
+            },
+            {
+              "tag": "input",
+              "name": "ctl00$MainContent$cbpr",
+              "id": "MainContent_cbpr",
+              "type": "checkbox",
+              "value": null,
+              "options": []
+            },
+            {
+              "tag": "input",
+              "name": "ctl00$MainContent$cbnr",
+              "id": "MainContent_cbnr",
+              "type": "checkbox",
+              "value": null,
+              "options": []
+            },
+            {
+              "tag": "input",
+              "name": "ctl00$MainContent$cbps",
+              "id": "MainContent_cbps",
+              "type": "checkbox",
+              "value": null,
+              "options": []
+            },
+            {
+              "tag": "select",
+              "name": "ctl00$MainContent$lstFamily",
+              "id": "MainContent_lstFamily",
+              "type": null,
+              "value": null,
+              "options": [
+                {
+                  "value": "440",
+                  "label": "Fabaceae"
+                },
+                {
+                  "value": "1564",
+                  "label": "Fabaceae subfam. Caesalpinioideae"
+                },
+                {
+                  "value": "1532",
+                  "label": "Fabaceae subfam. Caesalpinioideae tr. Caesalpinieae"
+                },
+                {
+                  "value": "1565",
+                  "label": "Fabaceae subfam. Caesalpinioideae tr. Cassieae"
+                },
+                {
+                  "value": "1508",
+                  "label": "Fabaceae subfam. Caesalpinioideae tr. Cassieae subtr. Cassiinae"
+                }
+              ]
+            },
+            {
+              "tag": "input",
+              "name": "ctl00$MainContent$rstFamily",
+              "id": "MainContent_rstFamily",
+              "type": "submit",
+              "value": "Reset Families",
+              "options": []
+            },
+            {
+              "tag": "select",
+              "name": "ctl00$MainContent$ctrlCountries$lstCountry",
+              "id": "MainContent_ctrlCountries_lstCountry",
+              "type": null,
+              "value": null,
+              "options": []
+            },
+            {
+              "tag": "input",
+              "name": "ctl00$MainContent$rstCountries",
+              "id": "MainContent_rstCountries",
+              "type": "submit",
+              "value": "Reset Countries",
+              "options": []
+            },
+            {
+              "tag": "input",
+              "name": "ctl00$MainContent$btnSearch",
+              "id": "MainContent_btnSearch",
+              "type": "submit",
+              "value": "Search",
+              "options": []
+            },
+            {
+              "tag": "input",
+              "name": "ctl00$MainContent$btnExport",
+              "id": "MainContent_btnExport",
+              "type": "submit",
+              "value": "Export to Excel",
+              "options": []
+            },
+            {
+              "tag": "input",
+              "name": "ctl00$MainContent$btnClear",
+              "id": "MainContent_btnClear",
+              "type": "submit",
+              "value": "Clear All",
+              "options": []
+            }
+          ]
+        }
+      ]
+    },
+    "Afkhami": {
+      "status": "manifest",
+      "title": "Data from: Symbioses with nitrogen-fixing bacteria: nodulation and phylogenetic data across legume genera",
+      "links": {
+        "self": {
+          "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.625tn"
+        },
+        "stash:versions": {
+          "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.625tn/versions"
+        },
+        "stash:version": {
+          "href": "/api/v2/versions/3687"
+        },
+        "stash:download": {
+          "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.625tn/download"
+        },
+        "curies": [
+          {
+            "name": "stash",
+            "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+            "templated": "true"
+          }
+        ]
+      },
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "scope": "genus-level status, not species-level measurements"
+    },
+    "NodDB": {
+      "status": "landing_page",
+      "url": "https://doi.plutof.ut.ee/doi/10.15156/BIO/587469",
+      "sha256": "8978f1dc27daa46a5c9abdd09c28a0f89645c596c6fb73bf4ddd6b2e8c6286bb",
+      "candidate_download_links": []
+    }
+  }
+}
