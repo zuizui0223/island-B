@@ -1,0 +1,26 @@
+name: B v78 new Neotropical bee traits and island network intake
+on:
+  push:
+    branches: [analysis/b-tropical-trait-intake-v78]
+    paths: ['analysis/b_tropical_trait_intake_v78/**','.github/workflows/b-tropical-trait-intake-v78.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests openpyxl
+      - run: python -u analysis/b_tropical_trait_intake_v78/run.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v78-intake
+          path: V78.json
+          if-no-files-found: error
