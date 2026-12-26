@@ -7,7 +7,7 @@ D=pd.read_excel(diaz);n='Species name standardized against TPL';D=D.drop_duplica
 T=pd.DataFrame({'h':np.log10(pd.to_numeric(D['Plant height (m)'],errors='coerce')),'s':np.log10(pd.to_numeric(D['Diaspore mass (mg)'],errors='coerce')),'w':D['Woodiness']});T=T.replace([np.inf,-np.inf],np.nan)
 o=pd.read_pickle(native);o=o[o.origin_status.eq('native')]
 N=o.groupby('island_id').acc.nunique()
-L=o[o.wfam.eq('Fabaceae')].drop_duplicates(['island_id','acc']).copy()
+L=o[o.acc.notna()&o.wfam.eq('Fabaceae')].drop_duplicates(['island_id','acc']).copy()
 m=pd.read_csv(met).drop_duplicates('island_id').set_index('island_id')[['analysis_regime','spatial_block','area_km2']]
 c=pd.read_csv(cov).drop_duplicates('island_id').set_index('island_id')[['distance_to_continent_km']+[f'climate_pc{i}' for i in range(1,5)]]
 g=m.join(c,how='inner').dropna();g=g[g.analysis_regime.eq('northern_midlatitude')&g.area_km2.gt(0)].join(N.rename('N'),how='inner')
@@ -26,7 +26,7 @@ def tr(a):
     b=syn.get(a)
     if b in TT.index:return TT.loc[b]
     return pd.Series({'h':np.nan,'s':np.nan,'w':None})
-allsp=sorted(set(d.taxon_name)|set(L.acc));X=pd.DataFrame({a:tr(a) for a in allsp}).T
+allsp=sorted(set(d.taxon_name.dropna())|set(L.acc));X=pd.DataFrame({a:tr(a) for a in allsp}).T
 X[['h','s']]=X[['h','s']].astype(float);ok=X[['h','s']].notna().all(axis=1)
 ref=X.loc[sorted(set(L.acc))];ref=ref[ref[['h','s']].notna().all(axis=1)]
 Z=((X[['h','s']]-ref[['h','s']].mean())/ref[['h','s']].std())[ok]
