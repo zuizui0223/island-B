@@ -26,9 +26,13 @@ base=b.combine_first(size_table(p));assert len(base)==861
 k=pyreadr.read_r(str(p/'pollimetry_dataset.rdata'));k=k[next(iter(k))]
 print('KENDALL_SCHEMA',list(k.columns), 'sex', k['Sex'].value_counts(dropna=False).to_dict(), 'measurement',k['Measurement'].value_counts(dropna=False).to_dict(),flush=True)
 assert {'Genus','Species','Family','Sex','IT'}<=set(k.columns)
-k['name']=binomial(k.Genus,k.Species);k['itd']=pd.to_numeric(k.IT,errors='coerce')
+print('KENDALL_SAMPLE',k[['Family','Genus','Species','Sex','IT']].head(15).to_dict('records'),flush=True)
+print('KENDALL_FAMILIES',k.Family.value_counts(dropna=False).to_dict(),flush=True)
+k['name']=binomial(norm(k.Genus).str.replace('_',' ',regex=False),norm(k.Species).str.replace('_',' ',regex=False));k['itd']=pd.to_numeric(k.IT,errors='coerce')
+print('KENDALL_NORMALIZED_SAMPLE',k[['name','itd']].head(15).to_dict('records'),flush=True)
+print('KENDALL_GATES',{'family':int(norm(k.Family).isin(fams).sum()),'female':int(norm(k.Sex).isin({'f','female','worker'}).sum()),'name':int(k.name.str.fullmatch(r'[a-z]+ [a-z-]+',na=False).sum()),'itd':int((k.itd.gt(0)&k.itd.lt(30)).sum())},flush=True)
 k=k[norm(k.Family).isin(fams)&norm(k.Sex).isin({'f','female','worker'})&k.name.str.fullmatch(r'[a-z]+ [a-z-]+',na=False)&~k.name.str.contains(r'\b(?:sp|aff|cf|indet|unknown)\b',regex=True,na=False)&k.itd.gt(0)&k.itd.lt(30)]
-kt=k.groupby('name').itd.agg(['median','size']);new=kt['median'][~kt.index.isin(base.index)]
+kt=k.groupby('name').itd.agg(['median','size']);assert len(kt)>0,'Kendall schema did not yield measured female species';new=kt['median'][~kt.index.isin(base.index)]
 full=base.combine_first(kt['median']);print('ITD_BASE',len(base),'KENDALL_FEMALE_SPECIES',len(kt),'ADDED',len(new),'TOTAL',len(full),flush=True)
 kt.assign(previous=kt.index.map(base),added=~kt.index.isin(base.index)).to_csv(o/'KENDALL_MEASURED_SPECIES.csv')
 # Reference context is not a locality inference. Retain all neighboring lines for manual verification.
@@ -50,12 +54,15 @@ for s in m.itertuples():
     assert ((t.id_network_aggreg==s.aggregate_id)&(t.id_network==s.web)).any()
     rr=next(v['context'] for v in refs if v['aggregate_id']==s.aggregate_id)
     assert s.reference_token.casefold() in rr.casefold(),(s.aggregate_id,rr)
+x=pd.read_csv(Path(__file__).parent/'excluded_site_manifest.csv',dtype={'aggregate_id':str,'web':str})
+assert not m.merge(x,on=['aggregate_id','web']).shape[0]
+x.to_csv(o/'EXCLUDED_SITE_MANIFEST.csv',index=False)
 rows=[];miss=[]
 for (a,w),d in q.merge(t,on=['id_network_aggreg','id_network']).groupby(['id_network_aggreg','id_network']):
     bees=set(d.bee);n=len(bees);old=len(bees&set(base.index));now=len(bees&set(full.index))
     gate=now>=5 and now/n>=.7 and d.plant.nunique()>=5
     v=m[(m.aggregate_id==a)&(m.web==w)]
-    rows.append(dict(aggregate_id=a,web=w,bee_taxa=n,base=old,expanded=now,coverage=now/n,preliminary_gate=gate,verified_mainland=len(v)==1,verified_gate=gate and len(v)==1,additional_needed=max(0, int(__import__('math').ceil(.7*n))-now,5-now),target_genera='|'.join(sorted(set(d[d.target].plantgenus))),plant_taxa=d.plant.nunique()))
+    rows.append(dict(aggregate_id=a,web=w,bee_taxa=n,base=old,expanded=now,coverage=now/n,preliminary_gate=gate,duplicate_or_subset=bool(((x.aggregate_id==a)&(x.web==w)).any()),verified_mainland=len(v)==1,verified_gate=gate and len(v)==1,additional_needed=max(0, int(__import__('math').ceil(.7*n))-now,5-now),target_genera='|'.join(sorted(set(d[d.target].plantgenus))),plant_taxa=d.plant.nunique()))
     if len(v):
         for bee in sorted(bees-set(full.index)):
             miss.append(dict(aggregate_id=a,web=w,bee=bee,exact_format=bool(re.fullmatch(r'[a-z]+ [a-z-]+',bee)) and not bool(re.search(r'\b(?:sp|aff|cf|indet|unknown)\b',bee))))

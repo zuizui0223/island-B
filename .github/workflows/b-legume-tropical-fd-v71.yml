@@ -2,7 +2,7 @@ name: B v71 primary-site provenance and measured ITD expansion
 on:
   push:
     branches: [analysis/b-legume-tropical-fd-v71]
-    paths: ['.github/workflows/b-legume-tropical-fd-v71.yml']
+    paths: ['.github/workflows/b-legume-tropical-fd-v71.yml', 'analysis/b_legume_tropical_fd_v71/**']
   workflow_dispatch:
 permissions:
   contents: read
