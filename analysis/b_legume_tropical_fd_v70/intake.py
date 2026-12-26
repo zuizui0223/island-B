@@ -37,7 +37,10 @@ def figshare():
         for f in json.loads(dest.read_text()).get('files',[]):
             print('FIGSHARE_FILE',f.get('name'),f.get('downloadUrl'),flush=True)
             name=Path(f['name']).name
-            if 'specimen' in name.lower() or 'trait' in name.lower():out.append(download(f['downloadUrl'],RAW/name))
+            if 'specimen' in name.lower() or 'trait' in name.lower():
+                url=f.get('downloadUrl') or f.get('download_url') or ('https://ndownloader.figshare.com/files/'+str(f['id']) if f.get('id') else None)
+                if url:out.append(download(url,RAW/name))
+                else:print('FIGSHARE_FILE_KEYS',list(f),flush=True)
     return out
 def dryad(doi,key):
     out=[]

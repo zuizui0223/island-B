@@ -23,6 +23,16 @@ jobs:
       - run: pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 statsmodels==0.14.6 pyreadr shapely biopython==1.86 requests pyproj lxml openpyxl pyshp
       - run: python analysis/b_legume_tropical_fd_v70/test.py
       - run: python -u analysis/b_legume_tropical_fd_v70/intake.py /tmp/b70/source
+      - name: Obtain global site-publication interaction archive
+        run: |
+          mkdir -p /tmp/b70/results/zenodo
+          curl --fail --location --retry 2 --max-time 120 --silent --show-error 'https://zenodo.org/records/6630184/files/network%20interaction%20data.txt?download=1' -o /tmp/b70/network_interactions.txt
+          echo 'fa1ca0afb17a4d3d32af7283d738e0ae  /tmp/b70/network_interactions.txt' | md5sum -c
+          curl --fail --location --retry 2 --max-time 60 --silent --show-error 'https://zenodo.org/records/6630184/files/Readme.txt?download=1' -o /tmp/b70/zenodo_readme.txt
+          echo 'c9ed142bf22b743a2531307350c55d28  /tmp/b70/zenodo_readme.txt' | md5sum -c
+          cat /tmp/b70/zenodo_readme.txt
+          head -n 3 /tmp/b70/network_interactions.txt
+          cp /tmp/b70/zenodo_readme.txt /tmp/b70/results/zenodo/
       - name: Retrieve pinned public inputs
         shell: bash
         run: |
@@ -42,31 +52,29 @@ jobs:
           dl https://raw.githubusercontent.com/lmcai/Papilionoideae_phylogenomics/1831a831e71a1e52fd4744ec0cdc36dc039ec13a/3_Timetree/treePL_matK/legume_matK.BEAST_treePL.tre /tmp/b70/tree.tre
           test "$(git hash-object /tmp/b70/tree.tre)" = 3244b2a3283e7120d5516d57ff1dcf8baf371081
           dl https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_50m_land.geojson /tmp/b70/land.geojson
+          dl https://raw.githubusercontent.com/lgcarvalheiro/BBTD/918c35487e39eef337be5f227f2ce840a5aac94f/BBTD_20251113.csv /tmp/b70/bbtd.csv
+          test "$(git hash-object /tmp/b70/bbtd.csv)" = 2feb165d4214520f5369e3a9f7b545c6bf1ea033
+          head -c 2000 /tmp/b70/bbtd.csv
           find /tmp/b70 -type f ! -path '*/results/*' -exec sha256sum {} + | sort > /tmp/b70/results/INPUT_SHA256.txt
       - name: Calculate measured ITD coverage and exposure
         run: |
           python -u analysis/b_legume_tropical_fd_v70/exposure.py --raw /tmp/b70/source/raw --audit /tmp/b70/source/audit --wcvp /tmp/b70/wcvp/data/wcvp_names.rda --symmetry /tmp/b70/sym.csv.gz --land /tmp/b70/land.geojson --output /tmp/b70/results/exposure
+          python -u analysis/b_legume_tropical_fd_v70/exposure.py --raw /tmp/b70/source/raw --audit /tmp/b70/source/audit --wcvp /tmp/b70/wcvp/data/wcvp_names.rda --symmetry /tmp/b70/sym.csv.gz --land /tmp/b70/land.geojson --bbtd /tmp/b70/bbtd.csv --output /tmp/b70/results/expanded
           cp -r /tmp/b70/source/audit /tmp/b70/results/source_audit
       - name: Rebuild WCVP regional native records
         run: |
           python analysis/b_legume_nodulation_v59/native.py --wcvp /tmp/b70/wcvp --wgsrpd /tmp/b70/wgsrpd --occurrence /tmp/b70/occ.csv.gz --islands /tmp/b70/islands.csv --pickle /tmp/b70/native.pkl --status /tmp/b70/status.csv
-      - name: Transfer FD genus exposure and audit independent covariates
+      - name: Exact fixed target roster and admission audit
+        run: python -u analysis/b_legume_tropical_fd_v70/target.py /tmp/b70
+      - name: Run the unmodified v69 model only if support passes
         run: |
-          python analysis/b_legume_fd_transfer_v69/run.py --native /tmp/b70/native.pkl --geography /tmp/b70/geo.csv --islands /tmp/b70/islands.csv --symmetry /tmp/b70/sym.csv.gz --tree /tmp/b70/tree.tre --dispersal /tmp/b70/dispersal.csv --wcvp /tmp/b70/wcvp/data --wgs /tmp/b70/wgsrpd/geojson/level3.geojson --land /tmp/b70/land.geojson --fd /tmp/b70/results/exposure/bilateral --evidence analysis/b_legume_marine_evidence_v68/evidence.csv --output /tmp/b70/results
-      - run: sha256sum analysis/b_legume_marine_evidence_v68/evidence.csv >> /tmp/b70/results/INPUT_SHA256.txt
-      - name: Audit all-Fabaceae candidate overlap without outcome
-        run: |
-          python - <<'PYCODE'
-          import pandas as pd
-          from pathlib import Path
-          p=Path('/tmp/b70/results')
-          r=pd.read_csv(p/'exposure/OBSERVED_FABACEAE_COVERAGE.csv')
-          t=pd.read_csv(p/'TROPICAL_GENUS_COVERAGE.csv')
-          v=r.groupby('genus').agg(observed_plants=('plant','nunique'),observed_webs=('web','nunique'),eligible_rows=('eligible','sum')).reset_index().merge(t,on='genus',how='left')
-          v.to_csv(p/'ALL_FABACEAE_OVERLAP.csv',index=False)
-          print('ALL_FABACEAE_OVERLAP',v.to_string(index=False),flush=True)
-          PYCODE
+          for mode in exposure expanded; do
+            if test "$(cat /tmp/b70/results/$mode/PGLS_READY.txt)" = 1; then
+              python analysis/b_legume_fd_transfer_v69/run.py --native /tmp/b70/native.pkl --geography /tmp/b70/geo.csv --islands /tmp/b70/islands.csv --symmetry /tmp/b70/sym.csv.gz --tree /tmp/b70/tree.tre --dispersal /tmp/b70/dispersal.csv --wcvp /tmp/b70/wcvp/data --wgs /tmp/b70/wgsrpd/geojson/level3.geojson --land /tmp/b70/land.geojson --fd /tmp/b70/results/$mode/bilateral --evidence analysis/b_legume_marine_evidence_v68/evidence.csv --output /tmp/b70/results/$mode/model
+            fi
+          done
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: B-v70-tropical-transfer-results
           path: /tmp/b70/results/

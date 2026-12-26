@@ -35,6 +35,7 @@ def size_table(raw):
 def main():
     p=argparse.ArgumentParser()
     for key in ['raw','audit','wcvp','symmetry','land','output']:p.add_argument('--'+key,type=Path,required=True)
+    p.add_argument('--bbtd',type=Path)
     a=p.parse_args();a.output.mkdir(parents=True,exist_ok=True)
     vpath=HERE.parent/'b_legume_taxonomy_v67'/'run.py'
     spec=importlib.util.spec_from_file_location('v67',vpath);v67=importlib.util.module_from_spec(spec);spec.loader.exec_module(v67)
@@ -43,7 +44,18 @@ def main():
     family=acc.family
     w=pd.read_csv(a.symmetry);w,_=v67.reconcile(w,'accepted_species','raw_symmetry',mp,{'BiSymmetry','RadSymmetry'})
     bilateral=set(w[w.raw_symmetry=='BiSymmetry'].accepted_species)
-    size=size_table(a.raw);print('MEASURED_SIZE_SPECIES',len(size),flush=True)
+    size=size_table(a.raw)
+    if a.bbtd:
+        b=readcsv(a.bbtd);b.columns=[tidy(c) for c in b.columns]
+        keys=['genus','specificepithet','intertegulardistancefemales','intertegulardistanceworkers','intertegulardistancereferences']
+        assert set(keys)<=set(b.columns),list(b.columns)
+        b['name']=norm(b.genus)+' '+norm(b.specificepithet)
+        b['itd']=pd.to_numeric(b.intertegulardistanceworkers,errors='coerce').combine_first(pd.to_numeric(b.intertegulardistancefemales,errors='coerce'))
+        b=b[b.name.str.fullmatch(r'[a-z]+ [a-z-]+',na=False)&b.itd.gt(0)&b.itd.lt(30)&b.intertegulardistancereferences.notna()&~norm(b.intertegulardistancereferences).isin(['','no information','unknown','na','nan'])]
+        b=b[['name','itd']].drop_duplicates();b=b[~b.name.duplicated(keep=False)].set_index('name').itd
+        print('BBTD_MEASURED',len(b),'overlap_borges',len(b.index.intersection(size.index)),flush=True)
+        size=b.combine_first(size)
+    print('MEASURED_SIZE_SPECIES',len(size),flush=True)
     if not len(size):print('MEASURED_SIZE_BLOCKER',flush=True)
     cut=size.quantile(.75) if len(size) else np.nan
     meta=pd.read_csv(a.audit/'WOL_SELECTED_METADATA.csv')
@@ -100,12 +112,12 @@ def main():
     ad=pd.DataFrame(aud);rr=pd.DataFrame(roster,columns=['web','source','plant','genus','bilateral','bee_taxa','itd_matched','coverage','eligible']);res=pd.DataFrame(rows,columns=['mode','web','source','plant','genus','bilateral','exposure','mean_ITD','upper_share'])
     ad.to_csv(a.output/'NETWORK_COVERAGE.csv',index=False);rr.to_csv(a.output/'OBSERVED_FABACEAE_COVERAGE.csv',index=False);res.to_csv(a.output/'EXPOSURE_PLANT_WEB.csv',index=False)
     print('NETWORK_COVERAGE\n'+ad.to_string(index=False),flush=True)
-    print('FABACEAE_OBSERVED',rr.plant.nunique(),rr.genus.nunique(),'fixed',rr[rr.eligible].plant.nunique(),flush=True)
+    print('FABACEAE_OBSERVED',rr.plant.nunique(),rr.genus.nunique(),'fixed',rr[rr.eligible.astype(bool)].plant.nunique(),flush=True)
     print('FABACEAE_GENUS_COVERAGE\n'+rr.groupby('genus').agg(plants=('plant','nunique'),webs=('web','nunique'),sources=('source','nunique'),matched_links=('itd_matched','sum'),eligible=('eligible','sum')).to_string(),flush=True)
     for label in ['bilateral','all']:
         dest=a.output/label;dest.mkdir(exist_ok=True)
-        r=rr[rr.bilateral] if label=='bilateral' else rr
-        d=res[res.bilateral] if label=='bilateral' else res
+        r=rr[rr.bilateral.astype(bool)] if label=='bilateral' else rr
+        d=res[res.bilateral.astype(bool)] if label=='bilateral' else res
         out=[]
         for genus,g in r.groupby('genus'):
             for mode in ['all','noBombus','no4']:
