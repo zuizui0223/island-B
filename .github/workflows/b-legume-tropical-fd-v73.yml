@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install pandas==2.2.3 requests beautifulsoup4 openpyxl
+      - run: pip install pandas==2.2.3 numpy==2.3.5 requests beautifulsoup4 openpyxl pyreadr shapely
       - name: Source-pinned archive and locality manifest
         run: |
           mkdir -p /tmp/b70global/results
