@@ -58,7 +58,7 @@ def fit(d,C,metric,controls,ys,bee_null=None):
             z=v66.pgls(ys,reduced,C,.5);out['same_sample_dispersal_adjusted_no_AF']={'beta':float(z['b'][1]),'ci95':[float(z['lo'][1]),float(z['hi'][1])]}
         out['AF_distinct_values']=int(d.self_value.nunique())
         out['AF_range']=[float(d.self_value.min()),float(d.self_value.max())]
-        if 'protocol' in controls:out['Koch_only_species']=int(d.koch_only.sum())
+        if 'protocol' in controls:out['supplemented_only_species']=int(d.koch_only.sum())
     base=v66.pgls(ys,X[:,:2],C,.5);out['same_sample_unadjusted']={'beta':float(base['b'][1]),'ci95':[float(base['lo'][1]),float(base['hi'][1])]}
     loo=[]
     for a in sorted(d.genus.unique()):
@@ -167,7 +167,7 @@ def source_traits(a,mapping):
     strict=values.get('af_sfl',pd.Series(dtype=float))
     values['koch_seed']=km # legacy coverage key; expanded to both flower-based post-2015 sources
     values['af_seed_extended']=strict.combine_first(km)
-    values['koch_only','extra_flower','extra_plant','extra_fruit','extra_capsule','extra_head','open_supp_total','plant_unit']=pd.Series(values['af_seed_extended'].index.isin(km.index.difference(strict.index)).astype(float),index=values['af_seed_extended'].index)
+    values['koch_only']=pd.Series(values['af_seed_extended'].index.isin(km.index.difference(strict.index)).astype(float),index=values['af_seed_extended'].index)
     # Total seed output relative to supplementation, flower and whole plant only.
     # Keep conditional seeds per fruit/capsule/head as separate coverage; not merged.
     whole=values['extra_plant']
@@ -245,13 +245,13 @@ def main():
         for k in ['auto','sc','mating','af_fs','af_sfl','distance','pc','koch_seed','af_seed_extended','koch_only','extra_flower','extra_plant','extra_fruit','extra_capsule','extra_head','open_supp_total','plant_unit']:
             if k not in d:d[k]=np.nan
         d['tree']=d.index.isin(matches)
-        gap=d[d.tree][['disp','auto','sc','mating','distance','af_fs','af_sfl','pc']].notna()
+        gap=d[d.tree][['disp','auto','sc','mating','distance','af_fs','af_sfl','pc','extra_flower','extra_plant','extra_fruit','extra_capsule','extra_head','open_supp_total','af_seed_extended']].notna()
         # Only published FD plant names and coverage flags, never island occurrence data or trait values.
         gap.to_csv(a.output/('FD_COVERAGE_'+panel+'.csv'))
         pp=dict(islands=len(h),blocks=h.spatial_block.nunique(),regions=h.l3.nunique(),recorded_native_species=o.acc.nunique(),exact_fd_overlap=len(overlap),admitted_overlap=len(ad),eligible_scores=len(d),tree=int(d.tree.sum()),tree_dispersal=int((d.tree&d.disp.notna()).sum()),tree_auto=int((d.tree&d.auto.notna()).sum()),tree_dispersal_auto=int((d.tree&d.disp.notna()&d.auto.notna()).sum()),tree_dispersal_sc=int((d.tree&d.disp.notna()&d.sc.notna()).sum()),tree_dispersal_mating=int((d.tree&d.disp.notna()&d.mating.notna()).sum()),tree_distance=int((d.tree&d.distance.notna()).sum()),tree_af_fs=int((d.tree&d.af_fs.notna()).sum()),tree_distance_af_fs=int((d.tree&d.distance.notna()&d.af_fs.notna()).sum()),tree_distance_auto=int((d.tree&d.distance.notna()&d.auto.notna()).sum()),tree_distance_af_sfl=int((d.tree&d.distance.notna()&d.af_sfl.notna()).sum()),tree_pc=int((d.tree&d.pc.notna()).sum()),tree_distance_pc=int((d.tree&d.distance.notna()&d.pc.notna()).sum()),tree_families=int(d.loc[d.tree,'family'].nunique()),models={})
         for k in ['koch_seed','af_seed_extended','extra_flower','extra_plant','extra_fruit','extra_capsule','extra_head','open_supp_total']:
             pp['tree_'+k]=int((d.tree&d[k].notna()).sum());pp['tree_distance_'+k]=int((d.tree&d.distance.notna()&d[k].notna()).sum())
-        pp['tree_distance_Koch_only']=int((d.tree&d.distance.notna()&d.koch_only.eq(1)).sum())
+        pp['tree_distance_supplemented_only']=int((d.tree&d.distance.notna()&d.koch_only.eq(1)).sum())
         # Public FD taxon-level support exported only as counts; no island occurrence or selfing rows.
         for mode in ['all','noBombus','no4']:
             tab=fd[fd['mode'].eq(mode)].set_index('acc')
