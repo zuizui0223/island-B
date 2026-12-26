@@ -1,0 +1,67 @@
+{
+  "status": "verified",
+  "specimen_md5": "3bc94ba361974fbb085ac9f8bba031c6",
+  "trait_md5": "41330dd3eb540de886b5df3666a08ec5",
+  "audit": {
+    "rows": 1530,
+    "family_registry_species": 327,
+    "ambiguous_registry_species": 0,
+    "specimen_rows_without_unique_family": 29,
+    "columns": [
+      "Id",
+      "Genus",
+      "Subgenus",
+      "Specific epithet",
+      "Location of measured specimen",
+      "Country",
+      "New record",
+      "State",
+      "Municipality",
+      "Day",
+      "Month",
+      "Year",
+      "Location",
+      "Sampling point",
+      "ITD",
+      "ITD average",
+      "Sex",
+      "Collector",
+      "Collection ID"
+    ],
+    "raw_sex_counts": {
+      "female": 1193,
+      "male": 336,
+      "na": 1
+    },
+    "caste_column_available": false,
+    "conflicting_sample_ids": 0,
+    "valid_samples": 1500,
+    "valid_species": 320,
+    "unknown_sex_samples": 0,
+    "female": {
+      "species": 257,
+      "samples": 1164,
+      "species_2_samples": 247,
+      "median_itd_mm": 2.3
+    },
+    "male": {
+      "species": 76,
+      "samples": 336,
+      "species_2_samples": 69,
+      "median_itd_mm": 3.5
+    }
+  },
+  "female_vs_published_species_mean": {
+    "n": 257,
+    "median_log2_ratio": 0,
+    "median_abs_log2_difference": 0,
+    "fraction_abs_difference_ge_25pct": 0
+  },
+  "female_vs_male_median": {
+    "n": 13,
+    "median_log2_ratio": 0.15200309344504975,
+    "median_abs_log2_difference": 0.20810819533020028,
+    "fraction_abs_difference_ge_25pct": 0.3076923076923077
+  },
+  "scope": "Female measured ITD; caste not resolved, not a worker measurement. Same specimens underlying published mean; not independent replication. No raw species-level values exported."
+}
