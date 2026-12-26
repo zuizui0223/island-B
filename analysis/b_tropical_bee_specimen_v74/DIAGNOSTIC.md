@@ -1,0 +1,1 @@
+First run 51889532947 exposed a missing Family column in actual specimen data. Resolve only exact binomial matches to unique family in same published species trait table; unmatched/ambiguous rows excluded, no genus inference. Fixture includes unregistered specimen and conflicting repeated sample IDs. No change to inference or caste scope.
