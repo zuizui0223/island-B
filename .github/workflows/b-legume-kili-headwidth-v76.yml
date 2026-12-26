@@ -1,0 +1,43 @@
+name: B v76 KiLi original head-width corroboration
+on:
+  push:
+    branches: [analysis/b-legume-kili-crosswalk-v76]
+    paths: ['.github/workflows/b-legume-kili-headwidth-v76.yml', 'analysis/b_legume_kili_crosswalk_v76/headwidth.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  global:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 pyreadr shapely openpyxl xlrd
+      - name: Source-pinned archive and locality manifest
+        run: |
+          mkdir -p /tmp/b70global/results
+          cd /tmp/b70global
+          curl --fail --location --retry 2 --silent --show-error https://raw.githubusercontent.com/lgcarvalheiro/BBTD/918c35487e39eef337be5f227f2ce840a5aac94f/BBTD_20251113.csv -o bbtd.csv
+          test "$(git hash-object bbtd.csv)" = 2feb165d4214520f5369e3a9f7b545c6bf1ea033
+          curl --fail --location --retry 2 --silent --show-error https://ndownloader.figshare.com/files/21704391 -o Brazilian_bees_traits.csv
+          echo '984efd7ad1844a102a65ac54c915ec85d96f9d84fc894a74d451070aec3466a9  Brazilian_bees_traits.csv' | sha256sum -c
+          sha256sum bbtd.csv Brazilian_bees_traits.csv > results/INPUT_SHA256.txt
+          curl --fail --location --retry 2 --silent --show-error https://raw.githubusercontent.com/liamkendall/pollimetry/5234bba4373342c907d393e78768e929d98617b8/data/pollimetry_dataset.rdata -o pollimetry_dataset.rdata
+          test "$(git hash-object pollimetry_dataset.rdata)" = 51ae9e1467ab033043588166fcfc8d42d49b5462
+          sha256sum pollimetry_dataset.rdata >> results/INPUT_SHA256.txt
+          curl --fail --location --retry 2 --silent --show-error 'https://doi.pangaea.de/10.1594/PANGAEA.911390?format=textfile' -o kilimanjaro.tab
+          echo 'cc2770140b6480f25761e5bf8fe1720cda2b1783398243d46f28bb39e8bbac5b  kilimanjaro.tab' | sha256sum -c
+          sha256sum kilimanjaro.tab >> results/INPUT_SHA256.txt
+          cat results/INPUT_SHA256.txt
+      - run: python -u analysis/b_legume_kili_crosswalk_v76/headwidth.py /tmp/b70global
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: B-v76-original-headwidth
+          path: /tmp/b70global/results
+          if-no-files-found: error
