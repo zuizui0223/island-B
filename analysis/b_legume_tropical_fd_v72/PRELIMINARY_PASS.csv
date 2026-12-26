@@ -1,0 +1,3 @@
+site,reference,lat,lon,bee_taxa,itd_matched,coverage,plant_taxa,preliminary_site_gate,primary_method_verified
+Pantanal RPPN Engenheiro Eliezer Batista,Aoki et al 2012,-18.09389,-57.47694,28,20,0.714286,26,true,false
+Chapada Diamantina site 7,Moreira et al 2015,-13.12072,-41.39524,12,9,0.75,7,true,true
