@@ -3,6 +3,7 @@ import re,sys,json
 from shapely.geometry import shape, Point
 from pathlib import Path
 import pandas as pd
+import numpy as np
 import pyreadr
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'b_legume_tropical_fd_v70'))
 from exposure import norm,readcsv,tidy,size_table
@@ -37,7 +38,18 @@ try:
 except Exception as e:
     print('PYREADR_FALLBACK',repr(e),flush=True)
     import rdata
-    d=rdata.read_rda(p/'atlantic.rda')
+    from rdata.conversion._conversion import DEFAULT_CLASS_MAP, dataframe_constructor
+    def repair_dataframe(obj,attrs):
+        fixed={}
+        for col,val in obj.items():
+            if isinstance(val,np.ndarray) and val.dtype==object:
+                n=sum(isinstance(x,bytes) for x in val)
+                if n:
+                    print('NON_UTF8_BYTES',col,n,flush=True)
+                    val=np.asarray([x.decode('cp1252',errors='strict') if isinstance(x,bytes) else x for x in val],dtype=object)
+            fixed[col]=val
+        return dataframe_constructor(fixed,attrs)
+    d=rdata.read_rda(p/'atlantic.rda',constructor_dict={**DEFAULT_CLASS_MAP,'data.frame':repair_dataframe,'spec_tbl_df':repair_dataframe})
     a=d[next(iter(d))]
 print('ATLANTIC_SCHEMA',a.shape,list(a.columns),flush=True)
 req={'reference_citation','site_name_id','campain_code','latitude_y','longitude_x','plant_family','plant_genera','plant_species','invertebrate_family','invertebrate_genera','invertebrate_species','data_interaction_type','number_interactions','sampling_method','sampling_method_of_data_collection'}
