@@ -1,0 +1,96 @@
+name: B v82 prospective all-family FD coverage
+on:
+  push:
+    branches: [analysis/b-temperate-fd-joint-v80]
+    paths: ['.github/workflows/b-fd-all-family-coverage-v82.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: zuizui0223/fd
+          ref: 6e53149fb2799e039891da502460f34ce8ede17f
+          path: fd-source
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 statsmodels==0.14.6 biopython==1.86 requests openpyxl pyreadr shapely pyproj lxml pyshp
+      - name: Count repeated plant species and direct reproductive experiment overlap
+        run: |
+          if ! which Rscript; then sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends r-base-core; fi
+          mkdir -p /tmp/v82
+          python -u - <<'PY'
+          import sys,os,json,hashlib,io,re
+          from pathlib import Path
+          from collections import defaultdict
+          import requests,numpy as np,pandas as pd
+          from requests.adapters import HTTPAdapter
+          from urllib3.util.retry import Retry
+          fd=Path('fd-source').resolve();os.chdir(fd);sys.path.insert(0,str(fd/'scripts'))
+          source=Path('scripts/fabaceae_force_targeted_bridge.py').read_text()
+          marker='# Whole keel/wing estimates from PROTA'
+          assert source.count(marker)==1
+          n={'__name__':'__main__','__file__':'scripts/fabaceae_force_targeted_bridge.py'}
+          exec(compile(source.split(marker)[0],'scripts/fabaceae_force_targeted_bridge.py','exec'),n)
+          ns=n['n']['ns'];mouth=n['newmouth']
+          names,bs,sites,sy,family,mp=[ns[k] for k in ['names','bs','sites','sy','plant_family','mp']]
+          exclude={'bombus','lasioglossum','apis','megachile'}
+          eligible=set(bs);measured={i for i in bs if names[i] in mouth}
+          gen=lambda i:names[i].split()[0]
+          norm=lambda p:re.sub(r'\s+',' ',str(p).lower().strip().replace('_',' ').replace('.',' '))
+          count={'size_all':defaultdict(list),'joint_measured':defaultdict(list)}
+          fab_check=[0,0]
+          for wi,(key,pl) in enumerate(sorted(sites.items())):
+              if len(pl)<5 or len(set().union(*pl.values()))<5:continue
+              q={p:set(a)&eligible for p,a in pl.items() if any(gen(i) not in exclude for i in set(a)&eligible)}
+              if not q:continue
+              pool=set().union(*q.values());no4={i for i in pool if gen(i) not in exclude}
+              f=[p for p in q if family.get(p)=='fabaceae' and sy.get(p)==1]
+              if f:fab_check[0]+=1;fab_check[1]+=len(f)
+              joint=(len(pool&measured)>=.5*len(pool) and len(no4&measured)>=max(2,.5*len(no4)))
+              for p,a in q.items():
+                  # Keep unknown floral symmetry separately; no family-wise or genus-wise imputation.
+                  count['size_all'][p].append((wi,mp[key[0]]))
+                  b={i for i in a if gen(i) not in exclude}
+                  if joint and len(a&measured)>=.5*len(a) and len(b&measured)>=max(1,.5*len(b)):count['joint_measured'][p].append((wi,mp[key[0]]))
+          assert fab_check==[297,528],fab_check
+          # Exact species names only, no genus extrapolation. Future tree/WCVP match is separate.
+          s=requests.Session();s.mount('https://',HTTPAdapter(max_retries=Retry(total=4,backoff_factor=1,status_forcelist=[429,500,502,503,504])))
+          pc=set();pc_status={}
+          try:
+              m=s.get('https://api.figshare.com/v2/articles/14607882',timeout=45);m.raise_for_status()
+              f=next(x for x in m.json()['files'] if x['id']==28041726)
+              r=s.get(f.get('downloadUrl') or f['download_url'],timeout=90);r.raise_for_status()
+              b=r.content;assert hashlib.sha256(b).hexdigest()=='38ffb9b6438e8e0f683c0f1504ff500c59603b641dcf6936e4e29f232bc66e6a'
+              d=pd.read_csv(io.BytesIO(b),low_memory=False)
+              q=pd.to_numeric(d['pc.comb.r'],errors='coerce')
+              pc=set(d.loc[q.notna()&q.between(0,1),'genus.species'].map(norm))
+              pc_status={'valid_candidate_species':len(pc),'source_doi':'10.6084/m9.figshare.14607882.v1','source_sha256':hashlib.sha256(b).hexdigest()}
+          except Exception as e:pc_status={'source_error':str(e)[:500]}
+          out={'fabaceae_reference_roster':fab_check,'pc_source':pc_status,'panels':{}}
+          fixed={p for p,rows in count['size_all'].items() if len({x[0] for x in rows})>=3 and len({x[1] for x in rows})>=2}
+          for panel,pp in count.items():
+              a=[]
+              for p,rows in pp.items():
+                  if p not in fixed or len({x[0] for x in rows})<3 or len({x[1] for x in rows})<2:continue
+                  a.append({'plant':p,'family':str(family.get(p,'unknown')),'symmetry':str(sy.get(p,'unknown')),'webs':len({x[0] for x in rows}),'sources':len({x[1] for x in rows}),'exact_pc_candidate':norm(p) in pc})
+              t=pd.DataFrame(a);t.to_csv('/tmp/v82/'+panel+'_COVERAGE.csv',index=False)
+              out['panels'][panel]={'observed_plants':len(pp),'admitted':len(t),'families':int(t.family.nunique()),'pc_matches':int(t.exact_pc_candidate.sum()),'symmetry_counts':t.symmetry.value_counts().to_dict(),'pc_by_family':t.groupby('family').exact_pc_candidate.agg(['size','sum']).to_dict('index')}
+          Path('/tmp/v82/SUMMARY.json').write_text(json.dumps(out,indent=2))
+          print(json.dumps(out),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: B-v82-all-family-prospective-coverage
+          path: /tmp/v82/
+          if-no-files-found: error
