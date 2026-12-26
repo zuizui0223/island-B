@@ -87,11 +87,14 @@ def source_traits(a,mapping):
         def normcol(x):return re.sub(r'[^a-z0-9]','',str(x).lower())
         for sh in f.sheet_names:
             for h in range(8):
-                x=pd.read_excel(f,sheet_name=sh,header=h)
+                try:x0=pd.read_excel(f,sheet_name=sh,header=h,nrows=0)
+                except (ValueError,IndexError):break
+                x=x0
                 schema[sh+':'+str(h)]=list(map(str,x.columns))
-                names=[z for z in x if normcol(z) in ('species','taxon','taxonname','scientificname','speciesname','taxonconcept','speciesacceptedname','taxonacceptedname','acceptedname','plantname')]
+                names=[z for z in x if normcol(z) in ('species','taxon','taxonname','scientificname','speciesname','taxonconcept','speciesacceptedname','taxonacceptedname','acceptedname','plantname','taxonnameaccepted','speciesnameaccepted','taxonfullname','taxonnamefull','taxonnameflora','taxonnamefloraveg','floravegname','europlusmedname','taxonnameeuroplusmed')]
                 dist=[z for z in x if 'dispersal' in normcol(z) and ('distance' in normcol(z) or 'class' in normcol(z)) and 'mode' not in normcol(z)]
                 if len(names)!=1 or len(dist)!=1:continue
+                x=pd.read_excel(f,sheet_name=sh,header=h,usecols=[names[0],dist[0]])
                 z=pd.DataFrame({'acc':v67.norm(x[names[0]]).map(mapping),'v':pd.to_numeric(x[dist[0]],errors='coerce')})
                 # Valid seven-class code only. Never parse a distance in metres as class.
                 z=z[z.v.isin(range(1,8))&z.acc.notna()].drop_duplicates()
