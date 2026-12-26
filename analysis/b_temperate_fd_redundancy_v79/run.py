@@ -74,9 +74,11 @@ def main():
     if a.selfing.exists():
         ledger=pd.read_csv(a.selfing,dtype=str)
         # This is the source-derived direct ledger; never infer from genus.
-        required={'accepted_species','trait_name','normalized_value','evidence_scope','evidence_quality'}
+        required={'accepted_species','trait_name','normalized_value','resolution_status','selected_quality'}
         assert required<=set(ledger),list(ledger.columns)
-        l=ledger[ledger.evidence_scope.eq('species_direct')&ledger.evidence_quality.isin(['high','medium'])]
+        l=ledger[ledger.resolution_status.eq('resolved')&ledger.selected_quality.str.lower().isin(['high','medium'])].copy()
+        audit['selfing_ledger']={'rows':len(ledger),'resolved_high_medium':len(l),'schema':'resolved direct cells, single-state only'}
+        print('SELFING_LEDGER',audit['selfing_ledger'],flush=True)
         for key,axis,states in [('auto','autonomous_selfing_capacity',{'autonomous':1.,'delayed':1.,'absent':0.}),('sc','self_incompatibility',{'SC':1.,'SI':0.}),('mating','mating_system',{'predominantly_selfing':1.,'obligate_selfing':1.,'predominantly_outcrossing':0.})]:
             q=l[l.trait_name.eq(axis)].copy();q['v']=q.normalized_value.map(states)
             z,log=v67.reconcile(q,'accepted_species','v',mapping,{0.,1.})
