@@ -56,7 +56,7 @@ for panel in ['size_all','size_measured','joint_measured']:
         tab=pd.DataFrame(rows);A=np.array(A)
         for p,h in tab.groupby('plant'):
             cc=['red','red5','anyred','extra_uncovered','large_exposure','nbee']
-            v=h.groupby(['source','web'])[cc].mean().groupby('source').mean()
+            v=h.groupby(['source','web'])[cc].mean().groupby('source').mean().mean()
             weight=(1/h.groupby('source').web.transform('nunique')/h.source.nunique()).to_numpy()
             z=weight@A[h.index];assert abs(z[0]-v.red)<1e-9
             out.append(dict(plant=p,mode=mode,webs=h.web.nunique(),sources=h.source.nunique(),**v.to_dict()))
