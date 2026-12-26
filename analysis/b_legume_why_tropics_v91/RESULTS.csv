@@ -1,0 +1,25 @@
+panel,outcome,islands,blocks,estimate,lower,upper
+tropics,lni,183,48,0.2521,0.0378,0.4664
+tropics,lnn,183,48,-0.1586,-0.2785,-0.0387
+tropics,FDn,183,48,-7.2437,-16.5749,2.0876
+tropics,gain,183,48,17.6078,6.0436,29.1719
+"tropics, number of introduced held",gain,183,48,7.0982,2.9186,11.2777
+"tropics, native FD held",gain,183,48,17.9426,6.6922,29.193
+"tropics, both held",gain,183,48,4.9897,1.2342,8.7451
+"tropics, <=1000 km",gain,137,32,14.9633,5.1788,24.7478
+"tropics, >30 km",gain,113,39,27.9786,-2.2822,58.2393
+tropics without Pacific,gain,168,40,10.5955,0.8675,20.3235
+tropics without Pacific,lni,168,40,0.1468,-0.0728,0.3665
+north,lni,1169,74,-0.178,-0.2999,-0.056
+north,lnn,1169,74,-0.0552,-0.1238,0.0133
+north,FDn,1169,74,-3.9398,-8.9289,1.0493
+north,gain,1169,74,-3.0997,-6.5315,0.3321
+"north, number of introduced held",gain,1169,74,1.8937,0.2584,3.5291
+"north, native FD held",gain,1169,74,-3.5063,-7.0744,0.0619
+"north, both held",gain,1169,74,1.8125,0.0924,3.5326
+"north, <=1000 km",gain,1154,70,-3.6079,-6.9028,-0.3131
+"north, >30 km",gain,409,57,-1.4971,-15.0252,12.0309
+north without Pacific,gain,1169,74,-3.0997,-6.5315,0.3321
+north without Pacific,lni,1169,74,-0.178,-0.2999,-0.056
+"tropics, Pacific against rest",gain,183,48,64.5582,5.9842,123.1323
+"tropics, Pacific against rest",lni,183,48,0.8073,0.1213,1.4934
