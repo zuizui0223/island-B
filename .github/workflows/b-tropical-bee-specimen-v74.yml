@@ -1,0 +1,24 @@
+name: B v74 tropical sex-specific specimen ITD audit
+on:
+  push:
+    branches: [analysis/b-tropical-bee-specimen-v74]
+    paths: ['analysis/b_tropical_bee_specimen_v74/**','.github/workflows/b-tropical-bee-specimen-v74.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pandas==2.2.3 numpy==2.3.5
+      - run: python analysis/b_tropical_bee_specimen_v74/run.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v74-specimen-ITD-audit
+          path: V74.json
+          if-no-files-found: error
