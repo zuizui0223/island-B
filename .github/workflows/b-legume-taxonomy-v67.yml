@@ -50,9 +50,9 @@ jobs:
           python - <<'PY2'
           import json
           d=json.load(open('/tmp/b67/eudis_meta.json'))
-          f=[f for f in d['files'] if f['name'].lower().endswith('.csv')]
+          f=[f for f in d['files'] if f['name'].lower() == 'eudis.csv']
           assert len(f)==1, [x['name'] for x in d['files']]
-          open('/tmp/b67/eudis_url','w').write(f[0]['downloadUrl'])
+          open('/tmp/b67/eudis_url','w').write(f[0].get('downloadUrl') or f[0]['download_url'])
           PY2
           curl --connect-timeout 15 --max-time 90 --fail --location --retry 1 --silent --show-error "$(cat /tmp/b67/eudis_url)" -o /tmp/b67/eudis.tmp
           mv /tmp/b67/eudis.tmp /tmp/b67/eudis.csv
