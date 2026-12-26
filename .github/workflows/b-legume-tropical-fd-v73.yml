@@ -1,4 +1,4 @@
-name: B v73 Raiol measured ITD source audit
+name: B v73 Raiol exact overlap and fixed-site sensitivity
 on:
   push:
     branches: [analysis/b-legume-tropical-fd-v73]
@@ -17,17 +17,30 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install pandas==2.2.3 numpy==2.3.5 requests beautifulsoup4 openpyxl pyreadr shapely
+      - run: pip install pandas==2.2.3 numpy==2.3.5 pyreadr shapely rdata openpyxl
       - name: Source-pinned archive and locality manifest
         run: |
           mkdir -p /tmp/b70global/results
           cd /tmp/b70global
           curl --fail --location --retry 2 --silent --show-error https://raw.githubusercontent.com/lgcarvalheiro/BBTD/918c35487e39eef337be5f227f2ce840a5aac94f/BBTD_20251113.csv -o bbtd.csv
           test "$(git hash-object bbtd.csv)" = 2feb165d4214520f5369e3a9f7b545c6bf1ea033
-      - run: python -u analysis/b_legume_tropical_fd_v73/intake.py /tmp/b70global
+          curl --fail --location --retry 2 --silent --show-error https://ndownloader.figshare.com/files/21704391 -o Brazilian_bees_traits.csv
+          echo '984efd7ad1844a102a65ac54c915ec85d96f9d84fc894a74d451070aec3466a9  Brazilian_bees_traits.csv' | sha256sum -c
+          sha256sum bbtd.csv Brazilian_bees_traits.csv > results/INPUT_SHA256.txt
+          curl --fail --location --retry 2 --silent --show-error https://raw.githubusercontent.com/liamkendall/pollimetry/5234bba4373342c907d393e78768e929d98617b8/data/pollimetry_dataset.rdata -o pollimetry_dataset.rdata
+          test "$(git hash-object pollimetry_dataset.rdata)" = 51ae9e1467ab033043588166fcfc8d42d49b5462
+          sha256sum pollimetry_dataset.rdata >> results/INPUT_SHA256.txt
+          curl --fail --location --retry 2 --silent --show-error https://raw.githubusercontent.com/mauriciovancine/atlanticr/49cb1ec21e830a1ea7c7ff0ce97cd222dc88fec5/data/atlantic_flower_invertebrate_interactions.rda -o atlantic.rda
+          test "$(git hash-object atlantic.rda)" = 25f83eb8bdb87878da2b9040ffdbe5b2926adf8a
+          curl --fail --location --retry 2 --silent --show-error https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_50m_land.geojson -o land.geojson
+          sha256sum atlantic.rda land.geojson >> results/INPUT_SHA256.txt
+          curl --fail --location --retry 2 --silent --show-error https://ndownloader.figshare.com/files/28958532 -o raiol.xlsx
+          echo '8726ba4fbdc4cbf9ba649c129d6d0fab  raiol.xlsx' | md5sum -c
+          sha256sum raiol.xlsx >> results/INPUT_SHA256.txt
+      - run: python -u analysis/b_legume_tropical_fd_v73/audit.py /tmp/b70global
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: B-v73-Raiol-source-audit
+          name: B-v73-Raiol-overlap
           path: /tmp/b70global/results
           if-no-files-found: error
