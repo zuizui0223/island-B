@@ -1,0 +1,311 @@
+{
+  "dore": {
+    "title": "A database of plant-pollinator networks",
+    "doi": "10.5281/zenodo.4300427",
+    "record_id": 4300427,
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "files": {
+      "network interaction data.txt": {
+        "status": "verified_bytes",
+        "bytes": 18507516,
+        "sha256": "2ecc62e8e0faf65ac889f77be7ad4c3f3c21dfd84aa2ef5b13cbc3f71bb734f7",
+        "schema": {
+          "kind": "delimited",
+          "encoding": "cp1252",
+          "delimiter": "\t",
+          "header": [
+            "id_network",
+            "id_network_aggreg",
+            "pollinatororder",
+            "pollinatorgenus",
+            "pollinatorspecies",
+            "plantgenus",
+            "plantspecies",
+            "Complete_ref",
+            "Source"
+          ],
+          "header_columns": 9,
+          "rows": 55276,
+          "ragged_rows": 0
+        }
+      },
+      "Readme.txt": {
+        "status": "verified_bytes",
+        "bytes": 1089,
+        "sha256": "3837148114b35d9ba10f9e000952676972c239db2494b35a5c7197702a03ec81",
+        "schema": {
+          "kind": "unresolved_delimiter",
+          "bytes": 1089
+        }
+      }
+    }
+  },
+  "web_of_life": {
+    "networks.csv": {
+      "status": "verified_bytes",
+      "bytes": 103415,
+      "sha256": "f0109a68510bf347006aa97582dd448d94daf29b91b9061e7d1c2a88850856f3",
+      "schema": {
+        "kind": "delimited",
+        "encoding": "utf-8-sig",
+        "delimiter": ",",
+        "header": [
+          "network",
+          "interaction_type",
+          "weighted",
+          "species",
+          "rows",
+          "columns",
+          "interactions",
+          "connectance",
+          "components",
+          "nestedness",
+          "modularity",
+          "modules",
+          "latitude",
+          "longitude",
+          "location",
+          "country",
+          "author",
+          "reference",
+          "doi"
+        ],
+        "header_columns": 19,
+        "rows": 330,
+        "ragged_rows": 0
+      }
+    },
+    "everything.zip": {
+      "status": "verified_bytes",
+      "bytes": 1255114,
+      "sha256": "0159fdd0e827d272aa51ce6a1ffa159feed262e63bb888731183f8a9d62eb3e6",
+      "schema": {
+        "kind": "zip",
+        "member_count": 336,
+        "schemas": {
+          "README.txt": {
+            "kind": "unresolved_delimiter",
+            "bytes": 1393
+          },
+          "networks.csv": {
+            "kind": "delimited",
+            "encoding": "utf-8-sig",
+            "delimiter": ",",
+            "header": [
+              "network",
+              "interaction_type",
+              "weighted",
+              "species",
+              "rows",
+              "columns",
+              "interactions",
+              "connectance",
+              "components",
+              "nestedness",
+              "modularity",
+              "modules",
+              "latitude",
+              "longitude",
+              "location",
+              "country",
+              "author",
+              "reference",
+              "doi"
+            ],
+            "header_columns": 19,
+            "rows": 330,
+            "ragged_rows": 0
+          },
+          "references.csv": {
+            "kind": "delimited",
+            "encoding": "utf-8-sig",
+            "delimiter": ",",
+            "header": [
+              "ID",
+              "Species",
+              "Interactions",
+              "Connectance",
+              "Type of interactions",
+              "Type of data",
+              "Reference",
+              "Locality of Study",
+              "Latitude",
+              "Longitude"
+            ],
+            "header_columns": 10,
+            "rows": 330,
+            "ragged_rows": 0
+          },
+          "interactions.csv": {
+            "kind": "delimited",
+            "encoding": "utf-8-sig",
+            "delimiter": ",",
+            "header": [
+              "network",
+              "row_species",
+              "column_species",
+              "row_role",
+              "column_role",
+              "strength"
+            ],
+            "header_columns": 6,
+            "rows": 71291,
+            "ragged_rows": 0
+          },
+          "species.csv": {
+            "kind": "delimited",
+            "encoding": "utf-8-sig",
+            "delimiter": ",",
+            "header": [
+              "species",
+              "kingdom",
+              "order",
+              "family",
+              "rank",
+              "networks"
+            ],
+            "header_columns": 6,
+            "rows": 15673,
+            "ragged_rows": 0
+          },
+          "threatened_status.csv": {
+            "kind": "delimited",
+            "encoding": "utf-8-sig",
+            "delimiter": ",",
+            "header": [
+              "network",
+              "species",
+              "status"
+            ],
+            "header_columns": 3,
+            "rows": 23484,
+            "ragged_rows": 0
+          },
+          "matrices/A_HP_001.csv": {
+            "kind": "delimited",
+            "encoding": "utf-8-sig",
+            "delimiter": ",",
+            "header": [
+              "",
+              "Num. of hosts sampled",
+              "Amalaraeus penicilliger",
+              "Amphipsylla georgica",
+              "Amphipsylla rossica",
+              "Ceratophyllus sciurorum",
+              "Ctenophthalmus euxinicus",
+              "Ctenophthalmus hypanis",
+              "Ctenophthalmus inornatus",
+              "Ctenophthalmus proximus",
+              "Ctenophthalmus shovi",
+              "Hystrichopsylla satunini",
+              "Hystrichopsylla talpae",
+              "Leptopsylla segnis",
+              "Leptopsylla taschenbergi",
+              "Megabothris turbidus",
+              "Myoxopsylla jordani",
+              "Nosopsyllus fasciatus",
+              "Palaeopsylla caucasica",
+              "Rhadinopsylla integella"
+            ],
+            "header_columns": 20,
+            "rows": 10,
+            "ragged_rows": 0
+          },
+          "matrices/A_HP_002.csv": {
+            "kind": "delimited",
+            "encoding": "utf-8-sig",
+            "delimiter": ",",
+            "header": [
+              "",
+              "Num. of hosts sampled",
+              "Amalaraeus penicilliger",
+              "Amphipsylla dumalis",
+              "Amphipsylla kuznetzovi",
+              "Amphipsylla prima",
+              "Amphipsylla rossica",
+              "Amphipsylla sibirica",
+              "Citellophilus tesquorum",
+              "Corrodopsylla birulai",
+              "Ctenophthalmus assimilis",
+              "Ctenophthalmus breviatus",
+              "Frontopsylla elata",
+              "Frontopsylla elatoides",
+              "Hystrichopsylla talpae",
+              "Leptopsylla segnis",
+              "Megabothris walkeri",
+              "Mesopsylla hebes",
+              "Neopsylla pleskei",
+              "Neopsylla setosa",
+              "Oropsylla ilovaiskii",
+              "Oropsylla silantiewi",
+              "Palaeopsylla soricis",
+              "Pectinoctenus pavlovskii",
+              "Peromyscopsylla bidentata",
+              "Stenoponia ivanovi"
+            ],
+            "header_columns": 26,
+            "rows": 18,
+            "ragged_rows": 0
+          },
+          "matrices/A_HP_003.csv": {
+            "kind": "delimited",
+            "encoding": "utf-8-sig",
+            "delimiter": ",",
+            "header": [
+              "",
+              "Num. of hosts sampled",
+              "Amalaraeus penicilliger",
+              "Ceratophyllus indages",
+              "Ctenophthalmus assimilis",
+              "Frontopsylla elata",
+              "Hystrichopsylla talpae",
+              "Megabothris rectangulatus",
+              "Megabothris turbidus",
+              "Neopsylla mana",
+              "Palaeopsylla soricis"
+            ],
+            "header_columns": 11,
+            "rows": 23,
+            "ragged_rows": 0
+          },
+          "matrices/A_HP_004.csv": {
+            "kind": "delimited",
+            "encoding": "utf-8-sig",
+            "delimiter": ",",
+            "header": [
+              "",
+              "Num. of hosts sampled",
+              "Amalaraeus ioffi",
+              "Amalaraeus penicilliger",
+              "Amphipsylla marikovskii",
+              "Catallagia dacenkoi",
+              "Catallagia ioffi",
+              "Catallagia striata",
+              "Ceratophyllus anisus",
+              "Ceratophyllus indages",
+              "Ctenophthalmus congeneroides",
+              "Ctenophthalmus pisticus",
+              "Ctenophyllus armatus",
+              "Frontopsylla elata",
+              "Hystrichopsylla microti",
+              "Megabothris advenarius",
+              "Megabothris bispinosa",
+              "Neopsylla acanthina",
+              "Nosopsyllus fasciatus",
+              "Peromyscopsylla silvatica",
+              "Rhadinopsylla integella",
+              "Stenoponia montana",
+              "Tarsopsylla octodecimdentata"
+            ],
+            "header_columns": 23,
+            "rows": 6,
+            "ragged_rows": 0
+          }
+        }
+      }
+    }
+  },
+  "scope": "Public source acquisition/schema only; cite original network publications, check dependence among sources. No visitation-equals-pollination or island effect claim."
+}
