@@ -1,0 +1,59 @@
+{
+  "scope": "Source-byte and schema validation; no inference or independent replication claim. Data catalog is a source index, not a species interaction dataset.",
+  "sources": {
+    "network_catalog": {
+      "doi": "10.5061/dryad.ffbg79d8z",
+      "version": "/api/v2/versions/441131",
+      "files": {
+        "code-ecography.zip": {
+          "status": "blocked",
+          "detail": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/4750661/download"
+        },
+        "README.md": {
+          "status": "blocked",
+          "detail": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/4750671/download"
+        }
+      }
+    },
+    "continental_oceanic": {
+      "doi": "10.5061/dryad.t76hdr8bj",
+      "version": "/api/v2/versions/356411",
+      "files": {
+        "README.md": {
+          "status": "blocked",
+          "detail": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/3999497/download"
+        },
+        "The_plant-pollinator_interaction_data_in_this_study..xlsx": {
+          "status": "blocked",
+          "detail": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/3999470/download"
+        }
+      }
+    },
+    "aride_seasonal": {
+      "doi": "10.5061/dryad.44j0zpcww",
+      "version": "/api/v2/versions/450996",
+      "files": {
+        "Corolla_size.xlsx": {
+          "status": "blocked",
+          "detail": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/4845708/download"
+        },
+        "Early_Oct.csv": {
+          "status": "blocked",
+          "detail": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/4845709/download"
+        },
+        "Late_Dec.csv": {
+          "status": "blocked",
+          "detail": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/4845710/download"
+        },
+        "Mid_Nov.csv": {
+          "status": "blocked",
+          "detail": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/4845711/download"
+        },
+        "README.md": {
+          "status": "blocked",
+          "detail": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/4845734/download"
+        }
+      }
+    }
+  }
+}
