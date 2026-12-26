@@ -28,6 +28,7 @@ def design(d,metric,controls):
     if 'dist' in controls:x['distance']=d.distance
     if 'self' in controls or 'af' in controls:x['self']=d.self_value
     if 'protocol' in controls and d.koch_only.nunique()>1:x['protocol']=d.koch_only
+    if 'unit' in controls and d.plant_unit.nunique()>1:x['unit']=d.plant_unit
     if 'fam' in controls:x=x.join(pd.get_dummies(d.family,prefix='family',drop_first=True,dtype=float))
     sd=x.std(ddof=0)
     if sd.le(1e-10).any() or (not np.isfinite(sd).all()):return None
@@ -52,7 +53,7 @@ def fit(d,C,metric,controls,ys,bee_null=None):
             f0=v66.pgls(ys,X,C,l);out['models'][str(l)]['red_by_af']={'beta':float(f0['b'][-1]),'ci95':[float(f0['lo'][-1]),float(f0['hi'][-1])]}
     f=v66.pgls(ys,X,C,.5)
     if 'af' in controls:
-        reduced=design(d,metric,[k for k in controls if k not in ['af','protocol','moderation']])
+        reduced=design(d,metric,[k for k in controls if k not in ['af','protocol','unit','moderation']])
         if reduced is not None and np.linalg.matrix_rank(reduced)==reduced.shape[1]:
             z=v66.pgls(ys,reduced,C,.5);out['same_sample_dispersal_adjusted_no_AF']={'beta':float(z['b'][1]),'ci95':[float(z['lo'][1]),float(z['hi'][1])]}
         out['AF_distinct_values']=int(d.self_value.nunique())
@@ -83,6 +84,13 @@ def fit(d,C,metric,controls,ys,bee_null=None):
 
 def source_traits(a,mapping):
     values={};audit={}
+    if not a.raz.exists():
+        import io,zipfile,requests
+        try:
+            z=requests.get('https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5095580/supplementaryFiles',timeout=(15,90));z.raise_for_status()
+            b=zipfile.ZipFile(io.BytesIO(z.content)).read('ncomms13313-s2.xlsx')
+            if hashlib.sha256(b).hexdigest()=='cb17009ae65c4f6cb2d28b21239714782600d0904effa77c5635249d28e62fc0':a.raz.write_bytes(b)
+        except Exception as e:audit['raz_fallback']={'status':'unavailable','error':str(e)[:200]}
     if a.raz.exists():
         digest=hashlib.sha256(a.raz.read_bytes()).hexdigest()
         assert digest=='cb17009ae65c4f6cb2d28b21239714782600d0904effa77c5635249d28e62fc0'
@@ -123,24 +131,50 @@ def source_traits(a,mapping):
         q=pc[pc.acc.notna()&pc.v.between(0,1)&pc.study.notna()].groupby(['acc','study']).v.median().groupby('acc').median()
         values['pc']=q;audit['pc']={'species':len(q),'source_sha256':digest,'endpoint':'reported PC, exclusion vs open; different from AF'}
     else:audit['pc']={'status':'download_unavailable'}
-    # Koch et al. (2020), Ecology and Evolution, doi:10.1002/ece3.6884 Table 3.
-    # Published treatment means (seeds/flower); no genus imputation; S = OPEN supplementation.
-    # This is a separate experimental proxy, not strict bagged manual-cross AF.
-    koch=pd.DataFrame([
-      ('Anthriscus sylvestris',37.4,9.69),('Dactylorhiza maculata',235.,0.),
-      ('Dianthus superbus',17.7,1.93),('Geranium sylvaticum',.273,0.),
-      ('Menyanthes trifoliata',3.98,.73),('Ranunculus acris',11.2,.414),
-      ('Silene suecica',36.,3.22),('Vaccinium vitis-idaea',1.19,0.)],
-      columns=['name','supplement','bagged'])
-    koch['acc']=v67.norm(koch.name).map(mapping)
-    koch['ratio']=koch.bagged/koch.supplement
-    km=koch[koch.acc.notna()&~koch.acc.duplicated(keep=False)].set_index('acc').ratio
+    # Independent published post-2015 bagging experiments, as treatment means.
+    # Preserve the reproductive unit; do not interpret seed/capsule or seed/fruit as seeds/flower.
+    # All denominators are OPEN supplemented, not strict AF.
+    tab=pd.DataFrame([
+      ('Anthriscus sylvestris',37.4,9.69,'flower','10.1002/ece3.6884','Table 3'),
+      ('Dactylorhiza maculata',235.,0.,'flower','10.1002/ece3.6884','Table 3'),
+      ('Dianthus superbus',17.7,1.93,'flower','10.1002/ece3.6884','Table 3'),
+      ('Geranium sylvaticum',.273,0.,'flower','10.1002/ece3.6884','Table 3'),
+      ('Menyanthes trifoliata',3.98,.73,'flower','10.1002/ece3.6884','Table 3'),
+      ('Ranunculus acris',11.2,.414,'flower','10.1002/ece3.6884','Table 3'),
+      ('Silene suecica',36.,3.22,'flower','10.1002/ece3.6884','Table 3'),
+      ('Vaccinium vitis-idaea',1.19,0.,'flower','10.1002/ece3.6884','Table 3'),
+      ('Campanula serrata',70.83,0.,'flower','10.1093/aobpla/ply068','Table 1'),
+      ('Cirsium erisithales',41.75,12.2,'flower','10.1093/aobpla/ply068','Table 1'),
+      ('Dianthus carthusianorum',37.5,14.83,'plant','10.1093/aobpla/ply068','Table 1'),
+      ('Helianthemum nummularium',13.5,4.1,'plant','10.1093/aobpla/ply068','Table 1'),
+      ('Hypericum perforatum',153.5,24.62,'plant','10.1093/aobpla/ply068','Table 1'),
+      ('Lotus corniculatus',2.67,0.,'fruit','10.1093/aobpla/ply068','Table 1'),
+      ('Scabiosa columbaria',45.44,41.67,'flower','10.1093/aobpla/ply068','Table 1'),
+      ('Sonchus arvensis',68.5,16.4,'plant','10.1093/aobpla/ply068','Table 1'),
+      ('Trollius europaeus',165.,0.,'flower','10.1093/aobpla/ply068','Table 1'),
+      ('Dianthus carthusianorum',28.78,3.80,'capsule','10.1002/ece3.8501','Appendix 2'),
+      ('Scabiosa ochroleuca',28.61,3.98,'head','10.1002/ece3.8501','Appendix 2')],
+      columns=['name','supplement','bagged','unit','doi','locator'])
+    tab['acc']=v67.norm(tab.name).map(mapping)
+    tab['ratio']=tab.bagged/tab.supplement
+    assert (tab.supplement>0).all() and (tab.bagged>=0).all()
+    # Unit-specific aggregation at species level, equal study weight.
+    x=tab[tab.acc.notna()]
+    for unit in ['flower','plant','fruit','capsule','head']:
+        v=x[x.unit.eq(unit)].groupby(['acc','doi']).ratio.median().groupby('acc').median()
+        values['extra_'+unit]=v
+    km=values['extra_flower']
     strict=values.get('af_sfl',pd.Series(dtype=float))
-    values['koch_seed']=km
+    values['koch_seed']=km # legacy coverage key; expanded to both flower-based post-2015 sources
     values['af_seed_extended']=strict.combine_first(km)
-    values['koch_only']=pd.Series(values['af_seed_extended'].index.isin(km.index.difference(strict.index)).astype(float),index=values['af_seed_extended'].index)
-    audit['koch2020']={'doi':'10.1002/ece3.6884','table':3,'endpoint':'bagged / open supplemented seeds per flower, distinct from strict AF','rows':len(koch),'mapped_species':len(km),'strict_overlap':len(km.index.intersection(strict.index)),'new_to_strict_seed':len(km.index.difference(strict.index)),'unmapped':koch.loc[koch.acc.isna(),'name'].tolist()}
-    audit['seed_extended']={'species':len(values['af_seed_extended']),'rule':'strict AF preserved; Koch fills only missing species; include protocol indicator when both present; sensitivity only'}
+    values['koch_only','extra_flower','extra_plant','extra_fruit','extra_capsule','extra_head','open_supp_total','plant_unit']=pd.Series(values['af_seed_extended'].index.isin(km.index.difference(strict.index)).astype(float),index=values['af_seed_extended'].index)
+    # Total seed output relative to supplementation, flower and whole plant only.
+    # Keep conditional seeds per fruit/capsule/head as separate coverage; not merged.
+    whole=values['extra_plant']
+    values['open_supp_total']=km.combine_first(whole)
+    values['plant_unit']=pd.Series(values['open_supp_total'].index.isin(whole.index.difference(km.index)).astype(float),index=values['open_supp_total'].index)
+    audit['targeted_experimental']={'rows':len(tab),'mapped_species':int(x.acc.nunique()),'sources':tab.groupby(['doi','unit']).size().to_dict().__str__(),'unmapped':tab.loc[tab.acc.isna(),'name'].tolist(),'records':tab.drop(columns=['acc']).to_dict('records')}
+    audit['seed_extended']={'species':len(values['af_seed_extended']),'new_to_strict':len(km.index.difference(strict.index)),'rule':'strict AF preserved; post-2015 flower-level B/S fills only missing species; include protocol indicator when both present; sensitivity only'}
     return values,audit
 
 def main():
@@ -208,14 +242,14 @@ def main():
         d['family']=d.index.map(fmap);d['symmetry']=d.index.map(prim.symmetry)
         d['disp']=d.index.map(j.set_index('Accepted_Name').Seed_Dispersal_Category)
         for k,v in traits.items():d[k]=d.index.map(v)
-        for k in ['auto','sc','mating','af_fs','af_sfl','distance','pc','koch_seed','af_seed_extended','koch_only']:
+        for k in ['auto','sc','mating','af_fs','af_sfl','distance','pc','koch_seed','af_seed_extended','koch_only','extra_flower','extra_plant','extra_fruit','extra_capsule','extra_head','open_supp_total','plant_unit']:
             if k not in d:d[k]=np.nan
         d['tree']=d.index.isin(matches)
         gap=d[d.tree][['disp','auto','sc','mating','distance','af_fs','af_sfl','pc']].notna()
         # Only published FD plant names and coverage flags, never island occurrence data or trait values.
         gap.to_csv(a.output/('FD_COVERAGE_'+panel+'.csv'))
         pp=dict(islands=len(h),blocks=h.spatial_block.nunique(),regions=h.l3.nunique(),recorded_native_species=o.acc.nunique(),exact_fd_overlap=len(overlap),admitted_overlap=len(ad),eligible_scores=len(d),tree=int(d.tree.sum()),tree_dispersal=int((d.tree&d.disp.notna()).sum()),tree_auto=int((d.tree&d.auto.notna()).sum()),tree_dispersal_auto=int((d.tree&d.disp.notna()&d.auto.notna()).sum()),tree_dispersal_sc=int((d.tree&d.disp.notna()&d.sc.notna()).sum()),tree_dispersal_mating=int((d.tree&d.disp.notna()&d.mating.notna()).sum()),tree_distance=int((d.tree&d.distance.notna()).sum()),tree_af_fs=int((d.tree&d.af_fs.notna()).sum()),tree_distance_af_fs=int((d.tree&d.distance.notna()&d.af_fs.notna()).sum()),tree_distance_auto=int((d.tree&d.distance.notna()&d.auto.notna()).sum()),tree_distance_af_sfl=int((d.tree&d.distance.notna()&d.af_sfl.notna()).sum()),tree_pc=int((d.tree&d.pc.notna()).sum()),tree_distance_pc=int((d.tree&d.distance.notna()&d.pc.notna()).sum()),tree_families=int(d.loc[d.tree,'family'].nunique()),models={})
-        for k in ['koch_seed','af_seed_extended']:
+        for k in ['koch_seed','af_seed_extended','extra_flower','extra_plant','extra_fruit','extra_capsule','extra_head','open_supp_total']:
             pp['tree_'+k]=int((d.tree&d[k].notna()).sum());pp['tree_distance_'+k]=int((d.tree&d.distance.notna()&d[k].notna()).sum())
         pp['tree_distance_Koch_only']=int((d.tree&d.distance.notna()&d.koch_only.eq(1)).sum())
         # Public FD taxon-level support exported only as counts; no island occurrence or selfing rows.
@@ -234,7 +268,8 @@ def main():
                 ('distance_af_sfl_moderation',['rich','dist','af','moderation'],'af_sfl'),
                 ('distance_seed_extended_sensitivity',['rich','dist','af','protocol'],'af_seed_extended'),
                 ('distance_mode_seed_extended_sensitivity',['rich','dist','disp','af','protocol'],'af_seed_extended'),
-                ('distance_koch_only_audit',['rich','dist','af'],'koch_seed'),
+                ('distance_open_supp_flower_audit',['rich','dist','af'],'koch_seed'),
+                ('distance_open_supp_total_sensitivity',['rich','dist','af','unit'],'open_supp_total'),
                 ('distance_pc_separate',['rich','dist','af'],'pc'),
                 ('distance_auto_categorical_separate',['rich','dist','self'],'auto')]:
                 x=q.copy();x['self_value']=x[axis] if axis else 0.
