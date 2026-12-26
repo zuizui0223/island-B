@@ -1,0 +1,26 @@
+name: B v75 direct Atlantic floral network intake
+on:
+  push:
+    branches: [analysis/b-atlantic-network-v75]
+    paths: ['analysis/b_atlantic_network_v75/**','.github/workflows/b-atlantic-network-v75.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests openpyxl
+      - run: python -u analysis/b_atlantic_network_v75/run.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v75-source-schema
+          path: V75.json
+          if-no-files-found: error
