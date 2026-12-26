@@ -1,0 +1,24 @@
+name: B v70 Fabales published genus morphology source audit
+on:
+  push:
+    branches: [analysis/b-fabales-genus-morphology-v70]
+    paths: ['analysis/b_fabales_morphology_v70/**','.github/workflows/b70-fabales-source.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  retrieve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests openpyxl
+      - run: python analysis/b_fabales_morphology_v70/source_audit.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v70-source-audit
+          path: /tmp/b70/schema.json
+          if-no-files-found: error
