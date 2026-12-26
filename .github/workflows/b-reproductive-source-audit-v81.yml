@@ -1,0 +1,82 @@
+name: B v81 reproductive experiment source audit
+on:
+  push:
+    branches: [analysis/b-temperate-fd-joint-v80]
+    paths: ['.github/workflows/b-reproductive-source-audit-v81.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 openpyxl==3.1.5 requests==2.32.5
+      - name: Audit published Figshare experimental source (no island outcomes)
+        run: |
+          mkdir -p /tmp/v81
+          python - <<'PY'
+          import hashlib, io, json, re, zipfile
+          from pathlib import Path
+          import pandas as pd
+          import requests
+          from requests.adapters import HTTPAdapter
+          from urllib3.util.retry import Retry
+          wanted=set('Anthyllis vulneraria|Genista tinctoria|Lathyrus latifolius|Lotus corniculatus|Medicago falcata|Medicago lupulina|Medicago sativa|Melilotus albus|Melilotus officinalis|Onobrychis viciifolia|Trifolium pratense|Trifolium repens|Vicia cracca|Vicia sativa|Vicia sepium'.lower().split('|'))
+          norm=lambda x:re.sub(r'\s+',' ',str(x).strip().replace('_',' ').lower())
+          s=requests.Session()
+          s.mount('https://',HTTPAdapter(max_retries=Retry(total=4,backoff_factor=1,status_forcelist=[429,500,502,503,504])))
+          out={'source_doi':'10.6084/m9.figshare.14607882','publication_doi':'10.1126/sciadv.abd3524','target_taxa':sorted(wanted),'tables':[],'files':[]}
+          def inspect_table(name,d):
+              best=[]
+              for c in d.columns:
+                  match=sorted(wanted&set(d[c].map(norm)))
+                  if match:best.append({'column':str(c),'matches':match,'n':len(match)})
+              out['tables'].append({'table':name,'rows':len(d),'columns':list(map(str,d.columns)),'exact_taxon_candidates':best})
+          def inspect(name,b,depth=0):
+              suffix=Path(name).suffix.lower()
+              try:
+                  if suffix=='.csv':
+                      inspect_table(name,pd.read_csv(io.BytesIO(b),encoding_errors='replace',low_memory=False))
+                  elif suffix in ('.tsv','.tab'):
+                      inspect_table(name,pd.read_csv(io.BytesIO(b),sep='\t',encoding_errors='replace',low_memory=False))
+                  elif suffix=='.xlsx':
+                      x=pd.ExcelFile(io.BytesIO(b))
+                      for sh in x.sheet_names:inspect_table(name+':'+sh,pd.read_excel(x,sheet_name=sh))
+                  elif suffix=='.zip' and depth<2:
+                      with zipfile.ZipFile(io.BytesIO(b)) as z:
+                          for f in z.infolist():
+                              if f.file_size<=30_000_000 and not f.is_dir():inspect(name+'/'+f.filename,z.read(f),depth+1)
+                  elif suffix in ('.txt','.md') and len(b)<200000 and 'readme' in name.lower():
+                      out.setdefault('readme',{})[name]=b.decode('utf-8','replace')[:30000]
+              except Exception as e:out.setdefault('parse_errors',[]).append({'file':name,'error':str(e)[:300]})
+          try:
+              r=s.get('https://api.figshare.com/v2/articles/14607882',timeout=45);r.raise_for_status();m=r.json()
+              assert str(m.get('doi','')).startswith('10.6084/m9.figshare.14607882')
+              assert any('rodger' in str(a.get('full_name','')).lower() for a in m.get('authors',[]))
+              out['metadata']={k:m.get(k) for k in ['id','doi','version','title','license','published_date','url_public_html']}
+              for f in m.get('files',[]):
+                  rec={k:f.get(k) for k in ['id','name','size','computed_md5','supplied_md5','downloadUrl']};out['files'].append(rec)
+                  if f.get('size',0)>100_000_000:rec['status']='oversize';continue
+                  url=f.get('downloadUrl') or f.get('download_url')
+                  if not url:rec['status']='no_url';continue
+                  try:
+                      rr=s.get(url,timeout=90);rr.raise_for_status();b=rr.content
+                      expected=f.get('computed_md5') or f.get('supplied_md5')
+                      if expected:assert hashlib.md5(b).hexdigest()==expected
+                      rec['sha256']=hashlib.sha256(b).hexdigest();rec['status']='retrieved'
+                      inspect(f['name'],b)
+                  except Exception as e:rec['status']='failed';rec['error']=str(e)[:300]
+          except Exception as e:out['source_error']=str(e)[:500]
+          path=Path('/tmp/v81/SOURCE_AUDIT.json');path.write_text(json.dumps(out,ensure_ascii=False,indent=2))
+          print(json.dumps(out,ensure_ascii=False),flush=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: B-v81-reproductive-source-audit
+          path: /tmp/v81/SOURCE_AUDIT.json
+          if-no-files-found: error
