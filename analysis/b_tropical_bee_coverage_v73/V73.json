@@ -1,0 +1,670 @@
+{
+  "pins": {
+    "globi_md5": "a8e280aad62f2f6d99ff00f84ef30cd1",
+    "brazil_md5": "41330dd3eb540de886b5df3666a08ec5"
+  },
+  "source_audit": {
+    "brazil": {
+      "raw_rows": 438,
+      "valid_species": 326,
+      "conflicting_species": 1,
+      "definition": "scalar species ITDmeasured, sex/caste unknown; not pooled with FD female/worker measurements"
+    },
+    "fd": {
+      "source_pins": {
+        "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+        "dwc_taxon_core_bees_hoverflies.csv": {
+          "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+          "encoding": "utf-8-sig"
+        },
+        "dwc_mof_bees_hoverflies.csv": {
+          "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+          "encoding": "cp1252"
+        },
+        "trait_metadata.csv": {
+          "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+          "encoding": "utf-8-sig"
+        }
+      },
+      "audit": {
+        "raw_rows": 2386,
+        "exact_f_rows": 1754,
+        "excluded": {},
+        "original_subset_species": 1668,
+        "restored_source_f_species": 86,
+        "retained_species": 1754,
+        "range_mm": [
+          0.63,
+          8.019999999999998
+        ],
+        "definition": "Published female ITD, explicitly workers for social bees; exact F/ITD_F_mm. Species-level measurements, visit sex unknown."
+      },
+      "valid_species": 1754
+    }
+  },
+  "record_audit": {
+    "raw_records": 981982,
+    "matches_published_rows": true,
+    "flow": {
+      "rows_with_replacement_in_selected_fields": 0,
+      "rows_rejected_corrupt_identity_or_type": 0,
+      "fabaceae_rows": 105356,
+      "species_level_rows": 85895,
+      "matched_tropical_island_roster": 2860
+    },
+    "type_counts_fabaceae": {
+      "interactswith": 54940,
+      "pollinates": 15540,
+      "visitsflowersof": 24742,
+      "visits": 3367,
+      "hashost": 1577,
+      "adjacentto": 624,
+      "mutualistof": 80,
+      "eats": 4467,
+      "parasiteof": 1,
+      "providesnutrientsfor": 18
+    },
+    "plant_level_counts_fabaceae": {
+      "species_level": 85895,
+      "genus_level": 19461
+    },
+    "encoding_replacement_counts_by_field": {},
+    "encoding_policy": "UTF-8 replacement detected and counted; invalid identity/type row excluded; invalid source/reference field omitted before coalescing. Invalid coordinates not parsed. No guessed repair.",
+    "schema": {
+      "bee": "bee_species",
+      "plant": "plant_species",
+      "family": "plant_family",
+      "bee_family": "bee_family",
+      "level": "plant_level",
+      "type": "interactionTypeName",
+      "lat": "y",
+      "lon": "x",
+      "source_doi": "sourceDOI",
+      "archive": "sourceArchiveURI",
+      "source_citation": "sourceCitation",
+      "reference_doi": "referenceDoi",
+      "reference_citation": "referenceCitation",
+      "reference_url": "referenceUrl",
+      "ref": null
+    }
+  },
+  "coverage": {
+    "regional_native/all_associations": {
+      "roster_species": 2882,
+      "roster_genera": 394,
+      "all": {
+        "plants": 194,
+        "genera": 102,
+        "bees": 464,
+        "pairs": 962,
+        "source_labels": 41,
+        "reference_labels": 1406
+      },
+      "traits": {
+        "brazil_unsexed": {
+          "plants": 88,
+          "genera": 64,
+          "bees": 36,
+          "pairs": 143,
+          "source_labels": 20,
+          "reference_labels": 157,
+          "screened_genera": 3,
+          "noBombus": {
+            "plants": 88,
+            "genera": 64,
+            "bees": 33,
+            "pairs": 140,
+            "source_labels": 20,
+            "reference_labels": 157
+          }
+        },
+        "external_female_worker": {
+          "plants": 67,
+          "genera": 56,
+          "bees": 49,
+          "pairs": 178,
+          "source_labels": 26,
+          "reference_labels": 189,
+          "screened_genera": 0,
+          "noBombus": {
+            "plants": 66,
+            "genera": 55,
+            "bees": 36,
+            "pairs": 158,
+            "source_labels": 24,
+            "reference_labels": 184
+          }
+        }
+      }
+    },
+    "regional_native/explicit_global": {
+      "roster_species": 2882,
+      "roster_genera": 394,
+      "all": {
+        "plants": 126,
+        "genera": 75,
+        "bees": 280,
+        "pairs": 579,
+        "source_labels": 17,
+        "reference_labels": 390
+      },
+      "traits": {
+        "brazil_unsexed": {
+          "plants": 62,
+          "genera": 50,
+          "bees": 26,
+          "pairs": 102,
+          "source_labels": 12,
+          "reference_labels": 95,
+          "screened_genera": 1,
+          "noBombus": {
+            "plants": 62,
+            "genera": 50,
+            "bees": 23,
+            "pairs": 99,
+            "source_labels": 12,
+            "reference_labels": 95
+          }
+        },
+        "external_female_worker": {
+          "plants": 49,
+          "genera": 46,
+          "bees": 47,
+          "pairs": 153,
+          "source_labels": 16,
+          "reference_labels": 126,
+          "screened_genera": 0,
+          "noBombus": {
+            "plants": 48,
+            "genera": 45,
+            "bees": 34,
+            "pairs": 133,
+            "source_labels": 14,
+            "reference_labels": 121
+          }
+        }
+      }
+    },
+    "regional_native/explicit_tropical": {
+      "roster_species": 2882,
+      "roster_genera": 394,
+      "all": {
+        "plants": 56,
+        "genera": 39,
+        "bees": 122,
+        "pairs": 249,
+        "source_labels": 7,
+        "reference_labels": 117
+      },
+      "traits": {
+        "brazil_unsexed": {
+          "plants": 31,
+          "genera": 24,
+          "bees": 23,
+          "pairs": 64,
+          "source_labels": 6,
+          "reference_labels": 26,
+          "screened_genera": 1,
+          "noBombus": {
+            "plants": 31,
+            "genera": 24,
+            "bees": 22,
+            "pairs": 63,
+            "source_labels": 6,
+            "reference_labels": 26
+          }
+        },
+        "external_female_worker": {
+          "plants": 12,
+          "genera": 12,
+          "bees": 2,
+          "pairs": 12,
+          "source_labels": 6,
+          "reference_labels": 10,
+          "screened_genera": 0,
+          "noBombus": {
+            "plants": 12,
+            "genera": 12,
+            "bees": 2,
+            "pairs": 12,
+            "source_labels": 6,
+            "reference_labels": 10
+          }
+        }
+      }
+    },
+    "regional_native/visits_tropical": {
+      "roster_species": 2882,
+      "roster_genera": 394,
+      "all": {
+        "plants": 51,
+        "genera": 36,
+        "bees": 118,
+        "pairs": 236,
+        "source_labels": 4,
+        "reference_labels": 112
+      },
+      "traits": {
+        "brazil_unsexed": {
+          "plants": 25,
+          "genera": 20,
+          "bees": 20,
+          "pairs": 53,
+          "source_labels": 3,
+          "reference_labels": 22,
+          "screened_genera": 0,
+          "noBombus": {
+            "plants": 25,
+            "genera": 20,
+            "bees": 20,
+            "pairs": 53,
+            "source_labels": 3,
+            "reference_labels": 22
+          }
+        },
+        "external_female_worker": {
+          "plants": 6,
+          "genera": 6,
+          "bees": 2,
+          "pairs": 6,
+          "source_labels": 3,
+          "reference_labels": 6,
+          "screened_genera": 0,
+          "noBombus": {
+            "plants": 6,
+            "genera": 6,
+            "bees": 2,
+            "pairs": 6,
+            "source_labels": 3,
+            "reference_labels": 6
+          }
+        }
+      }
+    },
+    "fixed_637/all_associations": {
+      "roster_species": 637,
+      "roster_genera": 181,
+      "all": {
+        "plants": 78,
+        "genera": 49,
+        "bees": 278,
+        "pairs": 513,
+        "source_labels": 26,
+        "reference_labels": 913
+      },
+      "traits": {
+        "brazil_unsexed": {
+          "plants": 36,
+          "genera": 28,
+          "bees": 26,
+          "pairs": 71,
+          "source_labels": 14,
+          "reference_labels": 67,
+          "screened_genera": 1,
+          "noBombus": {
+            "plants": 36,
+            "genera": 28,
+            "bees": 26,
+            "pairs": 71,
+            "source_labels": 14,
+            "reference_labels": 67
+          }
+        },
+        "external_female_worker": {
+          "plants": 27,
+          "genera": 24,
+          "bees": 8,
+          "pairs": 38,
+          "source_labels": 15,
+          "reference_labels": 86,
+          "screened_genera": 0,
+          "noBombus": {
+            "plants": 27,
+            "genera": 24,
+            "bees": 7,
+            "pairs": 36,
+            "source_labels": 15,
+            "reference_labels": 83
+          }
+        }
+      }
+    },
+    "fixed_637/explicit_global": {
+      "roster_species": 637,
+      "roster_genera": 181,
+      "all": {
+        "plants": 57,
+        "genera": 37,
+        "bees": 167,
+        "pairs": 298,
+        "source_labels": 9,
+        "reference_labels": 248
+      },
+      "traits": {
+        "brazil_unsexed": {
+          "plants": 30,
+          "genera": 25,
+          "bees": 21,
+          "pairs": 56,
+          "source_labels": 7,
+          "reference_labels": 34,
+          "screened_genera": 1,
+          "noBombus": {
+            "plants": 30,
+            "genera": 25,
+            "bees": 21,
+            "pairs": 56,
+            "source_labels": 7,
+            "reference_labels": 34
+          }
+        },
+        "external_female_worker": {
+          "plants": 21,
+          "genera": 21,
+          "bees": 7,
+          "pairs": 28,
+          "source_labels": 7,
+          "reference_labels": 48,
+          "screened_genera": 0,
+          "noBombus": {
+            "plants": 21,
+            "genera": 21,
+            "bees": 6,
+            "pairs": 26,
+            "source_labels": 7,
+            "reference_labels": 45
+          }
+        }
+      }
+    },
+    "fixed_637/explicit_tropical": {
+      "roster_species": 637,
+      "roster_genera": 181,
+      "all": {
+        "plants": 37,
+        "genera": 26,
+        "bees": 111,
+        "pairs": 198,
+        "source_labels": 5,
+        "reference_labels": 98
+      },
+      "traits": {
+        "brazil_unsexed": {
+          "plants": 19,
+          "genera": 15,
+          "bees": 21,
+          "pairs": 44,
+          "source_labels": 4,
+          "reference_labels": 13,
+          "screened_genera": 1,
+          "noBombus": {
+            "plants": 19,
+            "genera": 15,
+            "bees": 21,
+            "pairs": 44,
+            "source_labels": 4,
+            "reference_labels": 13
+          }
+        },
+        "external_female_worker": {
+          "plants": 8,
+          "genera": 8,
+          "bees": 2,
+          "pairs": 8,
+          "source_labels": 4,
+          "reference_labels": 6,
+          "screened_genera": 0,
+          "noBombus": {
+            "plants": 8,
+            "genera": 8,
+            "bees": 2,
+            "pairs": 8,
+            "source_labels": 4,
+            "reference_labels": 6
+          }
+        }
+      }
+    },
+    "fixed_637/visits_tropical": {
+      "roster_species": 637,
+      "roster_genera": 181,
+      "all": {
+        "plants": 33,
+        "genera": 23,
+        "bees": 109,
+        "pairs": 190,
+        "source_labels": 4,
+        "reference_labels": 94
+      },
+      "traits": {
+        "brazil_unsexed": {
+          "plants": 14,
+          "genera": 12,
+          "bees": 20,
+          "pairs": 38,
+          "source_labels": 3,
+          "reference_labels": 10,
+          "screened_genera": 0,
+          "noBombus": {
+            "plants": 14,
+            "genera": 12,
+            "bees": 20,
+            "pairs": 38,
+            "source_labels": 3,
+            "reference_labels": 10
+          }
+        },
+        "external_female_worker": {
+          "plants": 3,
+          "genera": 3,
+          "bees": 2,
+          "pairs": 3,
+          "source_labels": 3,
+          "reference_labels": 3,
+          "screened_genera": 0,
+          "noBombus": {
+            "plants": 3,
+            "genera": 3,
+            "bees": 2,
+            "pairs": 3,
+            "source_labels": 3,
+            "reference_labels": 3
+          }
+        }
+      }
+    },
+    "fixed_tree/all_associations": {
+      "roster_species": 223,
+      "roster_genera": 127,
+      "all": {
+        "plants": 47,
+        "genera": 34,
+        "bees": 235,
+        "pairs": 405,
+        "source_labels": 24,
+        "reference_labels": 815
+      },
+      "traits": {
+        "brazil_unsexed": {
+          "plants": 24,
+          "genera": 21,
+          "bees": 18,
+          "pairs": 44,
+          "source_labels": 13,
+          "reference_labels": 55,
+          "screened_genera": 0,
+          "noBombus": {
+            "plants": 24,
+            "genera": 21,
+            "bees": 18,
+            "pairs": 44,
+            "source_labels": 13,
+            "reference_labels": 55
+          }
+        },
+        "external_female_worker": {
+          "plants": 19,
+          "genera": 18,
+          "bees": 8,
+          "pairs": 30,
+          "source_labels": 14,
+          "reference_labels": 79,
+          "screened_genera": 0,
+          "noBombus": {
+            "plants": 19,
+            "genera": 18,
+            "bees": 7,
+            "pairs": 28,
+            "source_labels": 14,
+            "reference_labels": 76
+          }
+        }
+      }
+    },
+    "fixed_tree/explicit_global": {
+      "roster_species": 223,
+      "roster_genera": 127,
+      "all": {
+        "plants": 35,
+        "genera": 26,
+        "bees": 134,
+        "pairs": 216,
+        "source_labels": 7,
+        "reference_labels": 196
+      },
+      "traits": {
+        "brazil_unsexed": {
+          "plants": 19,
+          "genera": 18,
+          "bees": 15,
+          "pairs": 32,
+          "source_labels": 6,
+          "reference_labels": 24,
+          "screened_genera": 0,
+          "noBombus": {
+            "plants": 19,
+            "genera": 18,
+            "bees": 15,
+            "pairs": 32,
+            "source_labels": 6,
+            "reference_labels": 24
+          }
+        },
+        "external_female_worker": {
+          "plants": 13,
+          "genera": 13,
+          "bees": 7,
+          "pairs": 20,
+          "source_labels": 6,
+          "reference_labels": 42,
+          "screened_genera": 0,
+          "noBombus": {
+            "plants": 13,
+            "genera": 13,
+            "bees": 6,
+            "pairs": 18,
+            "source_labels": 6,
+            "reference_labels": 39
+          }
+        }
+      }
+    },
+    "fixed_tree/explicit_tropical": {
+      "roster_species": 223,
+      "roster_genera": 127,
+      "all": {
+        "plants": 23,
+        "genera": 19,
+        "bees": 79,
+        "pairs": 128,
+        "source_labels": 3,
+        "reference_labels": 64
+      },
+      "traits": {
+        "brazil_unsexed": {
+          "plants": 11,
+          "genera": 10,
+          "bees": 15,
+          "pairs": 23,
+          "source_labels": 3,
+          "reference_labels": 6,
+          "screened_genera": 0,
+          "noBombus": {
+            "plants": 11,
+            "genera": 10,
+            "bees": 15,
+            "pairs": 23,
+            "source_labels": 3,
+            "reference_labels": 6
+          }
+        },
+        "external_female_worker": {
+          "plants": 3,
+          "genera": 3,
+          "bees": 2,
+          "pairs": 3,
+          "source_labels": 2,
+          "reference_labels": 3,
+          "screened_genera": 0,
+          "noBombus": {
+            "plants": 3,
+            "genera": 3,
+            "bees": 2,
+            "pairs": 3,
+            "source_labels": 2,
+            "reference_labels": 3
+          }
+        }
+      }
+    },
+    "fixed_tree/visits_tropical": {
+      "roster_species": 223,
+      "roster_genera": 127,
+      "all": {
+        "plants": 21,
+        "genera": 17,
+        "bees": 76,
+        "pairs": 123,
+        "source_labels": 2,
+        "reference_labels": 61
+      },
+      "traits": {
+        "brazil_unsexed": {
+          "plants": 9,
+          "genera": 9,
+          "bees": 13,
+          "pairs": 20,
+          "source_labels": 2,
+          "reference_labels": 4,
+          "screened_genera": 0,
+          "noBombus": {
+            "plants": 9,
+            "genera": 9,
+            "bees": 13,
+            "pairs": 20,
+            "source_labels": 2,
+            "reference_labels": 4
+          }
+        },
+        "external_female_worker": {
+          "plants": 1,
+          "genera": 1,
+          "bees": 1,
+          "pairs": 1,
+          "source_labels": 1,
+          "reference_labels": 1,
+          "screened_genera": 0,
+          "noBombus": {
+            "plants": 1,
+            "genera": 1,
+            "bees": 1,
+            "pairs": 1,
+            "source_labels": 1,
+            "reference_labels": 1
+          }
+        }
+      }
+    }
+  },
+  "scope": "Source-label coverage only; actual pollination effectiveness, local bee availability, independence, and abundance are unverified. No imputation and no biological model fit."
+}
