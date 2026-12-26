@@ -1,0 +1,54 @@
+source_id,reported_name,endpoint,flag,min_days,max_days,unit,locator,notes
+Guppy1906,Tephrosia piscatoria,float30,0,,14,diaspore,Note 2 p529,Short flotation category
+Guppy1906,Desmodium umbellatum,float30,0,,14,diaspore,Note 2 p529,Short flotation category
+Guppy1906,Dioclea violacea,float30,1,30,,diaspore,Note 2 p529,Months category with Guppy authority
+Guppy1906,Canavalia obtusifolia,float30,1,30,,seed,Note 2 p529 and chapter XVII,Months category
+Guppy1906,Canavalia sericea,float30,1,30,,diaspore,Note 2 p529,Months category
+Guppy1906,Mucuna gigantea,float30,1,365,,seed,Note 3 p531,At least one year and germination
+Guppy1906,Mucuna gigantea,viable_float30,1,365,,seed,Note 3 p531,Germination following float
+Guppy1906,Mucuna urens,float30,1,365,,seed,Note 3 p531,At least one year and germination
+Guppy1906,Mucuna urens,viable_float30,1,365,,seed,Note 3 p531,Germination following float
+Guppy1906,Erythrina indica,float30,1,30,,diaspore,Note 2 p529,Months category
+Guppy1906,Strongylodon lucidum,float30,1,365,,seed,Note 3 p531,At least one year and germination
+Guppy1906,Strongylodon lucidum,viable_float30,1,365,,seed,Note 3 p531,Germination following float
+Guppy1906,Vigna lutea,float30,1,30,,diaspore,Note 2 p529,Months category
+Guppy1906,Dalbergia monosperma,float30,1,30,,diaspore,Note 2 p529,Months category
+Guppy1906,Derris uliginosa,float30,1,30,,diaspore,Note 2 p529,Months category
+Guppy1906,Pongamia glabra,float30,1,30,,diaspore,Note 2 p529,Months category
+Guppy1906,Sophora tomentosa,float30,1,365,,seed,Note 3 p531,Germination was not tested
+Guppy1906,Caesalpinia bonducella,float30,1,365,,seed,Note 3 p531,At least one year and germination
+Guppy1906,Caesalpinia bonducella,viable_float30,1,365,,seed,Note 3 p531,Germination following float
+Guppy1906,Caesalpinia bonduc,float30,1,30,,diaspore,Note 2 p529,Months category
+Guppy1906,Afzelia bijuga,float30,1,30,,diaspore,Note 2 p529,Months category; variable within species
+Guppy1906,Acacia laurifolia,float30,0,,14,diaspore,Note 2 p529,Short flotation category
+Guppy1906,Leucaena forsteri,float30,0,,14,diaspore,Note 2 p529,Short flotation category
+Guppy1906,Serianthes myriadenia,float30,0,,14,diaspore,Note 2 p529,Short flotation category
+Guppy1906,Abrus precatorius,float30,0,,2,diaspore,Note 4 p532,Short flotation category
+Guppy1906,Acacia richii,float30,0,,2,diaspore,Note 4 p532,Short flotation category
+Guppy1906,Acacia koa,float30,0,,2,diaspore,Note 6 p533,Short flotation category
+Guppy1906,Canavalia galeata,float30,0,,5,diaspore,Chapter XVII p146,Seeds sink and unopened pods float four or five days
+Guppy1906,Cassia gaudichaudii,float30,0,,2,diaspore,Note 6 p533,Short flotation category
+Guppy1906,Cassia occidentalis,float30,0,,2,diaspore,Note 6 p533,Short flotation category
+Guppy1906,Mezoneuron kauaiense,float30,0,,7,pod,Note 6 p533,Pod floats about a week
+Guppy1906,Sophora chrysophylla,float30,0,,14,pod,Note 6 p533,Pod floats one to two weeks
+Gunn1977,Caesalpinia bonduc,float30,1,1095,,diaspore,Table 1 p241,More than three years in seawater
+Gunn1977,Dioclea reflexa,float30,1,1095,,diaspore,Table 1 p241,More than three years in seawater
+Gunn1977,Entada gigas,float30,1,1095,,diaspore,Table 1 p241,More than three years in seawater
+Gunn1977,Entada phaseoloides,float30,1,1095,,diaspore,Table 1 p241,More than three years in seawater
+Gunn1977,Hymenaea courbaril,float30,1,1095,,diaspore,Table 1 p241,More than three years in seawater
+Gunn1977,Mucuna sloanei,float30,1,1095,,diaspore,Table 1 p241,More than three years in seawater
+Gunn1977,Mucuna urens,float30,1,1095,,diaspore,Table 1 p241,More than three years in seawater
+Guja2010,Acacia cyclops,float30,1,70,,diaspore,Results p1179,One percent buoyant at day 70
+Guja2010,Acacia rostellifera,float30,1,70,,diaspore,Results p1179,One percent buoyant at day 70
+Guja2010,Hardenbergia comptoniana,float30,0,,,diaspore,Discussion,Reported nonfloating; not a claim against rafting
+Guja2010,Acacia cyclops,salt_survival30,1,70,,diaspore,Results p1179,Postexposure germination unchanged; separate immersion test
+Guja2010,Acacia rostellifera,salt_survival30,1,70,,diaspore,Results p1179,Postexposure germination unchanged; separate immersion test
+Guja2010,Hardenbergia comptoniana,salt_survival30,1,70,,diaspore,Discussion,Survived prolonged seawater without floating
+Lawn2016,Vigna marina,float30,1,9125,,seed,Title and abstract,Some seeds remained afloat for 25 years
+Lawn2016,Vigna marina,viable_float30,1,9125,,seed,Title and abstract,Some floated seeds grew following immersion
+Nakanishi1988,Canavalia maritima,marine_experiment,1,,,diaspore,Abstract,Seawater buoyancy and viability tested; duration unavailable
+Nakanishi1988,Pongamia pinnata,marine_experiment,1,,,diaspore,Abstract,Seawater buoyancy and viability tested; duration unavailable
+Nakanishi1988,Sophora tomentosa,marine_experiment,1,,,diaspore,Abstract,Seawater buoyancy and viability tested; duration unavailable
+Nakanishi1988,Vigna marina,marine_experiment,1,,,diaspore,Abstract,Seawater buoyancy and viability tested; duration unavailable
+Ishii2022,Canavalia lineata,marine_experiment,1,,,seed,Abstract,Float and germination observed; duration unavailable
+Grant1991,Erythrina velutina,short_float,1,7,,seed,p5,10 of 20 at day 7; no viability test; censored before day 30
