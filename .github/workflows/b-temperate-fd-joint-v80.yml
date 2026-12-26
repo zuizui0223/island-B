@@ -1,0 +1,71 @@
+name: B v80 joint morphology and reproductive assurance
+on:
+  push:
+    branches: [analysis/b-temperate-fd-joint-v80]
+    paths: ['analysis/b_temperate_fd_joint_v80/**','.github/workflows/b-temperate-fd-joint-v80.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 statsmodels==0.14.6 pyreadr shapely biopython==1.86 requests pyproj lxml openpyxl pyshp
+      - run: python -m py_compile analysis/b_temperate_fd_joint_v80/*.py
+      - uses: actions/checkout@v4
+        with:
+          repository: zuizui0223/fd
+          ref: 6e53149fb2799e039891da502460f34ce8ede17f
+          path: fd-source
+          persist-credentials: false
+      - name: Recompute fixed FD species redundancy
+        run: |
+          test "$(git hash-object fd-source/scripts/fabaceae_force_targeted_bridge.py)" = 8b73ab86eb98e1cbf414bbc6b8fedc4ac67dca20
+          if ! which Rscript; then sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends r-base-core; fi
+          python -u analysis/b_temperate_fd_joint_v80/fd_joint.py fd-source /tmp/b80/fd
+      - name: Retrieve pinned public inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/b80/wcvp/data /tmp/b80/wgsrpd/geojson /tmp/b80/results
+          dl() { curl --fail --location --retry 3 --silent --show-error "$1" -o "$2"; }
+          b=https://raw.githubusercontent.com/zuizui0223/island/bdf7e2e4dd188463d5c90d32d863edcdc9c3154e
+          dl "$b/data/v2/staging/gbif/collected/island_species_occurrences.csv.gz" /tmp/b80/occ.csv.gz
+          dl "$b/data/v2/staging/traits/direct_llm_pilot/20260807_wfo_round2_context_gated_integrated/resolved_direct_species_trait.csv.gz" /tmp/b80/self.csv.gz
+          echo "8ce794b55c9b0fc8ce9f9a4d9bd0ecb81bd99b2ce905361ae14e48e7503efc6d  /tmp/b80/self.csv.gz" | sha256sum -c -
+          dl "$b/results/geography_20260924/corrected_geography_covariates.csv" /tmp/b80/geo.csv
+          dl "$b/results/floral_space_20261106/direct/island_metrics.csv" /tmp/b80/islands.csv
+          b=https://raw.githubusercontent.com/matildabrown/rWCVPdata/c0c0be70f7b27afcf59a253d0a374e102bee293d/data
+          dl "$b/wcvp_names.rda" /tmp/b80/wcvp/data/wcvp_names.rda
+          dl "$b/wcvp_distributions.rda" /tmp/b80/wcvp/data/wcvp_distributions.rda
+          dl https://raw.githubusercontent.com/tdwg/wgsrpd/52da7828aba9d461dd133c27b3bd7a4407161f54/geojson/level3.geojson /tmp/b80/wgsrpd/geojson/level3.geojson
+          dl https://raw.githubusercontent.com/jinlu01/Seed_dispersal_mode/1735259680abfdc6dfe71959ab77dfb85949ffe1/SeedData.csv /tmp/b80/dispersal.csv
+          dl https://raw.githubusercontent.com/lmcai/Papilionoideae_phylogenomics/1831a831e71a1e52fd4744ec0cdc36dc039ec13a/3_Timetree/treePL_matK/legume_matK.BEAST_treePL.tre /tmp/b80/tree.tre
+          test "$(git hash-object /tmp/b80/tree.tre)" = 3244b2a3283e7120d5516d57ff1dcf8baf371081
+          dl https://static-content.springer.com/esm/art%3A10.1038%2Fncomms13313/MediaObjects/41467_2016_BFncomms13313_MOESM1062_ESM.xlsx /tmp/b80/raz.xlsx || rm -f /tmp/b80/raz.xlsx
+          dl https://files.ibot.cas.cz/cevs/downloads/floraveg/Lososova_et_al_2023_Dispersal_version2_2024-06-14.xlsx /tmp/b80/floraveg.xlsx || rm -f /tmp/b80/floraveg.xlsx
+          find /tmp/b80 -type f ! -path '*/results/*' -exec sha256sum {} + | sort > /tmp/b80/results/INPUT_SHA256.txt
+      - name: Rebuild WCVP regional native records
+        run: |
+          python analysis/b_legume_nodulation_v59/native.py --wcvp /tmp/b80/wcvp --wgsrpd /tmp/b80/wgsrpd --occurrence /tmp/b80/occ.csv.gz --islands /tmp/b80/islands.csv --pickle /tmp/b80/native.pkl --status /tmp/b80/status.csv
+      - name: Fit temperate regional occurrence interaction or report support stop
+        run: |
+          cp /tmp/b80/fd/FD_SUPPORT.json /tmp/b80/results/
+          for panel in size_all size_measured joint_measured; do
+            python -u analysis/b_temperate_fd_joint_v80/run.py --native /tmp/b80/native.pkl --geography /tmp/b80/geo.csv --islands /tmp/b80/islands.csv --tree /tmp/b80/tree.tre --dispersal /tmp/b80/dispersal.csv --selfing /tmp/b80/self.csv.gz --raz /tmp/b80/raz.xlsx --floraveg /tmp/b80/floraveg.xlsx --wcvp /tmp/b80/wcvp/data --fd /tmp/b80/fd/$panel --baseline /tmp/b80/fd/size_all --output /tmp/b80/results/$panel
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v80-aggregate-results
+          path: /tmp/b80/results/
+          if-no-files-found: error
