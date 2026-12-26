@@ -1,0 +1,2 @@
+# v84 verified result
+Run 51952340387 succeeded. The author-pinned file is a single RDS (confirmed by author script). 157 rows, 120 columns; coordinates Latitude_dec and Longitude_dec present, no missing, and Ref_paper has 89 labels. R rownames are nonsequential and not documented network IDs. No geographic linkage to raw interaction data made. v85 audits explicit identifier columns in the publisher archive only, preserving separate site and aggregate units and excluding conflicting coordinates. No main or manuscript changed.
