@@ -1,0 +1,783 @@
+{
+  "source_sha256": "3a047fe77465c50d86f3b484add9e8ebb6d3523c2ba5521e1040780e5c112be3",
+  "source_genera": 723,
+  "source_complete": 545,
+  "conflicting_genera": 0,
+  "panels": {
+    "northern_high_latitude": {
+      "coverage": {
+        "regional_genera": 9,
+        "matched": 9,
+        "complete": 9,
+        "eligible_islands": 38,
+        "profiles": 1,
+        "blocks": 5,
+        "median_coverage": 1
+      },
+      "models": {
+        "keel": {
+          "support": {
+            "islands": 38,
+            "blocks": 5,
+            "genera": 9
+          },
+          "decision": "insufficient support"
+        },
+        "rao": {
+          "support": {
+            "islands": 38,
+            "blocks": 5,
+            "genera": 9
+          },
+          "decision": "insufficient support"
+        },
+        "disconnected": {
+          "support": {
+            "islands": 38,
+            "blocks": 5,
+            "genera": 9
+          },
+          "decision": "insufficient support"
+        },
+        "profiles": {
+          "support": {
+            "islands": 38,
+            "blocks": 5,
+            "genera": 9
+          },
+          "decision": "insufficient support"
+        },
+        "count_keel": {
+          "support": {
+            "islands": 0,
+            "blocks": 0,
+            "genera": 9
+          },
+          "decision": "insufficient support"
+        },
+        "count_rao": {
+          "support": {
+            "islands": 0,
+            "blocks": 0,
+            "genera": 9
+          },
+          "decision": "insufficient support"
+        },
+        "count_disconnected": {
+          "support": {
+            "islands": 0,
+            "blocks": 0,
+            "genera": 9
+          },
+          "decision": "insufficient support"
+        },
+        "count_profiles": {
+          "support": {
+            "islands": 0,
+            "blocks": 0,
+            "genera": 9
+          },
+          "decision": "insufficient support"
+        },
+        "count_profile_matched_disconnected": {
+          "support": {
+            "islands": 0,
+            "blocks": 0,
+            "genera": 9
+          },
+          "decision": "insufficient support"
+        },
+        "subfamily_keel": {
+          "support": {
+            "islands": 0,
+            "blocks": 0,
+            "genera": 9
+          },
+          "decision": "insufficient support"
+        },
+        "subfamily_rao": {
+          "support": {
+            "islands": 0,
+            "blocks": 0,
+            "genera": 9
+          },
+          "decision": "insufficient support"
+        },
+        "subfamily_disconnected": {
+          "support": {
+            "islands": 0,
+            "blocks": 0,
+            "genera": 9
+          },
+          "decision": "insufficient support"
+        },
+        "subfamily_profiles": {
+          "support": {
+            "islands": 0,
+            "blocks": 0,
+            "genera": 9
+          },
+          "decision": "insufficient support"
+        },
+        "subfamily_profile_matched_disconnected": {
+          "support": {
+            "islands": 0,
+            "blocks": 0,
+            "genera": 9
+          },
+          "decision": "insufficient support"
+        }
+      }
+    },
+    "northern_midlatitude": {
+      "coverage": {
+        "regional_genera": 189,
+        "matched": 159,
+        "complete": 129,
+        "eligible_islands": 757,
+        "profiles": 4,
+        "blocks": 50,
+        "median_coverage": 1
+      },
+      "models": {
+        "keel": {
+          "support": {
+            "islands": 757,
+            "blocks": 50,
+            "genera": 129
+          },
+          "decision": "regional genus morphology association",
+          "beta": 0.012948594739924364,
+          "ci95": [
+            0.0007208172211326941,
+            0.025176372258716034
+          ],
+          "p": 0.03838906371261502,
+          "leave_block_range": [
+            0.009533888955394493,
+            0.018112781544909806
+          ],
+          "q": 0.10889133132067891
+        },
+        "rao": {
+          "support": {
+            "islands": 757,
+            "blocks": 50,
+            "genera": 129
+          },
+          "decision": "regional genus morphology association",
+          "beta": -0.015284283657874206,
+          "ci95": [
+            -0.030606205770676735,
+            0.00003763845492832374
+          ],
+          "p": 0.050543652420595025,
+          "leave_block_range": [
+            -0.020341931113829113,
+            -0.00988538466278293
+          ],
+          "q": 0.10889133132067891
+        },
+        "disconnected": {
+          "support": {
+            "islands": 757,
+            "blocks": 50,
+            "genera": 129
+          },
+          "decision": "regional genus morphology association",
+          "beta": -0.00273104813284125,
+          "ci95": [
+            -0.015817362266717053,
+            0.010355266001034551
+          ],
+          "p": 0.6767654025192992,
+          "leave_block_range": [
+            -0.006846442442783776,
+            0.002219572919462301
+          ],
+          "q": 0.7049639609576034
+        },
+        "profiles": {
+          "support": {
+            "islands": 757,
+            "blocks": 50,
+            "genera": 129
+          },
+          "decision": "regional genus morphology association",
+          "beta": -0.01699691364417178,
+          "ci95": [
+            -0.05362032580038819,
+            0.019626498512044628
+          ],
+          "p": 0.35557718010512307,
+          "leave_block_range": [
+            -0.023890110865723797,
+            -0.0024946618732135523
+          ],
+          "q": 0.44447147513140384
+        },
+        "count_keel": {
+          "support": {
+            "islands": 757,
+            "blocks": 50,
+            "genera": 129
+          },
+          "decision": "regional genus morphology association",
+          "beta": 0.012608088792450532,
+          "ci95": [
+            0.00023956902278887693,
+            0.024976608562112187
+          ],
+          "p": 0.04588769810003846,
+          "leave_block_range": [
+            0.009191371271570426,
+            0.018054618734598522
+          ],
+          "q": 0.10889133132067891
+        },
+        "count_rao": {
+          "support": {
+            "islands": 757,
+            "blocks": 50,
+            "genera": 129
+          },
+          "decision": "regional genus morphology association",
+          "beta": -0.01524273525813112,
+          "ci95": [
+            -0.030640981125530972,
+            0.00015551060926873549
+          ],
+          "p": 0.05226783903392587,
+          "leave_block_range": [
+            -0.02040307213088144,
+            -0.00979761694629068
+          ],
+          "q": 0.10889133132067891
+        },
+        "count_disconnected": {
+          "support": {
+            "islands": 757,
+            "blocks": 50,
+            "genera": 129
+          },
+          "decision": "regional genus morphology association",
+          "beta": -0.00473263262948371,
+          "ci95": [
+            -0.018105676278743293,
+            0.008640411019775873
+          ],
+          "p": 0.48034735514456256,
+          "leave_block_range": [
+            -0.008271381274542904,
+            0.0004983954607387965
+          ],
+          "q": 0.5221166903745245
+        },
+        "count_profiles": {
+          "support": {
+            "islands": 757,
+            "blocks": 50,
+            "genera": 129
+          },
+          "decision": "regional genus morphology association",
+          "beta": -0.0175928520247147,
+          "ci95": [
+            -0.05321736875497635,
+            0.01803166470554695
+          ],
+          "p": 0.325872708368704,
+          "leave_block_range": [
+            -0.02405456882400645,
+            -0.004282666068783331
+          ],
+          "q": 0.4287798794325053
+        },
+        "count_profile_matched_disconnected": {
+          "support": {
+            "islands": 16,
+            "blocks": 7,
+            "genera": 129
+          },
+          "decision": "insufficient support"
+        },
+        "subfamily_keel": {
+          "support": {
+            "islands": 757,
+            "blocks": 50,
+            "genera": 129
+          },
+          "decision": "regional genus morphology association",
+          "beta": 0.002715379577121745,
+          "ci95": [
+            0.00015465446725826957,
+            0.005276104686985221
+          ],
+          "p": 0.03813677424341139,
+          "leave_block_range": [
+            0.0016908658207920306,
+            0.0034988881929862736
+          ],
+          "q": 0.10889133132067891
+        },
+        "subfamily_rao": {
+          "support": {
+            "islands": 757,
+            "blocks": 50,
+            "genera": 129
+          },
+          "decision": "regional genus morphology association",
+          "beta": -0.0031029275348916515,
+          "ci95": [
+            -0.00558402818735286,
+            -0.0006218268824304423
+          ],
+          "p": 0.015301445340861496,
+          "leave_block_range": [
+            -0.0037556326137621427,
+            -0.0021483910131456403
+          ],
+          "q": 0.10889133132067891
+        },
+        "subfamily_disconnected": {
+          "support": {
+            "islands": 757,
+            "blocks": 50,
+            "genera": 129
+          },
+          "decision": "regional genus morphology association",
+          "beta": -0.0018915865264039627,
+          "ci95": [
+            -0.006750594687061384,
+            0.0029674216342534584
+          ],
+          "p": 0.43779254488045904,
+          "leave_block_range": [
+            -0.0030002725214560953,
+            -0.00034448987670499686
+          ],
+          "q": 0.49749152827324894
+        },
+        "subfamily_profiles": {
+          "support": {
+            "islands": 757,
+            "blocks": 50,
+            "genera": 129
+          },
+          "decision": "regional genus morphology association",
+          "beta": -0.008216889856651642,
+          "ci95": [
+            -0.027693753825726482,
+            0.011259974112423196
+          ],
+          "p": 0.4006724716382261,
+          "leave_block_range": [
+            -0.010389239817946268,
+            0.0016226860908375024
+          ],
+          "q": 0.4769910376645549
+        },
+        "subfamily_profile_matched_disconnected": {
+          "support": {
+            "islands": 6,
+            "blocks": 3,
+            "genera": 129
+          },
+          "decision": "insufficient support"
+        }
+      }
+    },
+    "southern_extratropical": {
+      "coverage": {
+        "regional_genera": 129,
+        "matched": 109,
+        "complete": 90,
+        "eligible_islands": 43,
+        "profiles": 3,
+        "blocks": 9,
+        "median_coverage": 0.8333333333333334
+      },
+      "models": {
+        "keel": {
+          "support": {
+            "islands": 43,
+            "blocks": 9,
+            "genera": 90
+          },
+          "decision": "insufficient support"
+        },
+        "rao": {
+          "support": {
+            "islands": 43,
+            "blocks": 9,
+            "genera": 90
+          },
+          "decision": "insufficient support"
+        },
+        "disconnected": {
+          "support": {
+            "islands": 43,
+            "blocks": 9,
+            "genera": 90
+          },
+          "decision": "insufficient support"
+        },
+        "profiles": {
+          "support": {
+            "islands": 43,
+            "blocks": 9,
+            "genera": 90
+          },
+          "decision": "insufficient support"
+        },
+        "count_keel": {
+          "support": {
+            "islands": 43,
+            "blocks": 9,
+            "genera": 90
+          },
+          "decision": "insufficient support"
+        },
+        "count_rao": {
+          "support": {
+            "islands": 43,
+            "blocks": 9,
+            "genera": 90
+          },
+          "decision": "insufficient support"
+        },
+        "count_disconnected": {
+          "support": {
+            "islands": 43,
+            "blocks": 9,
+            "genera": 90
+          },
+          "decision": "insufficient support"
+        },
+        "count_profiles": {
+          "support": {
+            "islands": 43,
+            "blocks": 9,
+            "genera": 90
+          },
+          "decision": "insufficient support"
+        },
+        "count_profile_matched_disconnected": {
+          "support": {
+            "islands": 0,
+            "blocks": 0,
+            "genera": 90
+          },
+          "decision": "insufficient support"
+        },
+        "subfamily_keel": {
+          "support": {
+            "islands": 43,
+            "blocks": 9,
+            "genera": 90
+          },
+          "decision": "insufficient support"
+        },
+        "subfamily_rao": {
+          "support": {
+            "islands": 42,
+            "blocks": 9,
+            "genera": 90
+          },
+          "decision": "insufficient support"
+        },
+        "subfamily_disconnected": {
+          "support": {
+            "islands": 1,
+            "blocks": 1,
+            "genera": 90
+          },
+          "decision": "insufficient support"
+        },
+        "subfamily_profiles": {
+          "support": {
+            "islands": 1,
+            "blocks": 1,
+            "genera": 90
+          },
+          "decision": "insufficient support"
+        },
+        "subfamily_profile_matched_disconnected": {
+          "support": {
+            "islands": 0,
+            "blocks": 0,
+            "genera": 90
+          },
+          "decision": "insufficient support"
+        }
+      }
+    },
+    "tropical": {
+      "coverage": {
+        "regional_genera": 394,
+        "matched": 335,
+        "complete": 254,
+        "eligible_islands": 367,
+        "profiles": 4,
+        "blocks": 67,
+        "median_coverage": 0.6666666666666666
+      },
+      "models": {
+        "keel": {
+          "support": {
+            "islands": 367,
+            "blocks": 67,
+            "genera": 254
+          },
+          "decision": "regional genus morphology association",
+          "beta": 0.023622234113630892,
+          "ci95": [
+            -0.0026630132764559923,
+            0.04990748150371778
+          ],
+          "p": 0.07734707508436686,
+          "leave_block_range": [
+            0.020422340850998193,
+            0.029433258141797647
+          ],
+          "q": 0.13009989053762078
+        },
+        "rao": {
+          "support": {
+            "islands": 367,
+            "blocks": 67,
+            "genera": 254
+          },
+          "decision": "regional genus morphology association",
+          "beta": -0.023790921267103495,
+          "ci95": [
+            -0.045919309331476636,
+            -0.001662533202730354
+          ],
+          "p": 0.03550746371104198,
+          "leave_block_range": [
+            -0.02871251931394426,
+            -0.019422668691191712
+          ],
+          "q": 0.10889133132067891
+        },
+        "disconnected": {
+          "support": {
+            "islands": 367,
+            "blocks": 67,
+            "genera": 254
+          },
+          "decision": "regional genus morphology association",
+          "beta": -0.022124645009758234,
+          "ci95": [
+            -0.04748607531788382,
+            0.0032367852983673506
+          ],
+          "p": 0.0862110387998841,
+          "leave_block_range": [
+            -0.026116755392466467,
+            -0.014128997683621173
+          ],
+          "q": 0.1347047481248189
+        },
+        "profiles": {
+          "support": {
+            "islands": 367,
+            "blocks": 67,
+            "genera": 254
+          },
+          "decision": "regional genus morphology association",
+          "beta": -0.1268462806179252,
+          "ci95": [
+            -0.24924053492236004,
+            -0.004452026313490343
+          ],
+          "p": 0.042448013975996055,
+          "leave_block_range": [
+            -0.15641806400323813,
+            -0.10168713024720029
+          ],
+          "q": 0.10889133132067891
+        },
+        "count_keel": {
+          "support": {
+            "islands": 367,
+            "blocks": 67,
+            "genera": 254
+          },
+          "decision": "regional genus morphology association",
+          "beta": 0.024780431028231287,
+          "ci95": [
+            -0.0019174928525702156,
+            0.05147835490903279
+          ],
+          "p": 0.06832924632725816,
+          "leave_block_range": [
+            0.021320164778422357,
+            0.031038804039795906
+          ],
+          "q": 0.13009989053762078
+        },
+        "count_rao": {
+          "support": {
+            "islands": 367,
+            "blocks": 67,
+            "genera": 254
+          },
+          "decision": "regional genus morphology association",
+          "beta": -0.024852080592200745,
+          "ci95": [
+            -0.04722804569122187,
+            -0.0024761154931796196
+          ],
+          "p": 0.030036878291959786,
+          "leave_block_range": [
+            -0.02970555352388548,
+            -0.0208242276122982
+          ],
+          "q": 0.10889133132067891
+        },
+        "count_disconnected": {
+          "support": {
+            "islands": 367,
+            "blocks": 67,
+            "genera": 254
+          },
+          "decision": "regional genus morphology association",
+          "beta": -0.022633885501030942,
+          "ci95": [
+            -0.04788135112328343,
+            0.002613580121221544
+          ],
+          "p": 0.07805993432257247,
+          "leave_block_range": [
+            -0.026934945515966258,
+            -0.014248000833231012
+          ],
+          "q": 0.13009989053762078
+        },
+        "count_profiles": {
+          "support": {
+            "islands": 367,
+            "blocks": 67,
+            "genera": 254
+          },
+          "decision": "regional genus morphology association",
+          "beta": -0.13116572685872177,
+          "ci95": [
+            -0.2529810196691106,
+            -0.009350434048332967
+          ],
+          "p": 0.035238973654608284,
+          "leave_block_range": [
+            -0.16050136853277958,
+            -0.10692648368813633
+          ],
+          "q": 0.10889133132067891
+        },
+        "count_profile_matched_disconnected": {
+          "support": {
+            "islands": 125,
+            "blocks": 42,
+            "genera": 254
+          },
+          "decision": "regional genus morphology association",
+          "beta": -0.04363350097146925,
+          "ci95": [
+            -0.07092652151591311,
+            -0.0163404804270254
+          ],
+          "p": 0.0024499951808626516,
+          "leave_block_range": [
+            -0.04868963104037903,
+            -0.03621325561231079
+          ],
+          "q": 0.06124987952156629
+        },
+        "subfamily_keel": {
+          "support": {
+            "islands": 367,
+            "blocks": 67,
+            "genera": 254
+          },
+          "decision": "regional genus morphology association",
+          "beta": -0.004714615775356903,
+          "ci95": [
+            -0.010403293132572912,
+            0.0009740615818591069
+          ],
+          "p": 0.10273445066961695,
+          "leave_block_range": [
+            -0.00556282306480966,
+            -0.0026145183149962267
+          ],
+          "q": 0.15108007451414257
+        },
+        "subfamily_rao": {
+          "support": {
+            "islands": 367,
+            "blocks": 67,
+            "genera": 254
+          },
+          "decision": "regional genus morphology association",
+          "beta": 0.00628726103217777,
+          "ci95": [
+            0.00047061159454913314,
+            0.012103910469806406
+          ],
+          "p": 0.03456273883510679,
+          "leave_block_range": [
+            0.004665612443520031,
+            0.00710325767698667
+          ],
+          "q": 0.10889133132067891
+        },
+        "subfamily_disconnected": {
+          "support": {
+            "islands": 304,
+            "blocks": 62,
+            "genera": 254
+          },
+          "decision": "regional genus morphology association",
+          "beta": -0.01352780879989236,
+          "ci95": [
+            -0.031127140958997313,
+            0.004071523359212594
+          ],
+          "p": 0.12945967099358205,
+          "leave_block_range": [
+            -0.01767361832385154,
+            -0.007188629074457571
+          ],
+          "q": 0.1798050986021973
+        },
+        "subfamily_profiles": {
+          "support": {
+            "islands": 304,
+            "blocks": 62,
+            "genera": 254
+          },
+          "decision": "regional genus morphology association",
+          "beta": 0.008867677256237034,
+          "ci95": [
+            -0.05488615003761606,
+            0.07262150455009013
+          ],
+          "p": 0.7818511793991867,
+          "leave_block_range": [
+            -0.00475938060194812,
+            0.024206191873808465
+          ],
+          "q": 0.7818511793991867
+        },
+        "subfamily_profile_matched_disconnected": {
+          "support": {
+            "islands": 65,
+            "blocks": 29,
+            "genera": 254
+          },
+          "decision": "insufficient support"
+        }
+      }
+    }
+  }
+}

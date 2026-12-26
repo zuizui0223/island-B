@@ -1,0 +1,57 @@
+name: B v71 keel composition with phylogeny dispersal and coast
+on:
+  push:
+    branches: [analysis/b-legume-morphology-covariates-v71]
+    paths: ['analysis/b_legume_morphology_covariates_v71/**','.github/workflows/b-legume-morphology-covariates-v71.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 statsmodels==0.14.6 pyreadr shapely biopython==1.86 requests pyproj lxml openpyxl pyshp
+      - run: python analysis/b_legume_morphology_covariates_v71/run.py --self-test
+      - name: Retrieve pinned public inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/b69/wcvp/data /tmp/b69/wgsrpd/geojson /tmp/b69/results
+          dl() { curl --fail --location --retry 3 --silent --show-error "$1" -o "$2"; }
+          b=https://raw.githubusercontent.com/zuizui0223/island/bdf7e2e4dd188463d5c90d32d863edcdc9c3154e
+          dl "$b/data/v2/staging/gbif/collected/island_species_occurrences.csv.gz" /tmp/b69/occ.csv.gz
+          dl "$b/data/v2/external/traits/wang_2023_symmetry/wang_2023_species_symmetry_snapshot.csv.gz" /tmp/b69/sym.csv.gz
+          dl "$b/results/geography_20260924/corrected_geography_covariates.csv" /tmp/b69/geo.csv
+          dl "$b/results/floral_space_20261106/direct/island_metrics.csv" /tmp/b69/islands.csv
+          b=https://raw.githubusercontent.com/matildabrown/rWCVPdata/c0c0be70f7b27afcf59a253d0a374e102bee293d/data
+          dl "$b/wcvp_names.rda" /tmp/b69/wcvp/data/wcvp_names.rda
+          dl "$b/wcvp_distributions.rda" /tmp/b69/wcvp/data/wcvp_distributions.rda
+          dl https://raw.githubusercontent.com/tdwg/wgsrpd/52da7828aba9d461dd133c27b3bd7a4407161f54/geojson/level3.geojson /tmp/b69/wgsrpd/geojson/level3.geojson
+          dl https://raw.githubusercontent.com/jinlu01/Seed_dispersal_mode/1735259680abfdc6dfe71959ab77dfb85949ffe1/SeedData.csv /tmp/b69/dispersal.csv
+          dl https://raw.githubusercontent.com/lmcai/Papilionoideae_phylogenomics/1831a831e71a1e52fd4744ec0cdc36dc039ec13a/3_Timetree/treePL_matK/legume_matK.BEAST_treePL.tre /tmp/b69/tree.tre
+          test "$(git hash-object /tmp/b69/tree.tre)" = 3244b2a3283e7120d5516d57ff1dcf8baf371081
+          dl https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_50m_land.geojson /tmp/b69/land.geojson
+          find /tmp/b69 -type f ! -path '*/results/*' -exec sha256sum {} + | sort > /tmp/b69/results/INPUT_SHA256.txt
+      - name: Rebuild WCVP regional native records
+        run: |
+          python analysis/b_legume_nodulation_v59/native.py --wcvp /tmp/b69/wcvp --wgsrpd /tmp/b69/wgsrpd --occurrence /tmp/b69/occ.csv.gz --islands /tmp/b69/islands.csv --pickle /tmp/b69/native.pkl --status /tmp/b69/status.csv
+      - name: Test genus-level keel representation and independent covariates
+        run: |
+          python analysis/b_legume_morphology_covariates_v71/source_audit.py
+          python -u analysis/b_legume_morphology_covariates_v71/run.py --workbook /tmp/b70/fabales.xlsx --native /tmp/b69/native.pkl --geography /tmp/b69/geo.csv --islands /tmp/b69/islands.csv --tree /tmp/b69/tree.tre --dispersal /tmp/b69/dispersal.csv --wcvp /tmp/b69/wcvp/data --wgs /tmp/b69/wgsrpd/geojson/level3.geojson --land /tmp/b69/land.geojson --evidence analysis/b_legume_marine_evidence_v68/evidence.csv --out /tmp/b69/results
+      - run: sha256sum /tmp/b70/fabales.xlsx analysis/b_legume_marine_evidence_v68/evidence.csv >> /tmp/b69/results/INPUT_SHA256.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v71-morphology-covariates
+          path: /tmp/b69/results/
+          if-no-files-found: error
