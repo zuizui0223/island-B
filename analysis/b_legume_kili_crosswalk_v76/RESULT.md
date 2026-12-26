@@ -5,3 +5,6 @@
 - Zenodo exact individual key pairing: 1805 individuals and 159 SpeciesIDs with paired ITD and head width. Spearman rho of species medians 0.9763587628. This corroborates body size ranking only, not a substitute for ITD or proof of cross-study identity.
 - DataCite query returned same KiLi ITD source and network mirrors, plus separate northern Tanzania occurrence dataset DOI 10.15468/hdcdf3 (not a verified floral interaction/trait dataset). Repeat PMC archive request timed out; XML API 500; first intake had already recovered S3/S4 bytes. No independent additional ITD dataset or sex evidence accepted.
 - No island effect fitted, no manuscript edits.
+
+## Original head-width corroboration attempt
+Run 51959090231 failed (Europe PMC HTTP 500 at re-download). Fallback run 51959285524 failed at source gate: both official NCBI direct supplement URLs did not return checksum-matching file, OA API 404, Europe PMC 503. No substituted or reconstructed values. Original S4 first-intake checksum and workbook schema remain verified; full numeric cross-source comparison not executed. Keep head-width script for reproducible retry only when public source is accessible.
