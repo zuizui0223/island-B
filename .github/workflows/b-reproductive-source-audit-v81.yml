@@ -26,7 +26,7 @@ jobs:
           from requests.adapters import HTTPAdapter
           from urllib3.util.retry import Retry
           wanted=set('Anthyllis vulneraria|Genista tinctoria|Lathyrus latifolius|Lotus corniculatus|Medicago falcata|Medicago lupulina|Medicago sativa|Melilotus albus|Melilotus officinalis|Onobrychis viciifolia|Trifolium pratense|Trifolium repens|Vicia cracca|Vicia sativa|Vicia sepium'.lower().split('|'))
-          norm=lambda x:re.sub(r'\s+',' ',str(x).strip().replace('_',' ').lower())
+          norm=lambda x:re.sub(r'\s+',' ',str(x).strip().replace('_',' ').replace('.',' ').lower())
           s=requests.Session()
           s.mount('https://',HTTPAdapter(max_retries=Retry(total=4,backoff_factor=1,status_forcelist=[429,500,502,503,504])))
           out={'source_doi':'10.6084/m9.figshare.14607882','publication_doi':'10.1126/sciadv.abd3524','target_taxa':sorted(wanted),'tables':[],'files':[]}
@@ -35,7 +35,24 @@ jobs:
               for c in d.columns:
                   match=sorted(wanted&set(d[c].map(norm)))
                   if match:best.append({'column':str(c),'matches':match,'n':len(match)})
-              out['tables'].append({'table':name,'rows':len(d),'columns':list(map(str,d.columns)),'exact_taxon_candidates':best})
+              entry={'table':name,'rows':len(d),'columns':list(map(str,d.columns)),'exact_taxon_candidates':best}
+              if name.endswith('S3_pc_publish.csv'):
+                  genera={x.split()[0] for x in wanted}
+                  entry['taxon_label_audit']={}
+                  for c in ['taxon','taxon.unique','genus.species']:
+                      if c in d:
+                          v=d[c].dropna().astype(str).unique()
+                          entry['taxon_label_audit'][c]={'examples':list(v[:8]),'target_genus_labels':sorted(x for x in v if norm(x).split(' ')[0] in genera)[:100]}
+                  entry['target_rows_nonmissing_counts']={}
+                  for c in ['genus.species','taxon','taxon.unique']:
+                      if c not in d:continue
+                      q=d[d[c].map(norm).isin(wanted)].copy()
+                      if len(q):
+                          q['accepted_candidate']=q[c].map(norm)
+                          entry['target_rows_nonmissing_counts'][c]={p:{'records':len(z),'nonmissing':{k:int(z[k].notna().sum()) for k in ['pc.comb.r','auto.fs.x','open.fs.x','auto.spfl.x','open.spfl.x']}} for p,z in q.groupby('accepted_candidate')}
+              if name.endswith('S4_pc_metadata.csv'):
+                  entry['definitions']=d[d['Column'].astype(str).str.contains('auto|open|pc.comb|taxon|genus.species|study',case=False,regex=True)].fillna('').to_dict('records')
+              out['tables'].append(entry)
           def inspect(name,b,depth=0):
               suffix=Path(name).suffix.lower()
               try:
@@ -60,6 +77,7 @@ jobs:
               out['metadata']={k:m.get(k) for k in ['id','doi','version','title','license','published_date','url_public_html']}
               for f in m.get('files',[]):
                   rec={k:f.get(k) for k in ['id','name','size','computed_md5','supplied_md5','downloadUrl']};out['files'].append(rec)
+                  if f.get('name') not in ('S3_pc_publish.csv','S4_pc_metadata.csv'):rec['status']='not_needed_for_targeted_schema';continue
                   if f.get('size',0)>100_000_000:rec['status']='oversize';continue
                   url=f.get('downloadUrl') or f.get('download_url')
                   if not url:rec['status']='no_url';continue
