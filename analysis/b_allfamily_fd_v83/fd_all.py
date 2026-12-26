@@ -70,13 +70,25 @@ assert panels['size_measured']['row_keys']==panels['joint_measured']['row_keys']
 
 # Original FD V.PhyloMaker2 tip roster, exact names only. Root-shared Brownian covariance.
 support=pd.read_csv(dest/'size_all'/'FD_SPECIES.csv')
-plants=sorted(set(support.loc[support['mode'].eq('all')&support.webs.ge(3)&support.sources.ge(2),'plant'])&set(ns['pt']))
+candidates=sorted(set(support.loc[support['mode'].eq('all')&support.webs.ge(3)&support.sources.ge(2),'plant'])&set(ns['pt']))
+par=ns['par'];dep=ns['dep']
+# Index by actual edges, not by 1..number-of-edges: original source can have sparse IDs.
+roots=set(par.values())-set(par);assert len(roots)==1,roots
+root=next(iter(roots));internal=set(par.values())
+plants=[p for p in candidates if ns['pt'][p] in par and ns['pt'][p] not in internal]
 assert len(plants)>30
-depth=np.array([ns['depths'][ns['pt'][p]] for p in plants])
-D=np.array([[ns['pdist'](p,q) for q in plants] for p in plants])
-C=(depth[:,None]+depth[None,:]-D)/2
+paths=[]
+for p in plants:
+    i=ns['pt'][p];path={};seen=set()
+    while i in par:
+        assert i not in seen;seen.add(i);path[i]=float(dep[i]);i=par[i]
+    assert i==root and all(np.isfinite(v) and v>=0 for v in path.values())
+    paths.append(path)
+depth=np.array([sum(p.values()) for p in paths]);assert (depth>0).all()
+C=np.array([[sum(a[i] for i in a.keys()&b.keys()) for b in paths] for a in paths])
 C=C/np.sqrt(depth[:,None]*depth[None,:])
 assert np.allclose(C,C.T) and np.allclose(np.diag(C),1) and np.linalg.eigvalsh(C).min()>-1e-7
+print('PLANT_TREE_MATCH_QC',len(candidates),len(plants),'missing_edges_or_internal_ids',len(candidates)-len(plants),flush=True)
 pd.DataFrame(C,index=plants,columns=plants).to_csv(dest/'FD_PLANT_COV.csv')
 print('PLANT_PHYLOGENY_EXACT',len(plants),flush=True)
 # Same prospective eligibility as completed v82 audit, without relaxing the gate.
