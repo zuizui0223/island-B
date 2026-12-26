@@ -26,3 +26,18 @@ Artifact 17909711533, B-v80-aggregate-results. European temperate panel: 440 isl
 Europe, joint, controlling richness and predominant dispersal mode: all -0.00237 (-0.03116, 0.02643); noBombus +0.00992 (-0.02296, 0.04279); no4 -0.01892 (-0.04898, 0.01115). All encompass zero and bee phylogenetic null p >=0.485 in these three adjusted models. No robust positive isolation-by-redundancy interaction; no evidence of absence. Four-genus exclusion does not establish robustness. Full autonomous trait adjustment has only five tree-matched species, SC proxy seven, mating proxy three, so no full model. Spatial block jackknife not complete. Do not infer causal island colonization or true extinction.
 
 The optional Razanajatovo XLSX transfer failed in this run (previous run retrieved pinned file). FloraVeg downloaded, SHA256 738d29a998e14eaf9bf19c5a8d92fbdcd7ba1aa36b1baf4893881faf2105955c, and schema revealed **two** distance columns: natural 1–6 and anthropogenic 7. The initial schema guard correctly declined ambiguous parsing. Follow-up 6b32065f36ead242f5195bf5ea983b3caac4fcd2 explicitly uses the natural distance column, drops noninteger/out-of-range codes rather than guessing subcode meanings, verifies hash, and retries the original AF source. Follow-up is not yet a result. Neither source is evidence of actual ocean crossing.
+
+## Corrected natural dispersal distance run — 51941638543 (success)
+
+Aggregate artifact 17908704405. FloraVeg 9376 accepted species, all 14 matched joint-panel tree tips and all 15 size-all tree tips matched. The original 2016 AF file remains unavailable in this run, autonomous selfing overlap remains 5; complete model remains gated.
+
+| Region | Mode (joint) | Adjusted beta | 95% CI | Bee null p |
+|---|---|---:|---|---:|
+| Europe | all | +0.007805 | [-0.030147, +0.045758] | 0.605 |
+| Europe | noBombus | +0.024179 | [-0.010861, +0.059219] | 0.470 |
+| Europe | no4 | -0.007600 | [-0.059337, +0.044137] | 0.830 |
+| N midlatitude | all | -0.000931 | [-0.033144, +0.031282] | 0.945 |
+| N midlatitude | noBombus | +0.008609 | [-0.024093, +0.041312] | 0.665 |
+| N midlatitude | no4 | -0.007742 | [-0.049532, +0.034048] | 0.750 |
+
+All CIs straddle zero; genus omission ranges also cross zero except N midlatitude no4 range still crosses zero. No robust positive association. Natural dispersal class is an ordinal model-derived distance proxy, not ocean crossing. The next source audit uses Rodger et al. 2021, doi:10.1126/sciadv.abd3524, data doi:10.6084/m9.figshare.14607882. Pollinator exclusion versus open reproduction measures realized pollinator contribution, not autonomous selfing relative to cross-pollination; these must remain separate endpoints. Existing 15 tree-matched species fixed before source lookup, no island outcomes used in source selection. No raw island or manuscript export.
