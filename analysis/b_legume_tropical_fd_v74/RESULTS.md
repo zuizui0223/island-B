@@ -1,0 +1,9 @@
+# v74 results — Kilimanjaro independent source
+
+Tested commit b0a850d956e140facc5c80d071aab0dee553bebc; GitHub Actions https://github.com/zuizui0223/island-B/actions/runs/51952567526, job 160627511959, success. Artifact 17914380389, digest sha256:c0facb56dc31fb556261c191ea580b14626fc13d4caa73dc64a01ad2c01bf066. Initial run 51952417612 failed due to missing shapely dependency; corrected without changing thresholds.
+
+Classen & Steffan-Dewenter (2020), PANGAEA 10.1594/PANGAEA.911390 (CC BY 4.0). Download SHA256 cc2770140b6480f25761e5bf8fe1720cda2b1783398243d46f28bb39e8bbac5b. 1044 edge records, 4380 visits, 67 networks, 18 distinct plots. Of those, 710 bee edge records, 3757 visits; 183 bee taxon/observation labels, 36 exact species-level accepted-form binomials after author stripping (no taxonomic synonym validation), only 1 match to strict 1153 ITD species (Apis mellifera). 24 focal rows and 8 focal plant labels across 5 plots. Primary all-observations denominator includes unresolved names; captured-only sensitivity includes 7 focal plant units. Both yield zero site, plant, and genus passes. Best primary site coverage 1/24 = 4.17%; captured-only 1/19=5.26%. No extension to the previously passing 2 sites or 3 candidate plant units; no genus meets gate. Do not interpret source coverage failure biologically.
+
+Companion Classen et al. 2017 DOI 10.1111/1365-2435.12786: publisher lists Appendix S2 (species, abundances, traits; fec12786-sup-0003-AppendixS2.csv). Direct supplement request returned HTTP 403; Crossref metadata recovered but has no supplemental relation. No specimen measurements ingested; morphospecies cross-study correspondence and sex/measurement basis remain unconfirmed. Permission or an independently accessible source copy is necessary, not genus-level inference.
+
+No island response model run, no manuscript edits, no private raw data committed.

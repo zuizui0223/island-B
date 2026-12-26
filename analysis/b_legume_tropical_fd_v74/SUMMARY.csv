@@ -1,0 +1,3 @@
+mode,raw_rows,visits,networks,plots,bee_rows,bee_visits,bee_taxon_labels,exact_bee_species,strict_itd_matches,focal_sites,focal_plant_units,passing_sites,passing_plant_units,passing_genera
+all_observations,1044,4380,67,18,710,3757,183,36,1,5,8,0,0,0
+caught_only_sensitivity,,,,,,,,,,5,7,0,0,0
