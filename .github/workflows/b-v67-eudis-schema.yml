@@ -1,0 +1,32 @@
+name: v67 EuDiS schema diagnostic
+on:
+  push:
+    branches: [analysis/b-legume-taxonomy-v67]
+    paths: ['.github/workflows/b-v67-eudis-schema.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 2 https://api.figshare.com/v2/articles/22251028/versions/1 -o /tmp/meta.json
+          python - <<'PY'
+          import json
+          d=json.load(open('/tmp/meta.json'))
+          f=[x for x in d['files'] if x['name'].lower()=='eudis.csv'][0]
+          open('/tmp/url','w').write(f.get('downloadUrl') or f['download_url'])
+          PY
+          curl -fsSL --retry 2 "$(cat /tmp/url)" -o /tmp/eudis.csv
+          python - <<'PY'
+          import csv
+          s=open('/tmp/eudis.csv',encoding='utf-8-sig',errors='replace')
+          sample=s.read(4096);s.seek(0)
+          d=csv.DictReader(s,dialect=csv.Sniffer().sniff(sample))
+          print(d.fieldnames)
+          for i,row in enumerate(d):
+              if i<6: print({k:repr(v) for k,v in row.items() if k and ('species' in k.lower() or 'thalasso' in k.lower() or 'hydro' in k.lower())})
+              else:break
+          PY
