@@ -32,9 +32,10 @@ def inspect(f):
     return dict(name=f.name)
 def figshare():
     out=[]
-    dest=RAW/'figshare.json'; out.append(download('https://api.figshare.com/v2/articles/12053742',dest))
+    dest=RAW/'figshare.json'; out.append(download('https://api.figshare.com/v2/articles/7100525/versions/4',dest))
     if dest.exists():
         for f in json.loads(dest.read_text()).get('files',[]):
+            print('FIGSHARE_FILE',f.get('name'),f.get('downloadUrl'),flush=True)
             name=Path(f['name']).name
             if 'specimen' in name.lower() or 'trait' in name.lower():out.append(download(f['downloadUrl'],RAW/name))
     return out
@@ -73,6 +74,7 @@ def wol():
             else:m &= d[idc].astype(str).str.startswith('M_PL')
             selected=d[m].copy();selected.to_csv(AUD/'WOL_SELECTED_METADATA.csv',index=False)
             print('WOL_SELECTED',len(selected),flush=True)
+            print('WOL_SITES',selected[[idc,'latitude','longitude','location','country','author','doi']].to_json(orient='records'),flush=True)
             jobs=[(f'https://www.web-of-life.es/api/v1/networks/{i}/{t}.csv',RAW/f'wol_{i}_{t}.csv') for i in selected[idc].astype(str) if re.fullmatch(r'M_PL_[A-Za-z0-9_]+',i) for t in ['edges','species']]
             with ThreadPoolExecutor(max_workers=5) as ex:out+=list(ex.map(lambda x:download(*x),jobs))
     return out

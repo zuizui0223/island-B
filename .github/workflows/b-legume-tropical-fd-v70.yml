@@ -1,4 +1,4 @@
-name: B v70 tropical FD source audit
+name: B v70 tropical FD empirical transfer
 on:
   push:
     branches: [analysis/b-legume-tropical-fd-v70]
@@ -7,9 +7,12 @@ on:
 permissions:
   contents: read
 jobs:
-  intake:
+  analyze:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
     steps:
       - uses: actions/checkout@v4
         with:
@@ -17,10 +20,54 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install pandas==2.2.3 requests openpyxl
-      - run: python -u analysis/b_legume_tropical_fd_v70/intake.py /tmp/b70
+      - run: pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 statsmodels==0.14.6 pyreadr shapely biopython==1.86 requests pyproj lxml openpyxl pyshp
+      - run: python analysis/b_legume_tropical_fd_v70/test.py
+      - run: python -u analysis/b_legume_tropical_fd_v70/intake.py /tmp/b70/source
+      - name: Retrieve pinned public inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/b70/wcvp/data /tmp/b70/wgsrpd/geojson /tmp/b70/results
+          dl() { curl --fail --location --retry 3 --silent --show-error "$1" -o "$2"; }
+          b=https://raw.githubusercontent.com/zuizui0223/island/bdf7e2e4dd188463d5c90d32d863edcdc9c3154e
+          dl "$b/data/v2/staging/gbif/collected/island_species_occurrences.csv.gz" /tmp/b70/occ.csv.gz
+          dl "$b/data/v2/external/traits/wang_2023_symmetry/wang_2023_species_symmetry_snapshot.csv.gz" /tmp/b70/sym.csv.gz
+          dl "$b/results/geography_20260924/corrected_geography_covariates.csv" /tmp/b70/geo.csv
+          dl "$b/results/floral_space_20261106/direct/island_metrics.csv" /tmp/b70/islands.csv
+          b=https://raw.githubusercontent.com/matildabrown/rWCVPdata/c0c0be70f7b27afcf59a253d0a374e102bee293d/data
+          dl "$b/wcvp_names.rda" /tmp/b70/wcvp/data/wcvp_names.rda
+          dl "$b/wcvp_distributions.rda" /tmp/b70/wcvp/data/wcvp_distributions.rda
+          dl https://raw.githubusercontent.com/tdwg/wgsrpd/52da7828aba9d461dd133c27b3bd7a4407161f54/geojson/level3.geojson /tmp/b70/wgsrpd/geojson/level3.geojson
+          dl https://raw.githubusercontent.com/jinlu01/Seed_dispersal_mode/1735259680abfdc6dfe71959ab77dfb85949ffe1/SeedData.csv /tmp/b70/dispersal.csv
+          dl https://raw.githubusercontent.com/lmcai/Papilionoideae_phylogenomics/1831a831e71a1e52fd4744ec0cdc36dc039ec13a/3_Timetree/treePL_matK/legume_matK.BEAST_treePL.tre /tmp/b70/tree.tre
+          test "$(git hash-object /tmp/b70/tree.tre)" = 3244b2a3283e7120d5516d57ff1dcf8baf371081
+          dl https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/geojson/ne_50m_land.geojson /tmp/b70/land.geojson
+          find /tmp/b70 -type f ! -path '*/results/*' -exec sha256sum {} + | sort > /tmp/b70/results/INPUT_SHA256.txt
+      - name: Calculate measured ITD coverage and exposure
+        run: |
+          python -u analysis/b_legume_tropical_fd_v70/exposure.py --raw /tmp/b70/source/raw --audit /tmp/b70/source/audit --wcvp /tmp/b70/wcvp/data/wcvp_names.rda --symmetry /tmp/b70/sym.csv.gz --land /tmp/b70/land.geojson --output /tmp/b70/results/exposure
+          cp -r /tmp/b70/source/audit /tmp/b70/results/source_audit
+      - name: Rebuild WCVP regional native records
+        run: |
+          python analysis/b_legume_nodulation_v59/native.py --wcvp /tmp/b70/wcvp --wgsrpd /tmp/b70/wgsrpd --occurrence /tmp/b70/occ.csv.gz --islands /tmp/b70/islands.csv --pickle /tmp/b70/native.pkl --status /tmp/b70/status.csv
+      - name: Transfer FD genus exposure and audit independent covariates
+        run: |
+          python analysis/b_legume_fd_transfer_v69/run.py --native /tmp/b70/native.pkl --geography /tmp/b70/geo.csv --islands /tmp/b70/islands.csv --symmetry /tmp/b70/sym.csv.gz --tree /tmp/b70/tree.tre --dispersal /tmp/b70/dispersal.csv --wcvp /tmp/b70/wcvp/data --wgs /tmp/b70/wgsrpd/geojson/level3.geojson --land /tmp/b70/land.geojson --fd /tmp/b70/results/exposure/bilateral --evidence analysis/b_legume_marine_evidence_v68/evidence.csv --output /tmp/b70/results
+      - run: sha256sum analysis/b_legume_marine_evidence_v68/evidence.csv >> /tmp/b70/results/INPUT_SHA256.txt
+      - name: Audit all-Fabaceae candidate overlap without outcome
+        run: |
+          python - <<'PYCODE'
+          import pandas as pd
+          from pathlib import Path
+          p=Path('/tmp/b70/results')
+          r=pd.read_csv(p/'exposure/OBSERVED_FABACEAE_COVERAGE.csv')
+          t=pd.read_csv(p/'TROPICAL_GENUS_COVERAGE.csv')
+          v=r.groupby('genus').agg(observed_plants=('plant','nunique'),observed_webs=('web','nunique'),eligible_rows=('eligible','sum')).reset_index().merge(t,on='genus',how='left')
+          v.to_csv(p/'ALL_FABACEAE_OVERLAP.csv',index=False)
+          print('ALL_FABACEAE_OVERLAP',v.to_string(index=False),flush=True)
+          PYCODE
       - uses: actions/upload-artifact@v4
         with:
-          name: B-v70-tropical-source-audit
-          path: /tmp/b70/audit
+          name: B-v70-tropical-transfer-results
+          path: /tmp/b70/results/
           if-no-files-found: error
