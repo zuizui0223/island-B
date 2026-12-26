@@ -1,0 +1,58 @@
+name: B v83 reproductive coverage replay
+on:
+  push:
+    branches: [analysis/b-temperate-fd-joint-v80]
+    paths: ['.github/workflows/b-v83-reproductive-coverage-replay.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: B-v82-all-family-prospective-coverage
+          run-id: 51942847977
+          github-token: ${{ github.token }}
+          path: /tmp/v82
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 openpyxl requests
+      - name: Exact source coverage only
+        run: |
+          mkdir -p /tmp/v83audit
+          python - <<'PY'
+          import hashlib,io,json,re,zipfile
+          from pathlib import Path
+          import pandas as pd,requests
+          from requests.adapters import HTTPAdapter
+          from urllib3.util.retry import Retry
+          s=requests.Session();s.mount('https://',HTTPAdapter(max_retries=Retry(total=4,backoff_factor=1,status_forcelist=[429,500,502,503,504])))
+          norm=lambda x:re.sub(r'\s+',' ',str(x).strip().replace('_',' ').replace('.',' ').lower())
+          def dl(u):
+              r=s.get(u,timeout=90);r.raise_for_status();return r.content
+          pc=dl('https://api.figshare.com/v2/file/download/28041726')
+          assert hashlib.sha256(pc).hexdigest()=='38ffb9b6438e8e0f683c0f1504ff500c59603b641dcf6936e4e29f232bc66e6a'
+          d=pd.read_csv(io.BytesIO(pc),encoding='latin1',low_memory=False);assert len(d)==1528
+          k=pd.to_numeric(d['pc.comb.r'],errors='coerce');sets={'pc':set(d.loc[k.between(0,1),'genus.species'].map(norm))}
+          raz=zipfile.ZipFile(io.BytesIO(dl('https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5095580/supplementaryFiles'))).read('ncomms13313-s2.xlsx')
+          assert hashlib.sha256(raz).hexdigest()=='cb17009ae65c4f6cb2d28b21239714782600d0904effa77c5635249d28e62fc0'
+          r=pd.read_excel(io.BytesIO(raz),sheet_name='Razanajatovo_etal_data');assert len(r)==1890
+          for endpoint,c in [('af_fs','Autofertility_index_FS'),('af_sfl','Autofertility_index_SFL')]:
+              sets[endpoint]=set(r.loc[pd.to_numeric(r[c],errors='coerce').ge(0),'Species'].map(norm))
+          out={}
+          for panel in ['size_all','joint_measured']:
+              q=pd.read_csv('/tmp/v82/'+panel+'_COVERAGE.csv');assert len(q)==(170 if panel=='size_all' else 131)
+              for k,v in sets.items():q[k]=q.plant.map(norm).isin(v)
+              out[panel]={'n':len(q),'coverage':{k:int(q[k].sum()) for k in sets},'by_family':q.groupby('family')[list(sets)].sum().to_dict('index')}
+              q[['plant','family','symmetry',*sets]].to_csv('/tmp/v83audit/'+panel+'.csv',index=False)
+          print(json.dumps(out),flush=True);Path('/tmp/v83audit/SUMMARY.json').write_text(json.dumps(out,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v83-reproductive-coverage-replay
+          path: /tmp/v83audit/
