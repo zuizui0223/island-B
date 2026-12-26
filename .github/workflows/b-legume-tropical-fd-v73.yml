@@ -1,0 +1,33 @@
+name: B v73 Raiol measured ITD source audit
+on:
+  push:
+    branches: [analysis/b-legume-tropical-fd-v73]
+    paths: ['.github/workflows/b-legume-tropical-fd-v73.yml', 'analysis/b_legume_tropical_fd_v73/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  global:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 requests beautifulsoup4 openpyxl
+      - name: Source-pinned archive and locality manifest
+        run: |
+          mkdir -p /tmp/b70global/results
+          cd /tmp/b70global
+          curl --fail --location --retry 2 --silent --show-error https://raw.githubusercontent.com/lgcarvalheiro/BBTD/918c35487e39eef337be5f227f2ce840a5aac94f/BBTD_20251113.csv -o bbtd.csv
+          test "$(git hash-object bbtd.csv)" = 2feb165d4214520f5369e3a9f7b545c6bf1ea033
+      - run: python -u analysis/b_legume_tropical_fd_v73/intake.py /tmp/b70global
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: B-v73-Raiol-source-audit
+          path: /tmp/b70global/results
+          if-no-files-found: error
