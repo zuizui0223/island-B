@@ -1,0 +1,87 @@
+name: B v95 island bee supply versus external visitor morphology
+on:
+  push:
+    branches: [analysis/b-legume-supply-mismatch-v95]
+    paths: ['analysis/b_legume_supply_mismatch_v95/**','.github/workflows/b-legume-supply-mismatch-v95.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 statsmodels==0.14.6 pyreadr shapely==2.1.2 geopandas biopython==1.86 requests pyproj lxml openpyxl pyshp pyarrow
+      - run: python -m py_compile analysis/b_legume_supply_mismatch_v95/run.py && python analysis/b_legume_supply_mismatch_v95/run.py --self-test
+      - uses: actions/checkout@v4
+        with:
+          repository: zuizui0223/fd
+          ref: 6e53149fb2799e039891da502460f34ce8ede17f
+          path: fd-source
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: zuizui0223/island
+          ref: bdf7e2e4dd188463d5c90d32d863edcdc9c3154e
+          path: island-source
+          sparse-checkout: scripts
+          persist-credentials: false
+      - run: |
+          test "$(git hash-object fd-source/scripts/fabaceae_force_targeted_bridge.py)" = 8b73ab86eb98e1cbf414bbc6b8fedc4ac67dca20
+          if ! which Rscript; then sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends r-base-core; fi
+      - name: Retrieve pinned public inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/b83/wcvp/data /tmp/b83/wgsrpd/geojson /tmp/b83/results
+          dl() {
+            echo "Downloading $1 -> $2"
+            if curl --fail --location --retry 6 --retry-all-errors --retry-max-time 180 --connect-timeout 20 --max-time 180 --silent --show-error "$1" -o "$2.tmp"; then
+              mv "$2.tmp" "$2"; return 0
+            fi
+            rm -f "$2.tmp"
+            if [[ "$1" == https://raw.githubusercontent.com/* ]]; then
+              local p="${1#https://raw.githubusercontent.com/}" owner repo ref file
+              IFS=/ read -r owner repo ref file <<< "$p"
+              echo "Retrying pinned GitHub blob via github.com raw endpoint: $owner/$repo/$ref/$file"
+              if curl --fail --location --retry 3 --retry-all-errors --retry-max-time 90 --connect-timeout 20 --max-time 180 --silent --show-error "https://github.com/$owner/$repo/raw/$ref/$file" -o "$2.tmp"; then
+                mv "$2.tmp" "$2"; return 0
+              fi
+              rm -f "$2.tmp"
+            fi
+            return 1
+          }
+          b=https://raw.githubusercontent.com/zuizui0223/island/bdf7e2e4dd188463d5c90d32d863edcdc9c3154e
+          dl "$b/data/v2/staging/gbif/collected/island_species_occurrences.csv.gz" /tmp/b83/occ.csv.gz
+          dl "$b/data/v2/staging/traits/direct_llm_pilot/20260807_wfo_round2_context_gated_integrated/resolved_direct_species_trait.csv.gz" /tmp/b83/self.csv.gz
+          echo "8ce794b55c9b0fc8ce9f9a4d9bd0ecb81bd99b2ce905361ae14e48e7503efc6d  /tmp/b83/self.csv.gz" | sha256sum -c -
+          dl "$b/results/geography_20260924/corrected_geography_covariates.csv" /tmp/b83/geo.csv
+          dl "$b/results/floral_space_20261106/direct/island_metrics.csv" /tmp/b83/islands.csv
+          b=https://raw.githubusercontent.com/matildabrown/rWCVPdata/c0c0be70f7b27afcf59a253d0a374e102bee293d/data
+          dl "$b/wcvp_names.rda" /tmp/b83/wcvp/data/wcvp_names.rda
+          dl "$b/wcvp_distributions.rda" /tmp/b83/wcvp/data/wcvp_distributions.rda
+          dl https://raw.githubusercontent.com/tdwg/wgsrpd/52da7828aba9d461dd133c27b3bd7a4407161f54/geojson/level3.geojson /tmp/b83/wgsrpd/geojson/level3.geojson
+          dl https://raw.githubusercontent.com/jinlu01/Seed_dispersal_mode/1735259680abfdc6dfe71959ab77dfb85949ffe1/SeedData.csv /tmp/b83/dispersal.csv
+          find /tmp/b83 -type f ! -path '*/results/*' -exec sha256sum {} + | sort > /tmp/b83/results/INPUT_SHA256.txt
+      - name: Rebuild WCVP regional native records
+        run: |
+          python analysis/b_legume_nodulation_v59/native.py --wcvp /tmp/b83/wcvp --wgsrpd /tmp/b83/wgsrpd --occurrence /tmp/b83/occ.csv.gz --islands /tmp/b83/islands.csv --pickle /tmp/b83/native.pkl --status /tmp/b83/status.csv
+      - name: Run matched-island morphology supply test
+        run: |
+          curl --fail --location --retry 5 --retry-all-errors --silent --show-error https://raw.githubusercontent.com/zuizui0223/island/d4a5dafab5f0737ea6c1c1c0263fc20decf6035c/results/geography_20260924/corrected_geography_covariates.csv -o /tmp/b83/geo-marshall.csv
+          python -u analysis/b_legume_supply_mismatch_v95/run.py --fd fd-source --island island-source --native /tmp/b83/native.pkl --geo /tmp/b83/geo-marshall.csv --wcvp /tmp/b83/wcvp/data --dispersal /tmp/b83/dispersal.csv --work /tmp/b95 --output /tmp/b83/results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: B-v95-mismatch-aggregate
+          path: /tmp/b83/results/
+          if-no-files-found: warn
