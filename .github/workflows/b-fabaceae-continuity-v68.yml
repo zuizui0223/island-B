@@ -1,0 +1,18 @@
+name: Island-B Fabaceae functional continuity v68
+on:
+  push:
+    branches: ['analysis/b-fabaceae-functional-continuity-v68']
+    paths: ['analysis/b_fabaceae_continuity_v68/**','evidence/fd_fabaceae_20261226/**','.github/workflows/b-fabaceae-continuity-v68.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  framework:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python analysis/b_fabaceae_continuity_v68/check_import.py
+      - run: cd analysis/b_fabaceae_continuity_v68 && python -m unittest -v

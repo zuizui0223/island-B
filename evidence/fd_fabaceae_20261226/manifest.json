@@ -1,0 +1,26 @@
+[
+  {
+    "source": "https://github.com/zuizui0223/fd/blob/8fb990b210d37ce42cb501b5505bb0eabf92ff0a/docs/fabaceae_functional_results_20261224.md",
+    "source_blob": "38f5bfffe0b95f675f09ad63f200e23bf157dd13",
+    "local": "evidence/fd_fabaceae_20261226/fabaceae_functional_results_20261224.md",
+    "role": "historical aggregate evidence; same observations; no independent replication"
+  },
+  {
+    "source": "https://github.com/zuizui0223/fd/blob/8fb990b210d37ce42cb501b5505bb0eabf92ff0a/docs/fabaceae_loss_results_20261224.md",
+    "source_blob": "edac60fbddb01d22c8dce8f595c2b9e1c607d700",
+    "local": "evidence/fd_fabaceae_20261226/fabaceae_loss_results_20261224.md",
+    "role": "historical aggregate evidence; same observations; no independent replication"
+  },
+  {
+    "source": "https://github.com/zuizui0223/fd/blob/8fb990b210d37ce42cb501b5505bb0eabf92ff0a/docs/all_family_loss_results_20261226.md",
+    "source_blob": "f50bb70c3a65003d7c09656c3e95d4507305af6b",
+    "local": "evidence/fd_fabaceae_20261226/all_family_loss_results_20261226.md",
+    "role": "historical aggregate evidence; same observations; no independent replication"
+  },
+  {
+    "source": "https://github.com/zuizui0223/fd/blob/57f0e04201681e3e0a207aa257b6f01c39052d15/docs/three_family_convergence_results_20261226.md",
+    "source_blob": "b42287fc711f659c4c2f3710a0e248c1549477cc",
+    "local": "evidence/fd_fabaceae_20261226/three_family_convergence_results_20261226.md",
+    "role": "historical aggregate evidence; same observations; no independent replication"
+  }
+]

@@ -1,3 +1,9 @@
+# Island-B — Fabaceae floral functional diversity and continuity (v68 development branch)
+
+**Proposed active scope:** island Fabaceae, dispersal filtering and floral/visitor functional continuity; papilionoid flower architecture and large-bee dependence are testable hypotheses, not established island mechanisms. [v68 protocol](analysis/b_fabaceae_continuity_v68/PROTOCOL.md) · [imported FD aggregate provenance](evidence/fd_fabaceae_20261226/manifest.json). The earlier repertoire manuscript below is preserved unchanged as historical author-review material, not merged or withdrawn. FD's general reciprocal-size paper remains independent; no raw data, publication rights, new biological estimate or submission approval transferred.
+
+---
+
 # Island-B — joint floral trait repertoires in island floras
 
 **One paper, one repository.** Article B is the research, code and editorial home of *Joint trait structure and the representation of floral repertoires in island floras* (Ecological Research — Island Biology 2026 special issue, Research Article candidate). This is an author-review workspace, not a submitted paper or approval to distribute protected data.
