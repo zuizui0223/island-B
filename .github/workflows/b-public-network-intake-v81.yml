@@ -1,0 +1,26 @@
+name: B v81 public global pollination network intake
+on:
+  push:
+    branches: [analysis/b-public-network-intake-v81]
+    paths: ['analysis/b_public_network_intake_v81/**','.github/workflows/b-public-network-intake-v81.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests openpyxl
+      - run: python -u analysis/b_public_network_intake_v81/run.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v81-public-sources
+          path: V81.json
+          if-no-files-found: error
