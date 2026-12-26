@@ -1,0 +1,155 @@
+import argparse, importlib.util, json
+from pathlib import Path
+import numpy as np
+import pandas as pd
+import pyreadr
+from Bio import Phylo
+from scipy.stats import t
+p67=Path(__file__).resolve().parents[1]/'b_legume_taxonomy_v67'/'run.py'
+spec=importlib.util.spec_from_file_location('v67',p67);v67=importlib.util.module_from_spec(spec);spec.loader.exec_module(v67)
+v66=v67.v66;v65=v66.v65
+
+def stage1(g,obs):
+    # LPM recording probability in a regional recorded species pool.
+    x=g[['li','la','ln']+v65.PCS].to_numpy(float)
+    z=np.column_stack([np.ones(len(g)),x,pd.get_dummies(g.l3,drop_first=True,dtype=float)])
+    y=np.asarray(obs,float)
+    if len(g)<20 or y.sum()<3 or (1-y).sum()<10 or g.loc[y==1,'spatial_block'].nunique()<2:return np.nan
+    base=z[:,[0,*range(2,z.shape[1])]]
+    r=z[:,1]-base@np.linalg.lstsq(base,z[:,1],rcond=None)[0]
+    if r@r<1e-8:return np.nan
+    return float(r@y/(r@r))
+
+def design(d,metric,controls):
+    x=d[[metric]+(['nbee'] if controls else [])].copy()
+    if controls:x['nbee']=np.log1p(x.nbee)
+    if 'disp' in controls:
+        x=x.join(pd.get_dummies(d.disp,prefix='mode',drop_first=True,dtype=float))
+    if 'self' in controls:x['self']=d.self_value
+    sd=x.std(ddof=0)
+    if sd.le(1e-10).any() or (not np.isfinite(sd).all()):return None
+    return v66.design(*((x-x.mean())/sd).to_numpy().T)
+
+def fit(d,C,metric,controls,ys,bee_null=None):
+    n=len(d);g=d.genus.nunique();X=design(d,metric,controls)
+    if n<12 or g<6:return dict(status='insufficient_taxa',species=n,genera=g)
+    if 'disp' in controls and (d.disp.nunique()<2 or d.disp.value_counts().min()<2):return dict(status='dispersal_balance',species=n,genera=g)
+    if 'self' in controls and (d.self_value.nunique()<2 or d.self_value.value_counts().min()<3):return dict(status='selfing_balance',species=n,genera=g)
+    if X is None or n-X.shape[1]<8 or np.linalg.matrix_rank(X)<X.shape[1] or np.linalg.cond(X)>30:return dict(status='rank_or_df',species=n,genera=g)
+    out=dict(status='fit',species=n,genera=g,models={})
+    for l in [0,.5,.9]:
+        f=v66.pgls(ys,X,C,l);out['models'][str(l)]={'beta':float(f['b'][1]),'ci95':[float(f['lo'][1]),float(f['hi'][1])]}
+    f=v66.pgls(ys,X,C,.5)
+    base=v66.pgls(ys,X[:,:2],C,.5);out['same_sample_unadjusted']={'beta':float(base['b'][1]),'ci95':[float(base['lo'][1]),float(base['hi'][1])]}
+    loo=[]
+    for a in sorted(d.genus.unique()):
+        m=d.genus.ne(a).to_numpy()
+        if m.sum()<=X.shape[1] or np.linalg.matrix_rank(X[m])!=X.shape[1]:continue
+        loo.append(float(v66.pgls(ys[m],X[m],C[np.ix_(m,m)],.5)['b'][1]))
+    out['genus_loo_n']=len(loo);out['genus_loo_range']=[min(loo),max(loo)] if loo else None
+    if len(loo)==g:
+        z=np.array(loo);se=float(np.sqrt((g-1)/g*np.sum((z-z.mean())**2)))
+        out['genus_jackknife_ci95']=[float(f['b'][1]-t.ppf(.975,g-1)*se),float(f['b'][1]+t.ppf(.975,g-1)*se)]
+    if bee_null is not None and metric=='red':
+        # Keep observed scale, controls and same taxa under the phylogenetic size null.
+        Xw=np.linalg.solve(f['L'],X);yw=np.linalg.solve(f['L'],ys)
+        base=Xw[:,[0,*range(2,X.shape[1])]]
+        ry=yw-base@np.linalg.lstsq(base,yw,rcond=None)[0]
+        nz=(bee_null-d.red.mean())/d.red.std(ddof=0)
+        nw=np.linalg.solve(f['L'],nz)
+        rn=nw-base@np.linalg.lstsq(base,nw,rcond=None)[0]
+        den=(rn*rn).sum(0);valid=den>1e-9
+        co=(rn[:,valid].T@ry)/den[valid]
+        out['bee_null_valid']=int(valid.sum());out['bee_null_p']=float((1+np.sum(np.abs(co)>=abs(f['b'][1])))/(1+len(co))) if len(co)==bee_null.shape[1] else None
+    return out
+
+def main():
+    p=argparse.ArgumentParser()
+    for key in ['native','geography','islands','dispersal','selfing','tree','wcvp','fd','output']:p.add_argument('--'+key,type=Path,required=True)
+    a=p.parse_args();a.output.mkdir(parents=True,exist_ok=True)
+    w=pyreadr.read_r(str(a.wcvp/'wcvp_names.rda'));mapping=v67.registry(w[next(iter(w))]);del w
+    j,ja=v67.reconcile(pd.read_csv(a.dispersal,low_memory=False),'Accepted_Name','Seed_Dispersal_Category',mapping,{'Hydrochory','Zoochory','Autochory','Anemochory'})
+    traits={}
+    audit={'dispersal':ja}
+    if a.selfing.exists():
+        ledger=pd.read_csv(a.selfing,dtype=str)
+        # This is the source-derived direct ledger; never infer from genus.
+        required={'accepted_species','trait_name','normalized_value','evidence_scope','evidence_quality'}
+        assert required<=set(ledger),list(ledger.columns)
+        l=ledger[ledger.evidence_scope.eq('species_direct')&ledger.evidence_quality.isin(['high','medium'])]
+        for key,axis,states in [('auto','autonomous_selfing_capacity',{'autonomous':1.,'delayed':1.,'absent':0.}),('sc','self_incompatibility',{'SC':1.,'SI':0.}),('mating','mating_system',{'predominantly_selfing':1.,'obligate_selfing':1.,'predominantly_outcrossing':0.})]:
+            q=l[l.trait_name.eq(axis)].copy();q['v']=q.normalized_value.map(states)
+            z,log=v67.reconcile(q,'accepted_species','v',mapping,{0.,1.})
+            traits[key]=z.set_index('accepted_species').v;audit[key]=log
+    fd=pd.read_csv(a.fd/'FD_SPECIES.csv');nn=pd.read_csv(a.fd/'FD_NULL.csv')
+    fd['acc']=v67.norm(fd.plant).map(mapping);nn['acc']=v67.norm(nn.plant).map(mapping)
+    # Drop conflicting/collapsed source names rather than average taxonomic ambiguities.
+    fd=fd[fd.acc.notna()];dup=fd[fd['mode'].eq('all')].acc.value_counts();fd=fd[fd.acc.isin(dup[dup==1].index)]
+    nn=nn[nn.acc.isin(fd.acc)]
+    prim=fd[fd['mode'].eq('all')].set_index('acc')
+    admitted=prim[prim.webs.ge(3)&prim.sources.ge(2)]
+    alln=pd.read_pickle(a.native);alln=alln[alln.origin_status.eq('native')].dropna(subset=['acc','wfam'])
+    alln=alln.drop_duplicates(['island_id','acc'])
+    N=alln.groupby('island_id').acc.nunique()
+    geo=pd.read_csv(a.islands,usecols=['island_id','analysis_regime','spatial_block','area_km2','island_latitude','island_longitude']).drop_duplicates('island_id').set_index('island_id')
+    geo=geo.join(pd.read_csv(a.geography,usecols=['island_id','distance_to_continent_km']+v65.PCS).drop_duplicates('island_id').set_index('island_id'),how='inner').dropna().join(N.rename('N'))
+    geo=geo[geo.analysis_regime.eq('northern_midlatitude')&geo.N.ge(50)&geo.area_km2.gt(0)&geo.distance_to_continent_km.ge(0)].copy()
+    geo=geo.join(alln[['island_id','l3']].drop_duplicates().set_index('island_id'),how='inner')
+    geo['li']=np.log10(1+geo.distance_to_continent_km);geo['la']=np.log10(geo.area_km2);geo['ln']=np.log10(geo.N)
+    tree=Phylo.read(a.tree,'newick')
+    matches=v67.enhanced_match(mapping)(tree,alln[alln.wfam.eq('Fabaceae')])
+    out={'source_audit':audit,'fd_species':len(prim),'fd_admitted':len(admitted),'panels':{}}
+    for panel in ['europe','north_midlatitude']:
+        h=geo.copy()
+        if panel=='europe':h=h[h.island_latitude.between(35,60)&h.island_longitude.between(-30,45)].copy()
+        reg=h.groupby('l3').li.agg(['size','nunique']);h=h[h.l3.isin(reg[(reg['size']>=5)&(reg['nunique']>=2)].index)].copy()
+        if len(h):h['li']=(h.li-h.li.mean())/h.li.std(ddof=0)
+        o=alln[alln.wfam.eq('Fabaceae')&alln.island_id.isin(h.index)]
+        co=o.groupby('acc').island_id.nunique()
+        overlap=prim.index.intersection(co.index);ad=admitted.index.intersection(co.index)
+        data=[];pools={}
+        for p in ad:
+            q=o[o.acc.eq(p)];hh=h[h.l3.isin(q.l3.unique())];yy=hh.index.isin(q.island_id)
+            slope=stage1(hh,yy)
+            if not np.isfinite(slope):continue
+            pools[p]=(hh,np.asarray(yy))
+            data.append({'acc':p,'score':slope,'records':len(q),'genus':p.split()[0]})
+        d=pd.DataFrame(data,columns=['acc','score','records','genus']).set_index('acc')
+        d['disp']=d.index.map(j.set_index('Accepted_Name').Seed_Dispersal_Category)
+        for k,v in traits.items():d[k]=d.index.map(v)
+        for k in ['auto','sc','mating']:
+            if k not in d:d[k]=np.nan
+        d['tree']=d.index.isin(matches)
+        pp=dict(islands=len(h),blocks=h.spatial_block.nunique(),regions=h.l3.nunique(),recorded_fab_species=o.acc.nunique(),exact_fd_overlap=len(overlap),admitted_overlap=len(ad),eligible_scores=len(d),tree=int(d.tree.sum()),tree_dispersal=int((d.tree&d.disp.notna()).sum()),tree_auto=int((d.tree&d.auto.notna()).sum()),tree_dispersal_auto=int((d.tree&d.disp.notna()&d.auto.notna()).sum()),tree_dispersal_sc=int((d.tree&d.disp.notna()&d.sc.notna()).sum()),tree_dispersal_mating=int((d.tree&d.disp.notna()&d.mating.notna()).sum()),models={})
+        # Public FD taxon-level support exported only as counts; no island occurrence or selfing rows.
+        for mode in ['all','noBombus','no4']:
+            tab=fd[fd['mode'].eq(mode)].set_index('acc')
+            nd=nn[nn['mode'].eq(mode)].set_index('acc')
+            q=d[d.tree].join(tab[['red','red5','anyred','extra_uncovered','large_exposure','nbee']]).sort_index()
+            for label,ctrl,axis in [('base',[],None),('richness',['rich'],None),('dispersal',['rich','disp'],None),('full_auto',['rich','disp','self'],'auto'),('full_sc_proxy',['rich','disp','self'],'sc'),('full_mating_proxy',['rich','disp','self'],'mating')]:
+                x=q.copy();x['self_value']=x[axis] if axis else 0.
+                need=['red','score']+(['nbee'] if ctrl else [])+(['disp'] if 'disp' in ctrl else [])+(['self_value'] if axis else [])
+                x=x.dropna(subset=need);C=v66.covariance(tree,matches,list(x.index)) if len(x) else np.zeros((0,0))
+                for metric in ['red','red5','extra_uncovered'] if label in ['base','full_auto'] else ['red']:
+                    y=x.score.to_numpy();null=nd.loc[x.index].filter(regex='^n[0-9]+$').to_numpy(float) if len(x) else None
+                    r=fit(x,C,metric,ctrl,y,null)
+                    if r['status']=='fit' and label in ['base','full_auto'] and metric=='red':
+                        # Delete each spatial block from stage one, holding all stage-two taxa fixed.
+                        b=sorted(set().union(*(set(pools[p][0].spatial_block) for p in x.index)))
+                        X=design(x,metric,ctrl);z=[]
+                        for block in b:
+                            slopes=[]
+                            for p in x.index:
+                                hh,yy=pools[p];m=hh.spatial_block.ne(block).to_numpy()
+                                slopes.append(stage1(hh[m],yy[m]))
+                            if np.isfinite(slopes).all():z.append(float(v66.pgls(np.array(slopes),X,C,.5)['b'][1]))
+                        r['block_loo_n']=len(z);r['block_loo_total']=len(b)
+                        if len(z)==len(b) and len(b)>1:
+                            zz=np.array(z);se=np.sqrt((len(b)-1)/len(b)*np.sum((zz-zz.mean())**2));center=r['models']['0.5']['beta']
+                            r['block_jackknife_ci95']=[float(center-t.ppf(.975,len(b)-1)*se),float(center+t.ppf(.975,len(b)-1)*se)]
+                    pp['models'][mode+'/'+label+'/'+metric]=r
+        out['panels'][panel]=pp
+        print('PANEL',panel,json.dumps({k:v for k,v in pp.items() if k!='models'}),flush=True)
+    (a.output/'DECISION.json').write_text(json.dumps(out,indent=2,allow_nan=False))
+    print(json.dumps(out,allow_nan=False),flush=True)
+if __name__=='__main__':main()
