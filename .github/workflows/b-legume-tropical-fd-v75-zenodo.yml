@@ -1,0 +1,27 @@
+name: B v75 Zenodo local ITD source recovery
+on:
+  push:
+    branches: [analysis/b-legume-tropical-fd-v75]
+    paths: ['.github/workflows/b-legume-tropical-fd-v75-zenodo.yml','analysis/b_legume_tropical_fd_v75/zenodo_intake.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 openpyxl xlrd
+      - run: python -u analysis/b_legume_tropical_fd_v75/zenodo_intake.py /tmp/b75zenodo
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: B-v75-Zenodo-manifest
+          path: /tmp/b75zenodo/results
+          if-no-files-found: error
