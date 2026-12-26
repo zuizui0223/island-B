@@ -11,10 +11,10 @@ q['glossa']=pd.to_numeric(q['proboscis length [mm]'],errors='coerce')
 q['label']=q.pollinator.map(label)
 q=q[q['head'].gt(0)&q['head'].lt(30)].copy()
 print('ORIGINAL_TRAIT_TABLE',dict(rows=len(q),labels=q.label.nunique()),flush=True)
-dups=q.groupby('label').head.nunique();q=q[q.label.isin(dups[dups.eq(1)].index)].drop_duplicates('label')
+dups=q.groupby('label')['head'].nunique();q=q[q.label.isin(dups[dups.eq(1)].index)].drop_duplicates('label')
 # Exact raw name with punctuation/whitespace normalization from same study, then exact species binomial only.
 a['orig_key']=a.raw_bee.map(label)
-hm=q.set_index('label').head
+hm=q.set_index('label')['head']
 a['head_original']=a.orig_key.map(hm)
 # compare independent dataset species within exact matched network traits; no extrapolation.
 hmed=med.copy()
