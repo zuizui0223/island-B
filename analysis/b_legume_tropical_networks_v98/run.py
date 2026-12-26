@@ -161,7 +161,8 @@ def ostwald_direct():
     d['value']=pd.to_numeric(d.measurementValue,errors='coerce')
     direct=~m.str.contains('predict|imput|allometr|estimated from|calculated from',regex=True)&m.ne('')
     female=sex.isin(['f','female'])
-    ok=d.name.notna()&d.ref.ne('')&direct&female&unit.isin(['mm','millimeter','millimetre','millimeters','millimetres'])
+    level=norm(d.recordLevel);summary=norm(d.valueSummary)
+    ok=d.name.notna()&d.ref.ne('')&direct&female&level.isin(['individual','single observation','species','mean'])&~summary.str.contains('community',regex=False)&unit.isin(['mm','millimeter','millimetre','millimeters','millimetres'])
     it=ok&t.eq('itd')&m.str.contains('tegul|wing bas|wing insertion|insertion points|cane',regex=True)&d.value.between(.1,30)
     mouth=ok&(t.str.contains('proboscis')|(t.str.contains('tongue')&m.str.contains('prementum')&m.str.contains('glossa')))&d.value.between(.05,50)
     # Require a non-empty explicit method for each axis, exact female sex, no assumed sex.
@@ -309,7 +310,8 @@ def main():
     run_local(traits)
     supply=v.match_supply(a.island,a.geo,a.work.resolve()/'marshall')
     ids=set(supply[(.8,True)][0].query("analysis_regime == 'tropical'").island_id.astype(str))
-    centers=pd.read_csv(a.islands,dtype={'island_id':str});centers=centers[centers.island_id.isin(ids)].dropna(subset=['island_latitude','island_longitude'])
+    # Use exactly the geography that supplied the matched checklist IDs, not an older flora roster.
+    centers=supply[(.8,True)][0].copy();centers=centers[centers.island_id.astype(str).isin(ids)].dropna(subset=['island_latitude','island_longitude']).copy();centers['island_id']=centers.island_id.astype(str)
     assert ids<=set(centers.island_id),'missing target centroid'
     def run_island(traits):
         for name,q in raw.items():
