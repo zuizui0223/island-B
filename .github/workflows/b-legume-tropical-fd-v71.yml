@@ -1,0 +1,46 @@
+name: B v71 primary-site provenance and measured ITD expansion
+on:
+  push:
+    branches: [analysis/b-legume-tropical-fd-v71]
+    paths: ['.github/workflows/b-legume-tropical-fd-v71.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  global:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 pyreadr shapely pymupdf
+      - name: Source-pinned archive and locality manifest
+        run: |
+          mkdir -p /tmp/b70global/results
+          cd /tmp/b70global
+          curl --fail --location --retry 2 --max-time 120 --silent --show-error 'https://zenodo.org/records/6630184/files/network%20interaction%20data.txt?download=1' -o network_interactions.txt
+          curl --fail --location --retry 2 --max-time 60 --silent --show-error 'https://zenodo.org/records/6630184/files/data%20sources.pdf?download=1' -o sources.pdf
+          echo 'fa1ca0afb17a4d3d32af7283d738e0ae  network_interactions.txt' | md5sum -c
+          echo '26cf2a8ec9c7bd9c2a145d63124d590d  sources.pdf' | md5sum -c
+          python -c 'import pymupdf; from pathlib import Path; d=pymupdf.open("sources.pdf"); Path("results/SOURCE_TABLE.txt").write_text("\n".join(p.get_text(sort=True) for p in d))'
+          head -n 45 results/SOURCE_TABLE.txt
+          grep -in -E 'Brazil|Brasil|Caatinga|Cerrado' results/SOURCE_TABLE.txt | head -n 90 || true
+          curl --fail --location --retry 2 --silent --show-error https://raw.githubusercontent.com/lgcarvalheiro/BBTD/918c35487e39eef337be5f227f2ce840a5aac94f/BBTD_20251113.csv -o bbtd.csv
+          test "$(git hash-object bbtd.csv)" = 2feb165d4214520f5369e3a9f7b545c6bf1ea033
+          curl --fail --location --retry 2 --silent --show-error https://ndownloader.figshare.com/files/21704391 -o Brazilian_bees_traits.csv
+          echo '984efd7ad1844a102a65ac54c915ec85d96f9d84fc894a74d451070aec3466a9  Brazilian_bees_traits.csv' | sha256sum -c
+          sha256sum network_interactions.txt sources.pdf bbtd.csv Brazilian_bees_traits.csv > results/INPUT_SHA256.txt
+          curl --fail --location --retry 2 --silent --show-error https://raw.githubusercontent.com/liamkendall/pollimetry/5234bba4373342c907d393e78768e929d98617b8/data/pollimetry_dataset.rdata -o pollimetry_dataset.rdata
+          test "$(git hash-object pollimetry_dataset.rdata)" = 51ae9e1467ab033043588166fcfc8d42d49b5462
+          sha256sum pollimetry_dataset.rdata >> results/INPUT_SHA256.txt
+      - run: python -u analysis/b_legume_tropical_fd_v71/audit.py /tmp/b70global
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: B-v71-site-ITD-audit
+          path: /tmp/b70global/results
+          if-no-files-found: error
