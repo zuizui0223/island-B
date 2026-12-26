@@ -49,9 +49,9 @@ def read_eudis(path):
     # Schema probe confirmed POWO entries include taxonomic author strings.
     # Restrict to species binomials; exclude infraspecific taxa and hybrids.
     s=d.species_powo.astype('string')
-    bad=s.str.contains(r'\\b(subsp|ssp|var|forma|f)\\.\\s|×|\\s[xX]\\s',regex=True,na=False)
+    bad=s.str.contains(r'\b(subsp|ssp|var|forma|f)\.\s|×|\s[xX]\s',regex=True,na=False)
     d=d[~bad].copy()
-    d['species_powo']=d.species_powo.astype('string').str.extract(r'^\\s*([A-Z][a-zA-Z-]+\\s+[a-z][a-zA-Z-]+)\\b',expand=False)
+    d['species_powo']=d.species_powo.astype('string').str.extract(r'^\s*([A-Z][a-zA-Z-]+\s+[a-z][a-zA-Z-]+)\b',expand=False)
     return d
 def main():
     p=argparse.ArgumentParser()
