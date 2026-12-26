@@ -1,0 +1,37 @@
+name: B v69 legume bee decomposition
+on:
+  push:
+    branches: [analysis/b-legume-isolation-v58]
+    paths: ['analysis/b_legume_bees_v69/run.py', '.github/workflows/b-legume-bees-v69.yml']
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q numpy pandas scipy statsmodels pyreadr shapely geopandas pyogrio
+      - run: python analysis/b_legume_bees_v66/run.py --selftest
+      - name: Fetch public inputs and run
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/w" results69; cd "$RUNNER_TEMP/w"
+          R=https://raw.githubusercontent.com/zuizui0223/island/main
+          curl -fsSL "$R/data/v2/staging/gbif/collected/island_species_occurrences.csv.gz" | gunzip > occ.csv
+          curl -fsSL "$R/results/geography_20260924/corrected_geography_covariates.csv" -o cov.csv
+          curl -fsSL "$R/results/floral_space_20261106/direct/island_metrics.csv" -o met.csv
+          curl -fsSL "$R/data/v2/external/traits/wang_2023_symmetry/wang_2023_species_symmetry_snapshot.csv.gz" | gunzip > wang.csv
+          curl -fsSL "$R/data/v2/staging/traits/direct_llm_pilot/20260807_wfo_round2_context_gated_integrated/resolved_direct_species_trait.csv.gz" | gunzip > tr.csv
+          for x in "matildabrown/rWCVPdata c0c0be70f7b27afcf59a253d0a374e102bee293d" "tdwg/wgsrpd 52da7828aba9d461dd133c27b3bd7a4407161f54"; do
+            set -- $x; d=$(basename $1); git init -q $d; git -C $d fetch -q --depth 1 https://github.com/$1 $2; git -C $d checkout -q FETCH_HEAD; done
+          curl -fsSL --retry 5 --retry-all-errors 'https://zenodo.org/api/records/23222636/files/Data.zip/content' -o Data.zip
+          echo "76c05d284c6c2b7d6766f6f779b5e5746baab8d5c2da45725422251ac9e1224f  Data.zip" | sha256sum -c -
+          mkdir bees; unzip -q Data.zip -d bees
+          python -W ignore "$GITHUB_WORKSPACE/analysis/b_legume_nodulation_v59/native.py" --wcvp rWCVPdata --wgsrpd wgsrpd --occurrence occ.csv --islands met.csv --pickle n.pkl --status s.csv > /dev/null
+          python -W ignore "$GITHUB_WORKSPACE/analysis/b_legume_bees_v69/run.py" --wcvp rWCVPdata --symmetry wang.csv --traits tr.csv --native n.pkl --geography cov.csv --islands met.csv --bees bees --output "$GITHUB_WORKSPACE/results69/RESULTS.csv"
+      - uses: actions/upload-artifact@v4
+        with: {name: v69, path: results69/RESULTS.csv}
