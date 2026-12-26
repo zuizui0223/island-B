@@ -1,0 +1,154 @@
+{
+  "doi": "10.5281/zenodo.6968180",
+  "record_id": 6968180,
+  "title": "LEAP-USPRP/ATLANTIC-FLOWER-INVERTEBRATES-INTERACTIONS: Version 1.0 (accepted version)",
+  "license": {
+    "id": "other-open"
+  },
+  "files": {
+    "LEAP-USPRP/ATLANTIC-FLOWER-INVERTEBRATES-INTERACTIONS-V1.0(accepted).zip": {
+      "bytes": 1164627,
+      "checksum": "md5:8006a3d10d867916527a59c638851b56",
+      "schema": {
+        "kind": "zip",
+        "members": {
+          "LEAP-USPRP-ATLANTIC-FLOWER-INVERTEBRATES-INTERACTIONS-3ed857b/ATS_FInvInt.jpg": {
+            "kind": "non_tabular_or_unresolved",
+            "bytes": 97257
+          },
+          "LEAP-USPRP-ATLANTIC-FLOWER-INVERTEBRATES-INTERACTIONS-3ed857b/AtlanticForestInvertFloAuthorsInfo_2022-07.csv": {
+            "kind": "delimited",
+            "encoding": "cp1252",
+            "delimiter": ",",
+            "header": [
+              "author_name",
+              "orcid",
+              "emails",
+              "ordemdb_prefix",
+              "nfiles"
+            ],
+            "rows": 188,
+            "ragged_rows": 0
+          },
+          "LEAP-USPRP-ATLANTIC-FLOWER-INVERTEBRATES-INTERACTIONS-3ed857b/AtlanticForestInvertFloInteractionData_2022-07.csv": {
+            "kind": "delimited",
+            "encoding": "cp1252",
+            "delimiter": ",",
+            "header": [
+              "ordemdb",
+              "record_id",
+              "municipality",
+              "state",
+              "country",
+              "veg_landuse_type_point_level1",
+              "veg_landuse_type_point_level2",
+              "veg_landuse_type_buffer5km_level1",
+              "veg_landuse_type_buffer5km_level2",
+              "latitude_y",
+              "longitude_x",
+              "precision",
+              "regional_name_of_sampled_area",
+              "site_name_id",
+              "what_time",
+              "temperature",
+              "relative_humidity",
+              "plant_order",
+              "plant_family",
+              "plant_genera",
+              "plant_species",
+              "plant_species_complete_name",
+              "plant_authorsp",
+              "plant_type",
+              "plant_habit",
+              "plant_flower_colour",
+              "plant_flower_shape",
+              "invertebrate_order",
+              "invertebrate_family",
+              "invertebrate_genera",
+              "invertebrate_species",
+              "invertebrate_species_complete_name",
+              "invertebrate_authorsp",
+              "invertebrate_origins",
+              "invertebrate_behavior",
+              "invertebrate_collector_structure",
+              "campain_code",
+              "campain_year_start",
+              "campain_month_start",
+              "campain_year_finish",
+              "campain_month_finish",
+              "data_interaction_type",
+              "number_interactions",
+              "number_of_this_plant_interactions_onsite",
+              "number_of_this_invertebrate_interactions_onsite",
+              "sampling_method",
+              "sampling_method_of_data_collection",
+              "sampling_method_detail",
+              "sampling_effort",
+              "sampling_effort_unit",
+              "sampling_effort_detail",
+              "sampling_effort_hours",
+              "plant_collected_material",
+              "plant_destination",
+              "plant_voucher",
+              "plant_identification_responsability",
+              "invertebrate_collected",
+              "invertebrate_destination",
+              "invertebrate_voucher",
+              "invertebrate_identification_responsability",
+              "reference_citation",
+              "obs"
+            ],
+            "rows": 18447,
+            "ragged_rows": 0
+          },
+          "LEAP-USPRP-ATLANTIC-FLOWER-INVERTEBRATES-INTERACTIONS-3ed857b/Data_management_codes.zip": {
+            "kind": "zip",
+            "members": {
+              "step1_junta-verif-e-normaliz_v04.R": {
+                "kind": "non_tabular_or_unresolved",
+                "bytes": 31248
+              },
+              "step2_taxonomia_part_taxise_v03.R": {
+                "kind": "non_tabular_or_unresolved",
+                "bytes": 19777
+              },
+              "step3_inclusao-de-arquivos-novos_v01.R": {
+                "kind": "non_tabular_or_unresolved",
+                "bytes": 13010
+              },
+              "Step4_merge-e-ultima-verif-autores_v02.R": {
+                "kind": "non_tabular_or_unresolved",
+                "bytes": 19218
+              },
+              "Step5_posretorno-autores_v01.R": {
+                "kind": "non_tabular_or_unresolved",
+                "bytes": 48598
+              },
+              "Step6_graficos_v10_.r": {
+                "kind": "non_tabular_or_unresolved",
+                "bytes": 38916
+              }
+            }
+          },
+          "LEAP-USPRP-ATLANTIC-FLOWER-INVERTEBRATES-INTERACTIONS-3ed857b/LICENSE (to codes)": {
+            "kind": "non_tabular_or_unresolved",
+            "bytes": 35149
+          },
+          "LEAP-USPRP-ATLANTIC-FLOWER-INVERTEBRATES-INTERACTIONS-3ed857b/LICENSE (to data set)": {
+            "kind": "non_tabular_or_unresolved",
+            "bytes": 15001
+          },
+          "LEAP-USPRP-ATLANTIC-FLOWER-INVERTEBRATES-INTERACTIONS-3ed857b/README.md": {
+            "kind": "non_tabular_or_unresolved",
+            "bytes": 9646
+          },
+          "LEAP-USPRP-ATLANTIC-FLOWER-INVERTEBRATES-INTERACTIONS-3ed857b/figure.png": {
+            "kind": "non_tabular_or_unresolved",
+            "bytes": 311474
+          }
+        }
+      }
+    }
+  },
+  "scope": "Direct source schema audit only. No independent-study assumption, no interaction strength or island effect estimated."
+}
