@@ -27,5 +27,6 @@ for sheet in book:
         shown.append({'row':j+1,'values':{str(i+1):str(v)[:250] for i,v in enumerate(row) if v is not None}})
     audit['sheets'][sheet.title]={'rows':sheet.max_row,'columns':sheet.max_column,'first16':shown}
 out=Path('/tmp/b70');out.mkdir(exist_ok=True)
+(out/'fabales.xlsx').write_bytes(b)
 (out/'schema.json').write_text(json.dumps(audit,indent=2,ensure_ascii=False)+'\n')
 print('B70_FABALES_SOURCE',json.dumps(audit,ensure_ascii=False),flush=True)
