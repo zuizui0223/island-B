@@ -83,28 +83,20 @@ def source_traits(a,mapping):
     else:audit['raz']={'status':'download_unavailable'}
     if a.floraveg.exists():
         digest=hashlib.sha256(a.floraveg.read_bytes()).hexdigest()
-        f=pd.ExcelFile(a.floraveg);schema={};candidates=[]
-        def normcol(x):return re.sub(r'[^a-z0-9]','',str(x).lower())
-        for sh in f.sheet_names:
-            for h in range(8):
-                try:x0=pd.read_excel(f,sheet_name=sh,header=h,nrows=0)
-                except (ValueError,IndexError):break
-                x=x0
-                schema[sh+':'+str(h)]=list(map(str,x.columns))
-                names=[z for z in x if normcol(z) in ('species','taxon','taxonname','scientificname','speciesname','taxonconcept','speciesacceptedname','taxonacceptedname','acceptedname','plantname','taxonnameaccepted','speciesnameaccepted','taxonfullname','taxonnamefull','taxonnameflora','taxonnamefloraveg','floravegname','europlusmedname','taxonnameeuroplusmed')]
-                dist=[z for z in x if 'dispersal' in normcol(z) and ('distance' in normcol(z) or 'class' in normcol(z)) and 'mode' not in normcol(z)]
-                if len(names)!=1 or len(dist)!=1:continue
-                x=pd.read_excel(f,sheet_name=sh,header=h,usecols=[names[0],dist[0]])
-                z=pd.DataFrame({'acc':v67.norm(x[names[0]]).map(mapping),'v':pd.to_numeric(x[dist[0]],errors='coerce')})
-                # Valid seven-class code only. Never parse a distance in metres as class.
-                z=z[z.v.isin(range(1,8))&z.acc.notna()].drop_duplicates()
-                if z.acc.nunique()>1000:
-                    q=z[~z.acc.duplicated(keep=False)].set_index('acc').v
-                    candidates.append((len(q),sh,h,str(names[0]),str(dist[0]),q))
-        if candidates:
-            n,sh,h,col,dc,q=max(candidates,key=lambda z:z[0])
-            values['distance']=q;audit['distance']={'species':n,'source_sha256':digest,'sheet':sh,'header':h,'name_column':col,'distance_column':dc,'classes':q.value_counts().to_dict()}
-        else:audit['distance']={'status':'schema_unresolved','source_sha256':digest,'schema':schema}
+        # Verified exact header from run 51940839052; never mix natural 1-6 and anthropogenic 7.
+        assert digest=='738d29a998e14eaf9bf19c5a8d92fbdcd7ba1aa36b1baf4893881faf2105955c'
+        sh='Final';col='Taxon';dc='Dispersal distance class (1-6)'
+        x=pd.read_excel(a.floraveg,sheet_name=sh,header=0,usecols=[col,dc])
+        z=pd.DataFrame({'acc':v67.norm(x[col]).map(mapping),'v':pd.to_numeric(x[dc],errors='coerce')})
+        # Conservative: exact integer 1-6 only; subcodes such as 4.1 are left missing.
+        n_raw=int(z.v.notna().sum())
+        fractional=int((z.v.notna()&~z.v.isin(range(1,7))).sum())
+        z=z[z.v.isin(range(1,7))&z.acc.notna()].drop_duplicates()
+        q=z[~z.acc.duplicated(keep=False)].set_index('acc').v
+        assert len(q)>1000
+        values['distance']=q
+        audit['distance']={'species':len(q),'source_sha256':digest,'sheet':sh,'name_column':col,'distance_column':dc,'raw_numeric_rows':n_raw,'noninteger_or_out_of_range_rows_excluded':fractional,'classes':q.value_counts().to_dict()}
+
     else:audit['distance']={'status':'download_unavailable'}
     return values,audit
 
