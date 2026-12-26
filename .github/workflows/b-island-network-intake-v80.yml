@@ -1,0 +1,26 @@
+name: B v80 pinned island network and source catalog acquisition
+on:
+  push:
+    branches: [analysis/b-island-network-intake-v80]
+    paths: ['analysis/b_island_network_intake_v80/**','.github/workflows/b-island-network-intake-v80.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests openpyxl
+      - run: python -u analysis/b_island_network_intake_v80/run.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v80-source-schema
+          path: V80.json
+          if-no-files-found: error

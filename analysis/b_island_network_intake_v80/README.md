@@ -1,0 +1,2 @@
+# v80 direct island network source acquisition
+Use version/file IDs, byte size and SHA256 from v78 Dryad API. Verify bytes and inspect CSV/XLSX/archive schemas; no raw tables redistributed. Catalog sources 721 networks as reported by article, not 721 usable species networks. Wang continental/oceanic, Costa Aride seasonal network with corolla size, maintain site and seasonal strata. Next exact taxonomic/trait match and provenance deduplication. No functional dependence estimate until source validation.
