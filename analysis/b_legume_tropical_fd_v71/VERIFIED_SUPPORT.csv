@@ -1,0 +1,4 @@
+aggregate_id,web,site,bee_taxa,prior_measured,expanded_measured,coverage,additional_needed,verified_gate
+54,82,Itatim,60,37,37,0.616667,5,false
+57,96,Corumbatai,103,53,53,0.514563,20,false
+65,149,Cassilandia,34,21,21,0.617647,3,false
