@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install pandas==2.2.3 numpy==2.3.5 pyreadr shapely
+      - run: pip install pandas==2.2.3 numpy==2.3.5 pyreadr shapely pymupdf
       - name: Source-pinned archive and locality manifest
         run: |
           mkdir -p /tmp/b70global/results
@@ -26,7 +26,7 @@ jobs:
           curl --fail --location --retry 2 --max-time 60 --silent --show-error 'https://zenodo.org/records/6630184/files/data%20sources.pdf?download=1' -o sources.pdf
           echo 'fa1ca0afb17a4d3d32af7283d738e0ae  network_interactions.txt' | md5sum -c
           echo '26cf2a8ec9c7bd9c2a145d63124d590d  sources.pdf' | md5sum -c
-          pdftotext -layout sources.pdf results/SOURCE_TABLE.txt
+          python -c 'import pymupdf; from pathlib import Path; d=pymupdf.open("sources.pdf"); Path("results/SOURCE_TABLE.txt").write_text("\n".join(p.get_text(sort=True) for p in d))'
           head -n 45 results/SOURCE_TABLE.txt
           grep -in -E 'Brazil|Brasil|Caatinga|Cerrado' results/SOURCE_TABLE.txt | head -n 90 || true
           curl --fail --location --retry 2 --silent --show-error https://raw.githubusercontent.com/lgcarvalheiro/BBTD/918c35487e39eef337be5f227f2ce840a5aac94f/BBTD_20251113.csv -o bbtd.csv
