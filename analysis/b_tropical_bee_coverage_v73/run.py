@@ -64,10 +64,14 @@ def fd_traits(path):
 def coalesce(frame,cols):
     v=pd.Series('',index=frame.index,dtype='string')
     for c in cols:
-        if c:v=v.mask(v.eq(''),frame[c].astype('string').fillna('').str.strip())
+        if c:
+            z=frame[c].astype('string').fillna('').str.strip()
+            z=z.mask(z.str.contains('\ufffd',regex=False),'')
+            v=v.mask(v.eq(''),z)
     return v
 def read_records(path,mapping,pools):
-    cols=list(pd.read_csv(path,nrows=0).columns)
+    cols=list(pd.read_csv(path,nrows=0,encoding='utf-8',encoding_errors='replace').columns)
+    assert all('\ufffd' not in c for c in cols),'malformed header'
     C={}
     for k,a,req in [
         ('bee',['scientificName','bee_species','beeScientificName'],True),('plant',['plant_species','plantSpecies'],True),
@@ -79,11 +83,19 @@ def read_records(path,mapping,pools):
         ('reference_doi',['referenceDoi'],False),('reference_citation',['referenceCitation'],False),('reference_url',['referenceUrl'],False),('ref',['ref'],False)]:
         C[k]=pick(cols,a,req)
     print('V73_SCHEMA',json.dumps({'columns':cols,'selected':C}),flush=True)
-    use=list(dict.fromkeys(c for c in C.values() if c));pieces=[];total=0;types=Counter();flow=Counter()
-    for x in pd.read_csv(path,usecols=use,dtype=str,keep_default_na=False,chunksize=50000,low_memory=False):
-        total+=len(x);fam=norm(x[C['family']]).isin(['fabaceae','leguminosae']);flow['fabaceae_rows']+=int(fam.sum())
+    use=list(dict.fromkeys(c for c in C.values() if c));pieces=[];total=0;types=Counter();levels=Counter();flow=Counter();encoding_fields=Counter()
+    for x in pd.read_csv(path,usecols=use,dtype=str,keep_default_na=False,chunksize=50000,low_memory=False,encoding='utf-8',encoding_errors='replace'):
+        total+=len(x)
+        bad=pd.DataFrame({c:x[c].str.contains('\ufffd',regex=False,na=False) for c in use})
+        flow['rows_with_replacement_in_selected_fields']+=int(bad.any(axis=1).sum())
+        encoding_fields.update({c:int(n) for c,n in bad.sum().items() if n})
+        # Corrupt taxonomic or interaction labels cannot be silently normalized into valid labels.
+        critical=[C[k] for k in ['bee','plant','family','bee_family','level','type'] if C[k]]
+        reject=bad[critical].any(axis=1);flow['rows_rejected_corrupt_identity_or_type']+=int(reject.sum())
+        x=x[~reject].copy();fam=norm(x[C['family']]).isin(['fabaceae','leguminosae']);flow['fabaceae_rows']+=int(fam.sum())
         x=x[fam].copy()
         if C['type']:types.update(x[C['type']].value_counts().to_dict())
+        if C['level']:levels.update(x[C['level']].value_counts().to_dict())
         pl=x[C['plant']].str.strip();bee=x[C['bee']].str.strip()
         ok=binomial(pl)&binomial(bee)
         if C['level']:ok &= norm(x[C['level']]).eq('species_level')
@@ -95,13 +107,13 @@ def read_records(path,mapping,pools):
         lon=pd.to_numeric(x[C['lon']],errors='coerce') if C['lon'] else pd.Series(np.nan,index=x.index)
         valid=lat.between(-90,90)&lon.between(-180,180)&~(lat.eq(0)&lon.eq(0))
         r=pd.DataFrame({'plant':x.plant_acc,'bee':norm(x[C['bee']]),'bee_family':norm(x[C['bee_family']]),
-            'kind':np.select([t.isin(['visitsflowersof','visitsflowerof']),t.eq('pollinates')],['explicit_visit','labelled_pollination'],default='other_or_unknown'),
-            'geo':np.select([valid&lat.abs().le(23.5),valid],['tropical','extratropical'],default='unknown'),
+            'kind':np.select([t.isin(['visitsflowersof','visitsflowerof']).to_numpy(dtype=bool),t.eq('pollinates').to_numpy(dtype=bool)],['explicit_visit','labelled_pollination'],default='other_or_unknown'),
+            'geo':np.select([(valid&lat.abs().le(23.5)).to_numpy(dtype=bool),valid.to_numpy(dtype=bool)],['tropical','extratropical'],default='unknown'),
             'source':coalesce(x,[C['source_doi'],C['archive'],C['source_citation']]),
             'reference':coalesce(x,[C['reference_doi'],C['reference_citation'],C['reference_url'],C['ref']])})
         pieces.append(r.drop_duplicates())
     out=pd.concat(pieces,ignore_index=True).drop_duplicates()
-    return out,{'raw_records':total,'matches_published_rows':total==981982,'flow':dict(flow),'type_counts_fabaceae':dict(types),'schema':C}
+    return out,{'raw_records':total,'matches_published_rows':total==981982,'flow':dict(flow),'type_counts_fabaceae':dict(types),'plant_level_counts_fabaceae':dict(levels),'encoding_replacement_counts_by_field':dict(encoding_fields),'encoding_policy':'UTF-8 replacement detected and counted; invalid identity/type row excluded; invalid source/reference field omitted before coalescing. Invalid coordinates not parsed. No guessed repair.','schema':C}
 def counts(x):
     return {'plants':int(x.plant.nunique()),'genera':int(x.plant.str.split().str[0].nunique()),'bees':int(x.bee.nunique()),'pairs':int(x[['plant','bee']].drop_duplicates().shape[0]),'source_labels':int(x.loc[x.source.ne(''),'source'].nunique()),'reference_labels':int(x.loc[x.reference.ne(''),'reference'].nunique())}
 def measured(x,trait):
@@ -152,7 +164,14 @@ def fixture():
     assert key('visitsFlowersOf')=='visitsflowersof'
     assert binomial(pd.Series(['Bombus terrestris','Bombus sp.','Bombus terrestris x'])).tolist()==[True,False,False]
     assert pick(['decimalLatitude','plant_species'],['latitude','decimalLatitude'])=='decimalLatitude'
-    print('V73 schema and taxonomy fixtures passed')
+    import tempfile
+    with tempfile.TemporaryDirectory() as tmp:
+        p=Path(tmp)/'fixture.csv'
+        p.write_bytes(b'bee_species,bee_family,plant_species,plant_family,plant_level,interactionTypeName,x,y,sourceDOI,sourceCitation\nBombus terrestris,Apidae,Medicago sativa,Fabaceae,species_level,visitsFlowersOf,130,10,test-doi,bad\xfa\nBombus terrestris,Apidae,Medicago sativa,Fabaceae,species_level,visit\xfasFlowersOf,130,10,test-doi,ok\n')
+        d,a=read_records(p,{'medicago sativa':'Medicago sativa'},{'regional_native':{'Medicago sativa'}})
+        assert len(d)==1 and d.iloc[0].kind=='explicit_visit' and d.iloc[0].geo=='tropical' and d.iloc[0].source=='test-doi'
+        assert a['flow']['rows_with_replacement_in_selected_fields']==2 and a['flow']['rows_rejected_corrupt_identity_or_type']==1
+    print('V73 schema, taxonomy and encoding fixtures passed')
 if __name__=='__main__':
     fixture()
     if '--self-test' not in sys.argv:main()
