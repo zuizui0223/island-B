@@ -2,7 +2,7 @@ name: B v79 temperate morphology redundancy
 on:
   push:
     branches: [analysis/b-temperate-fd-redundancy-v79]
-    paths: ['analysis/b_temperate_fd_redundancy_v79/**','.github/workflows/b-legume-fd-transfer-v69.yml']
+    paths: ['analysis/b_temperate_fd_redundancy_v79/**','.github/workflows/b-temperate-fd-redundancy-v79.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -21,6 +21,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 statsmodels==0.14.6 pyreadr shapely biopython==1.86 requests pyproj lxml openpyxl pyshp
+      - run: python analysis/b_temperate_fd_redundancy_v79/test.py
       - uses: actions/checkout@v4
         with:
           repository: zuizui0223/fd
