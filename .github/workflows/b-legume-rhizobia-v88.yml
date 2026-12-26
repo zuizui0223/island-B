@@ -1,0 +1,50 @@
+name: B v88 root symbiosis source and fixed cohort audit
+on:
+  push:
+    branches: [analysis/b-legume-rhizobia-v88]
+    paths: ['analysis/b_legume_rhizobia_v88/**','.github/workflows/b-legume-rhizobia-v88.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 pyreadr lxml shapely requests
+      - uses: actions/download-artifact@v4
+        with:
+          name: B-v86-FD-only-aggregates
+          run-id: 51953611171
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: /tmp/b88/fd
+      - name: Retrieve pinned geographic and taxonomic inputs
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/b88/wcvp/data /tmp/b88/wgsrpd/geojson /tmp/b88/results
+          dl() { curl --fail --location --retry 5 --retry-all-errors --silent --show-error "$1" -o "$2"; }
+          b=https://raw.githubusercontent.com/zuizui0223/island/bdf7e2e4dd188463d5c90d32d863edcdc9c3154e
+          dl "$b/data/v2/staging/gbif/collected/island_species_occurrences.csv.gz" /tmp/b88/occ.csv.gz
+          dl "$b/results/geography_20260924/corrected_geography_covariates.csv" /tmp/b88/geo.csv
+          dl "$b/results/floral_space_20261106/direct/island_metrics.csv" /tmp/b88/islands.csv
+          b=https://raw.githubusercontent.com/matildabrown/rWCVPdata/c0c0be70f7b27afcf59a253d0a374e102bee293d/data
+          dl "$b/wcvp_names.rda" /tmp/b88/wcvp/data/wcvp_names.rda
+          dl "$b/wcvp_distributions.rda" /tmp/b88/wcvp/data/wcvp_distributions.rda
+          dl https://raw.githubusercontent.com/tdwg/wgsrpd/52da7828aba9d461dd133c27b3bd7a4407161f54/geojson/level3.geojson /tmp/b88/wgsrpd/geojson/level3.geojson
+          find /tmp/b88 -type f ! -path '*/results/*' -exec sha256sum {} + | sort > /tmp/b88/results/INPUT_SHA256.txt
+      - name: Rebuild WCVP regional native roster
+        run: python analysis/b_legume_nodulation_v59/native.py --wcvp /tmp/b88/wcvp --wgsrpd /tmp/b88/wgsrpd --occurrence /tmp/b88/occ.csv.gz --islands /tmp/b88/islands.csv --pickle /tmp/b88/native.pkl --status /tmp/b88/status.csv
+      - name: Audit direct rhizobia data
+        run: python -u analysis/b_legume_rhizobia_v88/audit.py --native /tmp/b88/native.pkl --geography /tmp/b88/geo.csv --islands /tmp/b88/islands.csv --wcvp /tmp/b88/wcvp/data --fd /tmp/b88/fd --out /tmp/b88/results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v88-rhizobia-source-audit
+          path: /tmp/b88/results
+          if-no-files-found: error
