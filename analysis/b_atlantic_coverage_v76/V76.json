@@ -1,0 +1,1541 @@
+{
+  "source_md5": "8006a3d10d867916527a59c638851b56",
+  "record_audit": {
+    "all_records": 18447,
+    "fabaceae_rows": 1866,
+    "fabaceae_bee_rows": 1213,
+    "tropical_fabaceae_bee_rows": 874,
+    "tropical_exact_species_rows": 444,
+    "matched_regional_roster_rows": 331,
+    "unique_matched_record_ids": 214,
+    "matched_behavior_labels": {
+      "na": 188,
+      "effective pollinator": 62,
+      "touched reproductive structures": 26,
+      "floral visitor": 23,
+      "occasional pollinator": 10,
+      "robber": 7,
+      "pollinator": 6,
+      "foraging nectar": 4,
+      "did not touch reproductive structures": 3,
+      "foraging": 2
+    },
+    "matched_interaction_type_labels": {
+      "binary": 257,
+      "quantitative": 74
+    }
+  },
+  "coverage": {
+    "regional_native": {
+      "all": {
+        "plants": 67,
+        "genera": 41,
+        "bees": 52,
+        "pairs": 162,
+        "source_labels": 331,
+        "reference_labels": 16
+      },
+      "pair_overlap_global": 6,
+      "pair_overlap_tropical": 3,
+      "pairs_not_in_GloBI_explicit_global": 156,
+      "pairs_not_in_GloBI_explicit_tropical": 159,
+      "union_explicit_tropical_pairs": 408,
+      "exact_reference_label_overlap": 0,
+      "trait_panels": {
+        "brazil_unsexed": {
+          "plants": 65,
+          "genera": 39,
+          "bees": 41,
+          "pairs": 145,
+          "source_labels": 313,
+          "reference_labels": 16,
+          "union_tropical": {
+            "plants": 88,
+            "genera": 51,
+            "bees": 50,
+            "pairs": 206,
+            "source_labels": 319,
+            "reference_labels": 42
+          },
+          "new_exact_measured_pairs_vs_tropical_GloBI": 142,
+          "noBombus": {
+            "plants": 62,
+            "genera": 39,
+            "bees": 39,
+            "pairs": 135,
+            "source_labels": 302,
+            "reference_labels": 15
+          },
+          "count_screen_genera": 5,
+          "genus_counts": [
+            {
+              "genus": "Anadenanthera",
+              "plants": 2,
+              "bees": 4,
+              "reference_labels": 3,
+              "data_group_labels": 5
+            },
+            {
+              "genus": "Andira",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Bowdichia",
+              "plants": 1,
+              "bees": 4,
+              "reference_labels": 1,
+              "data_group_labels": 4
+            },
+            {
+              "genus": "Caesalpinia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Calliandra",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Cassia",
+              "plants": 3,
+              "bees": 3,
+              "reference_labels": 3,
+              "data_group_labels": 4
+            },
+            {
+              "genus": "Centrolobium",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 2,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Centrosema",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 2,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Chamaecrista",
+              "plants": 2,
+              "bees": 4,
+              "reference_labels": 2,
+              "data_group_labels": 5
+            },
+            {
+              "genus": "Clitoria",
+              "plants": 2,
+              "bees": 11,
+              "reference_labels": 2,
+              "data_group_labels": 42
+            },
+            {
+              "genus": "Crotalaria",
+              "plants": 2,
+              "bees": 2,
+              "reference_labels": 2,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Dalbergia",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Delonix",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 4,
+              "data_group_labels": 5
+            },
+            {
+              "genus": "Desmodium",
+              "plants": 2,
+              "bees": 4,
+              "reference_labels": 1,
+              "data_group_labels": 5
+            },
+            {
+              "genus": "Gliricidia",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 3,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Grona",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Hymenaea",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Inga",
+              "plants": 6,
+              "bees": 7,
+              "reference_labels": 4,
+              "data_group_labels": 18
+            },
+            {
+              "genus": "Leucaena",
+              "plants": 1,
+              "bees": 7,
+              "reference_labels": 1,
+              "data_group_labels": 16
+            },
+            {
+              "genus": "Libidibia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Machaerium",
+              "plants": 2,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Macropsychanthus",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 1,
+              "data_group_labels": 4
+            },
+            {
+              "genus": "Macroptilium",
+              "plants": 2,
+              "bees": 3,
+              "reference_labels": 2,
+              "data_group_labels": 8
+            },
+            {
+              "genus": "Mimosa",
+              "plants": 4,
+              "bees": 6,
+              "reference_labels": 4,
+              "data_group_labels": 8
+            },
+            {
+              "genus": "Neltuma",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 2,
+              "data_group_labels": 50
+            },
+            {
+              "genus": "Paubrasilia",
+              "plants": 1,
+              "bees": 8,
+              "reference_labels": 3,
+              "data_group_labels": 10
+            },
+            {
+              "genus": "Peltophorum",
+              "plants": 1,
+              "bees": 4,
+              "reference_labels": 1,
+              "data_group_labels": 13
+            },
+            {
+              "genus": "Periandra",
+              "plants": 1,
+              "bees": 4,
+              "reference_labels": 2,
+              "data_group_labels": 4
+            },
+            {
+              "genus": "Piptadenia",
+              "plants": 1,
+              "bees": 4,
+              "reference_labels": 1,
+              "data_group_labels": 8
+            },
+            {
+              "genus": "Pseudalbizzia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Pterocarpus",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Schizolobium",
+              "plants": 1,
+              "bees": 3,
+              "reference_labels": 1,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Schnella",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Senegalia",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Senna",
+              "plants": 9,
+              "bees": 12,
+              "reference_labels": 7,
+              "data_group_labels": 50
+            },
+            {
+              "genus": "Stryphnodendron",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Stylosanthes",
+              "plants": 2,
+              "bees": 7,
+              "reference_labels": 2,
+              "data_group_labels": 11
+            },
+            {
+              "genus": "Tachigali",
+              "plants": 1,
+              "bees": 5,
+              "reference_labels": 1,
+              "data_group_labels": 9
+            },
+            {
+              "genus": "Zornia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            }
+          ]
+        },
+        "brazil_female_caste_unknown": {
+          "plants": 55,
+          "genera": 35,
+          "bees": 35,
+          "pairs": 100,
+          "source_labels": 202,
+          "reference_labels": 15,
+          "union_tropical": {
+            "plants": 74,
+            "genera": 43,
+            "bees": 44,
+            "pairs": 152,
+            "source_labels": 206,
+            "reference_labels": 33
+          },
+          "new_exact_measured_pairs_vs_tropical_GloBI": 99,
+          "noBombus": {
+            "plants": 50,
+            "genera": 34,
+            "bees": 33,
+            "pairs": 90,
+            "source_labels": 191,
+            "reference_labels": 14
+          },
+          "count_screen_genera": 4,
+          "genus_counts": [
+            {
+              "genus": "Anadenanthera",
+              "plants": 2,
+              "bees": 3,
+              "reference_labels": 2,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Bowdichia",
+              "plants": 1,
+              "bees": 3,
+              "reference_labels": 1,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Caesalpinia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Calliandra",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Cassia",
+              "plants": 3,
+              "bees": 3,
+              "reference_labels": 3,
+              "data_group_labels": 4
+            },
+            {
+              "genus": "Centrolobium",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 2,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Centrosema",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Chamaecrista",
+              "plants": 2,
+              "bees": 4,
+              "reference_labels": 2,
+              "data_group_labels": 5
+            },
+            {
+              "genus": "Clitoria",
+              "plants": 2,
+              "bees": 8,
+              "reference_labels": 2,
+              "data_group_labels": 10
+            },
+            {
+              "genus": "Crotalaria",
+              "plants": 2,
+              "bees": 2,
+              "reference_labels": 2,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Dalbergia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Delonix",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 4,
+              "data_group_labels": 5
+            },
+            {
+              "genus": "Desmodium",
+              "plants": 2,
+              "bees": 2,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Gliricidia",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 3,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Grona",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Hymenaea",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Inga",
+              "plants": 3,
+              "bees": 5,
+              "reference_labels": 2,
+              "data_group_labels": 7
+            },
+            {
+              "genus": "Leucaena",
+              "plants": 1,
+              "bees": 3,
+              "reference_labels": 1,
+              "data_group_labels": 4
+            },
+            {
+              "genus": "Libidibia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Machaerium",
+              "plants": 2,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Macropsychanthus",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 1,
+              "data_group_labels": 4
+            },
+            {
+              "genus": "Macroptilium",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Mimosa",
+              "plants": 2,
+              "bees": 3,
+              "reference_labels": 2,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Neltuma",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 2,
+              "data_group_labels": 50
+            },
+            {
+              "genus": "Paubrasilia",
+              "plants": 1,
+              "bees": 7,
+              "reference_labels": 3,
+              "data_group_labels": 9
+            },
+            {
+              "genus": "Peltophorum",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Periandra",
+              "plants": 1,
+              "bees": 3,
+              "reference_labels": 2,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Piptadenia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Pseudalbizzia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Pterocarpus",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Schizolobium",
+              "plants": 1,
+              "bees": 3,
+              "reference_labels": 1,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Senegalia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Senna",
+              "plants": 9,
+              "bees": 12,
+              "reference_labels": 7,
+              "data_group_labels": 50
+            },
+            {
+              "genus": "Stylosanthes",
+              "plants": 2,
+              "bees": 5,
+              "reference_labels": 2,
+              "data_group_labels": 7
+            },
+            {
+              "genus": "Tachigali",
+              "plants": 1,
+              "bees": 4,
+              "reference_labels": 1,
+              "data_group_labels": 7
+            }
+          ]
+        },
+        "FD_female_worker": {
+          "plants": 26,
+          "genera": 20,
+          "bees": 1,
+          "pairs": 26,
+          "source_labels": 52,
+          "reference_labels": 10,
+          "union_tropical": {
+            "plants": 36,
+            "genera": 29,
+            "bees": 2,
+            "pairs": 36,
+            "source_labels": 58,
+            "reference_labels": 20
+          },
+          "new_exact_measured_pairs_vs_tropical_GloBI": 24,
+          "noBombus": {
+            "plants": 26,
+            "genera": 20,
+            "bees": 1,
+            "pairs": 26,
+            "source_labels": 52,
+            "reference_labels": 10
+          },
+          "count_screen_genera": 0,
+          "genus_counts": [
+            {
+              "genus": "Anadenanthera",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Andira",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Bowdichia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Centrosema",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Dalbergia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Desmodium",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Grona",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Inga",
+              "plants": 6,
+              "bees": 1,
+              "reference_labels": 4,
+              "data_group_labels": 10
+            },
+            {
+              "genus": "Leucaena",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 9
+            },
+            {
+              "genus": "Macroptilium",
+              "plants": 2,
+              "bees": 1,
+              "reference_labels": 2,
+              "data_group_labels": 6
+            },
+            {
+              "genus": "Mimosa",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Paubrasilia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Periandra",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Piptadenia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Schnella",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Senegalia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Stryphnodendron",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Stylosanthes",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Tachigali",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Zornia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            }
+          ]
+        }
+      }
+    },
+    "fixed_637": {
+      "all": {
+        "plants": 29,
+        "genera": 19,
+        "bees": 34,
+        "pairs": 75,
+        "source_labels": 176,
+        "reference_labels": 13
+      },
+      "pair_overlap_global": 3,
+      "pair_overlap_tropical": 1,
+      "pairs_not_in_GloBI_explicit_global": 72,
+      "pairs_not_in_GloBI_explicit_tropical": 74,
+      "union_explicit_tropical_pairs": 272,
+      "exact_reference_label_overlap": 0,
+      "trait_panels": {
+        "brazil_unsexed": {
+          "plants": 29,
+          "genera": 19,
+          "bees": 26,
+          "pairs": 66,
+          "source_labels": 166,
+          "reference_labels": 13,
+          "union_tropical": {
+            "plants": 43,
+            "genera": 28,
+            "bees": 36,
+            "pairs": 109,
+            "source_labels": 170,
+            "reference_labels": 26
+          },
+          "new_exact_measured_pairs_vs_tropical_GloBI": 65,
+          "noBombus": {
+            "plants": 28,
+            "genera": 19,
+            "bees": 25,
+            "pairs": 63,
+            "source_labels": 163,
+            "reference_labels": 12
+          },
+          "count_screen_genera": 3,
+          "genus_counts": [
+            {
+              "genus": "Anadenanthera",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Cassia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Chamaecrista",
+              "plants": 2,
+              "bees": 4,
+              "reference_labels": 2,
+              "data_group_labels": 5
+            },
+            {
+              "genus": "Clitoria",
+              "plants": 2,
+              "bees": 11,
+              "reference_labels": 2,
+              "data_group_labels": 42
+            },
+            {
+              "genus": "Crotalaria",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Desmodium",
+              "plants": 1,
+              "bees": 3,
+              "reference_labels": 1,
+              "data_group_labels": 4
+            },
+            {
+              "genus": "Gliricidia",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 3,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Grona",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Inga",
+              "plants": 4,
+              "bees": 6,
+              "reference_labels": 4,
+              "data_group_labels": 12
+            },
+            {
+              "genus": "Macroptilium",
+              "plants": 2,
+              "bees": 3,
+              "reference_labels": 2,
+              "data_group_labels": 8
+            },
+            {
+              "genus": "Mimosa",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Neltuma",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 2,
+              "data_group_labels": 50
+            },
+            {
+              "genus": "Peltophorum",
+              "plants": 1,
+              "bees": 4,
+              "reference_labels": 1,
+              "data_group_labels": 13
+            },
+            {
+              "genus": "Periandra",
+              "plants": 1,
+              "bees": 4,
+              "reference_labels": 2,
+              "data_group_labels": 4
+            },
+            {
+              "genus": "Pterocarpus",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Senna",
+              "plants": 4,
+              "bees": 4,
+              "reference_labels": 4,
+              "data_group_labels": 4
+            },
+            {
+              "genus": "Stryphnodendron",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Stylosanthes",
+              "plants": 2,
+              "bees": 7,
+              "reference_labels": 2,
+              "data_group_labels": 11
+            },
+            {
+              "genus": "Zornia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            }
+          ]
+        },
+        "brazil_female_caste_unknown": {
+          "plants": 23,
+          "genera": 16,
+          "bees": 20,
+          "pairs": 40,
+          "source_labels": 94,
+          "reference_labels": 13,
+          "union_tropical": {
+            "plants": 33,
+            "genera": 21,
+            "bees": 30,
+            "pairs": 75,
+            "source_labels": 96,
+            "reference_labels": 21
+          },
+          "new_exact_measured_pairs_vs_tropical_GloBI": 39,
+          "noBombus": {
+            "plants": 21,
+            "genera": 16,
+            "bees": 19,
+            "pairs": 37,
+            "source_labels": 91,
+            "reference_labels": 11
+          },
+          "count_screen_genera": 2,
+          "genus_counts": [
+            {
+              "genus": "Anadenanthera",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Cassia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Chamaecrista",
+              "plants": 2,
+              "bees": 4,
+              "reference_labels": 2,
+              "data_group_labels": 5
+            },
+            {
+              "genus": "Clitoria",
+              "plants": 2,
+              "bees": 8,
+              "reference_labels": 2,
+              "data_group_labels": 10
+            },
+            {
+              "genus": "Crotalaria",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Desmodium",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Gliricidia",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 3,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Grona",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Inga",
+              "plants": 2,
+              "bees": 4,
+              "reference_labels": 2,
+              "data_group_labels": 4
+            },
+            {
+              "genus": "Macroptilium",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Neltuma",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 2,
+              "data_group_labels": 50
+            },
+            {
+              "genus": "Peltophorum",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Periandra",
+              "plants": 1,
+              "bees": 3,
+              "reference_labels": 2,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Pterocarpus",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Senna",
+              "plants": 4,
+              "bees": 4,
+              "reference_labels": 4,
+              "data_group_labels": 4
+            },
+            {
+              "genus": "Stylosanthes",
+              "plants": 2,
+              "bees": 5,
+              "reference_labels": 2,
+              "data_group_labels": 7
+            }
+          ]
+        },
+        "FD_female_worker": {
+          "plants": 12,
+          "genera": 8,
+          "bees": 1,
+          "pairs": 12,
+          "source_labels": 22,
+          "reference_labels": 7,
+          "union_tropical": {
+            "plants": 20,
+            "genera": 16,
+            "bees": 2,
+            "pairs": 20,
+            "source_labels": 26,
+            "reference_labels": 13
+          },
+          "new_exact_measured_pairs_vs_tropical_GloBI": 12,
+          "noBombus": {
+            "plants": 12,
+            "genera": 8,
+            "bees": 1,
+            "pairs": 12,
+            "source_labels": 22,
+            "reference_labels": 7
+          },
+          "count_screen_genera": 0,
+          "genus_counts": [
+            {
+              "genus": "Desmodium",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Grona",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Inga",
+              "plants": 4,
+              "bees": 1,
+              "reference_labels": 4,
+              "data_group_labels": 7
+            },
+            {
+              "genus": "Macroptilium",
+              "plants": 2,
+              "bees": 1,
+              "reference_labels": 2,
+              "data_group_labels": 6
+            },
+            {
+              "genus": "Periandra",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Stryphnodendron",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Stylosanthes",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Zornia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            }
+          ]
+        }
+      }
+    },
+    "fixed_tree": {
+      "all": {
+        "plants": 19,
+        "genera": 16,
+        "bees": 27,
+        "pairs": 54,
+        "source_labels": 149,
+        "reference_labels": 10
+      },
+      "pair_overlap_global": 2,
+      "pair_overlap_tropical": 1,
+      "pairs_not_in_GloBI_explicit_global": 52,
+      "pairs_not_in_GloBI_explicit_tropical": 53,
+      "union_explicit_tropical_pairs": 181,
+      "exact_reference_label_overlap": 0,
+      "trait_panels": {
+        "brazil_unsexed": {
+          "plants": 19,
+          "genera": 16,
+          "bees": 22,
+          "pairs": 48,
+          "source_labels": 143,
+          "reference_labels": 10,
+          "union_tropical": {
+            "plants": 25,
+            "genera": 20,
+            "bees": 29,
+            "pairs": 70,
+            "source_labels": 146,
+            "reference_labels": 16
+          },
+          "new_exact_measured_pairs_vs_tropical_GloBI": 47,
+          "noBombus": {
+            "plants": 18,
+            "genera": 16,
+            "bees": 21,
+            "pairs": 45,
+            "source_labels": 140,
+            "reference_labels": 9
+          },
+          "count_screen_genera": 2,
+          "genus_counts": [
+            {
+              "genus": "Cassia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Chamaecrista",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Clitoria",
+              "plants": 2,
+              "bees": 11,
+              "reference_labels": 2,
+              "data_group_labels": 42
+            },
+            {
+              "genus": "Crotalaria",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Desmodium",
+              "plants": 1,
+              "bees": 3,
+              "reference_labels": 1,
+              "data_group_labels": 4
+            },
+            {
+              "genus": "Gliricidia",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 3,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Inga",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Macroptilium",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 4
+            },
+            {
+              "genus": "Mimosa",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Neltuma",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 2,
+              "data_group_labels": 50
+            },
+            {
+              "genus": "Peltophorum",
+              "plants": 1,
+              "bees": 4,
+              "reference_labels": 1,
+              "data_group_labels": 13
+            },
+            {
+              "genus": "Periandra",
+              "plants": 1,
+              "bees": 4,
+              "reference_labels": 2,
+              "data_group_labels": 4
+            },
+            {
+              "genus": "Pterocarpus",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Senna",
+              "plants": 2,
+              "bees": 2,
+              "reference_labels": 2,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Stryphnodendron",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Stylosanthes",
+              "plants": 2,
+              "bees": 7,
+              "reference_labels": 2,
+              "data_group_labels": 11
+            }
+          ]
+        },
+        "brazil_female_caste_unknown": {
+          "plants": 16,
+          "genera": 13,
+          "bees": 16,
+          "pairs": 30,
+          "source_labels": 83,
+          "reference_labels": 10,
+          "union_tropical": {
+            "plants": 23,
+            "genera": 18,
+            "bees": 23,
+            "pairs": 49,
+            "source_labels": 85,
+            "reference_labels": 14
+          },
+          "new_exact_measured_pairs_vs_tropical_GloBI": 29,
+          "noBombus": {
+            "plants": 14,
+            "genera": 12,
+            "bees": 15,
+            "pairs": 27,
+            "source_labels": 80,
+            "reference_labels": 8
+          },
+          "count_screen_genera": 2,
+          "genus_counts": [
+            {
+              "genus": "Cassia",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Chamaecrista",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Clitoria",
+              "plants": 2,
+              "bees": 8,
+              "reference_labels": 2,
+              "data_group_labels": 10
+            },
+            {
+              "genus": "Crotalaria",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Desmodium",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Gliricidia",
+              "plants": 1,
+              "bees": 2,
+              "reference_labels": 3,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Inga",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Neltuma",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 2,
+              "data_group_labels": 50
+            },
+            {
+              "genus": "Peltophorum",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Periandra",
+              "plants": 1,
+              "bees": 3,
+              "reference_labels": 2,
+              "data_group_labels": 3
+            },
+            {
+              "genus": "Pterocarpus",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Senna",
+              "plants": 2,
+              "bees": 2,
+              "reference_labels": 2,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Stylosanthes",
+              "plants": 2,
+              "bees": 5,
+              "reference_labels": 2,
+              "data_group_labels": 7
+            }
+          ]
+        },
+        "FD_female_worker": {
+          "plants": 6,
+          "genera": 6,
+          "bees": 1,
+          "pairs": 6,
+          "source_labels": 12,
+          "reference_labels": 4,
+          "union_tropical": {
+            "plants": 9,
+            "genera": 9,
+            "bees": 2,
+            "pairs": 9,
+            "source_labels": 14,
+            "reference_labels": 7
+          },
+          "new_exact_measured_pairs_vs_tropical_GloBI": 6,
+          "noBombus": {
+            "plants": 6,
+            "genera": 6,
+            "bees": 1,
+            "pairs": 6,
+            "source_labels": 12,
+            "reference_labels": 4
+          },
+          "count_screen_genera": 0,
+          "genus_counts": [
+            {
+              "genus": "Desmodium",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 2
+            },
+            {
+              "genus": "Inga",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Macroptilium",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 4
+            },
+            {
+              "genus": "Periandra",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Stryphnodendron",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 1
+            },
+            {
+              "genus": "Stylosanthes",
+              "plants": 1,
+              "bees": 1,
+              "reference_labels": 1,
+              "data_group_labels": 3
+            }
+          ]
+        }
+      }
+    }
+  },
+  "scope": "All Atlantic records retained under floral-interaction scope, not necessarily legitimate visits or effective pollination. Exact overlap of pairs is not proof of source independence; source labels and reference labels are not independent studies. No dependence scores or island regression. Frequency not pooled across sampling protocols."
+}
