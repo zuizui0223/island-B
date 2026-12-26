@@ -1,0 +1,41 @@
+name: B v70 global network provenance audit
+on:
+  push:
+    branches: [analysis/b-legume-tropical-fd-v70]
+    paths: ['.github/workflows/b-legume-tropical-fd-v70-global.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  global:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 numpy==2.3.5 pyreadr shapely
+      - name: Source-pinned archive and locality manifest
+        run: |
+          mkdir -p /tmp/b70global/results
+          cd /tmp/b70global
+          curl --fail --location --retry 2 --max-time 120 --silent --show-error 'https://zenodo.org/records/6630184/files/network%20interaction%20data.txt?download=1' -o network_interactions.txt
+          curl --fail --location --retry 2 --max-time 60 --silent --show-error 'https://zenodo.org/records/6630184/files/data%20sources.pdf?download=1' -o sources.pdf
+          echo 'fa1ca0afb17a4d3d32af7283d738e0ae  network_interactions.txt' | md5sum -c
+          echo '26cf2a8ec9c7bd9c2a145d63124d590d  sources.pdf' | md5sum -c
+          pdftotext -layout sources.pdf results/SOURCE_TABLE.txt
+          head -n 45 results/SOURCE_TABLE.txt
+          grep -in -E 'Brazil|Brasil|Caatinga|Cerrado' results/SOURCE_TABLE.txt | head -n 90 || true
+          curl --fail --location --retry 2 --silent --show-error https://raw.githubusercontent.com/lgcarvalheiro/BBTD/918c35487e39eef337be5f227f2ce840a5aac94f/BBTD_20251113.csv -o bbtd.csv
+          test "$(git hash-object bbtd.csv)" = 2feb165d4214520f5369e3a9f7b545c6bf1ea033
+          sha256sum network_interactions.txt sources.pdf bbtd.csv > results/INPUT_SHA256.txt
+      - run: python -u analysis/b_legume_tropical_fd_v70_global/global_audit.py /tmp/b70global
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: B-v70-global-provenance-audit
+          path: /tmp/b70global/results
+          if-no-files-found: error
