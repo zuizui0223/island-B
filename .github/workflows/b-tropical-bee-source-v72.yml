@@ -1,0 +1,24 @@
+name: B v72 tropical bee source schema audit
+on:
+  push:
+    branches: [analysis/b-tropical-bee-source-v72]
+    paths: ['analysis/b_tropical_bee_source_v72/**','.github/workflows/b-tropical-bee-source-v72.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - run: python analysis/b_tropical_bee_source_v72/source.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v72-source-audit
+          path: source-audit.json
+          if-no-files-found: error
