@@ -1,0 +1,19 @@
+panel,outcome,islands,blocks,slope,lower,upper
+"TROPICS (decision: gain_nat)",gain_nat,163,44,13.78,3.84,23.72
+"tropics",gain_all,163,44,18.71,6.97,30.45
+"tropics",FDn,163,44,-9.50,-19.71,0.71
+"tropics",FDnat,163,44,4.28,-8.52,17.07
+"tropics",lnz,163,44,0.25,0.05,0.45
+"north",gain_nat,899,72,-2.24,-5.66,1.17
+"all",gain_nat,1283,159,1.16,-2.60,4.92
+"north",gain_all,899,72,-1.87,-5.38,1.64
+"all",gain_all,1283,159,2.38,-2.23,6.98
+"tropics, GloNAF regions <=50,000 km2",gain_nat,68,28,18.57,-1.43,38.57
+"tropics without level-1 2",gain_nat,151,38,14.65,2.91,26.39
+"tropics without level-1 3",gain_nat,162,43,14.46,4.79,24.12
+"tropics without level-1 4",gain_nat,133,35,16.61,7.14,26.08
+"tropics without level-1 5",gain_nat,99,38,12.07,-0.78,24.92
+"tropics without level-1 6",gain_nat,148,36,6.97,-0.65,14.58
+"tropics without level-1 7",gain_nat,162,43,13.79,3.52,24.05
+"tropics without level-1 8",gain_nat,123,32,15.81,1.07,30.54
+"tropics minus north",gain_nat,1062,113,16.02,5.73,26.31
