@@ -1,0 +1,65 @@
+name: B v79 temperate morphology redundancy
+on:
+  push:
+    branches: [analysis/b-temperate-fd-redundancy-v79]
+    paths: ['analysis/b_temperate_fd_redundancy_v79/**','.github/workflows/b-legume-fd-transfer-v69.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 statsmodels==0.14.6 pyreadr shapely biopython==1.86 requests pyproj lxml openpyxl pyshp
+      - uses: actions/checkout@v4
+        with:
+          repository: zuizui0223/fd
+          ref: 8e278c8e089740769099b9d6bf60e2c9b2199539
+          path: fd-source
+          persist-credentials: false
+      - name: Recompute fixed FD species redundancy
+        run: |
+          test "$(git hash-object fd-source/scripts/fabaceae_loss_scenarios.py)" = 509ec67b4f346af720e4bafd8f61b62923e0b7b9
+          if ! which Rscript; then sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends r-base-core; fi
+          python -u analysis/b_temperate_fd_redundancy_v79/fd_extract.py fd-source /tmp/b79/fd
+      - name: Retrieve pinned public inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/b79/wcvp/data /tmp/b79/wgsrpd/geojson /tmp/b79/results
+          dl() { curl --fail --location --retry 3 --silent --show-error "$1" -o "$2"; }
+          b=https://raw.githubusercontent.com/zuizui0223/island/bdf7e2e4dd188463d5c90d32d863edcdc9c3154e
+          dl "$b/data/v2/staging/gbif/collected/island_species_occurrences.csv.gz" /tmp/b79/occ.csv.gz
+          dl "$b/data/v2/staging/traits/direct_llm_pilot/20260807_wfo_round2_context_gated_integrated/resolved_direct_species_trait.csv.gz" /tmp/b79/self.csv.gz
+          echo "8ce794b55c9b0fc8ce9f9a4d9bd0ecb81bd99b2ce905361ae14e48e7503efc6d  /tmp/b79/self.csv.gz" | sha256sum -c -
+          dl "$b/results/geography_20260924/corrected_geography_covariates.csv" /tmp/b79/geo.csv
+          dl "$b/results/floral_space_20261106/direct/island_metrics.csv" /tmp/b79/islands.csv
+          b=https://raw.githubusercontent.com/matildabrown/rWCVPdata/c0c0be70f7b27afcf59a253d0a374e102bee293d/data
+          dl "$b/wcvp_names.rda" /tmp/b79/wcvp/data/wcvp_names.rda
+          dl "$b/wcvp_distributions.rda" /tmp/b79/wcvp/data/wcvp_distributions.rda
+          dl https://raw.githubusercontent.com/tdwg/wgsrpd/52da7828aba9d461dd133c27b3bd7a4407161f54/geojson/level3.geojson /tmp/b79/wgsrpd/geojson/level3.geojson
+          dl https://raw.githubusercontent.com/jinlu01/Seed_dispersal_mode/1735259680abfdc6dfe71959ab77dfb85949ffe1/SeedData.csv /tmp/b79/dispersal.csv
+          dl https://raw.githubusercontent.com/lmcai/Papilionoideae_phylogenomics/1831a831e71a1e52fd4744ec0cdc36dc039ec13a/3_Timetree/treePL_matK/legume_matK.BEAST_treePL.tre /tmp/b79/tree.tre
+          test "$(git hash-object /tmp/b79/tree.tre)" = 3244b2a3283e7120d5516d57ff1dcf8baf371081
+          find /tmp/b79 -type f ! -path '*/results/*' -exec sha256sum {} + | sort > /tmp/b79/results/INPUT_SHA256.txt
+      - name: Rebuild WCVP regional native records
+        run: |
+          python analysis/b_legume_nodulation_v59/native.py --wcvp /tmp/b79/wcvp --wgsrpd /tmp/b79/wgsrpd --occurrence /tmp/b79/occ.csv.gz --islands /tmp/b79/islands.csv --pickle /tmp/b79/native.pkl --status /tmp/b79/status.csv
+      - name: Fit temperate regional occurrence interaction or report support stop
+        run: |
+          python -u analysis/b_temperate_fd_redundancy_v79/run.py --native /tmp/b79/native.pkl --geography /tmp/b79/geo.csv --islands /tmp/b79/islands.csv --tree /tmp/b79/tree.tre --dispersal /tmp/b79/dispersal.csv --selfing /tmp/b79/self.csv.gz --wcvp /tmp/b79/wcvp/data --fd /tmp/b79/fd --output /tmp/b79/results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v79-aggregate-results
+          path: /tmp/b79/results/
+          if-no-files-found: error
