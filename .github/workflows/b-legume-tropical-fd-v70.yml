@@ -1,0 +1,26 @@
+name: B v70 tropical FD source audit
+on:
+  push:
+    branches: [analysis/b-legume-tropical-fd-v70]
+    paths: ['analysis/b_legume_tropical_fd_v70/**','.github/workflows/b-legume-tropical-fd-v70.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 requests openpyxl
+      - run: python -u analysis/b_legume_tropical_fd_v70/intake.py /tmp/b70
+      - uses: actions/upload-artifact@v4
+        with:
+          name: B-v70-tropical-source-audit
+          path: /tmp/b70/audit
+          if-no-files-found: error
