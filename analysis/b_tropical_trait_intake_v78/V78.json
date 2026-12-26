@@ -1,0 +1,107 @@
+{
+  "scope": "Source acquisition/schema only, no fabricated trait values or ecological inference. BBTD species-level body size literature and measurement; caste/sex/source not assumed. Distinct datasets may share observations. Dryad inventory is not acquisition.",
+  "bbtd": {
+    "MOESM2": {
+      "status": "blocked",
+      "url": "https://static-content.springer.com/esm/art%3A10.1007%2Fs00442-025-05828-8/MediaObjects/442_2025_5828_MOESM2_ESM.xlsx",
+      "error": "503 Server Error: Backend is unhealthy for url: https://static-content.springer.com/esm/art%3A10.1007%2Fs00442-025-05828-8/MediaObjects/442_2025_5828_MOESM2_ESM.xlsx"
+    },
+    "MOESM3": {
+      "status": "blocked",
+      "url": "https://static-content.springer.com/esm/art%3A10.1007%2Fs00442-025-05828-8/MediaObjects/442_2025_5828_MOESM3_ESM.xlsx",
+      "error": "503 Server Error: Backend is unhealthy for url: https://static-content.springer.com/esm/art%3A10.1007%2Fs00442-025-05828-8/MediaObjects/442_2025_5828_MOESM3_ESM.xlsx"
+    }
+  },
+  "dryad": {
+    "network_catalog": {
+      "doi": "10.5061/dryad.ffbg79d8z",
+      "title": "Data from: Geographic biases and gaps in the sampling of plant-pollinator networks",
+      "status": "version_file_inventory",
+      "version_link": "/api/v2/versions/441131",
+      "file_link": "/api/v2/versions/441131/files",
+      "files": [
+        {
+          "path": "code-ecography.zip",
+          "size": 1339367,
+          "mimeType": "application/zip",
+          "digest": "ddc7388feeb4591bb07133f14363a431e92e128178939491bec1869b3b1a8c31",
+          "download_link": "/api/v2/files/4750661/download"
+        },
+        {
+          "path": "README.md",
+          "size": 3436,
+          "mimeType": "text/markdown",
+          "digest": "9f6759a13b8961e184b6f031269fc275a0f581a3b0d9c4b3faf661bd50999a94",
+          "download_link": "/api/v2/files/4750671/download"
+        }
+      ]
+    },
+    "continental_oceanic": {
+      "doi": "10.5061/dryad.t76hdr8bj",
+      "title": "Data from: Differences in plant–pollinator network structure and pollinator importance between a continental and an oceanic island community",
+      "status": "version_file_inventory",
+      "version_link": "/api/v2/versions/356411",
+      "file_link": "/api/v2/versions/356411/files",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 1488,
+          "mimeType": "text/markdown",
+          "digest": "91222d0ecdfe15bbe2cc57c0e981cd6a9a0b9eb146d861de51b0862c3d208950",
+          "download_link": "/api/v2/files/3999497/download"
+        },
+        {
+          "path": "The_plant-pollinator_interaction_data_in_this_study..xlsx",
+          "size": 30006,
+          "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "digest": "1b14f5c46e41a02b0ea02e4d3180d1e80c9c673484005be63404745ecdd7f75e",
+          "download_link": "/api/v2/files/3999470/download"
+        }
+      ]
+    },
+    "aride_seasonal": {
+      "doi": "10.5061/dryad.44j0zpcww",
+      "title": "Data from: Seasonal shifts in network structure and species roles in a tropical island plant–flower visitor community",
+      "status": "version_file_inventory",
+      "version_link": "/api/v2/versions/450996",
+      "file_link": "/api/v2/versions/450996/files",
+      "files": [
+        {
+          "path": "Corolla_size.xlsx",
+          "size": 9515,
+          "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "digest": "d3be8b13843df8ab0047148c7d4d464a46d438a32bf9af9e23324dfd59f50e1b",
+          "download_link": "/api/v2/files/4845708/download"
+        },
+        {
+          "path": "Early_Oct.csv",
+          "size": 3285,
+          "mimeType": "text/csv",
+          "digest": "df77175165bd2aa274ea92dc974aa89ae8bb464333f20ad6ff01192a0b6ec077",
+          "download_link": "/api/v2/files/4845709/download"
+        },
+        {
+          "path": "Late_Dec.csv",
+          "size": 3243,
+          "mimeType": "text/csv",
+          "digest": "eb1b4663dd260f7275014a30a73d7e9af5e694e6e62437de3c0e87a88adf2008",
+          "download_link": "/api/v2/files/4845710/download"
+        },
+        {
+          "path": "Mid_Nov.csv",
+          "size": 3448,
+          "mimeType": "text/csv",
+          "digest": "c9bdefe99a2283b94af3ca45e5754a4b551a654b1be6532337f92bda3f3952cc",
+          "download_link": "/api/v2/files/4845711/download"
+        },
+        {
+          "path": "README.md",
+          "size": 3748,
+          "mimeType": "text/markdown",
+          "digest": "47f3bc8cfe572bd5a611d1a08e13fcfb43ababd0af207e13b22b475924f44cbe",
+          "download_link": "/api/v2/files/4845734/download"
+        }
+      ]
+    }
+  }
+}
