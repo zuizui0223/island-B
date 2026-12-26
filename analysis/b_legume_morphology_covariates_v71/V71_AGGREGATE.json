@@ -1,0 +1,355 @@
+{
+  "source": {
+    "workbook": "3a047fe77465c50d86f3b484add9e8ebb6d3523c2ba5521e1040780e5c112be3",
+    "jin_audit": {
+      "input_rows": 35131,
+      "eligible_rows": 35131,
+      "mapped_rows": 34009,
+      "mapped_species": 33753,
+      "conflicting_species": 40,
+      "retained_species": 33713
+    },
+    "float_audit": {
+      "input_rows": 39,
+      "eligible_rows": 39,
+      "mapped_rows": 34,
+      "mapped_species": 31,
+      "conflicting_species": 0,
+      "retained_species": 31
+    }
+  },
+  "coverage": {
+    "eligible_species": 637,
+    "genera": 108,
+    "species": 196,
+    "coast_status": {
+      "ok": 107,
+      "insufficient_cells": 61,
+      "api_or_schema_error:RetryError": 28
+    }
+  },
+  "models": {
+    "all/base": {
+      "n": 108,
+      "keeled": 68,
+      "nonkeeled": 40,
+      "status": "ok",
+      "models": {
+        "0": {
+          "beta": -0.03420847695657389,
+          "ci95": [
+            -0.07056058735705809,
+            0.0021436334439103033
+          ],
+          "p": 0.06485026542150178,
+          "same_sample_base": -0.03420847695657389,
+          "base_ci95": [
+            -0.07056058735705809,
+            0.0021436334439103033
+          ]
+        },
+        "0.5": {
+          "beta": -0.06577835726615217,
+          "ci95": [
+            -0.14462843937132053,
+            0.01307172483901621
+          ],
+          "p": 0.10110157715358978,
+          "same_sample_base": -0.06577835726615217,
+          "base_ci95": [
+            -0.14462843937132053,
+            0.01307172483901621
+          ],
+          "q_exploratory": 0.30330473146076936
+        },
+        "0.9": {
+          "beta": -0.09899352818084914,
+          "ci95": [
+            -0.21400511507800737,
+            0.016018058716309097
+          ],
+          "p": 0.09084796141233918,
+          "same_sample_base": -0.09899352818084914,
+          "base_ci95": [
+            -0.21400511507800737,
+            0.016018058716309097
+          ]
+        }
+      },
+      "loo_range": [
+        -0.07755288822378535,
+        -0.02391060583009134
+      ]
+    },
+    "all/jin": {
+      "n": 21,
+      "keeled": 12,
+      "nonkeeled": 9,
+      "hydro_positive_genera": 4,
+      "status": "insufficient_support"
+    },
+    "all/coast": {
+      "n": 18,
+      "keeled": 11,
+      "nonkeeled": 7,
+      "status": "insufficient_support"
+    },
+    "all/jin_coast": {
+      "n": 13,
+      "keeled": 7,
+      "nonkeeled": 6,
+      "hydro_positive_genera": 2,
+      "status": "insufficient_support"
+    },
+    "all/marine_coast": {
+      "n": 1,
+      "keeled": 0,
+      "nonkeeled": 1,
+      "marine_positive_genera": 1,
+      "marine_negative_genera": 0,
+      "status": "marine_comparators_insufficient"
+    },
+    "all/coast25": {
+      "n": 18,
+      "keeled": 11,
+      "nonkeeled": 7,
+      "status": "insufficient_support"
+    },
+    "all/coast100": {
+      "n": 18,
+      "keeled": 11,
+      "nonkeeled": 7,
+      "status": "insufficient_support"
+    },
+    "repeated_species/base": {
+      "n": 35,
+      "keeled": 22,
+      "nonkeeled": 13,
+      "status": "ok",
+      "models": {
+        "0": {
+          "beta": 0.03725856066329894,
+          "ci95": [
+            -0.016184931167176272,
+            0.09070205249377415
+          ],
+          "p": 0.16545559243608357,
+          "same_sample_base": 0.03725856066329894,
+          "base_ci95": [
+            -0.016184931167176272,
+            0.09070205249377415
+          ]
+        },
+        "0.5": {
+          "beta": 0.04518747681096351,
+          "ci95": [
+            -0.04429860739564881,
+            0.13467356101757583
+          ],
+          "p": 0.311721917699492,
+          "same_sample_base": 0.04518747681096351,
+          "base_ci95": [
+            -0.04429860739564881,
+            0.13467356101757583
+          ],
+          "q_exploratory": 0.46758287654923797
+        },
+        "0.9": {
+          "beta": 0.0526720686750019,
+          "ci95": [
+            -0.107432161740708,
+            0.2127762990907118
+          ],
+          "p": 0.5079429029888217,
+          "same_sample_base": 0.0526720686750019,
+          "base_ci95": [
+            -0.107432161740708,
+            0.2127762990907118
+          ]
+        }
+      },
+      "loo_range": [
+        0.02887369126639624,
+        0.05463530566577724
+      ]
+    },
+    "repeated_species/jin": {
+      "n": 21,
+      "keeled": 12,
+      "nonkeeled": 9,
+      "hydro_positive_genera": 4,
+      "status": "insufficient_support"
+    },
+    "repeated_species/coast": {
+      "n": 18,
+      "keeled": 11,
+      "nonkeeled": 7,
+      "status": "insufficient_support"
+    },
+    "repeated_species/jin_coast": {
+      "n": 13,
+      "keeled": 7,
+      "nonkeeled": 6,
+      "hydro_positive_genera": 2,
+      "status": "insufficient_support"
+    },
+    "repeated_species/marine_coast": {
+      "n": 1,
+      "keeled": 0,
+      "nonkeeled": 1,
+      "marine_positive_genera": 1,
+      "marine_negative_genera": 0,
+      "status": "marine_comparators_insufficient"
+    },
+    "repeated_species/coast25": {
+      "n": 18,
+      "keeled": 11,
+      "nonkeeled": 7,
+      "status": "insufficient_support"
+    },
+    "repeated_species/coast100": {
+      "n": 18,
+      "keeled": 11,
+      "nonkeeled": 7,
+      "status": "insufficient_support"
+    },
+    "complete_profile/base": {
+      "n": 87,
+      "keeled": 59,
+      "nonkeeled": 28,
+      "status": "ok",
+      "models": {
+        "0": {
+          "beta": -0.019642427476758408,
+          "ci95": [
+            -0.059926089642595694,
+            0.02064123468907888
+          ],
+          "p": 0.3350538530505789,
+          "same_sample_base": -0.019642427476758408,
+          "base_ci95": [
+            -0.059926089642595694,
+            0.02064123468907888
+          ]
+        },
+        "0.5": {
+          "beta": -0.017898372014255044,
+          "ci95": [
+            -0.1061541655629403,
+            0.0703574215344302
+          ],
+          "p": 0.687796724941518,
+          "same_sample_base": -0.017898372014255044,
+          "base_ci95": [
+            -0.1061541655629403,
+            0.0703574215344302
+          ],
+          "q_exploratory": 0.687796724941518
+        },
+        "0.9": {
+          "beta": -0.0463303837646532,
+          "ci95": [
+            -0.1768161336463822,
+            0.0841553661170758
+          ],
+          "p": 0.48214586241879653,
+          "same_sample_base": -0.0463303837646532,
+          "base_ci95": [
+            -0.1768161336463822,
+            0.0841553661170758
+          ]
+        }
+      },
+      "loo_range": [
+        -0.0350693708190174,
+        -0.0028792507575797974
+      ]
+    },
+    "complete_profile/jin": {
+      "n": 15,
+      "keeled": 10,
+      "nonkeeled": 5,
+      "hydro_positive_genera": 2,
+      "status": "insufficient_support"
+    },
+    "complete_profile/coast": {
+      "n": 14,
+      "keeled": 9,
+      "nonkeeled": 5,
+      "status": "insufficient_support"
+    },
+    "complete_profile/jin_coast": {
+      "n": 9,
+      "keeled": 5,
+      "nonkeeled": 4,
+      "hydro_positive_genera": 2,
+      "status": "insufficient_support"
+    },
+    "complete_profile/marine_coast": {
+      "n": 1,
+      "keeled": 0,
+      "nonkeeled": 1,
+      "marine_positive_genera": 1,
+      "marine_negative_genera": 0,
+      "status": "marine_comparators_insufficient"
+    },
+    "complete_profile/coast25": {
+      "n": 14,
+      "keeled": 9,
+      "nonkeeled": 5,
+      "status": "insufficient_support"
+    },
+    "complete_profile/coast100": {
+      "n": 14,
+      "keeled": 9,
+      "nonkeeled": 5,
+      "status": "insufficient_support"
+    },
+    "papilionoideae/base": {
+      "n": 70,
+      "keeled": 68,
+      "nonkeeled": 2,
+      "status": "insufficient_support"
+    },
+    "papilionoideae/jin": {
+      "n": 12,
+      "keeled": 12,
+      "nonkeeled": 0,
+      "hydro_positive_genera": 1,
+      "status": "insufficient_support"
+    },
+    "papilionoideae/coast": {
+      "n": 11,
+      "keeled": 11,
+      "nonkeeled": 0,
+      "status": "insufficient_support"
+    },
+    "papilionoideae/jin_coast": {
+      "n": 7,
+      "keeled": 7,
+      "nonkeeled": 0,
+      "hydro_positive_genera": 1,
+      "status": "insufficient_support"
+    },
+    "papilionoideae/marine_coast": {
+      "n": 0,
+      "keeled": 0,
+      "nonkeeled": 0,
+      "marine_positive_genera": 0,
+      "marine_negative_genera": 0,
+      "status": "marine_comparators_insufficient"
+    },
+    "papilionoideae/coast25": {
+      "n": 11,
+      "keeled": 11,
+      "nonkeeled": 0,
+      "status": "insufficient_support"
+    },
+    "papilionoideae/coast100": {
+      "n": 11,
+      "keeled": 11,
+      "nonkeeled": 0,
+      "status": "insufficient_support"
+    }
+  }
+}
