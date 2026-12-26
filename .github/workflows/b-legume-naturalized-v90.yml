@@ -1,0 +1,40 @@
+name: B v90 naturalized legumes
+on:
+  push:
+    branches: [analysis/b-legume-isolation-v58]
+    paths: ['analysis/b_legume_naturalized_v90/run.py', '.github/workflows/b-legume-naturalized-v90.yml']
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q numpy pandas scipy statsmodels pyreadr shapely geopandas pyogrio openpyxl
+      - name: Fetch public inputs and run
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/w/glonaf" results90; cd "$RUNNER_TEMP/w"
+          R=https://raw.githubusercontent.com/zuizui0223/island/main
+          curl -fsSL "$R/data/v2/staging/gbif/collected/island_species_occurrences.csv.gz" | gunzip > occ.csv
+          curl -fsSL "$R/results/geography_20260924/corrected_geography_covariates.csv" -o cov.csv
+          curl -fsSL "$R/results/floral_space_20261106/direct/island_metrics.csv" -o met.csv
+          curl -fsSL "$R/data/v2/external/traits/wang_2023_symmetry/wang_2023_species_symmetry_snapshot.csv.gz" | gunzip > wang.csv
+          curl -fsSL "https://raw.githubusercontent.com/kydahl/biodiv-hotspots/1f9a7a003483a534d3f9dd23131e6f71da3114b8/data/raw/Trait_data_TRY_Diaz_2022/Dataset/Species_mean_traits.xlsx" -o diaz.xlsx
+          echo "bd43ffb1543fe2a3d282e4b7c6b0daa8241dae56d7ea3330671f2c26656d557d  diaz.xlsx" | sha256sum -c -
+          for x in "matildabrown/rWCVPdata c0c0be70f7b27afcf59a253d0a374e102bee293d" "tdwg/wgsrpd 52da7828aba9d461dd133c27b3bd7a4407161f54"; do
+            set -- $x; d=$(basename $1); git init -q $d; git -C $d fetch -q --depth 1 https://github.com/$1 $2; git -C $d checkout -q FETCH_HEAD; done
+          while read -r m f; do curl -fsSL --retry 5 --retry-all-errors "https://zenodo.org/api/records/17105725/files/$f/content" -o "glonaf/$f"; echo "$m  glonaf/$f" | md5sum -c -; done <<'F'
+          8e1a5d4e2c08a815cc415a0a9b57e31d glonaf_flora2.csv
+          02b6bb3d34305ed38a47c794c542159b glonaf_taxon_wcvp.csv
+          6bf6da4a226cacddcd3c037299348d69 glonaf_region.csv
+          69fe44ca2a60df5d48866be31c3c1c38 glonaf_2024_regions.zip
+          F
+          python -W ignore "$GITHUB_WORKSPACE/analysis/b_legume_nodulation_v59/native.py" --wcvp rWCVPdata --wgsrpd wgsrpd --occurrence occ.csv --islands met.csv --pickle n.pkl --status s.csv > /dev/null
+          python -W ignore "$GITHUB_WORKSPACE/analysis/b_legume_naturalized_v90/run.py" n.pkl met.csv cov.csv diaz.xlsx rWCVPdata wgsrpd/geojson/level3.geojson "$GITHUB_WORKSPACE/results90/RESULTS.csv" wang.csv glonaf
+      - uses: actions/upload-artifact@v4
+        with: {name: v90, path: results90/RESULTS.csv}
