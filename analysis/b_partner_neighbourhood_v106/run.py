@@ -19,7 +19,7 @@ def go(gs,l,mask,habitat=True,main='share'):
         x=S[np.tril_indices(len(gs),-1)];print('   similarity of rhizobia against habitat distances',[round(np.corrcoef(x,q[np.tril_indices(len(gs),-1)])[0,1],2) for q in hb]) if l.startswith('DEC') else None
     test(l,gs,gs,S,C,mask,True)
 go(A,'as v105, no habitat',al_,False);go(A,'DECISION: habitat held',al_)
-go(A,'<=300 km',~far);go(A,'>300 km',far);go(leg,'CHECK seed mass',al_,True,'seed');go(leg,'CHECK climate class',al_,True,'climate')
+[go(A,l_,k_) if k_.sum()>=50 else print(l_,'too few islands',int(k_.sum())) for l_,k_ in(('<=300 km',~far),('>300 km',far))];go(leg,'CHECK seed mass',al_,True,'seed');go(leg,'CHECK climate class',al_,True,'climate')
 E0=E.copy();L1=m.L1.astype(str).to_numpy()
 for g in np.unique(L1):
     k=L1==g;E[k]-=np.nanmean(E[k],axis=0,keepdims=True)
