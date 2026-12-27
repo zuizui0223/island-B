@@ -4,6 +4,11 @@ on:
     branches: [analysis/b-legume-isolation-v58]
     paths: ['analysis/b_partner_neighbourhood_v107/frozen_manifest.json']
   workflow_dispatch:
+  workflow_call:
+    inputs:
+      frozen_ref:
+        required: true
+        type: string
 permissions:
   contents: read
 jobs:
@@ -16,7 +21,7 @@ jobs:
       PYTHONUNBUFFERED: '1'
     steps:
       - uses: actions/checkout@v4
-        with: {persist-credentials: false}
+        with: {persist-credentials: false, ref: "${{ inputs.frozen_ref || github.sha }}"}
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install -q numpy pandas scipy statsmodels pyreadr shapely geopandas pyogrio openpyxl patsy requests dendropy

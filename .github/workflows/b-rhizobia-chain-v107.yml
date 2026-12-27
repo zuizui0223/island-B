@@ -1,0 +1,55 @@
+name: B v107 freeze then test verified host records
+on:
+  push:
+    branches: [analysis/b-legume-isolation-v58]
+    paths: ['.github/workflows/b-rhizobia-chain-v107.yml']
+  workflow_dispatch:
+    inputs:
+      collection_run:
+        description: Successful v107.1 collection run ID
+        required: true
+        default: '52076442669'
+jobs:
+  freeze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 130
+    permissions:
+      contents: write
+      actions: read
+    outputs:
+      ref: ${{ steps.freeze.outputs.ref }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      COLLECTION_RUN: ${{ inputs.collection_run || '52076442669' }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q pandas==2.2.3
+      - name: Wait for audited collection and require complete evidence artifact
+        run: |
+          set -euo pipefail
+          gh run watch "$COLLECTION_RUN" --repo "$GITHUB_REPOSITORY" --exit-status --interval 30
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$COLLECTION_RUN" > run.json
+          python -c "import json; r=json.load(open('run.json')); assert r['conclusion']=='success' and r['path']=='.github/workflows/b-rhizobia-hosts-v107-verified.yml' and r['head_branch']=='analysis/b-legume-isolation-v58'"
+          gh run download "$COLLECTION_RUN" --repo "$GITHUB_REPOSITORY" --name v107-verified-host-evidence --dir verified107
+      - name: Commit the frozen host table before running the outcome model
+        id: freeze
+        run: |
+          set -euo pipefail
+          p=analysis/b_partner_neighbourhood_v107
+          python "$p/freeze_candidate.py" verified107 "$p" "$COLLECTION_RUN" analysis/b_partner_neighbourhood_v105/rhizobia_by_genus.csv
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$p/frozen_hosts.csv" "$p/frozen_union.csv" "$p/frozen_manifest.json"
+          git commit -m "v107: freeze audited host evidence before association tests"
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          echo "ref=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  final:
+    needs: freeze
+    permissions:
+      contents: read
+    uses: ./.github/workflows/b-rhizobia-final-v107.yml
+    with:
+      frozen_ref: ${{ needs.freeze.outputs.ref }}
