@@ -1,0 +1,21 @@
+name: B v107 rhizobia host records
+on:
+  push:
+    branches: [analysis/b-legume-isolation-v58]
+    paths: ['analysis/b_partner_neighbourhood_v107/collect.py']
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q pandas pyreadr requests
+      - run: |
+          set -euo pipefail
+          git init -q w; git -C w fetch -q --depth 1 https://github.com/matildabrown/rWCVPdata c0c0be70f7b27afcf59a253d0a374e102bee293d; git -C w checkout -q FETCH_HEAD
+          python -W ignore analysis/b_partner_neighbourhood_v107/collect.py analysis/b_partner_neighbourhood_v107/targets.txt w/data/wcvp_names.rda hosts.csv
