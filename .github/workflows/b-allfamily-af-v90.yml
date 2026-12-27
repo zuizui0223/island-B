@@ -1,4 +1,4 @@
-name: B v90 crop and wild exclusion experiments: additive versus compensatory buffers
+name: 'B v90.1 crop and wild exclusion experiments - additive versus compensatory buffers'
 on:
   push:
     branches: [analysis/b-temperate-fd-joint-v80]
