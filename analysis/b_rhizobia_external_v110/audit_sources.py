@@ -35,16 +35,16 @@ def save(source,fid,name,url,b,meta):
     q=dict(source=source,file_id=fid,name=name,url=url,bytes=len(b),sha256=sha256(b),metadata=meta,schema=schema(name,b))
     manifest.append(q);print('V110_FILE',json.dumps(q,default=str,ensure_ascii=False)[:16000],flush=True)
 def figshare():
-    j=get('https://api.figshare.com/v2/articles/24002277').json()
+    j=get('https://api.figshare.com/v2/articles/24002277/versions/2').json()
     (ROOT/'figshare_metadata.json').write_text(json.dumps(j,indent=2))
-    assert '24002277' in str(j['doi']) and j['files'], 'metadata does not identify cited source'
+    assert str(j['doi'])=='10.17608/k6.auckland.24002277.v2' and j['files'], 'metadata does not identify cited source'
     print('V110_SOURCE',json.dumps({k:j.get(k) for k in ['id','title','doi','version','license','published_date']},ensure_ascii=False),flush=True)
     for f in j['files']:
-        b=get(f['downloadUrl']).content
+        b=get(f['download_url']).content
         assert len(b)==f['size'],f['name']
         md5=f.get('computed_md5') or f.get('supplied_md5')
         if md5:assert hashlib.md5(b).hexdigest()==md5, f['name']
-        save('atoll_figshare',f['id'],f['name'],f['downloadUrl'],b,{'doi':j['doi'],'version':j.get('version'),'license':j.get('license')})
+        save('atoll_figshare',f['id'],f['name'],f['download_url'],b,{'doi':j['doi'],'version':j.get('version'),'license':j.get('license')})
 def dryad():
     # Dryad's public API; do not attempt to bypass a login or permission wall.
     u='https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.m86s6'
