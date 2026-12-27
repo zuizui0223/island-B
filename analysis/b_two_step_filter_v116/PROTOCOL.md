@@ -1,0 +1,13 @@
+# v116: does the mutualism filter act once or twice? (written after counts of islands and species only)
+Starting point: Delavaux et al. 2024 (10.1038/s41586-024-07110-y): plants needing pollinators, AM fungi or N-fixing bacteria are under-represented on 212 oceanic islands. They pool species that arrived with species that arose there, and compare with mainland richness predicted from latitude alone. Critique by Pichler & Hartig: the predictor is a function of latitude. A 2025 preprint describes, without a test, endemics as more animal-pollinated and less N-fixing.
+**Question: is the shortage made at arrival, and does speciation on islands repay it or deepen it?**
+- Data: their public GIFT lists and trait tables (github.com/c383d893/IslandLDG). Same 212 oceanic islands, native angiosperms. Unit = archipelago (WGSRPD level 3, joined as v113; French Polynesia and Kiribati groups separate), so nearby islands do not count twice. Mainland-assigned islands dropped.
+- **Endemic** = native to that unit only in WCVP; **colonist** = on the unit's lists and native elsewhere too. Source = species of the three nearest continental level-2 regions (WCVP): this replaces the latitude model, as the paper suggests for future work.
+- Mutualist: animal v abiotic pollination (species, then family); AM v non-mycorrhizal (species, then genus; mixed types to AM as in the paper); N-fixing v not (species, then genus).
+- **Arrival step** A = logit share of mutualists among colonists minus logit share in the source.
+- **Speciation step** S = (logit share among endemics minus among colonists) minus the same contrast on the continent (species of one region minus wider species), because narrow species differ from wide ones everywhere.
+- Per unit with .5 correction, inverse-variance weights with between-unit variance, errors clustered by level-2 region, t. Units: >=20 colonists; for S also >=10 endemics.
+**Primary, Holm over six**: A and S for the three mutualisms. A predicted negative. S two-sided: positive = repaid, negative = filtered twice.
+**Separate check of v113 P3** on these lists: S for bilateral v radial flowers (animal-pollinated) falls with log distance. Not independent in endemic status; independent in species lists.
+Secondary, uncorrected: raw endemic v colonist contrast; A against wide-ranging source species only (arrivals are wide-ranging by nature); without Poaceae and Cyperaceae; without Hawaii; units >300 km; share of the arrival gap closed once endemics are added; A and S along distance and latitude; legumes only for N-fixing.
+Limits: pollination is mostly assigned by family; endemics may be relicts; mutualist ability is not need; no partners measured.
