@@ -1,0 +1,38 @@
+name: B v107.1 audited rhizobia host records
+on:
+  push:
+    branches: [analysis/b-legume-isolation-v58]
+    paths: ['analysis/b_partner_neighbourhood_v107/collect_verified.py', '.github/workflows/b-rhizobia-hosts-v107-verified.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q pandas==2.2.3 pyreadr requests
+      - run: python analysis/b_partner_neighbourhood_v107/collect_verified.py --self-test
+      - name: Fetch pinned accepted-name registry
+        run: |
+          git init -q w
+          git -C w fetch -q --depth 1 https://github.com/matildabrown/rWCVPdata c0c0be70f7b27afcf59a253d0a374e102bee293d
+          git -C w checkout -q FETCH_HEAD
+      - name: Collect only explicitly named strains or isolates and freeze candidate
+        run: |
+          python -u analysis/b_partner_neighbourhood_v107/collect_verified.py --targets analysis/b_partner_neighbourhood_v107/targets.txt --names w/data/wcvp_names.rda --review analysis/b_partner_neighbourhood_v105/rhizobia_by_genus.csv --output results107
+          cd results107
+          sha256sum hosts.csv host_records.csv candidate_union.csv queries.csv audit.json > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v107-verified-host-evidence
+          path: results107/
+          if-no-files-found: warn
