@@ -1,0 +1,30 @@
+                                         check   term  units   est    lo    hi      p
+                                     P3 as run bil*fr     79 -0.64 -1.05 -0.24 0.0018
+               log distance instead of the cut bil*lk     79 -0.16 -0.27 -0.04 0.0092
+                    distance and area together bil*lk     79 -0.08 -0.22  0.06 0.2749
+                    distance and area together bil*la     79  0.19  0.03  0.35 0.0218
+                         cut and area together bil*fr     79 -0.45 -0.90  0.01 0.0563
+                         cut and area together bil*la     79  0.16  0.01  0.30 0.0376
+all covariates allowed to change with distance bil*fr     79 -0.41 -0.73 -0.09 0.0119
+                                errors by unit bil*fr     79 -0.64 -0.94 -0.35 0.0000
+                                    no orchids bil*fr     78 -0.40 -0.88  0.07 0.0919
+                                      no HI NZ bil*fr     77 -0.63 -1.01 -0.24 0.0014
+                                  tropics only bil*fr     51 -0.66 -1.08 -0.24 0.0022
+                               outside tropics bil*fr     28 -0.83 -1.42 -0.25 0.0052
+                units in the shared area range bil*fr     62 -0.53 -0.94 -0.12 0.0108
+                                 cut at 500 km bil*fr     79 -0.17 -0.32 -0.01 0.0324
+                                 cut at 750 km bil*fr     79 -0.59 -0.92 -0.27 0.0003
+                                cut at 1500 km bil*fr     79 -0.69 -1.14 -0.25 0.0021
+                                cut at 2000 km bil*fr     79 -0.57 -1.29  0.14 0.1170
+                       P4 change with distance sea*lk     81  0.00 -0.30  0.30 0.9932
+                       P4 change with distance sea*la     81 -0.13 -0.55  0.29 0.5406
+leave one family out, weakest three [('Orchidaceae', np.float64(-0.4), np.float64(0.0919)), ('Rubiaceae', np.float64(-0.58), np.float64(0.0066)), ('Euphorbiaceae', np.float64(-0.59), np.float64(0.0048))]
+ far  bil           fam     e    n  pct
+True  1.0   Orchidaceae 393.0 1450 27.0
+True  1.0      Fabaceae  55.0  431 13.0
+True  1.0  Gesneriaceae 221.0  233 95.0
+True  1.0    Piperaceae  90.0  206 44.0
+True  1.0     Lamiaceae  19.0  179 11.0
+True  1.0 Euphorbiaceae  28.0  111 25.0
+True  1.0   Sapindaceae  18.0   68 26.0
+True  1.0  Goodeniaceae  18.0   64 28.0

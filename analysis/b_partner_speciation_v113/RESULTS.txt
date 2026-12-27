@@ -1,0 +1,32 @@
+PRIMARY Holm {'P1 bilateral, far': np.float64(0.1217), 'P2 nodulating legumes, all islands': np.float64(0.5415), 'P3 bilateral, far minus near': np.float64(0.0055), 'P4 sea-dispersed, near': np.float64(0.0)}
+                                       test  genera_with  genera_without  families  units  species  estimate  lower  upper     p               raw
+                          P1 bilateral, far          338             680        69     31     9261    -0.454 -0.929  0.021 0.061 30% v 42% endemic
+         P2 nodulating legumes, all islands          241              52         1     52     5701    -0.145 -0.612  0.321 0.542 18% v 23% endemic
+               P3 bilateral, far minus near         1117            2274       123     79    88939    -0.642 -1.046 -0.238 0.002 43% v 42% endemic
+                     P4 sea-dispersed, near           62            2355        40     47    69814    -1.357 -1.883 -0.830 0.000 12% v 38% endemic
+                            bilateral, near         1110            2262       122     48    79678    -0.044 -0.372  0.285 0.795 44% v 42% endemic
+                  bilateral far, no orchids          224             680        68     30     7694    -0.521 -1.104  0.063 0.080 33% v 43% endemic
+                    bilateral far, no HI NZ          314             635        64     29     7703    -0.472 -0.984  0.041 0.071 23% v 32% endemic
+              bilateral far, family effects          338             680        69     31     9261    -0.833 -1.611 -0.055 0.036 30% v 42% endemic
+bilateral far, genera without baseline kept          399             819        74     32    10237    -0.539 -0.975 -0.103 0.015 34% v 46% endemic
+                 bilateral near, no orchids          817            2262       121     48    67457    -0.168 -0.604  0.269 0.451 39% v 42% endemic
+              animal v wind pollinated, far         1364             312       223     35    17999     0.124 -0.370  0.619 0.622 34% v 29% endemic
+             animal v wind pollinated, near         4344             694       333     48   121198     0.621  0.094  1.148 0.021 39% v 19% endemic
+                            nodulating, far           56              13         1     15      387     0.169 -0.946  1.284 0.767 16% v 19% endemic
+                           nodulating, near          241              51         1     37     5314    -0.165 -0.617  0.288 0.476 18% v 23% endemic
+                 sea near, errors by family           62            2355        40     47    69814    -1.357 -1.865 -0.849 0.000 12% v 38% endemic
+                   sea near, no Pritchardia           62            2355        40     47    69814    -1.357 -1.883 -0.830 0.000 12% v 38% endemic
+                        sea far, same model           38             875        29     34     9229    -0.798 -1.542 -0.055 0.035  7% v 39% endemic
+          sea near, against zoochorous only           62            1217        40     43    42105    -1.217 -1.726 -0.709 0.000 12% v 40% endemic
+                          sea near, legumes            2             149         1     35     3359       NaN    NaN    NaN   NaN     support fails
+               sea x bilateral, all islands          501            1217        87     76    59864     0.621 -0.585  1.827 0.313 39% v 42% endemic
+                     e      n   pct
+far   sea bil                      
+False 0.0 0.0  15573.0  36308  42.9
+          1.0   6812.0  16920  40.3
+      1.0 0.0     38.0    557   6.8
+          1.0     59.0    338  17.5
+True  0.0 0.0   1919.0   4523  42.4
+          1.0    442.0   1665  26.5
+      1.0 0.0     31.0    246  12.6
+          1.0     22.0    160  13.8

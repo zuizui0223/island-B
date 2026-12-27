@@ -1,0 +1,21 @@
+test,genera_with,genera_without,families,units,species,estimate,lower,upper,p,raw
+"P1 bilateral, far",338,680,69,31,9261,-0.454,-0.9287,0.0207,0.0608,30% v 42% endemic
+"P2 nodulating legumes, all islands",241,52,1,52,5701,-0.1453,-0.6116,0.3211,0.5415,18% v 23% endemic
+"P3 bilateral, far minus near",1117,2274,123,79,88939,-0.6418,-1.0458,-0.2378,0.0018,43% v 42% endemic
+"P4 sea-dispersed, near",62,2355,40,47,69814,-1.3566,-1.8835,-0.8297,0.0,12% v 38% endemic
+"bilateral, near",1110,2262,122,48,79678,-0.0436,-0.3721,0.2849,0.7949,44% v 42% endemic
+"bilateral far, no orchids",224,680,68,30,7694,-0.5206,-1.1038,0.0627,0.0802,33% v 43% endemic
+"bilateral far, no HI NZ",314,635,64,29,7703,-0.4716,-0.9844,0.0412,0.0715,23% v 32% endemic
+"bilateral far, family effects",338,680,69,31,9261,-0.8332,-1.611,-0.0555,0.0357,30% v 42% endemic
+"bilateral far, genera without baseline kept",399,819,74,32,10237,-0.5391,-0.975,-0.1032,0.0154,34% v 46% endemic
+"bilateral near, no orchids",817,2262,121,48,67457,-0.1675,-0.6036,0.2685,0.4514,39% v 42% endemic
+"animal v wind pollinated, far",1364,312,223,35,17999,0.1245,-0.3703,0.6193,0.6219,34% v 29% endemic
+"animal v wind pollinated, near",4344,694,333,48,121198,0.6209,0.0943,1.1476,0.0208,39% v 19% endemic
+"nodulating, far",56,13,1,15,387,0.169,-0.9465,1.2845,0.7665,16% v 19% endemic
+"nodulating, near",241,51,1,37,5314,-0.1646,-0.6174,0.2883,0.4764,18% v 23% endemic
+"sea near, errors by family",62,2355,40,47,69814,-1.3566,-1.8647,-0.8485,0.0,12% v 38% endemic
+"sea near, no Pritchardia",62,2355,40,47,69814,-1.3566,-1.8835,-0.8297,0.0,12% v 38% endemic
+"sea far, same model",38,875,29,34,9229,-0.7984,-1.5415,-0.0553,0.0352,7% v 39% endemic
+"sea near, against zoochorous only",62,1217,40,43,42105,-1.2174,-1.7256,-0.7092,0.0,12% v 40% endemic
+"sea near, legumes",2,149,1,35,3359,,,,,support fails
+"sea x bilateral, all islands",501,1217,87,76,59864,0.6208,-0.5851,1.8266,0.313,39% v 42% endemic
