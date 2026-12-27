@@ -1,0 +1,47 @@
+name: B v99 tropical local morphological replacement
+on:
+  push:
+    branches: [analysis/b-legume-tropical-local-v99]
+    paths: ['analysis/b_legume_tropical_local_v99/**','.github/workflows/b-legume-tropical-local-v99.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 statsmodels==0.14.6 pyreadr shapely==2.1.2 geopandas biopython==1.86 requests pyproj lxml openpyxl pyshp pyarrow
+      - run: python -m py_compile analysis/b_legume_tropical_local_v99/run.py && python analysis/b_legume_tropical_local_v99/run.py --self-test
+      - uses: actions/checkout@v4
+        with:
+          repository: zuizui0223/fd
+          ref: 6e53149fb2799e039891da502460f34ce8ede17f
+          path: fd-source
+          persist-credentials: false
+      - name: Taxonomy and flower symmetry from pinned sources
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/b99/results
+          test "$(git hash-object fd-source/scripts/fabaceae_force_targeted_bridge.py)" = 8b73ab86eb98e1cbf414bbc6b8fedc4ac67dca20
+          if ! which Rscript; then sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends r-base-core; fi
+          curl --fail --location --retry 6 --retry-all-errors --retry-max-time 180 --silent --show-error https://raw.githubusercontent.com/matildabrown/rWCVPdata/c0c0be70f7b27afcf59a253d0a374e102bee293d/data/wcvp_names.rda -o /tmp/b99/wcvp_names.rda
+          curl --fail --location --retry 6 --retry-all-errors --retry-max-time 180 --silent --show-error https://raw.githubusercontent.com/zuizui0223/island/bdf7e2e4dd188463d5c90d32d863edcdc9c3154e/data/v2/external/traits/wang_2023_symmetry/wang_2023_species_symmetry_snapshot.csv.gz -o /tmp/b99/sym.csv.gz
+          sha256sum /tmp/b99/wcvp_names.rda /tmp/b99/sym.csv.gz > /tmp/b99/results/INPUT_SHA256.txt
+      - name: Tropical paired network comparison
+        run: python -u analysis/b_legume_tropical_local_v99/run.py --fd fd-source --wcvp /tmp/b99/wcvp_names.rda --symmetry /tmp/b99/sym.csv.gz --output /tmp/b99/results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: B-v99-tropical-local-aggregate
+          path: /tmp/b99/results/
+          if-no-files-found: warn
