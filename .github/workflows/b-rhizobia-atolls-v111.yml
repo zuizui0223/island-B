@@ -1,0 +1,25 @@
+name: B v111 whole-atoll checklist source audit
+on:
+  push:
+    branches: [analysis/b-legume-isolation-v58]
+    paths: ['analysis/b_rhizobia_atolls_v111/acquire.py', '.github/workflows/b-rhizobia-atolls-v111.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q pandas==2.2.3 requests
+      - run: python analysis/b_rhizobia_atolls_v111/acquire.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v111-atoll-source-audit
+          path: results111/
+          if-no-files-found: warn
