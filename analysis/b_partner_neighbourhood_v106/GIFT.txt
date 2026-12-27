@@ -1,0 +1,9 @@
+# transcribed from the log of run 52073828645
+GIFT islands 152 far 123 below genera 21 with climate profile 21 drift ['Abrus', 'Canavalia', 'Dalbergia', 'Sophora', 'Vigna']
+<=300 km too few islands 29
+data                        test  rows  cols  pairs  slope_per_SD      P  mean_association
+GIFT         as v105, no habitat    21    21    161        0.0210 0.1380            0.0034
+GIFT      DECISION: habitat held    21    21    161        0.0193 0.1905            0.0034
+GIFT                     >300 km    21    21    146        0.0179 0.3510           -0.0004
+GIFT             CHECK seed mass    46    46    859        0.0062 0.4445            0.0035
+GIFT         CHECK climate class    46    46    859        0.0096 0.1775            0.0035
