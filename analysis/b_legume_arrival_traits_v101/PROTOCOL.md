@@ -1,0 +1,12 @@
+# v101: which legume traits get a genus onto remote islands? (written after coverage counts, before any distance effect was fitted)
+Why this replaces the island-mean tests: v59, v86, v88, v92 and v95 averaged over the species present on an island. They dropped islands with few legumes, mixed the make-up of the source flora with what arrived, let opposite effects cancel, and gave species their genus's trait. Here the unit is a **genus on an island**, absences count, the source pool is explicit, and genus traits are used as genus traits.
+- Outcome: genus has >=1 regionally native species recorded on the island (0/1). All islands with >=50 native species, including those without legumes.
+- Pool: genera native in the three nearest continental WGSRPD level-2 regions (97% of tropical native genus records fall inside). Genera on >=5 islands of the regime.
+- Traits (scaled to SD 1 over genera): **sea** = share of the genus's species dispersed by sea (Jin et al. 2026); **seed** = log seed mass; **height** = log height; **nod** = nodulating; **uniq** = functional isolation: mean distance to the 3 nearest pool genera in height, seed, woodiness and symmetry. A large value means no similar genus could take its place.
+- Model: logistic; genus intercepts; log distance, log area, log native richness, four climate axes; log pool size of the genus and its interaction with distance; trait x distance (the test), trait x area, trait x climate axis 1. Errors clustered two ways, by genus and by spatial block.
+- **Primary (tropics)**: trait x distance, one trait at a time on the same complete genera, five tests, Holm .05. Predictions: sea +; height -; uniq - (rare functions break first, i.e. continuity is lost); nod - (missing rhizobia); seed: total effect, no sign fixed.
+- Planned second step: all five together. **Cancellation** is supported if the seed effect is negative (95%) once sea is held.
+- Planned checks: drift-genus list in place of sea; nearest region only as pool; without the Pacific; trait x richness added; woodiness for height; genus slopes regressed on traits with 1,999 trait permutations; northern midlatitudes (own Holm).
+- Same model for introduced genera (pool: genera introduced on >=5 islands), to compare what the sea lets through with what people bring. Secondary.
+- For each null, the smallest effect detectable with 80% power (2.8 SE) is given, so "not found" can be told from "could not be found".
+Not fixed by this design: regional status, incomplete records, no measure of pollination, nodulation or growth on islands.
