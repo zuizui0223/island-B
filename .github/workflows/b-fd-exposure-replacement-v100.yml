@@ -1,4 +1,4 @@
-name: B v100.5 measured AF and family-specific adjustment with audited crop sensitivity
+name: B v100.6 targeted exclusion evidence and family-specific adjustment
 on:
   push:
     branches: [analysis/b-fd-exposure-replacement-v100]

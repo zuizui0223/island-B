@@ -105,12 +105,12 @@ def main():
                 # that need paired quantitative AF evidence; no island records,
                 # outcome slopes, network scores, or trait values are exported.
                 if mode=='all' and region=='europe' and ptype in ['fixed','fixed_2web_2source_sensitivity']:
-                    need_evidence=x.distance.notna() & x.af_cross_mixed.isna()
+                    need_evidence=x.distance.notna() & x.targeted_cross_mixed.isna()
                     for sp,fam in x.loc[need_evidence,'family'].items():
                         queue.append({'species':sp,'family':fam,'roster':ptype,
                             'priority':0 if fam=='fabaceae' else 1})
                     pd.DataFrame(queue,columns=['species','family','roster','priority']).sort_values(['priority','roster','species']).to_csv(a.output/'EVIDENCE_QUEUE.csv',index=False)
-                    print('B1004_EVIDENCE_QUEUE',ptype,int(need_evidence.sum()),int((need_evidence&x.family.eq('fabaceae')).sum()),flush=True)
+                    print('B1006_EVIDENCE_QUEUE',ptype,int(need_evidence.sum()),int((need_evidence&x.family.eq('fabaceae')).sum()),flush=True)
                 source={i:g.set_index('acc') for i,g in loo[loo['mode'].eq(mode)].groupby('omit')}
                 modeout={'n_taxonomy_matched':len(x),'complete_case_counts':{},'models':{}}
                 panels=[('distance', ['distance'],None),('dispersal_mode',['disp'],None),
@@ -128,6 +128,10 @@ def main():
                     ('dispersal_wild_mixed_ratio',['disp','self','assay'],'wild_mixed_ratio'),
                     ('distance_af_cross_mixed',['distance','self','assay'],'af_cross_mixed'),
                     ('dispersal_af_cross_mixed',['disp','self','assay'],'af_cross_mixed')])
+                for axis in ['targeted_sfl','targeted_cross_positive','targeted_binary']:
+                    panels.extend([('distance_'+axis,['distance','self'],axis),('dispersal_'+axis,['disp','self'],axis)])
+                for axis in ['targeted_cross_mixed','targeted_wild_total','targeted_lowrep','targeted_crop_sensitivity']:
+                    panels.extend([('distance_'+axis,['distance','self','assay'],axis),('dispersal_'+axis,['disp','self','assay'],axis)])
                 for axis in sorted(k for k in traits if k.startswith(('wild_seed_','crop_','pohnpei_','montane_'))):
                     panels.extend([('distance_'+axis,['distance','self'],axis),('dispersal_'+axis,['disp','self'],axis)])
                 # Separate observed-category analysis, not a relaxation of the
@@ -141,23 +145,25 @@ def main():
                     z=x.copy();z['self_value']=z[axis] if axis else 0.
                     need=['score','family','exposure','replacement','degree','singleton','symmetry']+(['distance'] if 'distance' in ctrl else [])+(['disp'] if 'disp' in ctrl or 'disp_supported' in ctrl else [])+(['self_value'] if axis else [])
                     if 'assay' in ctrl:
-                        z['assay']=z.af_cross_assay if axis=='af_cross_mixed' else z.wild_mixed_assay
+                        z['assay']=z[{'af_cross_mixed':'af_cross_assay','wild_mixed_ratio':'wild_mixed_assay','targeted_cross_mixed':'targeted_cross_assay'}.get(axis,axis+'_assay')]
                         need+=['assay']
                     z=z.dropna(subset=need).sort_index()
+                    candidates={'species':len(z),'fab':int(z.family.eq('fabaceae').sum())}
                     if 'assay' in ctrl:
+                        candidates['assay_counts']=z.assay.value_counts().to_dict()
                         count=z.assay.value_counts()
                         z=z[z.assay.isin(count[count.ge(2)].index)]
                     if 'disp_supported' in ctrl:
                         count=z.disp.value_counts()
                         z=z[z.disp.isin(count[count.ge(2)].index)]
-                    modeout['complete_case_counts'][label]={'species':len(z),'fab':int(z.family.eq('fabaceae').sum()),'families':int(z.family.nunique())}
+                    modeout['complete_case_counts'][label]={'species':len(z),'fab':int(z.family.eq('fabaceae').sum()),'families':int(z.family.nunique()),'before_assay_filter':candidates}
                     for subset in ['all','nonfab','bilateral']:
                         zz=z if subset=='all' else z[z.family.ne('fabaceae')] if subset=='nonfab' else z[z.symmetry.eq(1)]
                         cc=ctrl+(['singleton'] if source_panel=='fixed' and zz.singleton.nunique()>1 else [])
                         # On each full selfing panel, fit reduced model on exactly same taxa.
                         for tag,controls in [('full',cc)]+([('same_sample_no_self',[k for k in cc if k!='self'])] if axis and subset=='all' else []):
                             # Source and spatial jackknifes for primary all-mode all-family only.
-                            diagnostic=mode=='all' and subset=='all' and tag=='full' and label in ['distance','distance_auto','distance_af_fs','distance_af_sfl','distance_experimental_af_any','distance_experimental_exclusion_any','dispersal_experimental_exclusion_any','distance_auto_plus_experimental','distance_rodger_exclusion_open','distance_af_sfl_extended','distance_af_fs_extended','distance_wild_mixed_ratio','distance_af_cross_mixed','distance_af_cross_positive']
+                            diagnostic=mode=='all' and subset=='all' and tag=='full' and label in ['distance','distance_auto','distance_af_fs','distance_af_sfl','distance_experimental_af_any','distance_experimental_exclusion_any','dispersal_experimental_exclusion_any','distance_auto_plus_experimental','distance_rodger_exclusion_open','distance_af_sfl_extended','distance_af_fs_extended','distance_wild_mixed_ratio','distance_af_cross_mixed','distance_af_cross_positive','distance_targeted_cross_mixed','distance_targeted_wild_total','distance_targeted_lowrep','distance_targeted_binary','dispersal_targeted_cross_mixed','dispersal_targeted_wild_total']
                             bs={b:s.reindex(zz.index).to_numpy() for b,s in slopes.items()} if diagnostic else None
                             r=evaluate(zz,C.loc[zz.index,zz.index].to_numpy(),controls,bs,source if diagnostic else None,
                                        bilateral=subset=='bilateral',full_specific=subset!='nonfab')

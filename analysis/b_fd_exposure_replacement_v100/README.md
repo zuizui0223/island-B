@@ -147,3 +147,47 @@ via official Actions download; fallback to public source. Keep crop observations
 as separate flower-scale assay sensitivities, never fill missing wild AF
 measurements with a cultivar. All v100.4 wild primary and sensitivity tests
 remain unchanged.
+
+### v100.6: targeted missing-roster evidence (2026-12-27)
+
+Run 52042963404 (v100.5) recovered the exact AF workbook and audited crop
+source but the fixed Europe all-mode roster had 81 taxa (20 Fabaceae);
+only 15 (4 Fabaceae) had quantitative cross-referenced AF. Broad mixed
+reproductive assurance covered 20 (5 Fabaceae). The 66 missing taxa (16
+Fabaceae) in EVIDENCE_QUEUE.csv were prioritized, not a new arbitrary pool.
+
+- Source-ledger `targeted_v1006.csv`: explicitly separate exact cross AF,
+  low-replication potted exclusion, directly observed binary evidence,
+  crop/historical assays, and audit-only records. Prokop 2024, Convolvulus
+  arvensis, establishes zero seed production in 21 unmanipulated exclusions
+  with successful hand-outcross reference (n=19). No artificial denominator.
+  Braun-Reichert et al. 2021 (also used by v92) provides low-replication
+  seed/capsule observations; C. rotundifolia not assigned zero because the
+  Colorado Bingham experiment observed positive spontaneous seed production.
+- Fabaceae-targeted Valero et al. (Lathyrus latifolius) demonstrates actual
+  autonomous pod production but strong within-species variation. Coe and
+  Martin (1920) Table III Melilotus albus, and Negri (1984) Lotus
+  corniculatus provide quantitative crop/mixed-origin data, never imputed
+  into strict wild AF. Darwin Melilotus officinalis is binary only (bound,
+  not a point estimate). Medicago sativa is reused not counted as new.
+  Unmatched endpoints, self-pollinated-by-hand assays, and inadequate
+  evidence remain audit only. The source table includes candidate papers
+  with unavailable numerical measurements; no SC-based imputation.
+- Preserve v100.5 panels. Add targeted SFL, paired SFL/FS mixture, binary
+  observation, wild total-output protocol mixture (including per-plant
+  output), a low-replication sensitivity and mixed crop sensitivity.
+  The latter is explicitly exploratory; source/endpoint intercepts, retain
+  at least two complete taxa per assay, output pre/post-filter counts.
+  Crop-only singleton assays cannot yield identifiable adjusted slopes.
+- All comparisons retain fixed FD predictors and admission, taxonomic and
+  phylogenetic checks, dispersal controls, family-specific AF slopes and
+  sample-size gates. Report all/non-Fabaceae/bilateral fits and specific
+  Fabaceae E/R terms rather than infer them from the pooled slope alone.
+  Complete-case no-self models use the identical support. Evidence queue
+  now reflects remaining quantitative cross AF gaps, not broader proxies.
+
+The ledger includes 22 candidate species, 21 exactly in the v100.5 fixed
+missing queue (13 Fabaceae); one additional sensitivity-roster species.
+This is not 21 new quantitative AF measurements. Darwin's T. procumbens
+is recorded under the accepted T. campestre with the synonym documentation;
+seed mass, Stellaria media and Reseda lutea observations are binary only.

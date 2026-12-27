@@ -17,6 +17,7 @@ CURATED=Path(__file__).with_name('exclusion_literature.csv')
 TARGETED=Path(__file__).with_name('exclusion_fabaceae_targeted.csv')
 PRIOR=Path(__file__).with_name('v90_cross_assays.csv')
 TUR=Path(__file__).with_name('v90_tur_ipd.csv')
+QUEUE_EVIDENCE=Path(__file__).with_name('targeted_v1006.csv')
 U='https://api.figshare.com/v2'
 def sha(b):return hashlib.sha256(b).hexdigest()
 def get(url):
@@ -252,6 +253,61 @@ def add_traits(traits,audit,norm,mapping,crop):
     mix=pd.concat(parts)
     traits['wild_mixed_ratio']=mix.ratio;traits['wild_mixed_assay']=mix.assay
     audit['wild_mixed_ratio']={'species':len(mix),'assays':mix.assay.value_counts().to_dict(),'scope':'wild protocol-adjusted sensitivity not pure AF'}
+    # v100.6 exact missing-roster literature. Keep v100.5 panels immutable.
+    # Never infer a ratio from "very little", mismatched units, or conditional
+    # pod weight. Directly established zero/positive ratios need no invented
+    # numerical denominator.
+    tq=pd.read_csv(QUEUE_EVIDENCE)
+    assert tq.species.is_unique and tq.scope.isin(['strict','low_rep','binary','crop','audit','reuse']).all()
+    assert tq.loc[tq.ratio_exact.notna(),'ratio_exact'].eq(0).all()
+    assert tq.loc[tq.ratio_exact.notna(),'bagged'].eq(0).all()
+    assert tq.loc[tq.scope.eq('crop'),'reference'].gt(0).all()
+    tq['acc']=norm(tq.species).map(mapping)
+    tq['ratio']=tq.ratio_exact.combine_first(tq.bagged/tq.reference.where(tq.reference.gt(0)))
+    tq=tq[tq.acc.notna()].copy()
+    assert not tq.acc.duplicated().any()
+    def sr(scope,col='ratio'):
+        z=tq[tq.scope.isin(scope)&~tq.acc.isin(avoid)]
+        return z.set_index('acc')[col].dropna()
+    newstrict=sr(['strict'])
+    assert newstrict.ge(0).all()
+    new_sfl=sv.combine_first(newstrict)
+    traits['targeted_sfl']=new_sfl
+    paired=pd.concat([pd.DataFrame({'ratio':new_sfl,'assay':'seed_per_flower'}),
+        pd.DataFrame({'ratio':fv[~fv.index.isin(new_sfl.index)],'assay':'fruitset'})])
+    traits['targeted_cross_mixed']=paired.ratio
+    traits['targeted_cross_assay']=paired.assay
+    traits['targeted_cross_positive'],conf=binary_consensus([(new_sfl>0).astype(float),(fv>0).astype(float)])
+    # Direct-observation binary panel, including geographically restricted and
+    # historical observations; never classify the conflicting C. rotundifolia.
+    traits['targeted_binary'],bconf=binary_consensus([
+        traits['targeted_cross_positive'],sr(['binary','low_rep'],'positive'),
+        (traits['prior_cross_seedset']>0).astype(float)])
+    # Broader wild total-output sensitivity (plant vs flower separately labeled).
+    # Existing source protocol priority maintained; potted low-rep and crop
+    # assays enter progressively, not the primary wild AF panel.
+    def join_mix(sources):
+        parts=[];used=set()
+        for label,ss in sources:
+            ss=ss[~ss.index.isin(used|avoid)&ss.ge(0)&np.isfinite(ss)]
+            used.update(ss.index)
+            parts.append(pd.DataFrame({'ratio':ss,'assay':label}))
+        return pd.concat(parts)
+    wilds=[('seed_flower_cross',new_sfl),('fruitset_cross',fv),
+        ('seedset_cross',traits['prior_cross_seedset']),
+        ('seed_flower_open_supp',traits.get('wild_seed_per_flower_supplemented',pd.Series(dtype=float))),
+        ('seed_plant_open_supp',traits.get('wild_seed_per_plant_supplemented',pd.Series(dtype=float))),
+        ('PC_open_mixed',traits['rodger_tur_exclusion_open']),('relative_hand_self',traits['prior_cross_reported_ratio'])]
+    for key,sources in [('targeted_wild_total',wilds),('targeted_lowrep',wilds+[('potted_capsule_open',sr(['low_rep']))]),
+        ('targeted_crop_sensitivity',wilds+[('potted_capsule_open',sr(['low_rep']))]+[
+         ('crop_'+assay, q.set_index('acc').ratio) for assay,q in tq[tq.scope.eq('crop')].groupby('assay')])]:
+        tmp=join_mix(sources)
+        traits[key]=tmp.ratio;traits[key+'_assay']=tmp.assay
+        audit[key]={'species':len(tmp),'assays':tmp.assay.value_counts().to_dict()}
+    audit['v1006_targeted']={'source_rows':int(len(pd.read_csv(QUEUE_EVIDENCE))),'mapped_rows':len(tq),
+        'scope_counts':tq.scope.value_counts().to_dict(),'strict_new_species':int(len(newstrict[~newstrict.index.isin(both.index)])),
+        'cross_conflicts':conf,'binary_conflicts':bconf,'sha256':sha(QUEUE_EVIDENCE.read_bytes()),
+        'records':tq.drop(columns=['acc']).astype(object).where(tq.drop(columns=['acc']).notna(),None).to_dict('records')}
     if crop.exists():
         d=validate_crop(crop.read_bytes())
         d['acc']=norm(d.species).map(mapping)
@@ -271,12 +327,19 @@ def add_traits(traits,audit,norm,mapping,crop):
 
 def self_test():
     q=pd.read_csv(CURATED);mapping=dict(zip(q.species,q.species))
+    mapping.update({k:k for k in pd.read_csv(QUEUE_EVIDENCE).species})
     t,a=add_traits({'af_fs':pd.Series({'Campanula serrata':1.,'Test taxon':.5}),'auto':pd.Series({'Test taxon':1.})},{},lambda x:x,mapping,Path('/nonexistent'))
     assert a['targeted_breeding']['source_fabaceae']==13
     assert 'Campanula serrata' not in t['experimental_exclusion_any'] # conflicting evidence
     assert 'Lotus corniculatus' not in t['experimental_exclusion_any'] # fruit-conditional only
     assert t['wild_seed_per_flower_open']['Cirsium erisithales']>0
     assert t['experimental_exclusion_any']['Test taxon']==1.
+    assert t['targeted_cross_mixed']['Convolvulus arvensis']==0.
+    assert 'Melilotus albus' not in t['targeted_cross_mixed']
+    assert 'Campanula rotundifolia' not in t['targeted_lowrep']
+    assert t['targeted_binary']['Lathyrus latifolius']==1.
+    assert 'Medicago lupulina' not in t['targeted_binary']
+    assert np.isclose(t['targeted_crop_sensitivity']['Melilotus albus'],2.9/70.10)
     header='line,species,article_code,FS_BAG_m,FS_SUP_m,FS_NAT_m,scale,supplement_type'
     rows=[header]+[f'{i},Test taxon,A,0,1,1,flower,BH' for i in range(1,1170)]
     # malformed export where a whole CSV row is wrapped in outer quotes
