@@ -1,0 +1,12 @@
+# v112: after crossing the sea, does evolution on islands refill the functions the sea removed? (written after counts of species and modes, before any endemism result)
+Seen: 57 island regions >1,000 km from a continent, species numbers, share with a dispersal mode (WCVP; no island lists used, so the data differ from v101-v109). v109: sea-dispersed plants gain beyond 1,000 km.
+- Units: WGSRPD level-3 island regions >1,000 km, >=30 native species. Joined: New Zealand N+S+Chatham+Antipodean+Kermadec; Mauritius+Reunion+Rodrigues; Ogasawara+Kazan+Marcus.
+- **Endemic** = native to that unit only ("born there" as a proxy; relicts count too). **Arrival** = native there and elsewhere.
+- Dispersal: the genus's main mode (>=70% of its scored species, Jin et al. 2026). Growth form: WCVP description of each species (tree, shrub, climber, epiphyte, annual, other herb), so evolution within a genus is visible.
+**P1. Sea lineages rarely turn into new species.** Endemic share of native species, sea-dispersed genera against all others; binomial, unit effects, log world size of the genus; errors by genus. Predicted negative.
+**P2. Evolution refills.** Departure of the growth-form mix from the mainland source (total variation, minus the mean of 199 equal-sized random draws from the source) for arrivals alone and for arrivals plus endemics. Refill = the difference is negative. Mean over units, errors by level-2 region. Two-sided: positive means evolution moves the flora further away.
+**P3. Within a genus, island-born species are woodier** than the genus's continental species: difference in the share of trees and shrubs, genus x unit, errors by genus and unit. Predicted positive.
+Holm over the three, .05. Support: >=20 units; >=15 sea genera in >=10 units.
+Secondary, uncorrected: modes separately; endemic species per genus present; P1 for legumes; endemic share along distance and area for sea and other genera; P2 by number of growth forms gained; without Hawaii and New Zealand.
+Reading: P1 supported = the plants best at crossing are the worst at making new species, so the sea and evolution fill islands with different plants. P2 negative = evolution restores continuity; positive = evolution builds something new.
+Limits: endemism is not a dated in-situ origin; mode by genus is the ancestral state at best; sources are the three nearest continental regions; growth-form text is coarse.
