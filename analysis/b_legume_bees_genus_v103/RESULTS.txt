@@ -1,0 +1,19 @@
+# printed table of run 52044403247
+islands {'tropical': 111, 'northern_midlatitude': 92, 'southern_extratropical': 9, 'northern_high_latitude': 3} without large bees {'tropical': 22, 'southern_extratropical': 7, 'northern_midlatitude': 6} without Bombus {'tropical': 105, 'northern_midlatitude': 30, 'southern_extratropical': 9}
+V103
+                                test               region            bee  islands  blocks  genera  comparators  estimate  lower  upper  level  mde80
+                    POSITIVE CONTROL northern_midlatitude       B_bombus       92      29       9          703     0.481 -0.051  1.013  0.950  0.646
+PRIMARY keel legumes v radial genera northern_midlatitude        B_large       92      29      59          703    -0.022 -0.139  0.095  0.975  0.138
+PRIMARY keel legumes v radial genera             tropical        B_large      111      43      91          974     0.086 -0.098  0.271  0.975  0.222
+                              Bombus northern_midlatitude       B_bombus       92      29      59          703    -0.144 -0.358  0.071  0.950  0.293
+                       any large bee northern_midlatitude          B_any       92      29      59          703     0.187 -0.207  0.581  0.950  0.539
+                      strict records northern_midlatitude B_large_strict       92      29      59          703    -0.027 -0.132  0.079  0.950  0.144
+               keel v radial legumes northern_midlatitude        B_large       92      29      59            1    -0.127 -0.608  0.354  0.950  0.658
+              other bilateral genera northern_midlatitude        B_large       92      29     228          703     0.016 -0.057  0.089  0.950  0.100
+                            Xylocopa             tropical     B_xylocopa      111      43      91          974     0.021 -0.155  0.197  0.950  0.244
+                       any large bee             tropical          B_any      111      43      91          974     0.011 -0.450  0.473  0.950  0.640
+                      strict records             tropical B_large_strict      111      43      91          974     0.086 -0.061  0.233  0.950  0.204
+               keel v radial legumes             tropical        B_large      111      43      91           23    -0.068 -0.395  0.258  0.950  0.453
+              other bilateral genera             tropical        B_large      111      43     399          974     0.023 -0.079  0.126  0.950  0.142
+                 control, large bees northern_midlatitude        B_large       92      29       9          703     0.014 -0.429  0.457  0.950  0.538
+                      Xylocopa north northern_midlatitude     B_xylocopa       92      29      59          703     0.055 -0.171  0.282  0.950  0.310
