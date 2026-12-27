@@ -12,21 +12,43 @@ def get(url):
     if len(r.content)>70_000_000:raise ValueError('download too large')
     return r
 def decode(b,url):
+    import re
     members=[]
     if zipfile.is_zipfile(io.BytesIO(b)):
         with zipfile.ZipFile(io.BytesIO(b)) as z:
-            members=[(i.filename,z.read(i)) for i in z.infolist() if i.filename.lower().endswith(('.csv','.tsv','.txt')) and i.file_size<30_000_000]
+            log['attempts'].append({'url':url,'archive_members':[x.filename for x in z.infolist()][:30]})
+            members=[(i.filename,z.read(i)) for i in z.infolist() if i.filename.lower().endswith(('.csv','.tsv','.txt','.xlsx','.xls')) and i.file_size<30_000_000]
     else:members=[(url,b)]
+    aliases={'plant_species':'species','species_name':'species','taxon_name':'species','species_scientific_name':'species','articlecode':'article_code','article':'article_code','study_code':'article_code','supplementation_type':'supplement_type','supplement_type':'supplement_type','experiment_scale':'scale','experimental_scale':'scale'}
+    def norm(x):
+        x.columns=[re.sub(r'[^a-z0-9]+','_',str(c).strip().lower()).strip('_') for c in x.columns]
+        x.rename(columns=aliases,inplace=True)
+        x.rename(columns={c:c[:-5]+'_m' for c in x.columns if c.endswith('_mean')},inplace=True)
+        if len(x)!=1169 and 'line' in x:
+            lines=pd.to_numeric(x.line,errors='coerce')
+            good=lines.between(1,1169)
+            if good.sum()==1169 and set(lines[good])==set(range(1,1170)):x=x[good].copy()
+        return x
     for member,data in members:
-        for encoding in ['utf-8-sig','latin1']:
+        candidates=[]
+        if member.lower().endswith(('.xlsx','.xls')):
             try:
-                x=pd.read_csv(io.BytesIO(data),sep=None,engine='python',encoding=encoding,decimal=',')
-                x.columns=x.columns.str.strip().str.lower().str.replace(' ','_',regex=False)
-                if len(x)!=1169 or not required<=set(x):continue
-                x.to_csv(root/'pollimcrop.csv',index=False)
-                log.update(status='recovered',url=url,member=member,rows=len(x),source_sha256=hashlib.sha256(data).hexdigest(),download_sha256=hashlib.sha256(b).hexdigest(),columns=list(x.columns))
-                return True
-            except (ValueError,UnicodeError,pd.errors.ParserError):pass
+                for name,x in pd.read_excel(io.BytesIO(data),sheet_name=None).items():candidates.append((name,x))
+            except Exception:pass
+        else:
+            for encoding in ['utf-8-sig','latin1']:
+                for sep in [';',',','\t',None]:
+                    try:
+                        x=pd.read_csv(io.BytesIO(data),sep=sep,engine='python',encoding=encoding,dtype=str)
+                        candidates.append((str(sep)+'/'+encoding,x))
+                    except (ValueError,UnicodeError,pd.errors.ParserError):pass
+        for fmt,x in candidates:
+            x=norm(x)
+            if len(x)>1000:log['attempts'].append({'member':member,'format':fmt,'rows':len(x),'columns':list(x.columns)[:70]})
+            if len(x)!=1169 or not required<=set(x) or x.columns.duplicated().any():continue
+            x.to_csv(root/'pollimcrop.csv',index=False)
+            log.update(status='recovered',url=url,member=member,format=fmt,rows=len(x),source_sha256=hashlib.sha256(data).hexdigest(),download_sha256=hashlib.sha256(b).hexdigest(),columns=list(x.columns))
+            return True
     return False
 ok=False
 urls=['https://static-content.springer-cdn.net/esm/art%3A10.1038%2Fs41597-023-02797-6/MediaObjects/41597_2023_2797_MOESM1_ESM.zip','https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10724254/supplementaryFiles']
@@ -51,8 +73,8 @@ if not ok:
         for a in articles[:8]:
             item=get(base+'articles/'+str(a['id'])).json()
             for f in item.get('files',[]):
-                if not f['name'].lower().endswith(('.csv','.tsv','.zip','.txt')):continue
-                url=f['downloadUrl']; b=get(url).content
+                if not f['name'].lower().endswith(('.csv','.tsv','.zip','.txt','.xlsx','.xls')):continue
+                url=f.get('downloadUrl') or f.get('download_url') or ('https://api.figshare.com/v2/file/download/'+str(f['id'])); b=get(url).content
                 md5=f.get('computed_md5') or f.get('supplied_md5')
                 if md5 and hashlib.md5(b).hexdigest()!=md5:raise ValueError('Figshare checksum mismatch')
                 ok=decode(b,url)

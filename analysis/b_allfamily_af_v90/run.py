@@ -585,9 +585,12 @@ def main():
                 ('v90_crop_all_mode_buffer',['rich','dist','disp','assay','af','moderation'],'v90_crop_all'),
                 ('v90_crop_open_buffer',['rich','dist','assay','af','moderation'],'v90_crop_open'),
                 ('v90_crop_open_mode_buffer',['rich','dist','disp','assay','af','moderation'],'v90_crop_open'),
+                ('v90_wild_vector_dispersal',['rich','dist','disp','coarse_disp','assay','af','moderation'],'v90_wild'),
+                ('v90_crop_vector_dispersal',['rich','dist','disp','coarse_disp','assay','af','moderation'],'v90_crop_all'),
                 ('v90_wild_exposure',['rich','dist','disp','assay','af','exposure','moderation'],'v90_wild'),
                 ('v90_crop_exposure',['rich','dist','disp','assay','af','exposure','moderation'],'v90_crop_all')]:
                 x=q.copy();x['self_value']=x[axis] if axis else 0.
+                if 'coarse_disp' in ctrl:x['disp']=x.disp.map({'Autochory':'autochory','Zoochory':'external_vector','Hydrochory':'external_vector','Anemochory':'external_vector'})
                 if 'assay' in ctrl:x['assay_type']=x[axis+'_assay']
                 if axis=='af_seed_v88_sensitivity':x['koch_only']=x.koch_only_v88
                 need=['red','score']+(['nbee'] if ctrl else [])+(['disp'] if 'disp' in ctrl else [])+(['distance'] if 'dist' in ctrl else [])+(['self_value'] if axis else [])
