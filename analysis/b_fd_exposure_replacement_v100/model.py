@@ -101,6 +101,9 @@ def evaluate(d,C,controls,block_scores=None,source_tables=None,bilateral=False,f
                   all(v[0]<v[1] for v in same_ranges.values()) and
                   ('self' not in controls or all(d.loc[g,'self_value'].nunique()>=2 for g in [f,~f])))
     if specific_ok and full_specific:
+        designs['specific_additive']=base+['E','R','FE','FR']
+        designs['specific_E_only']=base+['E','R','FE']
+        designs['specific_R_only']=base+['E','R','FR']
         designs['specific']=base+CORE+SPEC
         if 'self' in controls:designs['specific_two_buffers']=base+CORE+SPEC+['EA']
     else:out['specific_stop']='group_or_overlap_support'
@@ -117,7 +120,7 @@ def evaluate(d,C,controls,block_scores=None,source_tables=None,bilateral=False,f
         except (ValueError,np.linalg.LinAlgError) as e:
             out['models'][name]={'status':'rank_or_df_stop','reason':str(e)};continue
         out['models'][name]={'status':'fit','coefficients':m,'columns':cols}
-        if name not in ['common','specific','common_two_buffers','specific_two_buffers']:continue
+        if name not in ['additive','common','specific_additive','specific','common_two_buffers','specific_two_buffers']:continue
         focus=list(m['0.5'])
         for tag,groups in [('genus',d.genus),('other_family',d.family.where(~f,'__FAB__'))]:
             collected=[]
@@ -151,23 +154,50 @@ def evaluate(d,C,controls,block_scores=None,source_tables=None,bilateral=False,f
                     loo['jackknife_ci95'][k]=[float(b-qv*se),float(b+qv*se)]
             out['models'][name][tag+'_loo']=loo
     # Nested GLS tests at fixed lambda on identical supports (exploratory).
-    for small,big in [('controls','additive'),('additive','common'),('common','specific'),('common','common_two_buffers'),('common_two_buffers','specific_two_buffers')]:
+    comparisons=[('controls','additive'),('exposure','additive'),('replacement','additive'),
+                 ('exposure','common'),('replacement','common'),('additive','common'),
+                 ('additive','specific_additive'),('specific_E_only','specific_additive'),
+                 ('specific_R_only','specific_additive'),('common','specific'),
+                 ('specific_additive','specific'),('common','common_two_buffers'),
+                 ('common_two_buffers','specific_two_buffers'),('specific','specific_two_buffers')]
+    for small,big in comparisons:
         if small not in full_fits or big not in full_fits:continue
         a,fa=full_fits[small];b,fb=full_fits[big];k=len(b)-len(a)
         if k<=0 or fb[2]<=0:continue
         stat=max(0,(fa[2]-fb[2])/k)/(fb[2]/fb[3]);out.setdefault('nested_tests',{})[small+'__'+big]={'F':float(stat),'df':[k,fb[3]],'p_nominal':float(fdist.sf(stat,k,fb[3]))}
-    # Held-genus CV on same folds for all available nested candidate models.
-    errors={k:[] for k in full_fits};valid=0
-    for group in sorted(d.genus.unique()):
+    # Pairwise held-genus comparison: same valid folds for each estimand.
+    # Requiring every optional model to fit a fold unnecessarily discards
+    # valid additive exposure/replacement comparisons.
+    errs={k:{} for k in full_fits};groups=sorted(d.genus.unique())
+    for group in groups:
         train=d.genus.ne(group).to_numpy()
+        for name,(cols,_) in full_fits.items():
+            try:errs[name][group]=float(np.mean((y[~train]-q[cols].to_numpy()[~train]@fit(cols,train)[0])**2))
+            except (ValueError,np.linalg.LinAlgError):continue
+    common=set.intersection(*(set(v) for v in errs.values())) if errs else set()
+    out['held_genus_cv']={'valid':len(common),'total':len(groups),
+        'mean_mse':{k:float(np.mean([v[g] for g in common])) for k,v in errs.items()} if common else {}}
+    pairwise={}
+    for small,big in comparisons:
+        if small not in errs or big not in errs:continue
+        valid=set(errs[small])&set(errs[big]);n=len(valid)
+        if not n:
+            pairwise[small+'__'+big]={'valid':0,'total':len(groups)};continue
+        mse0=float(np.mean([errs[small][g] for g in valid]));mse1=float(np.mean([errs[big][g] for g in valid]))
+        pairwise[small+'__'+big]={'valid':n,'total':len(groups),'reduced_mse':mse0,'full_mse':mse1,
+          'mse_reduction':mse0-mse1,'relative_reduction':(mse0-mse1)/mse0 if mse0>0 else None}
+    out['held_genus_pairwise']=pairwise
+    # Within-family sensitivity: fixed family intercepts, not a prediction model.
+    # All taxa retained; a singleton family contributes no within-family signal.
+    fam=pd.get_dummies(d.family.astype(str),prefix='family',drop_first=True,dtype=float)
+    qq=pd.concat([q,fam],axis=1)
+    b0=[k for k in base if k!='F']+list(fam.columns)
+    out['within_family']={}
+    for name,cols in [('additive',b0+['E','R']),('interaction',b0+CORE)]:
         try:
-            es={name:float(np.mean((y[~train]-q[cols].to_numpy()[~train]@fit(cols,train)[0])**2))
-                for name,(cols,_) in full_fits.items()}
-        except (ValueError,np.linalg.LinAlgError):continue
-        valid+=1
-        for name,e in es.items():errors[name].append(e)
-    out['held_genus_cv']={'valid':valid,'total':int(d.genus.nunique()),
-        'mean_mse':{k:float(np.mean(v)) for k,v in errors.items()} if valid else {}}
+            f0=fit(cols,q0=qq);out['within_family'][name]={'status':'fit','coefficients':effects(f0,cols,levels),
+                'family_levels':int(d.family.nunique()),'df':f0[3]}
+        except (ValueError,np.linalg.LinAlgError) as e:out['within_family'][name]={'status':'rank_or_df_stop','reason':str(e)}
     return out
 
 def self_test():
@@ -182,5 +212,9 @@ def self_test():
     assert abs(a['nonfab_ER']['beta']-.3)<.04 and abs(a['common_EA']['beta']-.1)<.04
     assert evaluate(d.iloc[:10],np.eye(10),['distance'])['status']=='support_stop'
     assert z['held_genus_cv']['valid']>0
+    assert z['nested_tests']['exposure__additive']['p_nominal']<.05
+    assert z['nested_tests']['replacement__additive']['p_nominal']<.05
+    assert z['held_genus_pairwise']['replacement__additive']['valid']>0
+    assert z['within_family']['additive']['status']=='fit'
     print('INTEGRATION_MODEL_TEST_PASS')
 if __name__=='__main__':self_test()

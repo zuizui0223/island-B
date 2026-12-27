@@ -45,6 +45,8 @@ def covariance(plants, pt, par, dep):
 def replay(fd, dest, audit):
     fd=fd.resolve();dest=dest.resolve();audit=audit.resolve()
     dest.mkdir(parents=True,exist_ok=True);audit.mkdir(parents=True,exist_ok=True)
+    from source_retry import install
+    install(os.environ.get('FD_EUPPOLLNET_DIR'),audit/'FD_FETCH_AUDIT.json')
     os.chdir(fd);sys.path.insert(0,str(fd/'scripts'))
     path=Path('scripts/all_family_loss.py');data=path.read_bytes()
     assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==SCRIPT_BLOB

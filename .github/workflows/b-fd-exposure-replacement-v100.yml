@@ -21,17 +21,30 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 statsmodels==0.14.6 pyreadr shapely biopython==1.86 requests pyproj lxml openpyxl pyshp
-      - run: python -m py_compile analysis/b_fd_exposure_replacement_v100/*.py && python analysis/b_fd_exposure_replacement_v100/fd_bridge.py --self-test && python analysis/b_fd_exposure_replacement_v100/model.py
+      - run: python -m py_compile analysis/b_fd_exposure_replacement_v100/*.py && python analysis/b_fd_exposure_replacement_v100/fd_bridge.py --self-test && python analysis/b_fd_exposure_replacement_v100/model.py && python analysis/b_fd_exposure_replacement_v100/source_retry.py
       - uses: actions/checkout@v4
         with:
           repository: zuizui0223/fd
           ref: 919ce4aaea26d0e43d3e09b9fabef1bbb1e23487
           path: fd-source
           persist-credentials: false
+      - name: Fetch original EuPPollNet v1.3.0 tag as alternate source
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          repository: joseblanuza/EuPPollNet
+          ref: v1.3.0
+          path: euppollnet-tag
+          persist-credentials: false
+          sparse-checkout: |
+            Data/3_Final_data/Interaction_data.csv.gz
+            Data/3_Final_data/Metadata.csv
+          sparse-checkout-cone-mode: false
       - name: Replay fd PR179 and extract independent pre-shock replacement
         run: |
           test "$(git hash-object fd-source/scripts/all_family_loss.py)" = 9b3db9ce03adde63ae5463deb7604d2394b81cf9
           if ! which Rscript; then sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends r-base-core; fi
+          export FD_EUPPOLLNET_DIR="$GITHUB_WORKSPACE/euppollnet-tag"
           python -u analysis/b_fd_exposure_replacement_v100/fd_bridge.py --fd fd-source --dest /tmp/b83/fd --audit /tmp/b83/results
       - name: Preserve FD-only aggregate outputs
         uses: actions/upload-artifact@v4
