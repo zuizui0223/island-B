@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -16,8 +17,23 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install -q pandas==2.2.3 requests lxml
-      - name: Acquire and validate pinned sources
+      - name: Recover archived, previously verified originals
+        id: recover
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: v112-inoculation-source-audit
+          run-id: '52104893124'
+          github-token: ${{ github.token }}
+          path: source112
+      - name: Reacquire public originals if archived artifact has expired
+        if: steps.recover.outcome == 'failure'
         run: python analysis/b_rhizobia_inoculation_v112/acquire_msiza.py
+      - name: Verify pinned source checksums before calculation
+        run: |
+          cd source112
+          echo "cc00079e440dfebe0867193d33a94cfdc852fb9d44c74bde616bdcdc9ef43538  msiza2025_xml.xml" | sha256sum -c -
+          echo "b47458d258e545b6750a0484b34d7cdc6debf81084aa3bcd42364551e64b046b  microorganisms-3893257-supplementary.pdf" | sha256sum -c -
       - name: Evaluate matched treatment-level observations
         run: python analysis/b_rhizobia_inoculation_v112/msiza_analysis.py --input source112 --output results112msiza
       - uses: actions/upload-artifact@v4
