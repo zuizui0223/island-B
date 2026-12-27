@@ -126,14 +126,9 @@ def local(q,carrier,fam,sym,tol=.25):
     return out
 def save(output,name,obj):
     (output/(name+'.json')).write_text(json.dumps(obj,indent=2,allow_nan=False)+'\n')
-def kendall_fixed():
-    import pyreadr
-    b=v.pinned('liamkendall','pollimetry','5234bba4373342c907d393e78768e929d98617b8','data/pollimetry_dataset.rdata','51ae9e1467ab033043588166fcfc8d42d49b5462')
-    with __import__('tempfile').TemporaryDirectory() as td:
-        p=Path(td)/'d.rdata';p.write_bytes(b);r=pyreadr.read_r(str(p))
-    candidates=[x for x in r.values() if {'Genus','Species','Family','IT','Sex'}<=set(x.columns)]
-    assert len(candidates)==1,[(k,list(v.columns)) for k,v in r.items()]
-    d=candidates[0].copy()
+def kendall_rows(d):
+    # Separate parser permits regression testing without external downloads.
+    d=d.copy()
     d['name']=[v.exact_name(str(g).strip(),str(s).strip().replace('_',' ')) for g,s in zip(d.Genus,d.Species)]
     d['sex']=d.Sex.astype(str).str.strip().str.casefold()
     d['itd']=pd.to_numeric(d.IT,errors='coerce')
@@ -141,10 +136,55 @@ def kendall_fixed():
     d=d[d.Family.astype(str).str.strip().str.casefold().isin(v.BEE_FAMILIES)&d.itd.between(.1,30)].dropna(subset=['name'])
     panels={};a={}
     for label,allowed in [('worker',{'worker','w','female worker'}),('female_unknown_caste',{'female','f'}),('male',{'male','m'})]:
-        z=d[d.sex.isin(allowed)];v=z.groupby('name').itd.median()
-        panels[label]={k:np.array([np.log2(x)]) for k,x in v.items()}
-        a[label]={'specimens':len(z),'species':len(v)}
-    return panels,{'source':'Kendall et al. 2019 DOI 10.1002/ece3.4835; author repository; measured IT mm only','raw_rows':len(candidates[0]),'raw_sex_labels':raw_labels,'observed_sex_labels':d.sex.value_counts().to_dict(),'identity_fix':'underscore delimiter normalized only','panels':a,'blob':'51ae9e1467ab033043588166fcfc8d42d49b5462'}
+        z=d[d.sex.isin(allowed)];medians=z.groupby('name').itd.median()
+        panels[label]={k:np.array([np.log2(x)]) for k,x in medians.items()}
+        a[label]={'specimens':len(z),'species':len(medians)}
+    return panels,{'raw_sex_labels':raw_labels,'observed_sex_labels':d.sex.value_counts().to_dict(),'panels':a}
+
+def kendall_fixed():
+    b=v.pinned('liamkendall','pollimetry','5234bba4373342c907d393e78768e929d98617b8','data/pollimetry_dataset.rdata','51ae9e1467ab033043588166fcfc8d42d49b5462')
+    with __import__('tempfile').TemporaryDirectory() as td:
+        p=Path(td)/'d.rdata';p.write_bytes(b);r=pyreadr.read_r(str(p))
+    candidates=[x for x in r.values() if {'Genus','Species','Family','IT','Sex'}<=set(x.columns)]
+    assert len(candidates)==1,[(k,list(x.columns)) for k,x in r.items()]
+    panels,a=kendall_rows(candidates[0])
+    assert sum(len(x) for x in panels.values())>0,'no eligible Kendall measured species'
+    return panels,{'source':'Kendall et al. 2019 DOI 10.1002/ece3.4835; author repository; measured IT mm only','raw_rows':len(candidates[0]),'identity_fix':'underscore delimiter normalized only','blob':'51ae9e1467ab033043588166fcfc8d42d49b5462',**a}
+
+def kili_rows(t,s):
+    assert {'SpeciesID','TraitID','PlotID','ObsValue','Unit'}<=set(t)
+    assert {'SpeciesID','SpeciesName','Family','Genus'}<=set(s)
+    assert not s.SpeciesID.duplicated().any()
+    t=t.copy();t['itd']=pd.to_numeric(t.ObsValue,errors='coerce')
+    t=t[norm(t.TraitID).eq('bee_itd')&norm(t.Unit).eq('mm')&t.itd.between(.1,30)].drop_duplicates()
+    raw_good=len(t)
+    t=t.merge(s,on='SpeciesID',how='inner',validate='many_to_one')
+    def nm(row):
+        # Only exact binomial, or an explicit author/year suffix. No local morphotype transfer.
+        name=str(row.SpeciesName).strip().replace('_',' ')
+        m=re.fullmatch(r'([A-Z][a-zA-Z-]+ [a-z][a-zA-Z-]+)(?: \(?[A-Z][^0-9]*[12][0-9]{3}\)?)?',name)
+        if not m:return None
+        return v.exact_name(str(row.Genus).strip(),m[1])
+    t=t[norm(t.Family).isin(v.BEE_FAMILIES)].copy()
+    t['name']=[nm(r) for r in t.itertuples()]
+    t=t.dropna(subset=['name'])
+    n=t.groupby('name').SpeciesID.nunique();t=t[t.name.isin(n[n.eq(1)].index)]
+    med=t.groupby('name').itd.median()
+    return {k:np.array([np.log2(x)]) for k,x in med.items()},{'valid_itd_rows_before_species_join':raw_good,'exact_unambiguous_specimens':len(t),'exact_species':len(med),'plots':int(t.PlotID.nunique()),'sex':'not available; sensitivity only'}
+
+def kili_measured():
+    # Claßen & Steffan-Dewenter, same KiLi project as v75; not independent of KiLi network.
+    files=[('Trait.zip','1dd5488025ced6e6a799592de806aa7ee0f949d6607fcd04bd380033cee4fd1b','Trait.txt'),
+           ('Species.zip','31ad3475f247d265b17e142298d36e3e54750ea0ee908543b12e114db8b5e741','SpeciesData.txt')]
+    tables=[]
+    for name,sha,member in files:
+        b=req('https://zenodo.org/api/records/12804769/files/'+name+'/content').content
+        assert hashlib.sha256(b).hexdigest()==sha,'KiLi archive changed'
+        with zipfile.ZipFile(io.BytesIO(b)) as z:
+            tables.append(pd.read_csv(io.BytesIO(z.read(member)),sep='\t',dtype=str,encoding='utf-8-sig'))
+    out,a=kili_rows(*tables)
+    assert out,'no exact KiLi species'
+    return out,{'source':'10.5281/zenodo.12804769; individual ITD mm; no proboscis or sex inferred','archive_sha256':{n:h for n,h,_ in files},**a}
 
 def ostwald_direct():
     b=req('https://zenodo.org/records/13366989/files/Sup%20Table%204%20Morphological%20Dataset%20Revised.csv?download=1').content
@@ -271,6 +311,11 @@ def main():
         assert len(pr)==1 and np.isclose(pr['Plant one'][1].sum(),1)
         assert not demand(q,{'bee 0':np.array([0.])},{'Plant one':1})[0]
         assert np.allclose(xyz([0],[0]),[[1,0,0]])
+        kd=pd.DataFrame({'Genus':['Apis','Apis','Apis'],'Species':['Apis_mellifera','Apis_mellifera','Apis_sp'],'Family':['Apidae']*3,'IT':[4.,8.,9.],'Sex':['worker','female','worker']})
+        kp,ka=kendall_rows(kd);assert len(kp['worker'])==1 and kp['worker']['apis mellifera'][0]==2. and kp['female_unknown_caste']['apis mellifera'][0]==3.
+        kt=pd.DataFrame({'SpeciesID':['1','2','3'],'TraitID':['bee_itd']*3,'PlotID':['a']*3,'ObsValue':[4.,8.,2.],'Unit':['mm']*3})
+        ks=pd.DataFrame({'SpeciesID':['1','2','3'],'SpeciesName':['Apis mellifera','Apis mellifera','Apis cerana'],'Genus':['Apis']*3,'Family':['Apidae']*3})
+        ki,ka=kili_rows(kt,ks);assert set(ki)=={'apis cerana'} and ki['apis cerana'][0]==1.
         print('V98_SELF_TEST_PASS');return
     a.output.mkdir(parents=True,exist_ok=True);v.retry_urlopen()
     n=pyreadr.read_r(str(a.wcvp/'wcvp_names.rda'));mapping=tax.registry(n[next(iter(n))]);del n
@@ -283,11 +328,13 @@ def main():
     v.kendall=kendall_fixed
     ec,ke,ea,ka,oa=v.new_sources(a.output)
     ost,osau=v.safe_source(ostwald_direct);v.log('V98_OSTWALD_DIRECT',osau)
+    kili,kiau=v.safe_source(kili_measured);v.log('V98_KILI_DIRECT',kiau)
     bb,ba=v.safe_source(v.bbtd);br,bra=v.safe_source(v.borges)
     ew={**ec.get('female',{}),**ec.get('worker',{})};em=ec.get('male',{});kw=ke.get('worker',{});kf=ke.get('female_unknown_caste',{})
     primary={**kw,**{k:x[:1] for k,x in ew.items()},**bb}
     traits={'size_measured':primary,'size_female_caste_unknown_sensitivity':{**kf,**br,**primary},'joint_measured':ew,'joint_male_sensitivity':{**em,**ew},'size_Ostwald_Kendall_female_sensitivity':{**ost.get('size',{}),**kf,**br,**primary},'joint_Ostwald_female_sensitivity':{**ost.get('joint',{}),**ew}}
-    source_audit={'symmetry':sa,'bbtd':ba,'borges':bra,'ecuador':ea,'kendall':ka,'ostwald_direct':osau,'networks':{}}
+    traits['size_KiLi_exact_unknown_sex_sensitivity']={**kili,**traits['size_Ostwald_Kendall_female_sensitivity']}
+    source_audit={'kili':kiau,'symmetry':sa,'bbtd':ba,'borges':bra,'ecuador':ea,'kendall':ka,'ostwald_direct':osau,'networks':{}}
     raw={}
     for name,fn in [('WOL',wol),('Atlantic',atlantic)]:
         try:
@@ -333,12 +380,18 @@ def main():
                             row=dict(source=label,external_100km=external,mode=mode,overlap=overlap,uncertain=uncertain,mincov=cov,tolerance=tol,remove_Bombus=remove,controls=ctrl,endpoint=ep,**rr)
                             panels.append(row);v.log('V98_PANEL',row)
                         save(a.output,'V98_PROFILE',profile_audit);save(a.output,'V98_PANELS',panels)
-    save(a.output,'V98_SUPPLY_COVERAGE',v.coverage(supply,traits))
+    coverage=v.coverage(supply,traits)
+    for row in coverage:
+        if row.get('region')=='tropical':v.log('V98_TROPICAL_COVERAGE',row)
+    save(a.output,'V98_SUPPLY_COVERAGE',coverage)
     run_island(traits)
     # Optional FD additions only after tropical analyses have persisted. Never use European visitor demand for tropical profiles.
     try:
         f=v.profile(a.fd);s0=f['size'][0];j0=f['joint'][0]
         extra={'size_measured_plus_FD':{**primary,**s0},'size_extended_female_plus_FD':{**ost.get('size',{}),**kf,**br,**primary,**s0},'joint_measured_plus_FD':{**ew,**j0},'joint_extended_female_plus_FD':{**ost.get('joint',{}),**ew,**j0},'joint_plus_FD_male_sensitivity':{**em,**ew,**j0}}
+        extra['size_KiLi_exact_unknown_sex_plus_FD']={**kili,**extra['size_extended_female_plus_FD']}
+        for row in v.coverage(supply,extra):
+            if row.get('region')=='tropical':v.log('V98_TROPICAL_COVERAGE_FD',row)
         run_local(extra);run_island(extra)
         source_audit['FD']={'status':'verified','size_species':len(s0),'joint_species':len(j0)}
     except Exception as e:source_audit['FD']={'status':'blocked','error':repr(e)[:500]}
