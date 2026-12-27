@@ -1,0 +1,11 @@
+test,units,cells,studies,estimate,lower,upper,island_mean,mainland_mean,note
+"P1 island minus mainland, same genus",80,502,287,0.1196,-0.0521,0.2913,0.6023,0.4026,
+P2 x bilateral,76,484,276,-0.4463,-0.8089,-0.0838,0.5999,0.4057,
+bilateral genera only,34,214,113,-0.1159,-0.3912,0.1595,0.6596,0.7095,
+radial genera only,42,270,167,0.288,0.0843,0.4916,0.5357,0.2062,
+supplemental pollen only,39,265,138,0.0482,-0.1093,0.2057,0.3843,0.3026,
+islands >200 km,35,210,130,0.0711,-0.2646,0.4067,0.8761,0.4502,
+without New Zealand,75,474,273,0.0985,-0.0854,0.2824,0.5821,0.404,
+same species,31,119,62,-0.0417,-0.3895,0.3061,0.5519,0.4968,
+species without autonomous selfing,4,24,11,,,,,,support fails 
+species with autonomous selfing,6,39,18,,,,,,support fails 
