@@ -1,0 +1,11 @@
+test,genera,units,species,estimate,lower,upper,p,note
+P1 sea v others,39.0,29,457.0,-0.4624,-1.2224,0.2977,0.2331,13% v 39% endemic
+"P2 departure, with endemics minus arrivals only",,26,,1.2898,-1.6154,4.195,0.355,24.3 to 25.6 points
+"P3 woody share, island-born minus continental congeners",596.0,34,4173.0,3.0292,1.232,4.8265,0.0016,57% to 60% woody
+Anemochory v others,209.0,33,1958.0,-0.1943,-0.6976,0.3089,0.4491,42% v 37% endemic
+Zoochory v others,531.0,34,5973.0,0.5333,0.1316,0.935,0.0093,40% v 33% endemic
+Autochory v others,147.0,32,930.0,-0.788,-1.3627,-0.2132,0.0072,24% v 39% endemic
+P1 legumes,1.0,12,22.0,,,,,support fails
+P1 without HI and NZ,39.0,27,420.0,-0.7443,-1.421,-0.0676,0.0311,6% v 29% endemic
+P2 without HI and NZ,,24,,0.6225,-1.3552,2.6001,0.5028,
+P3 in mostly herbaceous genera,271.0,31,1902.0,5.5792,2.8234,8.3351,0.0003,6% to 12% woody

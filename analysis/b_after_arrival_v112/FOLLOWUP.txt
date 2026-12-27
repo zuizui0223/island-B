@@ -1,0 +1,9 @@
+                                                     test  genera  units  species  estimate  lower  upper     p              note
+                                   P1 without Pritchardia      38     29      426    -0.870 -1.554 -0.186 0.013  7% v 39% endemic
+                                       P1 without Sophora      38     28      427    -0.583 -1.464  0.297 0.194 11% v 39% endemic
+                                          P1 without both      37     28      396    -1.169 -1.862 -0.477 0.001  5% v 39% endemic
+      P3b island-born minus arrivals, same genus and unit     389     33     5159     2.468 -0.995  5.931 0.156        56% to 58%
+              P3c against congeners in the source regions     495     33     3341     3.773  1.165  6.380 0.006        54% to 58%
+                                     P3 without HI and NZ     465     32     2620     2.574  0.511  4.637 0.016                  
+                  P3 genera with both forms on continents     213     31     1351     8.724  4.178 13.269 0.000        56% to 64%
+P3 in mostly woody genera (mirror of the herbaceous test)     325     31     2271     1.212 -0.637  3.060 0.191        94% to 95%
