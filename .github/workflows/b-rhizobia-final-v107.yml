@@ -1,0 +1,62 @@
+name: B v107 final frozen underground partner test
+on:
+  push:
+    branches: [analysis/b-legume-isolation-v58]
+    paths: ['analysis/b_partner_neighbourhood_v107/frozen_manifest.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q numpy pandas scipy statsmodels pyreadr shapely geopandas pyogrio openpyxl patsy requests dendropy
+      - name: Validate committed data and code before accessing floras
+        run: |
+          p=analysis/b_partner_neighbourhood_v107
+          git ls-files --error-unmatch "$p/frozen_hosts.csv" "$p/frozen_union.csv" "$p/frozen_manifest.json"
+          python -m py_compile "$p/test_frozen.py" "$p/decision.py"
+          python "$p/test_frozen.py" --self-test
+          python -c "import hashlib,json,pathlib; p=pathlib.Path('$p'); j=json.loads((p/'frozen_manifest.json').read_text()); assert j['collection_complete'] and j['collection_run_id']; assert all(hashlib.sha256((p/f).read_bytes()).hexdigest()==j[k] for f,k in [('frozen_hosts.csv','hosts_sha256'),('frozen_union.csv','union_sha256')]); assert hashlib.sha256(pathlib.Path('analysis/b_partner_neighbourhood_v105/rhizobia_by_genus.csv').read_bytes()).hexdigest()==j['review_sha256']"
+      - name: Rebuild v106 GBIF and GIFT floras from pinned inputs and evaluate final tests
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/w/glonaf" results107
+          cd "$RUNNER_TEMP/w"
+          R=https://raw.githubusercontent.com/zuizui0223/island/bdf7e2e4dd188463d5c90d32d863edcdc9c3154e
+          curl -fsSL "$R/data/v2/staging/gbif/collected/island_species_occurrences.csv.gz" | gunzip > occ.csv
+          curl -fsSL "$R/results/geography_20260924/corrected_geography_covariates.csv" -o cov.csv
+          curl -fsSL "$R/results/floral_space_20261106/direct/island_metrics.csv" -o met.csv
+          curl -fsSL "$R/data/v2/external/traits/wang_2023_symmetry/wang_2023_species_symmetry_snapshot.csv.gz" | gunzip > wang.csv
+          curl -fsSL "$R/data/v2/staging/traits/direct_llm_pilot/20260807_wfo_round2_context_gated_integrated/resolved_direct_species_trait.csv.gz" | gunzip > tr.csv
+          curl -fsSL "https://raw.githubusercontent.com/kydahl/biodiv-hotspots/1f9a7a003483a534d3f9dd23131e6f71da3114b8/data/raw/Trait_data_TRY_Diaz_2022/Dataset/Species_mean_traits.xlsx" -o diaz.xlsx
+          echo "bd43ffb1543fe2a3d282e4b7c6b0daa8241dae56d7ea3330671f2c26656d557d  diaz.xlsx" | sha256sum -c -
+          for x in "matildabrown/rWCVPdata c0c0be70f7b27afcf59a253d0a374e102bee293d" "tdwg/wgsrpd 52da7828aba9d461dd133c27b3bd7a4407161f54"; do
+            set -- $x; d=$(basename "$1"); git init -q "$d"; git -C "$d" fetch -q --depth 1 "https://github.com/$1" "$2"; git -C "$d" checkout -q FETCH_HEAD
+          done
+          curl -fsSL "https://raw.githubusercontent.com/jinlu01/Seed_dispersal_mode/1735259680abfdc6dfe71959ab77dfb85949ffe1/SeedData.csv" -o jin.csv
+          curl -fsSL "https://raw.githubusercontent.com/lmcai/Papilionoideae_phylogenomics/1831a831e71a1e52fd4744ec0cdc36dc039ec13a/3_Timetree/treePL_matK/legume_matK.BEAST_treePL.tre" -o leg.tre
+          sha256sum occ.csv cov.csv met.csv wang.csv tr.csv diaz.xlsx jin.csv leg.tre > "$GITHUB_WORKSPACE/results107/INPUT_SHA256"
+          A="$GITHUB_WORKSPACE/analysis"
+          P="$A/b_partner_neighbourhood_v107"
+          O="$GITHUB_WORKSPACE/results107"
+          python -W ignore "$A/b_legume_nodulation_v59/native.py" --wcvp rWCVPdata --wgsrpd wgsrpd --occurrence occ.csv --islands met.csv --pickle n.pkl --status s.csv > /dev/null
+          python -W ignore "$A/b_partner_neighbourhood_v106/gift_build.py" n.pkl met.csv cov.csv diaz.xlsx rWCVPdata wgsrpd/geojson/level3.geojson wang.csv jin.csv "$A/b_legume_nodulation_v59/run.py" "$A/b_legume_native_introduced_v62/run.py" v101.pkl gift "$PWD/g"
+          python -W ignore "$P/test_frozen.py" n.pkl v101.pkl diaz.xlsx wang.csv tr.csv rWCVPdata wgsrpd/geojson/level3.geojson leg.tre "$O/GBIF.csv" "$A/b_legume_nodulation_v59/run.py" GBIF "$P/frozen_hosts.csv" "$P/frozen_union.csv" "$P/frozen_manifest.json"
+          python -W ignore "$P/test_frozen.py" g_nat.pkl g_m.pkl diaz.xlsx wang.csv g_tr.csv rWCVPdata wgsrpd/geojson/level3.geojson leg.tre "$O/GIFT.csv" "$A/b_legume_nodulation_v59/run.py" GIFT "$P/frozen_hosts.csv" "$P/frozen_union.csv" "$P/frozen_manifest.json"
+          python "$P/decision.py" "$O/GBIF.json" "$O/GIFT.json" "$O/DECISION.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v107-final-neighbour-results
+          path: results107/
+          if-no-files-found: warn

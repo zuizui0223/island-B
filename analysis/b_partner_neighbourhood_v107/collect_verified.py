@@ -89,23 +89,28 @@ def main(a):
     print('V107 targets',len(ts),'query names',len(qs),flush=True)
     records=[];queries=[];counts=collections.Counter();seen=set()
     with requests.Session() as s:
-        for q in qs:
-            term=f'"{q}"[All Fields] AND {ORG}'
-            e=get(s,'esearch.fcgi',term=term,retmax=0,usehistory='y')['esearchresult']
-            count=int(e['count']);unique=0;admitted=0
-            # Retain a full-query audit and never assume the 4,000 record cap exhausts the source.
+        # Boolean union of exactly the same per-name searches, in small batches.
+        # Direct term pagination avoids the history-server query-key 0-hit failure.
+        for b0 in range(0,len(qs),10):
+            names=qs[b0:b0+10];q='|'.join(names)
+            term='('+' OR '.join(f'"{name}"[All Fields]' for name in names)+') AND '+ORG
+            first=get(s,'esearch.fcgi',term=term,retstart=0,retmax=1000)['esearchresult']
+            count=int(first['count']);unique=0;admitted=0;query_seen=set()
             for start in range(0,count,1000):
-                z=get(s,'esearch.fcgi',term=f"#{e['querykey']}",WebEnv=e['webenv'],retstart=start,retmax=1000)['esearchresult']
+                z=first if start==0 else get(s,'esearch.fcgi',term=term,retstart=start,retmax=1000)['esearchresult']
                 ids=z.get('idlist',[])
-                if len(ids)!=min(1000,count-start):raise ValueError(f'incomplete result page {q} {start}: {len(ids)} / {count}')
+                if int(z['count'])!=count or len(ids)!=min(1000,count-start) or query_seen.intersection(ids) or len(set(ids))!=len(ids):
+                    raise ValueError(f'incomplete or changed result page {q} {start}: {len(ids)} / {count}')
+                query_seen.update(ids)
                 ids=[i for i in ids if i not in seen];seen.update(ids);unique+=len(ids)
-                for a0 in range(0,len(ids),200):
-                    batch=ids[a0:a0+200];d=get(s,'esummary.fcgi',id=','.join(batch)).get('result',{})
+                for a0 in range(0,len(ids),300):
+                    batch=ids[a0:a0+300];d=get(s,'esummary.fcgi',id=','.join(batch)).get('result',{})
                     if set(d.get('uids',[]))!=set(batch):raise ValueError('incomplete ESummary batch')
                     for uid in batch:
                         row,status=extract(d[uid],M,aliases,accepted,ts);counts[status]+=1
                         if row is not None:
                             row['uid']=uid;records.append(row);admitted+=1
+            assert len(query_seen)==count
             queries.append(dict(query=q,records=count,new_records=unique,admitted=admitted))
             print('V107_QUERY',q,count,unique,admitted,flush=True)
             pd.DataFrame(queries).to_csv(out/'queries.csv',index=False)
