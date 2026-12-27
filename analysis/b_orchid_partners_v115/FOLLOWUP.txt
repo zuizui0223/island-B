@@ -1,0 +1,10 @@
+light far: {'Cyrtandra': '218/228', 'Dracophyllum': '42/42', 'Lobelia': '29/34', 'Ophiorrhiza': '17/24', 'Crassula': '7/17', 'Wahlenbergia': '11/16'}
+orchid far: {'Dendrobium': '45/200', 'Bulbophyllum': '38/159', 'Liparis': '10/67', 'Calanthe': '9/65', 'Crepidium': '19/62', 'Phreatia': '18/60'}
+   P2 without Cyrtandra 17 41 -0.080 -0.835  0.675 0.836 orchid 52>29%, light 50>51%
+P2 without Gesneriaceae 17 41 -0.079 -0.844  0.686 0.840 orchid 52>29%, light 49>51%
+   P3 without Cyrtandra 20 39 -0.477 -1.136  0.182 0.156   light 50>46%, fern 19>19%
+         P1 without NWC 24 39 -0.652 -1.258 -0.046 0.035  orchid 52>28%, fern 19>17%
+         P1 without HAW 23 40 -0.481 -1.136  0.175 0.151  orchid 52>27%, fern 19>15%
+         P1 without FIJ 23 40 -0.472 -1.226  0.281 0.219  orchid 52>28%, fern 19>18%
+          P1 without NZ 23 40 -0.406 -1.099  0.288 0.251  orchid 52>24%, fern 19>16%
+         P1 without SOL 23 40 -0.399 -1.103  0.304 0.266  orchid 52>32%, fern 19>19%

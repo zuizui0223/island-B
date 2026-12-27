@@ -1,0 +1,24 @@
+PRIMARY Holm {'P1 orchid v fern': np.float64(0.2604), 'P2 orchid v light': np.float64(0.1549), 'P3 light v fern': np.float64(0.3286)}
+                      test  genera_a  genera_b  far  near    est  lower  upper     p                raw_near_to_far
+          P1 orchid v fern       313       170   24    40 -0.508 -1.166  0.150 0.130     orchid 52>28%, fern 19>17%
+         P2 orchid v light       313       121   21    41 -1.215 -2.438  0.009 0.052    orchid 52>28%, light 54>70%
+           P3 light v fern       121       170   23    39  0.547 -0.550  1.644 0.329      light 55>66%, fern 19>18%
+           P1 without area       313       170   24    40 -0.800 -1.399 -0.200 0.009     orchid 52>28%, fern 19>17%
+           P1 log distance       313       170   24    40  0.038 -0.904  0.981 0.937     orchid 52>28%, fern 19>17%
+                P1 tropics       260       165   17    26 -0.422 -1.206  0.362 0.292     orchid 55>24%, fern 20>16%
+               P1 no HI NZ       311       170   22    40 -0.384 -1.080  0.311 0.278     orchid 52>24%, fern 19>13%
+           P2 without area       313       121   21    41 -1.004 -1.994 -0.014 0.047    orchid 52>28%, light 54>70%
+           P2 log distance       313       121   21    41 -0.128 -0.930  0.673 0.754    orchid 52>28%, light 54>70%
+                P2 tropics       260        89   17    26 -1.662 -3.250 -0.073 0.040    orchid 55>24%, light 63>74%
+               P2 no HI NZ       311       120   19    41 -1.556 -3.174  0.061 0.059    orchid 52>24%, light 54>57%
+           P3 without area       121       170   23    39  0.483 -0.366  1.331 0.265      light 55>66%, fern 19>18%
+           P3 log distance       121       170   23    39  0.246 -0.601  1.093 0.569      light 55>66%, fern 19>18%
+                P3 tropics        89       165   16    24  1.175 -0.093  2.443 0.069      light 63>75%, fern 20>16%
+               P3 no HI NZ       120       170   21    39  0.907 -0.387  2.202 0.169      light 55>52%, fern 19>14%
+             P2 seed <0.02       308        39   18    37 -2.487 -3.942 -1.031 0.001    orchid 52>28%, light 74>78%
+             P3 seed <0.02        39       169   19    35  1.059 -0.390  2.508 0.152      light 75>84%, fern 19>18%
+orchids: epiphyte v ground       156       133   15    31 -0.524 -1.173  0.125 0.113 epiphyte 58>25%, ground 39>33%
+orchid species with selfing known 142 on islands {'sum': {0.0: 17, 1.0: 98}, 'size': {0.0: 25, 1.0: 117}}
+on far units, among island species {'sum': {0.0: 7, 1.0: 30}, 'size': {0.0: 17, 1.0: 98}}
+on any island selfing log odds 0.98 [-0.03, 1.98] p 0.057
+on a far island | island selfing log odds -0.46 [-1.52, 0.59] p 0.389
