@@ -1,0 +1,18 @@
+species,doi,table,endpoint,bagged,open,supplemented,n_bagged,n_open,n_supplemented,context
+Campanula serrata,10.1093/aobpla/ply068,1,seed_per_flower,0,76,70.83,10,8,6,wild_meadow
+Cirsium erisithales,10.1093/aobpla/ply068,1,seed_per_flower,12.2,47.88,41.75,5,8,8,wild_meadow
+Dianthus carthusianorum,10.1093/aobpla/ply068,1,seed_per_plant,14.83,12.75,37.5,6,8,8,wild_meadow
+Helianthemum nummularium,10.1093/aobpla/ply068,1,seed_per_plant,4.1,16.5,13.5,10,10,10,wild_meadow
+Hypericum perforatum,10.1093/aobpla/ply068,1,seed_per_plant,24.62,228.33,153.5,8,6,10,wild_meadow
+Lotus corniculatus,10.1093/aobpla/ply068,1,seed_per_fruit,0,14.9,2.67,9,10,6,wild_meadow
+Scabiosa columbaria,10.1093/aobpla/ply068,1,seed_per_flower,41.67,56,45.44,9,10,9,wild_meadow
+Sonchus arvensis,10.1093/aobpla/ply068,1,seed_per_plant,16.4,110.4,68.5,10,10,10,wild_meadow
+Trollius europaeus,10.1093/aobpla/ply068,1,seed_per_flower,0,82.38,165,8,8,3,wild_meadow
+Anthriscus sylvestris,10.1002/ece3.6884,3,seed_per_flower,9.69,52.9,37.4,10,12,12,wild_arctic
+Dactylorhiza maculata,10.1002/ece3.6884,3,seed_per_flower,0,107,235,6,4,4,wild_arctic
+Dianthus superbus,10.1002/ece3.6884,3,seed_per_flower,1.93,26.6,17.7,18,18,19,wild_arctic
+Geranium sylvaticum,10.1002/ece3.6884,3,seed_per_flower,0,.541,.273,12,11,10,wild_arctic
+Menyanthes trifoliata,10.1002/ece3.6884,3,seed_per_flower,.73,3.70,3.98,11,9,10,wild_arctic
+Ranunculus acris,10.1002/ece3.6884,3,seed_per_flower,.414,14.0,11.2,12,12,12,wild_arctic
+Silene suecica,10.1002/ece3.6884,3,seed_per_flower,3.22,34.2,36,10,12,12,wild_arctic
+Vaccinium vitis-idaea,10.1002/ece3.6884,3,seed_per_flower,0,.654,1.19,12,10,10,wild_arctic

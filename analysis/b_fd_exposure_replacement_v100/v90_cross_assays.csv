@@ -1,0 +1,22 @@
+species,doi,endpoint,bagged,reference,protocol,apomixis_flag,context
+Campanula patula,10.1111/plb.13049,seed_per_flower,1.5,209.17,hand_outcross,0,wild
+Hypericum maculatum,10.1111/plb.13049,seed_per_flower,2.22,237,hand_outcross,0,wild
+Lysimachia vulgaris,10.1111/plb.13049,seed_per_flower,2.92,38.5,hand_outcross,0,wild
+Potentilla erecta,10.1111/plb.13049,seed_per_flower,.08,6.75,hand_outcross,0,wild
+Ranunculus acris,10.1111/plb.13049,seed_per_flower,.64,17.55,hand_outcross,1,wild
+Trifolium pratense,10.1111/plb.13049,seed_per_flower,.1,.82,hand_outcross,0,wild
+Veronica chamaedrys,10.1111/plb.13049,seed_per_flower,0,10.46,hand_outcross,0,wild
+Ajuga reptans,10.1111/plb.13049,seed_per_flower,0,3.5,hand_outcross,0,wild
+Glechoma hederacea,10.1111/plb.13049,seed_per_flower,0,3.17,hand_outcross,0,wild
+Lychnis flos-cuculi,10.1111/plb.13049,seed_per_flower,2.08,99.46,hand_outcross,0,wild
+Stellaria graminea,10.1111/plb.13049,seed_per_flower,0,3.3,hand_outcross,0,wild
+Filipendula ulmaria,10.1111/plb.13049,seed_per_flower,3.64,5,hand_outcross,0,wild
+Trifolium repens,10.1111/plb.13049,seed_per_flower,2.4,1.2,hand_outcross,0,wild
+Prunella vulgaris,10.1111/plb.13049,seed_per_flower,1.44,3.56,hand_outcross,0,wild
+Ranunculus repens,10.1111/plb.13049,seed_per_flower,4,23.58,hand_outcross,0,wild
+Geranium pratense,10.1016/j.pld.2021.04.001,seed_per_flower,0,1,hand_outcross,0,reported_zero_ratio
+Geranium pratense,10.1016/j.pld.2021.04.001,fruitset,0,1,hand_outcross,0,reported_zero_ratio
+Medicago sativa,10.1002/ece3.4256,seedset,4.1,56.2,hand_outcross,0,natural_population
+Medicago sativa,10.1002/ece3.4256,seedset,4.9,67.1,hand_outcross,0,managed_population
+Knautia arvensis,10.1016/S0006-3207(02)00090-3,seedset,2.8,53,hand_outcross,0,approximate_reference
+Centaurium erythraea,10.1093/aob/mcr032,reported_ratio,.55,1,hand_self,0,reported_ratio
