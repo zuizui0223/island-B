@@ -1,0 +1,58 @@
+{
+  "records": 9431,
+  "species": 1254,
+  "atolls": 125,
+  "status_counts": {
+    "I": 4771,
+    "N": 4597,
+    "U": 63
+  },
+  "matched_fabaceae_species": 114,
+  "source_references": 109,
+  "exact_v110_overlapping_atoll_names": [
+    "Ant",
+    "Arno",
+    "Bikini",
+    "Caroline",
+    "Chesterfield",
+    "Eniwetok",
+    "French_Frigate_Shoals",
+    "Jaluit",
+    "Johnston",
+    "Kapingamarangi",
+    "Kwajalein",
+    "Lukunor",
+    "Maria",
+    "Morane",
+    "Nui",
+    "Pearl_and_Hermes",
+    "Puluwat",
+    "Rongelap",
+    "Sapwuahfik",
+    "Satawan",
+    "Suwarrow",
+    "Tetiaroa"
+  ],
+  "panels": {
+    "all_origins_all_atolls": {
+      "atolls": 125,
+      "nod_supported_genera": 30,
+      "eligible_genera": 11,
+      "max_possible_pairs": 55
+    },
+    "native_all_atolls": {
+      "atolls": 125,
+      "nod_supported_genera": 16,
+      "eligible_genera": 5,
+      "max_possible_pairs": 10
+    },
+    "native_exclude_exact_v110": {
+      "atolls": 103,
+      "nod_supported_genera": 16,
+      "eligible_genera": 5,
+      "max_possible_pairs": 10
+    }
+  },
+  "status": "support_stop",
+  "association_tested": false
+}
