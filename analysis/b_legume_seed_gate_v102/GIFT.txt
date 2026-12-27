@@ -1,0 +1,30 @@
+# printed table of run 52043348981 (GIFT part)
+                      panel  model  trait  islands  genera  estimate  lower  upper     p  mde80
+      GIFT PRIMARY >1000 km single   seed      152      57     0.603  0.058  1.148 0.031  0.757
+              GIFT >1000 km single    sea      152      57     0.263 -0.029  0.555 0.076  0.406
+              GIFT >1000 km single height      152      57    -0.032 -0.561  0.497 0.904  0.735
+              GIFT >1000 km single    nod      152      57     0.136 -0.215  0.486 0.439  0.487
+              GIFT >1000 km single   uniq      152      57     0.343  0.019  0.667 0.039  0.450
+              GIFT >1000 km  joint    sea      152      57     0.150 -0.086  0.387 0.207  0.329
+              GIFT >1000 km  joint   seed      152      57     1.052  0.402  1.702 0.002  0.903
+              GIFT >1000 km  joint height      152      57    -0.811 -1.409 -0.212 0.009  0.831
+              GIFT >1000 km  joint    nod      152      57    -0.007 -0.455  0.441 0.974  0.623
+              GIFT >1000 km  joint   uniq      152      57    -0.108 -0.410  0.193 0.473  0.419
+               GIFT >500 km single   seed      152      57     0.013 -0.448  0.474 0.955  0.640
+               GIFT >750 km single   seed      152      57     0.278 -0.131  0.687 0.177  0.568
+              GIFT >1500 km single   seed      152      57     1.079  0.517  1.641 0.000  0.781
+              GIFT >2000 km single   seed      152      57     1.167  0.626  1.708 0.000  0.752
+GIFT, no v101 twin (58 far) single   seed       79      24     0.336 -0.109  0.781 0.132  0.603
+  GIFT, no Pacific (28 far) single   seed       59      45     0.723  0.025  1.422 0.043  0.927
+GIFT, Pacific only (70 far) single   seed       93      37     0.248 -0.267  0.763 0.331  0.701
+  GIFT naturalized >1000 km single   seed      152      48     0.196 -0.231  0.624 0.360  0.594
+  GIFT naturalized >1000 km  joint    sea      152      48     0.228 -0.176  0.632 0.261  0.561
+  GIFT naturalized >1000 km  joint   seed      152      48    -0.134 -0.622  0.354 0.582  0.678
+  GIFT naturalized >1000 km  joint height      152      48     0.663  0.122  1.203 0.017  0.751
+  GIFT naturalized >1000 km  joint    nod      152      48     0.399  0.066  0.731 0.020  0.462
+  GIFT naturalized >1000 km  joint   uniq      152      48     0.013 -0.235  0.262 0.915  0.345
+deviance above best, by cut {100: 195.9, 200: 189.1, 300: 209.9, 400: 208.5, 500: 208.4, 650: 209.9, 800: 175.8, 1000: 101.3, 1250: 0.0, 1500: 56.2, 1750: 45.2, 2000: 52.8, 2500: 54.5, 3000: 136.9}
+not sea heavy  28.5      16.2        4.1    0.9      14
+        light  37.6      30.5       14.9    4.7      26
+sea     heavy  53.4      21.5       19.5   36.0      14
+        light  51.9      23.6       28.4   33.1       3
