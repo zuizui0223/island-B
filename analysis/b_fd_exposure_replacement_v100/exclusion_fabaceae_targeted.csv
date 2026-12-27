@@ -1,0 +1,18 @@
+species,family,doi,table,endpoint,bagged,hand_self,hand_outcross,n_bagged,n_hand_self,n_hand_outcross,context
+Crotalaria pallida,Fabaceae,10.1093/aobpla/plab038,4,seed_per_flower,18.8,20.6,1.2,5,5,5,island_naturalized
+Dendrolobium umbellatum,Fabaceae,10.1093/aobpla/plab038,4,seed_per_flower,2.6,3,.6,5,5,5,island_indigenous
+Leucaena leucocephala,Fabaceae,10.1093/aobpla/plab038,4,seed_per_flower,11.4,13.6,.8,5,5,5,island_naturalized
+Mimosa diplotricha,Fabaceae,10.1093/aobpla/plab038,4,seed_per_flower,.4,7.6,0,5,5,5,island_invasive
+Mimosa pudica,Fabaceae,10.1093/aobpla/plab038,4,seed_per_flower,0,11.2,0,5,5,5,island_invasive
+Senna alata,Fabaceae,10.1093/aobpla/plab038,4,seed_per_flower,6.2,5.6,6,5,5,5,island_naturalized
+Vigna marina,Fabaceae,10.1093/aobpla/plab038,4,seed_per_flower,4,4.6,3.8,5,5,5,island_indigenous
+Hibiscus tiliaceus,Malvaceae,10.1093/aobpla/plab038,4,seed_per_flower,52.2,53,47.8,5,5,5,island_indigenous
+Sida acuta,Malvaceae,10.1093/aobpla/plab038,4,seed_per_flower,24.4,51.2,52.6,5,5,5,island_invasive
+Sida rhombifolia,Malvaceae,10.1093/aobpla/plab038,4,seed_per_flower,6.8,3,1.4,5,5,5,island_naturalized
+Thespesia populnea,Malvaceae,10.1093/aobpla/plab038,4,seed_per_flower,5.8,14.2,11.2,5,5,5,island_indigenous
+Astragalus americanus,Fabaceae,10.1111/j.1365-2435.2005.00961.x,2,seed_ovule_per_flower,0,.009,,20,20,,wild_montane
+Astragalus striatus,Fabaceae,10.1111/j.1365-2435.2005.00961.x,2,seed_ovule_per_flower,.003,.008,,20,20,,wild_montane
+Hedysarum boreale,Fabaceae,10.1111/j.1365-2435.2005.00961.x,2,seed_ovule_per_flower,.003,.015,,20,20,,wild_montane
+Hedysarum sulphurescens,Fabaceae,10.1111/j.1365-2435.2005.00961.x,2,seed_ovule_per_flower,0,.005,,20,20,,wild_montane
+Oxytropis sericea,Fabaceae,10.1111/j.1365-2435.2005.00961.x,2,seed_ovule_per_flower,.0003,.034,,20,20,,wild_montane
+Oxytropis splendens,Fabaceae,10.1111/j.1365-2435.2005.00961.x,2,seed_ovule_per_flower,.0005,.027,,10,10,,wild_montane

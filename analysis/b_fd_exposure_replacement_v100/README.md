@@ -29,3 +29,57 @@ Run 52038797637 completed successfully on 2026-12-27. Primary complete-coverage 
 Initial run 52039682779 passed synthetic tests, then failed before FD data processing because EuPPollNet raw returned HTTP 503 (Backend.max_conn reached). No biological fit or negative finding exists for that run. Use sparse checkout of original publisher tag v1.3.0, accept the two exact files only after checking the original pinned SHA256 and/or Git blob, and retain FD's own downstream verification; retry transient public HTTP failures and use the same GitHub ref/path alternative. Aggregate source-recovery receipt is retained even on failure. No changes to original FD commit or support gates.
 
 Add explicit reduced/full conditional tests: replacement-only vs additive (E conditional on R), exposure-only vs additive (R conditional on E); both reduced models vs common interaction, and additive vs interaction. Fabaceae additive family interactions are estimated separately from the three-way buffering contrast with the same conservative group/overlap gate. Direct nested tests for FE and FR, plus full family-specific interaction and E:A changes. Pairwise held-genus errors use the same valid folds for each comparison and report coverage. An additional all-family fixed-intercept sensitivity (with PGLS and the same controls) tests whether shared association survives differences between family baselines; rank/DF stops are explicit. Tests are exploratory; no change to complete-case or direct-autonomous-selfing criteria. Model results must not claim full control where selfing panels stop.
+
+### v100.2: measured exclusion expansion (2026-12-27)
+
+Prior v86 direct-autonomous and dispersal-distance support was thin (21 complete
+cases in the European tree-matched panel). v100.1 completed successfully,
+but the fixed panel contained 81 distance-adjusted taxa (20 Fabaceae), only
+13 distance + direct autonomous-selfing taxa (5 Fabaceae), and zero
+quantitative AF taxa because the workbook download failed. Do not relax support gates or
+interpret a stopped fit as a null effect.
+
+* Recover the identical Razanajatovo et al. (2016, DOI 10.1038/ncomms13313)
+  workbook from public PMC, Europe PMC, or publisher routes only when the
+  pre-registered SHA256 matches. The 2018 re-publication is not new evidence.
+* New wild literature: 17 species, two studies, original treatment means and N
+  transcribed from DOI 10.1093/aobpla/ply068 Table 1 and DOI 10.1002/ece3.6884
+  Table 3. Seed per flower, plant and fruit remain distinct. A seed-per-fruit
+  endpoint is conditional on fruit set and is excluded from binary capability.
+  Open vs supplemented controls are distinct. No claim of genetically proven
+  self-fertilization from visitor exclusion (wind pollen/apomixis possible).
+* experimental_af_any is a binary positive AF measure, not a replacement
+  for quantitative AF. experimental_exclusion_any is a broader positive
+  reproduction under exclusion indicator, combining AF and wild studies only;
+  conflicting evidence is set missing. auto_plus_experimental additionally
+  includes the resolved direct trait ledger and is a broader sensitivity.
+* Rodger et al. 2021 1-PC (reported exclusion relative to open) is a separate
+  reproductive-insurance proxy, not AF. PolLimCrop v1 (DOI
+  10.6084/m9.figshare.c.6640595.v1) is retrieved via versioned public metadata
+  and MD5; paired fruit-set, seed-set and seed-number ratios are crop-only sensitivity, never fill wild
+  trait gaps. Source failures, taxonomic matches and complete cases are logged.
+* For each source panel, retain distance and categorical dispersal controls
+  separately, PGLS lambda grid, same-sample no-self comparison, independent
+  E|R and R|E, direct Fabaceae contrasts, non-Fab and bilateral-only panels,
+  genus-held-out CV, identical FD source/sensitivity definitions. No pooling
+  of different continuous assay units. Report stopped panels and absent overlap.
+
+* Targeted Fabaceae breeding experiments: 17 additional species, of which 13
+  are Fabaceae. Pohnpei (10.1093/aobpla/plab038, Table 4) separately derives
+  bagged/hand-self and bagged/hand-outcross; retain zero denominators as missing
+  and keep tropical island measurements separate as post-establishment sensitivity.
+  Kudo et al. (10.1111/j.1365-2435.2005.00961.x, Table 2) contributes six legumes
+  with bagged/hand-self seed:ovule and absolute bagged seed:ovule; their near-zero
+  absolute success is not coded as meaningful autonomous capability. Source
+  counts are not overlap counts; only exact accepted species enter a fit.
+
+* The original four-category dispersal control stopped even at n=79 in v100.1;
+  separately fit the occupied categories with at least two observations. This
+  explicitly narrows the categorical estimand, discards rare classes, and leaves
+  the original four-category panel intact. Distance remains the primary control.
+* v100.1 EU main additive distance/phylogeny-adjusted results: E -0.00712
+  (95% CI -0.02245, 0.00821), R +0.00675 (-0.01373, 0.02722); conditional
+  nominal p=.358 and .513. Fabaceae additive interaction joint p=.804;
+  held-genus MSE worsened by 5.72% for specific vs shared additive model.
+  The absence of a supported effect before adjusting selfing is not evidence
+  of an effect being removed by selfing. Full v100.1 artifact: run 52040192579.

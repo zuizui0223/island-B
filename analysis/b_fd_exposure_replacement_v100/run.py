@@ -7,6 +7,7 @@ import numpy as np
 import pandas as pd
 import pyreadr
 from model import evaluate
+from measured_exclusion import add_traits
 # Reuse B-v86 estimator, accepted-name reconciliation and pinned trait loaders.
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'b_fabaceae_control_v86'))
 import run as v86
@@ -33,6 +34,7 @@ def trait_inputs(a,mapping):
             q=l[l.trait_name.eq(axis)].copy();q['v']=q.normalized_value.map(states)
             z,log=v67.reconcile(q,'accepted_species','v',mapping,{0.,1.})
             traits[key]=z.set_index('accepted_species').v;audit[key]=log
+    traits,audit=add_traits(traits,audit,v67.norm,mapping,a.crop)
     return j.set_index('Accepted_Name').Seed_Dispersal_Category,traits,audit
 
 def prepare(a,mapping):
@@ -53,7 +55,7 @@ def prepare(a,mapping):
 
 def main():
     p=argparse.ArgumentParser()
-    for k in ['native','geography','islands','dispersal','selfing','wcvp','fd','output','raz','floraveg','pc']:p.add_argument('--'+k,type=Path,required=True)
+    for k in ['native','geography','islands','dispersal','selfing','wcvp','fd','output','raz','floraveg','pc','crop']:p.add_argument('--'+k,type=Path,required=True)
     a=p.parse_args();a.output.mkdir(parents=True,exist_ok=True)
     w=pyreadr.read_r(str(a.wcvp/'wcvp_names.rda'));mapping=v67.registry(w[next(iter(w))]);del w
     disp,traits,audit=trait_inputs(a,mapping);native,geo,C=prepare(a,mapping)
@@ -78,7 +80,7 @@ def main():
                 pools[plant]=(hh,yy);rec.append((plant,slope,plant.split()[0]))
             d=pd.DataFrame(rec,columns=['acc','score','genus']).set_index('acc')
             d['family_wcvp']=d.index.map(fmap);d['disp']=d.index.map(disp)
-            for t in ['auto','af_fs','af_sfl','distance','sc','mating','pc']:
+            for t in sorted(set(traits)|{'auto','af_fs','af_sfl','distance','sc','mating','pc','experimental_af_any','experimental_exclusion_any','auto_plus_experimental','rodger_exclusion_open','experimental_exclusion_plus_island'}):
                 d[t]=d.index.map(traits[t]) if t in traits else np.nan
             panel={'n_islands':len(h),'blocks':int(h.spatial_block.nunique()),'species_admitted':len(admitted),
                    'species_stage1_tree':len(d),'modes':{}}
@@ -103,12 +105,27 @@ def main():
                     ('distance_auto',['distance','self'],'auto'),('dispersal_auto',['disp','self'],'auto'),
                     ('distance_af_fs',['distance','self'],'af_fs'),('distance_af_sfl',['distance','self'],'af_sfl'),
                     ('distance_sc_proxy',['distance','self'],'sc'),('distance_mating_proxy',['distance','self'],'mating')]
+                # Same biological endpoints, different dispersal controls; keep missing
+                # panels visible rather than filling with proxies or mixing endpoints.
+                for axis in ['af_fs','af_sfl','experimental_af_any','experimental_exclusion_any','auto_plus_experimental','rodger_exclusion_open','experimental_exclusion_plus_island']:
+                    if axis not in ['af_fs','af_sfl']:panels.append(('distance_'+axis,['distance','self'],axis))
+                    panels.append(('dispersal_'+axis,['disp','self'],axis))
+                for axis in sorted(k for k in traits if k.startswith(('wild_seed_','crop_','pohnpei_','montane_'))):
+                    panels.extend([('distance_'+axis,['distance','self'],axis),('dispersal_'+axis,['disp','self'],axis)])
+                # Separate observed-category analysis, not a relaxation of the
+                # four-category estimand: only classes with >=2 matched taxa.
+                panels += [(label.replace('dispersal_','dispersal_supported_',1),
+                     ['disp_supported' if k=='disp' else k for k in ctrl],axis)
+                     for label,ctrl,axis in panels if 'disp' in ctrl]
                 # Primary and sensitivity fits all on their respective identical complete cases;
                 # proxy SC/mating is not direct autonomous selfing; PC is not selfing.
                 for label,ctrl,axis in panels:
                     z=x.copy();z['self_value']=z[axis] if axis else 0.
-                    need=['score','family','exposure','replacement','degree','singleton','symmetry']+(['distance'] if 'distance' in ctrl else [])+(['disp'] if 'disp' in ctrl else [])+(['self_value'] if axis else [])
+                    need=['score','family','exposure','replacement','degree','singleton','symmetry']+(['distance'] if 'distance' in ctrl else [])+(['disp'] if 'disp' in ctrl or 'disp_supported' in ctrl else [])+(['self_value'] if axis else [])
                     z=z.dropna(subset=need).sort_index()
+                    if 'disp_supported' in ctrl:
+                        count=z.disp.value_counts()
+                        z=z[z.disp.isin(count[count.ge(2)].index)]
                     modeout['complete_case_counts'][label]={'species':len(z),'fab':int(z.family.eq('fabaceae').sum()),'families':int(z.family.nunique())}
                     for subset in ['all','nonfab','bilateral']:
                         zz=z if subset=='all' else z[z.family.ne('fabaceae')] if subset=='nonfab' else z[z.symmetry.eq(1)]
@@ -116,7 +133,7 @@ def main():
                         # On each full selfing panel, fit reduced model on exactly same taxa.
                         for tag,controls in [('full',cc)]+([('same_sample_no_self',[k for k in cc if k!='self'])] if axis and subset=='all' else []):
                             # Source and spatial jackknifes for primary all-mode all-family only.
-                            diagnostic=mode=='all' and subset=='all' and tag=='full' and label in ['distance','distance_auto']
+                            diagnostic=mode=='all' and subset=='all' and tag=='full' and label in ['distance','distance_auto','distance_af_fs','distance_af_sfl','distance_experimental_af_any','distance_experimental_exclusion_any','dispersal_experimental_exclusion_any','distance_auto_plus_experimental','distance_rodger_exclusion_open']
                             bs={b:s.reindex(zz.index).to_numpy() for b,s in slopes.items()} if diagnostic else None
                             r=evaluate(zz,C.loc[zz.index,zz.index].to_numpy(),controls,bs,source if diagnostic else None,
                                        bilateral=subset=='bilateral',full_specific=subset!='nonfab')
@@ -126,5 +143,14 @@ def main():
             # Checkpoint aggregate-only results for resumability.
             (a.output/'DECISION.json').write_text(json.dumps(out,indent=2,allow_nan=False))
             print('B100_PANEL',ptype,region,json.dumps({m:{'counts':v['complete_case_counts'],'status':{k:r['status'] for k,r in v['models'].items()}} for m,v in panel['modes'].items()},allow_nan=False),flush=True)
+            # Compact log: immutable numerical results accessible without artifact downloads.
+            if ptype=='fixed':
+                for label,count in panel['modes']['all']['complete_case_counts'].items():
+                    r=panel['modes']['all']['models'][label+'/all/full']
+                    m={k:w.get('coefficients',{}).get('0.5',{}) for k,w in r['models'].items() if k in ['additive','common','specific_additive','specific','common_two_buffers']}
+                    tests={k:w for k,w in r.get('nested_tests',{}).items() if k in ['exposure__additive','replacement__additive','additive__specific_additive','common__specific','common__common_two_buffers']}
+                    cv={k:w for k,w in r.get('held_genus_pairwise',{}).items() if k in tests}
+                    print('B1002_RESULT',region,label,json.dumps({'counts':count,'status':r['status'],'support':r['support'],'specific_stop':r.get('specific_stop'),'reason':r.get('reason'),'effects':m,'tests':tests,'cv':cv},allow_nan=False),flush=True)
+    print('B1002_SOURCE_AUDIT',json.dumps(audit,allow_nan=False,default=str),flush=True)
     print('B100_DONE',flush=True)
 if __name__=='__main__':main()

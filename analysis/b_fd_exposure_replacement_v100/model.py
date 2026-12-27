@@ -34,6 +34,9 @@ def design(d, controls, scales=None, bilateral=False):
         # Four fixed categories, not a dispersal-distance surrogate.
         for x in ['Hydrochory','Zoochory','Anemochory']:
             q['disp_'+x]=d.disp.eq(x).astype(float)
+    if 'disp_supported' in controls:
+        for x in sorted(d.disp.unique())[1:]:
+            q['disp_'+x]=d.disp.eq(x).astype(float)
     if 'self' in controls:std('A',d.self_value);q['EA']=q.E*q.A
     q['intercept']=1.
     return q,scale
@@ -74,6 +77,8 @@ def evaluate(d,C,controls,block_scores=None,source_tables=None,bilateral=False,f
     if sup['n']<25 or sup['other_species']<12 or sup['other_genera']<6 or sup['other_families']<3:return out
     if not bilateral and d.symmetry.nunique()<2:return dict(out,reason='symmetry_invariant')
     if 'disp' in controls and (set(d.disp)!=set(['Hydrochory','Zoochory','Autochory','Anemochory']) or d.disp.value_counts().min()<2):return dict(out,reason='dispersal_class_support')
+    if 'disp_supported' in controls and (d.disp.nunique()<2 or d.disp.value_counts().min()<2):
+        return dict(out,reason='supported_dispersal_class_variation')
     if 'self' in controls:
         if d.self_value.nunique()<2 or (d.self_value.nunique()==2 and d.self_value.value_counts().min()<3):return dict(out,reason='selfing_support')
     try:q,scales=design(d,controls,bilateral=bilateral)
@@ -91,6 +96,7 @@ def evaluate(d,C,controls,block_scores=None,source_tables=None,bilateral=False,f
     if 'singleton' in controls:base+=['singleton']
     if 'distance' in controls:base+=['distance']
     if 'disp' in controls:base+=['disp_Hydrochory','disp_Zoochory','disp_Anemochory']
+    if 'disp_supported' in controls:base+=['disp_'+x for x in sorted(d.disp.unique())[1:]]
     if 'self' in controls:base+=['A']
     designs={'controls':base,'exposure':base+['E'],'replacement':base+['R'],
              'additive':base+['E','R'],'common':base+CORE}
@@ -216,5 +222,8 @@ def self_test():
     assert z['nested_tests']['replacement__additive']['p_nominal']<.05
     assert z['held_genus_pairwise']['replacement__additive']['valid']>0
     assert z['within_family']['additive']['status']=='fit'
+    d['disp']=np.where(np.arange(n)%2,'Zoochory','Anemochory')
+    assert evaluate(d,np.eye(n),['disp'])['status']=='support_stop'
+    assert evaluate(d,np.eye(n),['disp_supported','self'])['models']['additive']['status']=='fit'
     print('INTEGRATION_MODEL_TEST_PASS')
 if __name__=='__main__':self_test()
