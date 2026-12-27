@@ -1,0 +1,30 @@
+PRIMARY Holm {'P1': np.float64(0.0117), 'P2': np.float64(0.0646)}
+                                                     test  units  lists  with_big  without_big  genera   vif    est  lower  upper     p  mde80
+                                P1 bilateral x large bees     39     36        21           15     930 3.530  0.280  0.086  0.473 0.006  0.267
+                                      P2 same, no orchids     39     36        21           15     667 3.530  0.164 -0.010  0.338 0.065  0.240
+                    PLACEBO animal-dispersed x large bees     41     37        21           16    1045 3.648 -0.311 -0.446 -0.175 0.000  0.187
+                                              no controls     39     36        21           15     930 1.000  0.191  0.086  0.297 0.001  0.146
+                                  no controls, no orchids     39     36        21           15     667 1.000  0.126  0.016  0.236 0.026  0.152
+                                   area and distance only     39     36        21           15     930 2.597  0.283  0.101  0.465 0.003  0.251
+                                            presence only     39     36        21           15     930 2.878  0.537 -0.217  1.291 0.157  1.040
+                                         other bees alone     39     36        34            2     930 1.995  0.170  0.012  0.329 0.036  0.218
+                                       X. fenestrata kept     39     36        22           14     930 3.541  0.262  0.066  0.458 0.010  0.270
+                                     introduced bees kept     39     36        26           10     930 2.457  0.252  0.087  0.417 0.004  0.228
+legumes: bilateral genera v radial genera of all families     37     34        20           14     172 3.648  0.224  0.034  0.414 0.022  0.262
+                            e      n  units   pct
+far   big_bees   bil                             
+False large bees 0.0  11329.0  23813     19  47.6
+                 1.0   6189.0  13984     19  44.3
+      none       0.0   1762.0   2059      2  85.6
+                 1.0    319.0    563      2  56.7
+True  large bees 0.0    282.0   1134      3  24.9
+                 1.0    106.0    655      3  16.2
+      none       0.0   2656.0   4841     19  54.9
+                 1.0   1096.0   2622     19  41.8
+      big   oth    lk    la    al
+big  1.00  0.60 -0.83  0.51  0.13
+oth  0.60  1.00 -0.43  0.71  0.19
+lk  -0.83 -0.43  1.00 -0.42 -0.24
+la   0.51  0.71 -0.42  1.00  0.38
+al   0.13  0.19 -0.24  0.38  1.00
+far with ['ICE', 'SEY', 'SOL'] near without ['FOR', 'NWC']
