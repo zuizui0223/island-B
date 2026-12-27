@@ -1,0 +1,10 @@
+# v103: are bilateral-flowered legumes missing where large bees are missing? (written before any genus-by-bee effect was fitted)
+Why again: v66 and v69 used the legume share of a flora, which mixes flower types, source pools and dispersal. Fails to find an effect there is weak evidence. Here the unit is a genus on an island, and all island-wide influences (area, climate, sampling, distance) are removed by an intercept for every island.
+- Bees: Marshall et al. checklist (Zenodo 23222636), native species, matching and eligibility as v66 (>=10 records). Large bees = v66 list. Plants: regionally native genera, pool = three nearest continental level-2 regions, genera on >=5 of the matched islands and absent from at least one.
+- Compared: bilateral-flowered legume genera against radially flowered genera of other families (Wang symmetry, >=90% of species; wind-pollinated groups removed).
+- Model: logistic, genus and island intercepts; group x log2(large bees + 1) is the test; group x log2(other bees + 1), x log distance, x log area, x log native richness, x climate axis 1 and 2, x log bee records are held. Errors clustered by genus and spatial block.
+- **Primary**: positive interaction, northern midlatitudes and tropics separately, 97.5% intervals.
+- **Positive control (north)**: genera known as bumblebee flowers (Aconitum, Delphinium, Pedicularis, Rhinanthus, Melampyrum, Digitalis, Impatiens, Galeopsis, Gentiana) against the same radial genera, with Bombus species in place of large bees. If this is not clearly positive, the data and method cannot be trusted to show a real dependence, and a null for legumes is "not testable", not "no effect".
+- Secondary: Bombus alone, Xylocopa alone, presence of any large bee, without records flagged uncertain, bilateral against radial legumes, bilateral genera of other families.
+- Smallest detectable effect (80% power) reported.
+Limits: occurrence of bees and plants, not visits, abundance or seed set; checklists incomplete; perennial plants can outlive the loss of a pollinator; bees may also depend on legumes, so a positive result would not show direction.
