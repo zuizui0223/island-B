@@ -37,6 +37,9 @@ def design(d, controls, scales=None, bilateral=False):
     if 'disp_supported' in controls:
         for x in sorted(d.disp.unique())[1:]:
             q['disp_'+x]=d.disp.eq(x).astype(float)
+    if 'assay' in controls:
+        for x in sorted(d.assay.unique())[1:]:
+            q['assay_'+x]=d.assay.eq(x).astype(float)
     if 'self' in controls:std('A',d.self_value);q['EA']=q.E*q.A
     q['intercept']=1.
     return q,scale
@@ -79,6 +82,7 @@ def evaluate(d,C,controls,block_scores=None,source_tables=None,bilateral=False,f
     if 'disp' in controls and (set(d.disp)!=set(['Hydrochory','Zoochory','Autochory','Anemochory']) or d.disp.value_counts().min()<2):return dict(out,reason='dispersal_class_support')
     if 'disp_supported' in controls and (d.disp.nunique()<2 or d.disp.value_counts().min()<2):
         return dict(out,reason='supported_dispersal_class_variation')
+    if 'assay' in controls and (d.assay.nunique()<2 or d.assay.value_counts().min()<2):return dict(out,reason='mixed_assay_support')
     if 'self' in controls:
         if d.self_value.nunique()<2 or (d.self_value.nunique()==2 and d.self_value.value_counts().min()<3):return dict(out,reason='selfing_support')
     try:q,scales=design(d,controls,bilateral=bilateral)
@@ -97,6 +101,7 @@ def evaluate(d,C,controls,block_scores=None,source_tables=None,bilateral=False,f
     if 'distance' in controls:base+=['distance']
     if 'disp' in controls:base+=['disp_Hydrochory','disp_Zoochory','disp_Anemochory']
     if 'disp_supported' in controls:base+=['disp_'+x for x in sorted(d.disp.unique())[1:]]
+    if 'assay' in controls:base+=['assay_'+x for x in sorted(d.assay.unique())[1:]]
     if 'self' in controls:base+=['A']
     designs={'controls':base,'exposure':base+['E'],'replacement':base+['R'],
              'additive':base+['E','R'],'common':base+CORE}
@@ -225,5 +230,7 @@ def self_test():
     d['disp']=np.where(np.arange(n)%2,'Zoochory','Anemochory')
     assert evaluate(d,np.eye(n),['disp'])['status']=='support_stop'
     assert evaluate(d,np.eye(n),['disp_supported','self'])['models']['additive']['status']=='fit'
+    d['assay']=np.where(np.arange(n)%3,'FS','SFL')
+    assert evaluate(d,np.eye(n),['distance','self','assay'])['models']['additive']['status']=='fit'
     print('INTEGRATION_MODEL_TEST_PASS')
 if __name__=='__main__':self_test()

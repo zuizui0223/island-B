@@ -83,3 +83,21 @@ interpret a stopped fit as a null effect.
   held-genus MSE worsened by 5.72% for specific vs shared additive model.
   The absence of a supported effect before adjusting selfing is not evidence
   of an effect being removed by selfing. Full v100.1 artifact: run 52040192579.
+
+### v100.3: reuse source recovery and wild experiments from completed v90.1
+
+After v100.2 was launched, run 52040646082 (v90.1) was found to have
+recovered the required Raz workbook from PMC S3: PMC5095580.1/ncomms13313-s2.xlsx,
+exact pre-registered SHA256. That endpoint is now first in recovery order.
+The 17 Bennett/Koch values were already collected on v90, and are not
+additional independent studies; the Pohnpei/Kudo 17 rows are the targeted
+additional evidence relative to that branch (13 Fabaceae). Reuse the v90.1
+Bartos/Abdusalam cross-assay records and prior Medicago/Knautia/Centaurium
+and Tur 2013 wild studies, not their old FD predictors (different support).
+Use same-endpoint expanded cross indices, source-priority wild mixed ratios
+with explicit assay controls, and proxy/open-only sensitivity separately.
+Known or uncertain apomixis cases excluded from these expanded quantitative
+AF/mixed panels. Tur fills only missing Rodger PC species. The exact crop data
+archive and alternative published member name are now recognized; require all
+1,169 unique row identifiers and needed columns, including a test of quoted
+whole-record CSV parsing. No claim of crop recovery until schema passes.

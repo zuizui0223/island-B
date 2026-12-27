@@ -2,7 +2,7 @@
 AF = original autofertility index, not inferred from SC or open reproduction.
 Other exclusion outcomes can include abiotic pollen and apomixis; label accordingly.
 """
-import argparse, hashlib, io, json, tarfile, zipfile
+import argparse, csv, hashlib, io, json, tarfile, zipfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
 import numpy as np
@@ -13,6 +13,8 @@ RAZ_HASH='cb17009ae65c4f6cb2d28b21239714782600d0904effa77c5635249d28e62fc0'
 RAZ_MEMBER='ncomms13313-s2.xlsx'
 CURATED=Path(__file__).with_name('exclusion_literature.csv')
 TARGETED=Path(__file__).with_name('exclusion_fabaceae_targeted.csv')
+PRIOR=Path(__file__).with_name('v90_cross_assays.csv')
+TUR=Path(__file__).with_name('v90_tur_ipd.csv')
 U='https://api.figshare.com/v2'
 def sha(b):return hashlib.sha256(b).hexdigest()
 def get(url):
@@ -41,6 +43,7 @@ def recover_raz(path):
     if path.exists() and sha(path.read_bytes())==RAZ_HASH:return {'status':'verified_existing','sha256':RAZ_HASH}
     if path.exists():path.unlink()
     urls=[
+        ('PMC S3 exact v90.1 verified object',lambda:get('https://pmc-oa-opendata.s3.amazonaws.com/PMC5095580.1/ncomms13313-s2.xlsx')),
         ('PMC direct',lambda:get('https://pmc.ncbi.nlm.nih.gov/articles/instance/5095580/bin/'+RAZ_MEMBER)),
         ('PMC OA package',lambda:archive_member(oa_package('PMC5095580'),RAZ_MEMBER)),
         ('Europe PMC archive',lambda:archive_member(get('https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5095580/supplementaryFiles'),RAZ_MEMBER)),
@@ -57,11 +60,32 @@ def recover_raz(path):
 def validate_crop(b):
     # Version 1 is a 1,169-row fixed collection. Schema separates treatment
     # means; no extrapolation from a cultivar to its wild conspecific.
-    df=pd.read_csv(io.BytesIO(b),encoding='utf-8-sig',low_memory=False)
-    df.columns=df.columns.str.strip()
-    if len(df)!=1169 or not {'species','article_code','FS_BAG_m','FS_SUP_m','FS_NAT_m'}<=set(df):
-        raise ValueError('unexpected PolLimCrop version/schema: '+str((len(df),list(df.columns))))
-    return df
+    candidates=[]
+    for enc in ['utf-8-sig','latin1']:
+        for sep in [',',';','\t','|']:
+            try:
+                stream=b.decode(enc)
+                candidates.append(pd.read_csv(io.StringIO(stream),sep=sep,dtype=str))
+                # Publisher export may wrap an entire delimited record in a
+                # single quoted cell. Only admit deterministic full-table parse.
+                outer=list(csv.reader(io.StringIO(stream),delimiter=sep))
+                if outer and all(len(r)==1 for r in outer):
+                    for inner in [',',';','\t','|']:
+                        rows=[next(csv.reader([r[0]],delimiter=inner)) for r in outer]
+                        if len(rows[0])>1 and all(len(r)==len(rows[0]) for r in rows):
+                            candidates.append(pd.DataFrame(rows[1:],columns=rows[0]))
+            except (UnicodeError,ValueError,StopIteration,csv.Error,pd.errors.ParserError):pass
+    for df in candidates:
+        df.columns=df.columns.str.strip().str.lower()
+        required={'line','species','article_code','fs_bag_m','fs_sup_m','fs_nat_m','scale','supplement_type'}
+        if not required<=set(df) or df.columns.duplicated().any():continue
+        lines=pd.to_numeric(df.line,errors='coerce')
+        good=lines.between(1,1169)
+        if good.sum()!=1169 or set(lines[good])!=set(range(1,1170)):continue
+        df=df[good].copy()
+        df.rename(columns={c:c.upper()[:-2]+'_m' for c in df if c.endswith('_m')},inplace=True)
+        return df
+    raise ValueError('PolLimCrop version/schema or complete line ID validation failed')
 
 def recover_crop(path):
     if path.exists():path.unlink()
@@ -71,7 +95,7 @@ def recover_crop(path):
         ids=[j['id'] for j in articles if 'pollimcrop' in j['title'].casefold() and 'dataset' in j['title'].casefold()]
         if len(ids)!=1:raise ValueError('no unique PolLimCrop dataset article')
         meta=json.loads(get(U+'/articles/'+str(ids[0])+'/versions/1'))
-        files=[f for f in meta['files'] if Path(f['name']).name.casefold()=='pollimcrop_dataset.csv']
+        files=[f for f in meta['files'] if Path(f['name']).name.casefold() in {'pollimcrop_dataset.csv','1pub_pollimcrop_dataset.csv'}]
         if len(files)!=1:raise ValueError('no unique dataset CSV')
         file=files[0];b=get(file['downloadUrl'] if 'downloadUrl' in file else file['download_url'])
         if hashlib.md5(b).hexdigest()!=file['computed_md5']:raise ValueError('Figshare MD5 mismatch')
@@ -79,12 +103,21 @@ def recover_crop(path):
         return {'status':'verified','version':1,'article_id':ids[0],'doi':meta.get('doi'),'sha256':sha(b),'figshare_md5':file['computed_md5']}
     except Exception as e:failures['Figshare']=str(e)[:350]
     for label,fn in [
+        ('PMC S3 exact object',lambda:get('https://pmc-oa-opendata.s3.amazonaws.com/PMC10724254.1/41597_2023_2797_MOESM1_ESM.zip')),
         ('PMC OA package',lambda:oa_package('PMC10724254')),
         ('Europe PMC archive',lambda:get('https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10724254/supplementaryFiles'))]:
         try:
             raw=fn()
-            try:b=archive_member(raw,'PolLimCrop_dataset.csv')
-            except Exception:b=archive_member(archive_member(raw,'41597_2023_2797_MOESM1_ESM.zip'),'PolLimCrop_dataset.csv')
+            b=None
+            for member in ['1PUB_PolLimCrop_dataset.csv','PolLimCrop_dataset.csv']:
+                try:b=archive_member(raw,member);break
+                except Exception:pass
+            if b is None:
+                nested=archive_member(raw,'41597_2023_2797_MOESM1_ESM.zip')
+                for member in ['1PUB_PolLimCrop_dataset.csv','PolLimCrop_dataset.csv']:
+                    try:b=archive_member(nested,member);break
+                    except Exception:pass
+            if b is None:raise ValueError('publication archive has no exact known dataset member')
             validate_crop(b);path.write_bytes(b)
             return {'status':'publisher_supplement_schema_verified','source':label,'sha256':sha(b),'failed_previous':failures}
         except Exception as e:failures[label]=str(e)[:350]
@@ -158,6 +191,37 @@ def add_traits(traits,audit,norm,mapping,crop):
     if 'pc' in traits:
         traits['rodger_exclusion_open']=1-traits['pc']
         audit['rodger_exclusion_open']={'species':len(traits['pc']),'scope':'1 minus reported pollinator contribution; zero natural output or negative PC truncated in source; distinct from AF'}
+    # Reuse v90.1's source-audited wild rows, not another claim of newly
+    # collected studies. Exact source endpoint and denominator preserved.
+    prev=pd.read_csv(PRIOR);assert len(prev)==21
+    prev['acc']=norm(prev.species).map(mapping)
+    prev=prev[prev.acc.notna()&prev.apomixis_flag.eq(0)].copy()
+    prev['ratio']=prev.bagged/prev.reference
+    for end in ['seed_per_flower','fruitset','seedset','reported_ratio']:
+        z=prev[prev.endpoint.eq(end)]
+        traits['prior_cross_'+end]=by_study(z,'ratio','doi')
+    avoid={mapping.get(k) for k in ['ranunculus acris','rosa canina','hypericum perforatum']}
+    for endpoint,old in [('seed_per_flower','af_sfl'),('fruitset','af_fs')]:
+        t=traits.get(old,pd.Series(dtype=float)).combine_first(traits['prior_cross_'+endpoint])
+        traits[old+'_extended']=t[~t.index.isin(avoid)]
+    tu=pd.read_csv(TUR);assert len(tu)==38 and tu.IPD_percent.between(0,100).all()
+    tu['acc']=norm(tu.species).map(mapping);tu['ratio']=1-tu.IPD_percent/100
+    traits['tur_exclusion_open']=tu.dropna(subset=['acc']).groupby('acc').ratio.median()
+    traits['rodger_tur_exclusion_open']=traits.get('rodger_exclusion_open',pd.Series(dtype=float)).combine_first(traits['tur_exclusion_open'])
+    audit['prior_v90']={'commit':'e300f591d669d34ecf07293fb531e08610cd6313','cross_rows':21,'tur_rows':38,'cross_hash':sha(PRIOR.read_bytes()),'tur_hash':sha(TUR.read_bytes()),
+        'prior_cross_matched':len(prev),'tur_matched':len(traits['tur_exclusion_open']),'scope':'same original studies as v90, no duplicate counting','known_or_uncertain_apomixis_excluded_from_extended_AF':['Ranunculus acris','Rosa canina','Hypericum perforatum']}
+    # Mixed-assay wild reproductive assurance, source priority, one value
+    # per species and separate protocol intercepts in a sensitivity model.
+    src=[('seed_flower_cross',traits['af_sfl_extended']),('fruitset_cross',traits['af_fs_extended']),
+         ('seedset_cross',traits['prior_cross_seedset']),('seed_flower_open_supp',traits.get('wild_seed_per_flower_supplemented',pd.Series(dtype=float))),
+         ('PC_open_mixed',traits['rodger_tur_exclusion_open']),('relative_hand_self',traits['prior_cross_reported_ratio'])]
+    parts=[];used=set()
+    for label,ss in src:
+        ss=ss[~ss.index.isin(used|avoid)&ss.ge(0)&np.isfinite(ss)]
+        used.update(ss.index);parts.append(pd.DataFrame({'ratio':ss,'assay':label}))
+    mix=pd.concat(parts)
+    traits['wild_mixed_ratio']=mix.ratio;traits['wild_mixed_assay']=mix.assay
+    audit['wild_mixed_ratio']={'species':len(mix),'assays':mix.assay.value_counts().to_dict(),'scope':'wild protocol-adjusted sensitivity not pure AF'}
     if crop.exists():
         d=validate_crop(crop.read_bytes())
         d['acc']=norm(d.species).map(mapping)
@@ -165,8 +229,10 @@ def add_traits(traits,audit,norm,mapping,crop):
             for treatment,lab in [('SUP','supplemented'),('NAT','open')]:
                 bag=prefix+'_BAG_m';den=prefix+'_'+treatment+'_m'
                 if not {bag,den}<=set(d):continue
-                d['bag']=pd.to_numeric(d[bag],errors='coerce');d['den']=pd.to_numeric(d[den],errors='coerce')
-                t=d[d.acc.notna()&d.article_code.notna()&d.bag.ge(0)&d.den.gt(0)&np.isfinite(d.bag)&np.isfinite(d.den)].copy()
+                d['bag']=pd.to_numeric(d[bag].astype(str).str.replace(',','.',regex=False),errors='coerce');d['den']=pd.to_numeric(d[den].astype(str).str.replace(',','.',regex=False),errors='coerce')
+                ok=d.acc.notna()&d.article_code.notna()&d.bag.ge(0)&d.den.gt(0)&np.isfinite(d.bag)&np.isfinite(d.den)&d.scale.str.strip().str.lower().eq('flower')
+                if treatment=='SUP':ok &= d.supplement_type.str.strip().str.upper().isin(['BH','BEH'])
+                t=d[ok].copy()
                 t['ratio']=t.bag/t.den
                 k='crop_'+endpoint+'_'+lab
                 traits[k]=by_study(t,'ratio','article_code')
@@ -181,6 +247,11 @@ def self_test():
     assert 'Lotus corniculatus' not in t['experimental_exclusion_any'] # fruit-conditional only
     assert t['wild_seed_per_flower_open']['Cirsium erisithales']>0
     assert t['experimental_exclusion_any']['Test taxon']==1.
+    header='line,species,article_code,FS_BAG_m,FS_SUP_m,FS_NAT_m,scale,supplement_type'
+    rows=[header]+[f'{i},Test taxon,A,0,1,1,flower,BH' for i in range(1,1170)]
+    # malformed export where a whole CSV row is wrapped in outer quotes
+    b=('\n'.join('"'+r+'"' for r in rows)+'\n').encode()
+    assert len(validate_crop(b))==1169
     print('MEASURED_EXCLUSION_TEST_PASS')
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--self-test',action='store_true');p.add_argument('--raz',type=Path);p.add_argument('--crop',type=Path);p.add_argument('--audit',type=Path)

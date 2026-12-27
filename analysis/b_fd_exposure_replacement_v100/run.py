@@ -110,6 +110,10 @@ def main():
                 for axis in ['af_fs','af_sfl','experimental_af_any','experimental_exclusion_any','auto_plus_experimental','rodger_exclusion_open','experimental_exclusion_plus_island']:
                     if axis not in ['af_fs','af_sfl']:panels.append(('distance_'+axis,['distance','self'],axis))
                     panels.append(('dispersal_'+axis,['disp','self'],axis))
+                for axis in ['af_sfl_extended','af_fs_extended','prior_cross_seedset','rodger_tur_exclusion_open','tur_exclusion_open']:
+                    panels.extend([('distance_'+axis,['distance','self'],axis),('dispersal_'+axis,['disp','self'],axis)])
+                panels.extend([('distance_wild_mixed_ratio',['distance','self','assay'],'wild_mixed_ratio'),
+                    ('dispersal_wild_mixed_ratio',['disp','self','assay'],'wild_mixed_ratio')])
                 for axis in sorted(k for k in traits if k.startswith(('wild_seed_','crop_','pohnpei_','montane_'))):
                     panels.extend([('distance_'+axis,['distance','self'],axis),('dispersal_'+axis,['disp','self'],axis)])
                 # Separate observed-category analysis, not a relaxation of the
@@ -122,7 +126,13 @@ def main():
                 for label,ctrl,axis in panels:
                     z=x.copy();z['self_value']=z[axis] if axis else 0.
                     need=['score','family','exposure','replacement','degree','singleton','symmetry']+(['distance'] if 'distance' in ctrl else [])+(['disp'] if 'disp' in ctrl or 'disp_supported' in ctrl else [])+(['self_value'] if axis else [])
+                    if 'assay' in ctrl:
+                        z['assay']=z.wild_mixed_assay
+                        need+=['assay']
                     z=z.dropna(subset=need).sort_index()
+                    if 'assay' in ctrl:
+                        count=z.assay.value_counts()
+                        z=z[z.assay.isin(count[count.ge(2)].index)]
                     if 'disp_supported' in ctrl:
                         count=z.disp.value_counts()
                         z=z[z.disp.isin(count[count.ge(2)].index)]
@@ -133,7 +143,7 @@ def main():
                         # On each full selfing panel, fit reduced model on exactly same taxa.
                         for tag,controls in [('full',cc)]+([('same_sample_no_self',[k for k in cc if k!='self'])] if axis and subset=='all' else []):
                             # Source and spatial jackknifes for primary all-mode all-family only.
-                            diagnostic=mode=='all' and subset=='all' and tag=='full' and label in ['distance','distance_auto','distance_af_fs','distance_af_sfl','distance_experimental_af_any','distance_experimental_exclusion_any','dispersal_experimental_exclusion_any','distance_auto_plus_experimental','distance_rodger_exclusion_open']
+                            diagnostic=mode=='all' and subset=='all' and tag=='full' and label in ['distance','distance_auto','distance_af_fs','distance_af_sfl','distance_experimental_af_any','distance_experimental_exclusion_any','dispersal_experimental_exclusion_any','distance_auto_plus_experimental','distance_rodger_exclusion_open','distance_af_sfl_extended','distance_af_fs_extended','distance_wild_mixed_ratio']
                             bs={b:s.reindex(zz.index).to_numpy() for b,s in slopes.items()} if diagnostic else None
                             r=evaluate(zz,C.loc[zz.index,zz.index].to_numpy(),controls,bs,source if diagnostic else None,
                                        bilateral=subset=='bilateral',full_specific=subset!='nonfab')
