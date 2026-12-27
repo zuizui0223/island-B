@@ -11,6 +11,8 @@ import requests
 
 RAZ_HASH='cb17009ae65c4f6cb2d28b21239714782600d0904effa77c5635249d28e62fc0'
 RAZ_MEMBER='ncomms13313-s2.xlsx'
+CROP_V91_HASH='399db7d20e8f0dae16c7985795ae820bf7e46879162b1ab4b243c90ab7a2ed7e'
+CROP_PUBLISHER_HASH='7b94f16dc550f194988a8046590eea3130622e89938503559032b6c4c802d6d0'
 CURATED=Path(__file__).with_name('exclusion_literature.csv')
 TARGETED=Path(__file__).with_name('exclusion_fabaceae_targeted.csv')
 PRIOR=Path(__file__).with_name('v90_cross_assays.csv')
@@ -60,8 +62,13 @@ def recover_raz(path):
 def validate_crop(b):
     # Version 1 is a 1,169-row fixed collection. Schema separates treatment
     # means; no extrapolation from a cultivar to its wild conspecific.
+    # Precisely one audited exception: the v91 publisher-export recovery
+    # retained 1,168 records, missing ID 256. Accept only the exact verified
+    # blob(s) and exact ID set; do not open a general incomplete-file gate.
+    known_missing={256} if sha(b) in {CROP_V91_HASH,CROP_PUBLISHER_HASH} else set()
+    expected=set(range(1,1170))-known_missing
     candidates=[]
-    for enc in ['utf-8-sig','latin1']:
+    for enc in ['utf-8-sig','cp1252','latin1']:
         for sep in [',',';','\t','|']:
             try:
                 stream=b.decode(enc)
@@ -81,14 +88,21 @@ def validate_crop(b):
         if not required<=set(df) or df.columns.duplicated().any():continue
         lines=pd.to_numeric(df.line,errors='coerce')
         good=lines.between(1,1169)
-        if good.sum()!=1169 or set(lines[good])!=set(range(1,1170)):continue
+        if good.sum()!=len(expected) or set(lines[good])!=expected:continue
         df=df[good].copy()
         df.rename(columns={c:c.upper()[:-2]+'_m' for c in df if c.endswith('_m')},inplace=True)
         return df
     raise ValueError('PolLimCrop version/schema or complete line ID validation failed')
 
 def recover_crop(path):
-    if path.exists():path.unlink()
+    if path.exists():
+        try:
+            b=path.read_bytes()
+            df=validate_crop(b)
+            return {'status':'verified_existing','sha256':sha(b),'rows':len(df),
+                'missing_line_ids':sorted(set(range(1,1170))-set(pd.to_numeric(df.line).astype(int))),
+                'source':'v91 pinned public PolLimCrop recovery artifact' if sha(b)==CROP_V91_HASH else 'validated existing source'}
+        except Exception:path.unlink()
     failures={}
     try:
         articles=json.loads(get(U+'/collections/6640595/articles?page_size=100'))
@@ -118,8 +132,10 @@ def recover_crop(path):
                     try:b=archive_member(nested,member);break
                     except Exception:pass
             if b is None:raise ValueError('publication archive has no exact known dataset member')
-            validate_crop(b);path.write_bytes(b)
-            return {'status':'publisher_supplement_schema_verified','source':label,'sha256':sha(b),'failed_previous':failures}
+            df=validate_crop(b);path.write_bytes(b)
+            return {'status':'publisher_supplement_schema_verified','source':label,'sha256':sha(b),'rows':len(df),
+                'missing_line_ids':sorted(set(range(1,1170))-set(pd.to_numeric(df.line).astype(int))),
+                'failed_previous':failures}
         except Exception as e:failures[label]=str(e)[:350]
     return {'status':'unavailable','failures':failures}
 
@@ -266,6 +282,10 @@ def self_test():
     # malformed export where a whole CSV row is wrapped in outer quotes
     b=('\n'.join('"'+r+'"' for r in rows)+'\n').encode()
     assert len(validate_crop(b))==1169
+    bad=('\n'.join('"'+r+'"' for i,r in enumerate(rows) if i!=256)+'\n').encode()
+    try:validate_crop(bad)
+    except ValueError:pass
+    else:raise AssertionError('unverified incomplete dataset accepted')
     print('MEASURED_EXCLUSION_TEST_PASS')
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--self-test',action='store_true');p.add_argument('--raz',type=Path);p.add_argument('--crop',type=Path);p.add_argument('--audit',type=Path)

@@ -132,3 +132,18 @@ matched no species there. Thus further arbitrary species searches are inefficien
   quantitative AF and possessing distance data in the matched European
   roster, so future literature search targets actual missing species.
   No island occurrence records, trait values, network scores or slopes.
+
+### v100.5: validated PolLimCrop source reuse, no wild imputation
+
+v91 completed run 52042111814 recovered the public crop data artifact
+B-v91-crop-recovery-audit, with 1,168 of 1,169 registered line IDs (missing
+256). Downloaded and verified normalized CSV SHA256
+399db7d20e8f0dae16c7985795ae820bf7e46879162b1ab4b243c90ab7a2ed7e.
+The publisher member SHA256 is
+7b94f16dc550f194988a8046590eea3130622e89938503559032b6c4c802d6d0.
+Permit the exact two known blobs and exact ID set only, preserving the missing
+record rather than manufacturing a value. Restore the completed run's artifact
+via official Actions download; fallback to public source. Keep crop observations
+as separate flower-scale assay sensitivities, never fill missing wild AF
+measurements with a cultivar. All v100.4 wild primary and sensitivity tests
+remain unchanged.

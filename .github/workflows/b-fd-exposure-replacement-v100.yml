@@ -1,4 +1,4 @@
-name: B v100.4 measured-AF and family-specific adjustment
+name: B v100.5 measured AF and family-specific adjustment with audited crop sensitivity
 on:
   push:
     branches: [analysis/b-fd-exposure-replacement-v100]
@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   analyze:
     runs-on: ubuntu-latest
@@ -52,9 +53,21 @@ jobs:
           name: B-v100-FD-audit
           path: /tmp/b83/results/FD_AUDIT.json
           if-no-files-found: error
+      - name: Restore verified v91 crop-only dataset (public source, one missing ID)
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: B-v91-crop-recovery-audit
+          run-id: 52042111814
+          github-token: ${{ github.token }}
+          path: /tmp/b83/v91-crop
       - name: Recover verified experimental autofertility and separate crop exclusion data
         run: |
           mkdir -p /tmp/b83/results
+          if test -s /tmp/b83/v91-crop/pollimcrop.csv &&
+             echo "399db7d20e8f0dae16c7985795ae820bf7e46879162b1ab4b243c90ab7a2ed7e  /tmp/b83/v91-crop/pollimcrop.csv" | sha256sum -c -; then
+            cp /tmp/b83/v91-crop/pollimcrop.csv /tmp/b83/crop.csv
+          fi
           python -u analysis/b_fd_exposure_replacement_v100/measured_exclusion.py --raz /tmp/b83/raz.xlsx --crop /tmp/b83/crop.csv --audit /tmp/b83/results/MEASURED_ACQUISITION.json
       - name: Checkout pinned WCVP files over Git (raw download fallback)
         uses: actions/checkout@v4
