@@ -204,6 +204,20 @@ def add_traits(traits,audit,norm,mapping,crop):
     for endpoint,old in [('seed_per_flower','af_sfl'),('fruitset','af_fs')]:
         t=traits.get(old,pd.Series(dtype=float)).combine_first(traits['prior_cross_'+endpoint])
         traits[old+'_extended']=t[~t.index.isin(avoid)]
+    # Strict cross-reference quantitative endpoints: preserve the priority
+    # from the registered extended sources and track endpoint explicitly.
+    sv=traits['af_sfl_extended'];fv=traits['af_fs_extended']
+    both=pd.concat([pd.DataFrame({'ratio':sv,'assay':'seed_per_flower'}),
+                    pd.DataFrame({'ratio':fv[~fv.index.isin(sv.index)],'assay':'fruitset'})])
+    traits['af_cross_mixed']=both.ratio
+    traits['af_cross_assay']=both.assay
+    audit['af_cross_mixed']={'species':len(both),'assays':both.assay.value_counts().to_dict(),
+        'scope':'hand-cross referenced AF; endpoint-adjusted sensitivity, not common assay'}
+    # Positive strict cross AF across fruit and seed endpoints; contradictory
+    # outcomes stay missing. No PC complement or open-control values here.
+    traits['af_cross_positive'],n=binary_consensus([(sv>0).astype(float),(fv>0).astype(float)])
+    audit['af_cross_positive']={'species':len(traits['af_cross_positive']),'conflicting_species':n,
+        'scope':'positive paired cross-referenced AF, not genetic mating-system estimate'}
     tu=pd.read_csv(TUR);assert len(tu)==38 and tu.IPD_percent.between(0,100).all()
     tu['acc']=norm(tu.species).map(mapping);tu['ratio']=1-tu.IPD_percent/100
     traits['tur_exclusion_open']=tu.dropna(subset=['acc']).groupby('acc').ratio.median()

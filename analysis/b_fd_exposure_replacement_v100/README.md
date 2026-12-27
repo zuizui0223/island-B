@@ -101,3 +101,34 @@ AF/mixed panels. Tur fills only missing Rodger PC species. The exact crop data
 archive and alternative published member name are now recognized; require all
 1,169 unique row identifiers and needed columns, including a test of quoted
 whole-record CSV parsing. No claim of crop recovery until schema passes.
+
+### v100.4: recover pinned taxonomy and distinguish family-specific selfing effects
+
+v100.3 run 52041940832 failed on HTTP 503 retrieving the exact pinned
+wcvp_names.rda after successful FD replay; no fitted results from that run.
+v100.2 run 52041544936 completed but Raz AF download was unavailable;
+the 17 Bennett/Koch rows added only 3 species (0 Fabaceae) to the primary
+European bagged-exclusion overlap, and direct-ledger + exclusion was 16
+(5 Fabaceae), below the unchanged support gate. The Pohnpei hand-self panel
+matched no species there. Thus further arbitrary species searches are inefficient.
+
+- Git checkout the exact WCVP commit first; fallback to raw and official
+  Git blob API, independently verify the 2 expected blob hashes. Recover
+  strictly hashed AF before other mandatory downloads so its audit survives
+  an unrelated input error; no substitution of WCVP releases.
+- Quantitative cross-referenced AF joins SFL and FS only as an endpoint-adjusted
+  sensitivity with assay intercepts; SFL/FS-specific extended panels remain
+  distinct. Binary cross-positive disagreement is excluded, rather than
+  treating open-control production as proof of autonomous selfing.
+- Primary FD admission remains 3 webs and 2 sources, and all original model
+  support gates remain. Separate robustness panels use 2 webs AND 2 sources,
+  and 3 webs with >=1 source, not positive results on the original primary set.
+- With adequate support, permit different AF slopes in Fabaceae and other
+  families. Conditional E|R and R|E tests and Fabaceae-specific E/R comparisons
+  use the same complete sample and identical family-by-AF baseline. A
+  synthetic coefficient recovery test guards against misattributing family
+  differences in selfing response to E/R.
+- Export EVIDENCE_QUEUE.csv only as public FD plant names/families lacking
+  quantitative AF and possessing distance data in the matched European
+  roster, so future literature search targets actual missing species.
+  No island occurrence records, trait values, network scores or slopes.

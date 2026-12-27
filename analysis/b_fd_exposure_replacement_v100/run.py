@@ -61,11 +61,13 @@ def main():
     disp,traits,audit=trait_inputs(a,mapping);native,geo,C=prepare(a,mapping)
     fmap=v67.unique_map(native,'acc','wfam')
     out={'source_audit':audit,'panels':{}}
-    for ptype in ['fixed','degree2_fixed']:
-        table=reconciled(pd.read_csv(a.fd/ptype/'species.csv'),mapping)
-        loo=reconciled(pd.read_csv(a.fd/ptype/'source_loo.csv'),mapping)
+    queue=[]
+    for ptype,source_panel,min_webs,min_sources in [('fixed','fixed',3,2),('degree2_fixed','degree2_fixed',3,2),
+            ('fixed_2web_2source_sensitivity','fixed',2,2),('fixed_3web_1source_sensitivity','fixed',3,1)]:
+        table=reconciled(pd.read_csv(a.fd/source_panel/'species.csv'),mapping)
+        loo=reconciled(pd.read_csv(a.fd/source_panel/'source_loo.csv'),mapping)
         # Hold all-mode species roster fixed across exclusion modes.
-        admitted=set(table.loc[table['mode'].eq('all')&table.webs.ge(3)&table.sources.ge(2),'acc'])
+        admitted=set(table.loc[table['mode'].eq('all')&table.webs.ge(min_webs)&table.sources.ge(min_sources),'acc'])
         for region in ['europe','north_midlatitude']:
             h=geo.copy()
             if region=='europe':h=h[h.island_latitude.between(35,60)&h.island_longitude.between(-30,45)].copy()
@@ -83,7 +85,7 @@ def main():
             for t in sorted(set(traits)|{'auto','af_fs','af_sfl','distance','sc','mating','pc','experimental_af_any','experimental_exclusion_any','auto_plus_experimental','rodger_exclusion_open','experimental_exclusion_plus_island'}):
                 d[t]=d.index.map(traits[t]) if t in traits else np.nan
             panel={'n_islands':len(h),'blocks':int(h.spatial_block.nunique()),'species_admitted':len(admitted),
-                   'species_stage1_tree':len(d),'modes':{}}
+                   'species_stage1_tree':len(d),'roster_gate':{'webs':min_webs,'sources':min_sources,'source_panel':source_panel},'modes':{}}
             # Leave spatial blocks out at stage one, retaining exact species and scaling.
             blocks=sorted(set().union(*(set(hh.spatial_block) for hh,yy in pools.values())))
             slopes={}
@@ -99,6 +101,16 @@ def main():
                 # No silently mismatched family names or taxonomy.
                 x=x[x.family_wcvp.str.casefold().eq(x.family.str.casefold())&x.symmetry.isin([0,1])].copy()
                 x['family']=x.family.str.casefold()
+                # Evidence acquisition queue: only public FD species names/family
+                # that need paired quantitative AF evidence; no island records,
+                # outcome slopes, network scores, or trait values are exported.
+                if mode=='all' and region=='europe' and ptype in ['fixed','fixed_2web_2source_sensitivity']:
+                    need_evidence=x.distance.notna() & x.af_cross_mixed.isna()
+                    for sp,fam in x.loc[need_evidence,'family'].items():
+                        queue.append({'species':sp,'family':fam,'roster':ptype,
+                            'priority':0 if fam=='fabaceae' else 1})
+                    pd.DataFrame(queue,columns=['species','family','roster','priority']).sort_values(['priority','roster','species']).to_csv(a.output/'EVIDENCE_QUEUE.csv',index=False)
+                    print('B1004_EVIDENCE_QUEUE',ptype,int(need_evidence.sum()),int((need_evidence&x.family.eq('fabaceae')).sum()),flush=True)
                 source={i:g.set_index('acc') for i,g in loo[loo['mode'].eq(mode)].groupby('omit')}
                 modeout={'n_taxonomy_matched':len(x),'complete_case_counts':{},'models':{}}
                 panels=[('distance', ['distance'],None),('dispersal_mode',['disp'],None),
@@ -110,10 +122,12 @@ def main():
                 for axis in ['af_fs','af_sfl','experimental_af_any','experimental_exclusion_any','auto_plus_experimental','rodger_exclusion_open','experimental_exclusion_plus_island']:
                     if axis not in ['af_fs','af_sfl']:panels.append(('distance_'+axis,['distance','self'],axis))
                     panels.append(('dispersal_'+axis,['disp','self'],axis))
-                for axis in ['af_sfl_extended','af_fs_extended','prior_cross_seedset','rodger_tur_exclusion_open','tur_exclusion_open']:
+                for axis in ['af_sfl_extended','af_fs_extended','af_cross_positive','prior_cross_seedset','rodger_tur_exclusion_open','tur_exclusion_open']:
                     panels.extend([('distance_'+axis,['distance','self'],axis),('dispersal_'+axis,['disp','self'],axis)])
                 panels.extend([('distance_wild_mixed_ratio',['distance','self','assay'],'wild_mixed_ratio'),
-                    ('dispersal_wild_mixed_ratio',['disp','self','assay'],'wild_mixed_ratio')])
+                    ('dispersal_wild_mixed_ratio',['disp','self','assay'],'wild_mixed_ratio'),
+                    ('distance_af_cross_mixed',['distance','self','assay'],'af_cross_mixed'),
+                    ('dispersal_af_cross_mixed',['disp','self','assay'],'af_cross_mixed')])
                 for axis in sorted(k for k in traits if k.startswith(('wild_seed_','crop_','pohnpei_','montane_'))):
                     panels.extend([('distance_'+axis,['distance','self'],axis),('dispersal_'+axis,['disp','self'],axis)])
                 # Separate observed-category analysis, not a relaxation of the
@@ -127,7 +141,7 @@ def main():
                     z=x.copy();z['self_value']=z[axis] if axis else 0.
                     need=['score','family','exposure','replacement','degree','singleton','symmetry']+(['distance'] if 'distance' in ctrl else [])+(['disp'] if 'disp' in ctrl or 'disp_supported' in ctrl else [])+(['self_value'] if axis else [])
                     if 'assay' in ctrl:
-                        z['assay']=z.wild_mixed_assay
+                        z['assay']=z.af_cross_assay if axis=='af_cross_mixed' else z.wild_mixed_assay
                         need+=['assay']
                     z=z.dropna(subset=need).sort_index()
                     if 'assay' in ctrl:
@@ -139,11 +153,11 @@ def main():
                     modeout['complete_case_counts'][label]={'species':len(z),'fab':int(z.family.eq('fabaceae').sum()),'families':int(z.family.nunique())}
                     for subset in ['all','nonfab','bilateral']:
                         zz=z if subset=='all' else z[z.family.ne('fabaceae')] if subset=='nonfab' else z[z.symmetry.eq(1)]
-                        cc=ctrl+(['singleton'] if ptype=='fixed' and zz.singleton.nunique()>1 else [])
+                        cc=ctrl+(['singleton'] if source_panel=='fixed' and zz.singleton.nunique()>1 else [])
                         # On each full selfing panel, fit reduced model on exactly same taxa.
                         for tag,controls in [('full',cc)]+([('same_sample_no_self',[k for k in cc if k!='self'])] if axis and subset=='all' else []):
                             # Source and spatial jackknifes for primary all-mode all-family only.
-                            diagnostic=mode=='all' and subset=='all' and tag=='full' and label in ['distance','distance_auto','distance_af_fs','distance_af_sfl','distance_experimental_af_any','distance_experimental_exclusion_any','dispersal_experimental_exclusion_any','distance_auto_plus_experimental','distance_rodger_exclusion_open','distance_af_sfl_extended','distance_af_fs_extended','distance_wild_mixed_ratio']
+                            diagnostic=mode=='all' and subset=='all' and tag=='full' and label in ['distance','distance_auto','distance_af_fs','distance_af_sfl','distance_experimental_af_any','distance_experimental_exclusion_any','dispersal_experimental_exclusion_any','distance_auto_plus_experimental','distance_rodger_exclusion_open','distance_af_sfl_extended','distance_af_fs_extended','distance_wild_mixed_ratio','distance_af_cross_mixed','distance_af_cross_positive']
                             bs={b:s.reindex(zz.index).to_numpy() for b,s in slopes.items()} if diagnostic else None
                             r=evaluate(zz,C.loc[zz.index,zz.index].to_numpy(),controls,bs,source if diagnostic else None,
                                        bilateral=subset=='bilateral',full_specific=subset!='nonfab')
@@ -154,13 +168,13 @@ def main():
             (a.output/'DECISION.json').write_text(json.dumps(out,indent=2,allow_nan=False))
             print('B100_PANEL',ptype,region,json.dumps({m:{'counts':v['complete_case_counts'],'status':{k:r['status'] for k,r in v['models'].items()}} for m,v in panel['modes'].items()},allow_nan=False),flush=True)
             # Compact log: immutable numerical results accessible without artifact downloads.
-            if ptype=='fixed':
+            if ptype!='degree2_fixed':
                 for label,count in panel['modes']['all']['complete_case_counts'].items():
                     r=panel['modes']['all']['models'][label+'/all/full']
-                    m={k:w.get('coefficients',{}).get('0.5',{}) for k,w in r['models'].items() if k in ['additive','common','specific_additive','specific','common_two_buffers']}
-                    tests={k:w for k,w in r.get('nested_tests',{}).items() if k in ['exposure__additive','replacement__additive','additive__specific_additive','common__specific','common__common_two_buffers']}
+                    m={k:w.get('coefficients',{}).get('0.5',{}) for k,w in r['models'].items() if k in ['additive','common','specific_additive','specific','common_two_buffers','FA_additive','FA_specific_additive']}
+                    tests={k:w for k,w in r.get('nested_tests',{}).items() if k in ['exposure__additive','replacement__additive','additive__specific_additive','common__specific','common__common_two_buffers','FA_exposure__FA_additive','FA_replacement__FA_additive','FA_additive__FA_specific_additive','specific_additive__FA_specific_additive']}
                     cv={k:w for k,w in r.get('held_genus_pairwise',{}).items() if k in tests}
-                    print('B1002_RESULT',region,label,json.dumps({'counts':count,'status':r['status'],'support':r['support'],'specific_stop':r.get('specific_stop'),'reason':r.get('reason'),'effects':m,'tests':tests,'cv':cv},allow_nan=False),flush=True)
+                    print('B1004_RESULT',ptype,region,label,json.dumps({'counts':count,'status':r['status'],'support':r['support'],'specific_stop':r.get('specific_stop'),'reason':r.get('reason'),'effects':m,'tests':tests,'cv':cv},allow_nan=False),flush=True)
     print('B1002_SOURCE_AUDIT',json.dumps(audit,allow_nan=False,default=str),flush=True)
     print('B100_DONE',flush=True)
 if __name__=='__main__':main()

@@ -1,4 +1,4 @@
-name: B v100 FD exposure and replacement
+name: B v100.4 measured-AF and family-specific adjustment
 on:
   push:
     branches: [analysis/b-fd-exposure-replacement-v100]
@@ -52,6 +52,22 @@ jobs:
           name: B-v100-FD-audit
           path: /tmp/b83/results/FD_AUDIT.json
           if-no-files-found: error
+      - name: Recover verified experimental autofertility and separate crop exclusion data
+        run: |
+          mkdir -p /tmp/b83/results
+          python -u analysis/b_fd_exposure_replacement_v100/measured_exclusion.py --raz /tmp/b83/raz.xlsx --crop /tmp/b83/crop.csv --audit /tmp/b83/results/MEASURED_ACQUISITION.json
+      - name: Checkout pinned WCVP files over Git (raw download fallback)
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          repository: matildabrown/rWCVPdata
+          ref: c0c0be70f7b27afcf59a253d0a374e102bee293d
+          path: pinned-wcvp
+          persist-credentials: false
+          sparse-checkout: |
+            data/wcvp_names.rda
+            data/wcvp_distributions.rda
+          sparse-checkout-cone-mode: false
       - name: Retrieve pinned public inputs
         shell: bash
         run: |
@@ -81,17 +97,25 @@ jobs:
           dl "$b/results/geography_20260924/corrected_geography_covariates.csv" /tmp/b83/geo.csv
           dl "$b/results/floral_space_20261106/direct/island_metrics.csv" /tmp/b83/islands.csv
           b=https://raw.githubusercontent.com/matildabrown/rWCVPdata/c0c0be70f7b27afcf59a253d0a374e102bee293d/data
-          dl "$b/wcvp_names.rda" /tmp/b83/wcvp/data/wcvp_names.rda
-          dl "$b/wcvp_distributions.rda" /tmp/b83/wcvp/data/wcvp_distributions.rda
+          for file in wcvp_names.rda wcvp_distributions.rda; do
+            if test -s "pinned-wcvp/data/$file" && test "$(git -C pinned-wcvp rev-parse HEAD)" = c0c0be70f7b27afcf59a253d0a374e102bee293d; then
+              cp "pinned-wcvp/data/$file" "/tmp/b83/wcvp/data/$file"
+              echo "WCVP: pinned git checkout supplied $file"
+            elif dl "$b/$file" "/tmp/b83/wcvp/data/$file"; then
+              echo "WCVP: pinned raw route supplied $file"
+            else
+              if [[ "$file" == wcvp_names.rda ]]; then object=f86957610091162870dfce97b5686d06e0f9b488; else object=6c5fcbdf42590e87e10db204e548712fdbc04769; fi
+              curl --fail --location --retry 3 --retry-all-errors --connect-timeout 20 --max-time 180 --silent --show-error                 -H "Accept: application/vnd.github.raw+json"                 "https://api.github.com/repos/matildabrown/rWCVPdata/git/blobs/$object" -o "/tmp/b83/wcvp/data/$file"
+            fi
+          done
+          test "$(git hash-object /tmp/b83/wcvp/data/wcvp_names.rda)" = f86957610091162870dfce97b5686d06e0f9b488
+          test "$(git hash-object /tmp/b83/wcvp/data/wcvp_distributions.rda)" = 6c5fcbdf42590e87e10db204e548712fdbc04769
           dl https://raw.githubusercontent.com/tdwg/wgsrpd/52da7828aba9d461dd133c27b3bd7a4407161f54/geojson/level3.geojson /tmp/b83/wgsrpd/geojson/level3.geojson
           dl https://raw.githubusercontent.com/jinlu01/Seed_dispersal_mode/1735259680abfdc6dfe71959ab77dfb85949ffe1/SeedData.csv /tmp/b83/dispersal.csv
           dl https://api.figshare.com/v2/file/download/28041726 /tmp/b83/pc.csv || rm -f /tmp/b83/pc.csv
-          if test -f /tmp/b83/pc.csv; then echo "38ffb9b6438e8e0f683c0f1504ff500c59603b641dcf6936e4e29f232bc66e6a  /tmp/b83/pc.csv" | sha256sum -c -; fi
+          if test -f /tmp/b83/pc.csv && ! echo "38ffb9b6438e8e0f683c0f1504ff500c59603b641dcf6936e4e29f232bc66e6a  /tmp/b83/pc.csv" | sha256sum -c -; then rm -f /tmp/b83/pc.csv; fi
           dl https://files.ibot.cas.cz/cevs/downloads/floraveg/Lososova_et_al_2023_Dispersal_version2_2024-06-14.xlsx /tmp/b83/floraveg.xlsx || rm -f /tmp/b83/floraveg.xlsx
-          find /tmp/b83 -maxdepth 1 -type f -exec sha256sum {} + | sort > /tmp/b83/results/INPUT_SHA256.txt
-      - name: Recover verified experimental autofertility and separate crop exclusion data
-        run: |
-          python -u analysis/b_fd_exposure_replacement_v100/measured_exclusion.py --raz /tmp/b83/raz.xlsx --crop /tmp/b83/crop.csv --audit /tmp/b83/results/MEASURED_ACQUISITION.json
+          if test -f /tmp/b83/floraveg.xlsx && ! echo "738d29a998e14eaf9bf19c5a8d92fbdcd7ba1aa36b1baf4893881faf2105955c  /tmp/b83/floraveg.xlsx" | sha256sum -c -; then rm -f /tmp/b83/floraveg.xlsx; fi
           find /tmp/b83 -maxdepth 1 -type f -exec sha256sum {} + | sort > /tmp/b83/results/INPUT_SHA256.txt
       - name: Rebuild WCVP regional native records
         run: |

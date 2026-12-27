@@ -40,7 +40,7 @@ def design(d, controls, scales=None, bilateral=False):
     if 'assay' in controls:
         for x in sorted(d.assay.unique())[1:]:
             q['assay_'+x]=d.assay.eq(x).astype(float)
-    if 'self' in controls:std('A',d.self_value);q['EA']=q.E*q.A
+    if 'self' in controls:std('A',d.self_value);q['EA']=q.E*q.A;q['FA']=q.F*q.A
     q['intercept']=1.
     return q,scale
 
@@ -63,6 +63,10 @@ def effects(fit,cols,levels):
         if 'F'+k in cols:
             add('nonfab_'+k,{k:1});add('fab_'+k,{k:1,'F'+k:1});add('fab_minus_other_'+k,{'F'+k:1})
         else:add('common_'+k,{k:1})
+    if 'A' in cols:
+        if 'FA' in cols:
+            add('nonfab_A',{'A':1});add('fab_A',{'A':1,'FA':1});add('fab_minus_other_A',{'FA':1})
+        else:add('common_A',{'A':1})
     if 'EA' in cols:add('common_EA',{'EA':1})
     # Marginal effect of exposure (loss count) at replacement in overlapping support only.
     for level in levels:
@@ -116,7 +120,18 @@ def evaluate(d,C,controls,block_scores=None,source_tables=None,bilateral=False,f
         designs['specific_E_only']=base+['E','R','FE']
         designs['specific_R_only']=base+['E','R','FR']
         designs['specific']=base+CORE+SPEC
-        if 'self' in controls:designs['specific_two_buffers']=base+CORE+SPEC+['EA']
+        if 'self' in controls:
+            designs['specific_two_buffers']=base+CORE+SPEC+['EA']
+            # Robustness: Fabaceae and other families can have different selfing
+            # slopes. Compare E and R conditionally on the same FA baseline.
+            bfa=base+['FA']
+            designs['FA_controls']=bfa
+            designs['FA_exposure']=bfa+['E']
+            designs['FA_replacement']=bfa+['R']
+            designs['FA_additive']=bfa+['E','R']
+            designs['FA_specific_E_only']=bfa+['E','R','FE']
+            designs['FA_specific_R_only']=bfa+['E','R','FR']
+            designs['FA_specific_additive']=bfa+['E','R','FE','FR']
     else:out['specific_stop']='group_or_overlap_support'
     def fit(cols,ix=None,y0=None,q0=None,lam=.5):
         if ix is None:ix=np.ones(len(d),bool)
@@ -131,7 +146,7 @@ def evaluate(d,C,controls,block_scores=None,source_tables=None,bilateral=False,f
         except (ValueError,np.linalg.LinAlgError) as e:
             out['models'][name]={'status':'rank_or_df_stop','reason':str(e)};continue
         out['models'][name]={'status':'fit','coefficients':m,'columns':cols}
-        if name not in ['additive','common','specific_additive','specific','common_two_buffers','specific_two_buffers']:continue
+        if name not in ['additive','common','specific_additive','specific','common_two_buffers','specific_two_buffers','FA_additive','FA_specific_additive']:continue
         focus=list(m['0.5'])
         for tag,groups in [('genus',d.genus),('other_family',d.family.where(~f,'__FAB__'))]:
             collected=[]
@@ -170,7 +185,11 @@ def evaluate(d,C,controls,block_scores=None,source_tables=None,bilateral=False,f
                  ('additive','specific_additive'),('specific_E_only','specific_additive'),
                  ('specific_R_only','specific_additive'),('common','specific'),
                  ('specific_additive','specific'),('common','common_two_buffers'),
-                 ('common_two_buffers','specific_two_buffers'),('specific','specific_two_buffers')]
+                 ('common_two_buffers','specific_two_buffers'),('specific','specific_two_buffers'),
+                 ('FA_controls','FA_additive'),('FA_exposure','FA_additive'),
+                 ('FA_replacement','FA_additive'),('FA_additive','FA_specific_additive'),
+                 ('FA_specific_E_only','FA_specific_additive'),('FA_specific_R_only','FA_specific_additive'),
+                 ('specific_additive','FA_specific_additive'),('additive','FA_additive')]
     for small,big in comparisons:
         if small not in full_fits or big not in full_fits:continue
         a,fa=full_fits[small];b,fb=full_fits[big];k=len(b)-len(a)
@@ -232,5 +251,14 @@ def self_test():
     assert evaluate(d,np.eye(n),['disp_supported','self'])['models']['additive']['status']=='fit'
     d['assay']=np.where(np.arange(n)%3,'FS','SFL')
     assert evaluate(d,np.eye(n),['distance','self','assay'])['models']['additive']['status']=='fit'
+    # Distinct selfing slopes must not be absorbed into family-specific E or R.
+    q,_=design(d,['distance','self'])
+    d['score']=-.2*q.E+.15*q.R+.5*q.FA-.3*q.FR+rng.normal(0,.02,n)
+    zz=evaluate(d,np.eye(n),['distance','self'])
+    est=zz['models']['FA_specific_additive']['coefficients']['0.5']
+    assert abs(est['fab_minus_other_A']['beta']-.5)<.04
+    assert abs(est['fab_minus_other_R']['beta']+.3)<.04
+    assert abs(est['fab_minus_other_E']['beta'])<.04
+    assert zz['nested_tests']['FA_replacement__FA_additive']['p_nominal']<.05
     print('INTEGRATION_MODEL_TEST_PASS')
 if __name__=='__main__':self_test()
