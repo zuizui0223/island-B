@@ -1,0 +1,16 @@
+test,rows,cols,pairs,slope_per_SD,P,mean_association
+P1 within level-1 region,30,30,367,0.0173,0.0085,0.0198
+"P1 far, within level-1 region",30,30,363,0.0142,0.081,0.0141
+"P1 near, within level-1 region",30,30,363,0.0211,0.0095,0.0262
+P2 within level-1 region,61,472,23195,0.0004,0.6345,-0.0039
+"P2 far, within level-1 region",61,472,22940,0.0035,0.0115,0.0083
+"CHECK seed far, within level-1 region",90,90,3106,0.0095,0.044,0.0205
+"sea far, within level-1 region",90,90,3106,0.0061,0.407,0.0205
+P1 within nearest mainland region,30,30,367,0.0127,0.0195,0.0185
+"P1 far, within nearest mainland region",30,30,363,0.0103,0.1535,0.0122
+"P1 near, within nearest mainland region",30,30,363,0.0175,0.023,0.0257
+P2 within nearest mainland region,61,472,23195,0.0004,0.5665,-0.0035
+"P2 far, within nearest mainland region",61,472,22940,0.003,0.026,0.0078
+"CHECK seed far, within nearest mainland region",90,90,3106,0.0067,0.111,0.0206
+"sea far, within nearest mainland region",90,90,3106,0.003,0.66,0.0206
+P1 hosts with >=2 partners,21,21,184,0.0299,0.012,0.0391
