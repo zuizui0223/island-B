@@ -1,0 +1,34 @@
+name: B v110 atoll support before outcome
+on:
+  push:
+    branches: [analysis/b-legume-isolation-v58]
+    paths: ['analysis/b_rhizobia_external_v110/support_audit.py', '.github/workflows/b-rhizobia-external-support-v110.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  support:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q pandas==2.2.3 requests pyreadr
+      - name: Acquire exact verified data and WCVP registry
+        run: |
+          set -euo pipefail
+          curl -fsSL https://ndownloader.figshare.com/files/42094917 -o plants.csv
+          curl -fsSL https://ndownloader.figshare.com/files/42094914 -o islets.csv
+          git init -q w
+          git -C w fetch -q --depth 1 https://github.com/matildabrown/rWCVPdata c0c0be70f7b27afcf59a253d0a374e102bee293d
+          git -C w checkout -q FETCH_HEAD
+          P=analysis/b_partner_neighbourhood_v107
+          python analysis/b_rhizobia_external_v110/support_audit.py --plants plants.csv --islets islets.csv --wcvp w/data/wcvp_names.rda --hosts "$P/frozen_hosts.csv" --manifest "$P/frozen_manifest.json" --output results110support
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v110-atoll-marginal-support
+          path: results110support/
+          if-no-files-found: warn
