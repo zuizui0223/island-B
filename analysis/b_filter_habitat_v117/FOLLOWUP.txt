@@ -1,0 +1,9 @@
+                                                   test  units  regions    est  lower  upper     p
+               AM A growth form held, no shore or water     37       22 -0.433 -0.699 -0.168 0.003
+               AM S growth form held, no shore or water     28       18  0.419 -0.077  0.915 0.093
+                    AM A growth form held, all habitats     55       22 -0.564 -0.784 -0.344 0.000
+                    AM S growth form held, all habitats     30       19  0.761  0.269  1.252 0.004
+AM A growth form held, no shore, water, grasses, sedges     36       22 -0.478 -0.720 -0.236 0.000
+AM S growth form held, no shore, water, grasses, sedges     26       17  0.572  0.139  1.006 0.013
+             nfix S growth form held, no shore or water     30       19 -0.202 -0.759  0.356 0.457
+             poll S growth form held, no shore or water     19       13 -1.325 -2.210 -0.439 0.007

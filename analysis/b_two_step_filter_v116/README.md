@@ -14,3 +14,5 @@ Bold: Holm P < .05 over six.
 - **Check of v113 P3 failed**: bilateral flowers do not lose endemism with distance here (+0.10 [-0.31, 0.51], 21 units). v113 P3 is dropped from the claims.
 Limits: endemic = native to one archipelago, may be a relict; pollination mostly assigned by family; no partners measured; habitat (coastal arrivals) not separated; the 2025 preprint 10.1101/2025.08.15.670609 describes endemics v colonists without this test.
 `Fig_two_steps` is the main figure draft (`figure.py`).
+
+**Update (v117):** the AM filter-then-diversification idea was already proposed by Delavaux et al. 2021 (10.1038/s42003-021-02649-2). The AM endemic step survives removal of shore and water plants but shrinks by more than half and becomes unclear once growth form is held. The arrival steps for pollination and AM are robust.

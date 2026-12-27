@@ -1,0 +1,38 @@
+PRIMARY Holm {'P1': np.float64(0.0309), 'P2': np.float64(0.0033), 'P4': np.float64(0.4867)}
+                                        test  units  regions    est  lower  upper     p                                  shares
+     P1 AM arrival, no shore or water plants     38       22 -0.395 -0.706 -0.083 0.015 source 93.7 colonist 91.0 endemic 96.9%
+P2 AM endemic step, no shore or water plants     29       19  1.024  0.470  1.579 0.001 source 93.9 colonist 92.4 endemic 96.9%
+                   P3 AM endemic step, herbs     14       12    NaN    NaN    NaN   NaN                           support fails
+                   P4 AM endemic step, woody     16       11  0.393 -0.820  1.606 0.487 source 96.1 colonist 97.7 endemic 99.1%
+                             AM A shore only     39       22 -0.458 -0.756 -0.160 0.004 source 93.3 colonist 90.0 endemic 96.8%
+                             AM S shore only     29       19  1.096  0.569  1.624 0.000 source 93.6 colonist 91.2 endemic 96.8%
+                             AM A water only     54       22 -0.482 -0.708 -0.255 0.000 source 93.4 colonist 89.1 endemic 97.2%
+                             AM S water only     31       19  1.207  0.655  1.759 0.000 source 93.8 colonist 91.0 endemic 97.2%
+              AM A low islands as shore list     40       22 -0.299 -0.627  0.029 0.072 source 93.9 colonist 91.6 endemic 97.3%
+              AM S low islands as shore list     27       17  1.131  0.537  1.725 0.001 source 94.0 colonist 92.5 endemic 97.3%
+      AM A genera with shore species removed     33       21 -0.397 -0.719 -0.076 0.018 source 93.3 colonist 90.4 endemic 96.2%
+      AM S genera with shore species removed     22       16  0.745  0.058  1.431 0.035 source 93.7 colonist 91.2 endemic 96.2%
+               AM A and no grasses or sedges     37       22 -0.341 -0.651 -0.030 0.033 source 93.4 colonist 91.4 endemic 97.3%
+               AM S and no grasses or sedges     27       17  1.145  0.584  1.707 0.001 source 93.5 colonist 92.9 endemic 97.3%
+                                  AM A herbs     29       20 -0.562 -0.815 -0.310 0.000 source 91.4 colonist 85.6 endemic 95.3%
+                                  AM A woody     26       16 -0.553 -1.191  0.084 0.084 source 96.7 colonist 97.9 endemic 99.1%
+                    AM S herbs, all habitats     17       13  0.952  0.289  1.615 0.009 source 90.6 colonist 83.7 endemic 96.2%
+            AM S herbs, no grasses or sedges      8        6    NaN    NaN    NaN   NaN                           support fails
+             AM raw endemic v arrived, herbs     14       12    NaN    NaN    NaN   NaN                           support fails
+             AM raw endemic v arrived, woody     16       11  0.547 -0.086  1.180 0.083 source 96.1 colonist 97.7 endemic 99.1%
+                    poll A no shore or water     33       20 -1.975 -2.330 -1.621 0.000 source 97.4 colonist 85.3 endemic 97.0%
+                                poll A herbs     25       17 -2.104 -2.605 -1.603 0.000 source 96.0 colonist 78.1 endemic 90.7%
+                                poll A woody     22       12 -1.129 -1.444 -0.815 0.000 source 97.8 colonist 93.8 endemic 99.7%
+                    poll S no shore or water     19       13 -0.554 -1.476  0.369 0.216 source 98.0 colonist 85.6 endemic 97.0%
+                                poll S herbs      9        7    NaN    NaN    NaN   NaN                           support fails
+                                poll S woody     10        8    NaN    NaN    NaN   NaN                           support fails
+                    nfix A no shore or water     38       22 -0.068 -0.332  0.195 0.595    source 7.0 colonist 5.2 endemic 2.4%
+                                nfix A herbs     31       21 -0.071 -0.652  0.509 0.800    source 4.2 colonist 3.2 endemic 0.5%
+                                nfix A woody     26       16 -0.148 -0.340  0.043 0.120    source 9.9 colonist 7.2 endemic 3.2%
+                    nfix S no shore or water     30       19 -0.486 -0.975  0.002 0.051    source 7.0 colonist 5.4 endemic 2.4%
+                                nfix S herbs     16       14  0.167 -0.439  0.772 0.562    source 4.3 colonist 3.2 endemic 0.5%
+                                nfix S woody     16       11 -0.910 -1.600 -0.220 0.015   source 10.1 colonist 7.4 endemic 3.2%
+             OUTCOME not herbaceous: arrival     38       22 -0.056 -0.443  0.331 0.767 source 49.2 colonist 47.7 endemic 68.3%
+        OUTCOME not herbaceous: endemic step     30       19  0.925  0.397  1.453 0.002 source 51.3 colonist 49.5 endemic 68.3%
+  AM S no shore or water, one vote per genus     27       17  0.559  0.170  0.947 0.008 source 93.8 colonist 93.5 endemic 97.1%
+AM share: shore 0.914 other 0.954 herbs 0.879 woody 0.986
