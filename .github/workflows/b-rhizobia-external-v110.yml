@@ -1,0 +1,27 @@
+name: B v110 external rhizobia evidence audit
+on:
+  push:
+    branches: [analysis/b-legume-isolation-v58]
+    paths: ['analysis/b_rhizobia_external_v110/**', '.github/workflows/b-rhizobia-external-v110.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q pandas==2.2.3 requests openpyxl xlrd
+      - run: python -u analysis/b_rhizobia_external_v110/audit_sources.py results110
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v110-external-source-audit
+          path: results110/
+          if-no-files-found: warn
