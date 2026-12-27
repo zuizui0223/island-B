@@ -1,0 +1,18 @@
+# transcribed from the log of run 52088307098
+SEARCHED {'km': 5.4677, 'effect': 4.3133, 'P': 0.361} step
+EXPLAINED share 0.748
+B1 Holm {'Anemochory': np.float64(0.2087), 'Zoochory': np.float64(0.0457), 'Hydrochory': np.float64(0.0065), 'Autochory': np.float64(0.0065)}
+data                    test    outcome  islands  far  far_blocks    step   lower  upper     p
+GIFT      A step at 1,000 km       link      401  152          45  -0.892  -6.080  4.296 0.734
+GIFT      A step at 1,000 km     amount      401  152          45  -0.581  -1.439  0.277 0.182
+GIFT                 cut 500       link      401  196          59  -2.053  -7.217  3.111 0.432
+GIFT                 cut 750       link      401  166          51  -1.273  -6.798  4.252 0.649
+GIFT                cut 1500       link      401  114          36   1.325  -3.455  6.105 0.584
+GIFT                cut 2000       link      401   97          29  -3.270  -8.716  2.175 0.236
+GIFT              no Pacific       link      218   44          15   2.169  -3.446  7.784 0.442
+GIFT                 tropics       link      152   98          28  -0.369 -11.874 11.136 0.949
+GIFT     outside the tropics       link      249   54          18   0.629  -4.229  5.488 0.796
+GIFT   no twin in first data       link      214   85          28  -7.143 -14.726  0.441 0.064
+GIFT                      B2      plain      300   86          25  -2.391  -7.644  2.863 0.367
+GIFT                      B2    matched      300   86          25  -0.603  -5.608  4.402 0.811
+GIFT                      B2     shrink      300   86          25  -1.788  -3.763  0.188 0.075

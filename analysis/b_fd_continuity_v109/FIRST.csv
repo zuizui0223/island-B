@@ -1,0 +1,17 @@
+data,test,outcome,islands,far,far_blocks,step,lower,upper,p
+FIRST,"A step at 1,000 km",link,2184,250,54,6.7828,3.757,9.8085,0.0
+FIRST,"A step at 1,000 km",amount,2184,250,54,-0.4452,-0.9955,0.1052,0.1123
+FIRST,cut 500,link,2184,514,90,2.5885,-0.037,5.214,0.0533
+FIRST,cut 750,link,2184,359,71,5.2923,2.7942,7.7904,0.0
+FIRST,cut 1500,link,2184,138,35,5.631,2.1077,9.1543,0.0019
+FIRST,cut 2000,link,2184,77,24,1.1871,-2.644,5.0181,0.5419
+FIRST,no Pacific,link,2101,167,37,7.7588,4.3515,11.1661,0.0
+FIRST,tropics,link,560,185,33,5.6951,1.9061,9.4841,0.0037
+FIRST,outside the tropics,link,1624,65,23,4.9574,1.0899,8.8249,0.0124
+FIRST,B1 share minus mainland,Anemochory,1812,98,28,-4.3151,-11.1136,2.4833,0.2118
+FIRST,B1 share minus mainland,Zoochory,1812,98,28,4.3983,-3.3403,12.1368,0.2634
+FIRST,B1 share minus mainland,Hydrochory,1812,98,28,2.2561,0.8404,3.6719,0.002
+FIRST,B1 share minus mainland,Autochory,1812,98,28,-2.3393,-6.5039,1.8254,0.269
+FIRST,B2,plain,1812,98,28,5.621,1.5491,9.6928,0.0071
+FIRST,B2,matched,1812,98,28,2.3614,-1.0759,5.7986,0.1768
+FIRST,B2,shrink,1812,98,28,3.2596,0.0436,6.4757,0.047

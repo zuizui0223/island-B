@@ -1,0 +1,17 @@
+data,test,outcome,islands,far,far_blocks,step,lower,upper,p
+FIRST,without legumes,Anemochory,1811,98,29,-5.1315,-12.1904,1.9273,0.153
+FIRST,without legumes,Zoochory,1811,98,29,6.3294,-1.7107,14.3695,0.122
+FIRST,without legumes,Hydrochory,1811,98,29,1.8771,0.5492,3.205,0.0059
+FIRST,without legumes,Autochory,1811,98,29,-3.0749,-7.148,0.9981,0.138
+FIRST,without legumes cut 500,Hydrochory,1811,297,60,-0.0689,-1.0311,0.8933,0.8877
+FIRST,without legumes cut 1500,Hydrochory,1811,35,13,3.2149,1.4178,5.012,0.0005
+FIRST,without legumes no Pacific,Hydrochory,1784,71,21,1.3023,-0.0061,2.6107,0.0511
+FIRST,without legumes tropics,Hydrochory,341,70,18,1.1181,-0.8341,3.0702,0.256
+FIRST,all,Anemochory,1812,98,28,-4.3151,-11.1136,2.4833,0.2118
+FIRST,all,Zoochory,1812,98,28,4.3983,-3.3403,12.1368,0.2634
+FIRST,all,Hydrochory,1812,98,28,2.2561,0.8404,3.6719,0.002
+FIRST,all,Autochory,1812,98,28,-2.3393,-6.5039,1.8254,0.269
+FIRST,all cut 500,Hydrochory,1812,294,58,-0.0429,-1.0189,0.9331,0.9309
+FIRST,all cut 1500,Hydrochory,1812,35,12,3.7053,1.4993,5.9113,0.0011
+FIRST,all no Pacific,Hydrochory,1784,70,20,1.5139,0.1827,2.8452,0.0261
+FIRST,all tropics,Hydrochory,341,71,18,1.5469,-0.4919,3.5856,0.1341
