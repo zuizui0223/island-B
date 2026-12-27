@@ -46,15 +46,63 @@ def wol(mapping):
     # Explicit orientation or unambiguous botanical/bee family identification, not role labels alone.
     q=q.drop(columns=['plant_role','bee_role']);return q,{'tropical_referenced_networks':len(sel),'positive_edges':len(e),'identity_verified_edges':len(q),'role_pairs':roles,'sha256':WOL}
 def atlantic(mapping):
-    j=req('https://zenodo.org/api/records/6968180').json();f=next(f for f in j['files'] if f['checksum']=='md5:'+ATL);assert f['size']==1164627
-    b=req(f['links']['self']).content;assert len(b)==1164627 and hashlib.md5(b).hexdigest()==ATL
-    with zipfile.ZipFile(io.BytesIO(b)) as z:d=table(z.read(MEM),'cp1252')
+    # Same release as Zenodo 6968180, publicly published by its authors.
+    b=v.pinned('LEAP-USPRP','ATLANTIC-FLOWER-INVERTEBRATES-INTERACTIONS','3ed857b880ece1f60c272e052c948ba398fe6664','AtlanticForestInvertFloInteractionData_2022-07.csv','937043a705f3ea022faf220f7efc06697f355240')
+    assert len(b)==20399067
+    d=table(b,'cp1252')
+    receipt={'author_commit':'3ed857b880ece1f60c272e052c948ba398fe6664','git_blob':'937043a705f3ea022faf220f7efc06697f355240','sha256':hashlib.sha256(b).hexdigest()}
     assert len(d)==18447
     p=d.plant_species_complete_name;bb=d.invertebrate_species_complete_name;lat=pd.to_numeric(d.latitude_y,errors='coerce');lon=pd.to_numeric(d.longitude_x,errors='coerce')
     q=pd.DataFrame(dict(plant=norm(p).map(mapping),bee=norm(bb),reference=norm(d.reference_citation),site=norm(d.site_name_id),lat=lat,lon=lon,behavior=norm(d.invertebrate_behavior)))
     ok=binomial(p)&binomial(bb)&geo(lat,lon)&norm(d.invertebrate_family).isin(v.BEE_FAMILIES)&q.plant.notna()&q.reference.ne('')&q.site.ne('')
     q=q[ok].drop_duplicates()
-    return q,{'raw_rows':len(d),'identity_verified_edges':len(q),'behavior_counts':q.behavior.value_counts().to_dict(),'md5':ATL}
+    return q,{'raw_rows':len(d),'identity_verified_edges':len(q),'behavior_counts':q.behavior.value_counts().to_dict(),**receipt}
+
+def kili_network(mapping):
+    # Published KiLi network, exact source previously verified in v75.
+    b=req('https://doi.pangaea.de/10.1594/PANGAEA.911390?format=textfile').content
+    assert hashlib.sha256(b).hexdigest()=='cc2770140b6480f25761e5bf8fe1720cda2b1783398243d46f28bb39e8bbac5b'
+    lines=b.decode('utf-8-sig').splitlines()
+    idx=next(i for i,l in enumerate(lines) if l.startswith('Event\tPlot\tNetwork\t'))
+    d=pd.read_csv(io.StringIO('\n'.join(lines[idx:])),sep='\t',dtype=str,keep_default_na=False)
+    d['visits']=pd.to_numeric(d.No,errors='coerce')
+    assert d.Network.nunique()==67 and d.visits.sum()==4380 and d.visits.gt(0).all()
+    d=d[norm(d.Family).isin(v.BEE_FAMILIES)|norm(d.Group).eq('apoidea:bee')].copy()
+    def candidate(col):
+        return norm(col).str.extract(r'^([a-z]+ [a-z-]+)(?:$| \(| [a-z-]+(?:,|\s+\d))',expand=False).where(lambda x:~x.str.contains(r'\b(?:sp|cf|aff|indet|unknown)\b',na=False))
+    p=candidate(d.Plant).where(norm(d['Taxo reso plant']).eq('species')).map(mapping)
+    bee=candidate(d.Pollinator).where(norm(d['Taxo resol pollinator']).eq('species'))
+    # Unresolved bee taxa count in denominators but are NEVER assigned measured traits.
+    bee=bee.fillna('unresolved:'+norm(d.Pollinator))
+    q=pd.DataFrame(dict(plant=p,bee=bee,reference='10.1594/PANGAEA.911390',site=norm(d.Plot),lat=np.nan,lon=np.nan,behavior='network_visit'))
+    q=q[q.plant.notna()&q.site.ne('')&q.bee.ne('unresolved:')].drop_duplicates()
+    return q,{'raw_bee_rows':len(d),'source_networks':67,'all_source_visits':4380,'unresolved_edges':int(q.bee.str.startswith('unresolved:').sum()),'source_sha256':'cc2770140b6480f25761e5bf8fe1720cda2b1783398243d46f28bb39e8bbac5b','scope':'local plot comparisons only; one reference; no centroid exclusion without site coordinates'}
+
+def melin_rows(d):
+    required={'Family','mean_tongue_length_mm','IT','genus','species','source'}
+    assert required<=set(d)
+    d=d[norm(d.source).str.contains('melin',regex=False)&norm(d.Family).eq('melittidae')].copy()
+    # Species-level direct measurement means, sex not retained in this compilation.
+    def name(g,sp):
+        g=str(g).strip().capitalize();sp=str(sp).strip().replace('_',' ')
+        if re.fullmatch(r'[a-zA-Z-]+ [a-zA-Z-]+',sp):sp=sp.split()[0].capitalize()+' '+sp.split()[1].lower()
+        else:sp=sp.lower()
+        return v.exact_name(g,sp)
+    d['name']=[name(g,sp) for g,sp in zip(d.genus,d.species)]
+    d['size']=pd.to_numeric(d.IT,errors='coerce');d['mouth']=pd.to_numeric(d.mean_tongue_length_mm,errors='coerce')
+    d=d[d.name.notna()&d['size'].between(.1,30)&d.mouth.between(.05,50)]
+    d=d[['name','size','mouth']].drop_duplicates();d=d[~d.name.duplicated(keep=False)]
+    assert 0<len(d)<=11
+    return {r.name:np.log2(np.array([r.size,r.mouth])) for r in d.itertuples()},{'species':len(d),'source':'Melin et al. 2019 DOI 10.1371/journal.pone.0217839; compiled direct species means; sex unspecified; southern African source, tropical coverage not assumed'}
+
+def melin_measured():
+    b=v.pinned('liamkendall','pollimetry','5234bba4373342c907d393e78768e929d98617b8','data/tongue_dataset.rdata','55d1f0fd72217cb99884c7afd44ba187654e1a1b')
+    with __import__('tempfile').TemporaryDirectory() as td:
+        p=Path(td)/'d.rdata';p.write_bytes(b);r=pyreadr.read_r(str(p))
+    d=[x for x in r.values() if {'Family','mean_tongue_length_mm','IT','genus','species','source'}<=set(x.columns)]
+    assert len(d)==1
+    out,au=melin_rows(d[0]);return out,{**au,'git_blob':'55d1f0fd72217cb99884c7afd44ba187654e1a1b'}
+
 def xyz(lat,lon):
     a=np.deg2rad(np.asarray(lat));b=np.deg2rad(np.asarray(lon));return np.column_stack([np.cos(a)*np.cos(b),np.cos(a)*np.sin(b),np.sin(a)])
 def far(q,centers):
@@ -316,9 +364,13 @@ def main():
         kt=pd.DataFrame({'SpeciesID':['1','2','3'],'TraitID':['bee_itd']*3,'PlotID':['a']*3,'ObsValue':[4.,8.,2.],'Unit':['mm']*3})
         ks=pd.DataFrame({'SpeciesID':['1','2','3'],'SpeciesName':['Apis mellifera','Apis mellifera','Apis cerana'],'Genus':['Apis']*3,'Family':['Apidae']*3})
         ki,ka=kili_rows(kt,ks);assert set(ki)=={'apis cerana'} and ki['apis cerana'][0]==1.
+        md=pd.DataFrame({'Family':['Melittidae','Melittidae'],'mean_tongue_length_mm':[4.,9.],'IT':[2.,3.],'genus':['Rediviva','Rediviva'],'species':['Rediviva longimanus','Rediviva longimanus'],'source':['Melin 2019','Cariveau 2016']})
+        mp,ma=melin_rows(md);assert set(mp)=={'rediviva longimanus'} and np.allclose(mp['rediviva longimanus'],[1,2])
         print('V98_SELF_TEST_PASS');return
     a.output.mkdir(parents=True,exist_ok=True);v.retry_urlopen()
-    n=pyreadr.read_r(str(a.wcvp/'wcvp_names.rda'));mapping=tax.registry(n[next(iter(n))]);del n
+    n=pyreadr.read_r(str(a.wcvp/'wcvp_names.rda'));wn=n[next(iter(n))];mapping=tax.registry(wn)
+    local_family=tax.unique_map(wn[wn.taxon_rank.eq('Species')&wn.taxon_status.eq('Accepted')],'taxon_name','family').to_dict()
+    del n,wn
     ss,sa=tax.reconcile(pd.read_csv(a.symmetry,low_memory=False),'accepted_species','raw_symmetry',mapping,{'BiSymmetry','RadSymmetry'})
     sym=ss.set_index('accepted_species').raw_symmetry.map({'BiSymmetry':1,'RadSymmetry':0}).to_dict()
     dd,_=tax.reconcile(pd.read_csv(a.dispersal,low_memory=False),'Accepted_Name','Seed_Dispersal_Category',mapping,{'Hydrochory','Zoochory','Autochory','Anemochory'})
@@ -329,14 +381,17 @@ def main():
     ec,ke,ea,ka,oa=v.new_sources(a.output)
     ost,osau=v.safe_source(ostwald_direct);v.log('V98_OSTWALD_DIRECT',osau)
     kili,kiau=v.safe_source(kili_measured);v.log('V98_KILI_DIRECT',kiau)
+    melin,mau=v.safe_source(melin_measured);v.log('V98_MELIN_DIRECT',mau)
     bb,ba=v.safe_source(v.bbtd);br,bra=v.safe_source(v.borges)
     ew={**ec.get('female',{}),**ec.get('worker',{})};em=ec.get('male',{});kw=ke.get('worker',{});kf=ke.get('female_unknown_caste',{})
     primary={**kw,**{k:x[:1] for k,x in ew.items()},**bb}
     traits={'size_measured':primary,'size_female_caste_unknown_sensitivity':{**kf,**br,**primary},'joint_measured':ew,'joint_male_sensitivity':{**em,**ew},'size_Ostwald_Kendall_female_sensitivity':{**ost.get('size',{}),**kf,**br,**primary},'joint_Ostwald_female_sensitivity':{**ost.get('joint',{}),**ew}}
     traits['size_KiLi_exact_unknown_sex_sensitivity']={**kili,**traits['size_Ostwald_Kendall_female_sensitivity']}
-    source_audit={'kili':kiau,'symmetry':sa,'bbtd':ba,'borges':bra,'ecuador':ea,'kendall':ka,'ostwald_direct':osau,'networks':{}}
+    traits['joint_Melin_unknown_sex_sensitivity']={**melin,**traits['joint_Ostwald_female_sensitivity']}
+    traits['size_KiLi_Melin_unknown_sex_sensitivity']={**{k:x[:1] for k,x in melin.items()},**traits['size_KiLi_exact_unknown_sex_sensitivity']}
+    source_audit={'melin':mau,'kili':kiau,'symmetry':sa,'bbtd':ba,'borges':bra,'ecuador':ea,'kendall':ka,'ostwald_direct':osau,'networks':{}}
     raw={}
-    for name,fn in [('WOL',wol),('Atlantic',atlantic)]:
+    for name,fn in [('WOL',wol),('Atlantic',atlantic),('KiLi_local',kili_network)]:
         try:
             q,au=fn(mapping);raw[name]=q;source_audit['networks'][name]={'status':'verified',**au,**count(q)}
         except Exception as e:source_audit['networks'][name]={'status':'blocked','error':repr(e)[:500]}
@@ -351,17 +406,37 @@ def main():
                 for mode,carrier in traits.items():
                     for noB in [False,True]:
                         x=d if not noB else d[~d.bee.str.startswith('bombus ')]
-                        r=dict(source=label,mode=mode,remove_Bombus=noB,**local(x,carrier,fam,sym))
+                        r=dict(source=label,mode=mode,remove_Bombus=noB,**local(x,carrier,local_family,sym))
                         loc.append(r);v.log('V98_LOCAL',r)
         save(a.output,'V98_LOCAL',loc)
     run_local(traits)
-    supply=v.match_supply(a.island,a.geo,a.work.resolve()/'marshall')
+    # Make local FD comparison independent of the externally hosted island checklist.
+    extra={}
+    try:
+        f=v.profile(a.fd);s0=f['size'][0];j0=f['joint'][0]
+        extra={'size_measured_plus_FD':{**primary,**s0},'size_extended_female_plus_FD':{**ost.get('size',{}),**kf,**br,**primary,**s0},'joint_measured_plus_FD':{**ew,**j0},'joint_extended_female_plus_FD':{**ost.get('joint',{}),**ew,**j0},'joint_plus_FD_male_sensitivity':{**em,**ew,**j0}}
+        extra['size_KiLi_exact_unknown_sex_plus_FD']={**kili,**extra['size_extended_female_plus_FD']}
+        extra['joint_Melin_unknown_sex_plus_FD']={**melin,**extra['joint_extended_female_plus_FD']}
+        run_local(extra)
+        source_audit['FD']={'status':'verified','size_species':len(s0),'joint_species':len(j0)}
+    except Exception as e:source_audit['FD']={'status':'blocked','error':repr(e)[:500]}
+    save(a.output,'V98_SOURCE',source_audit)
+    try:
+        supply=v.match_supply(a.island,a.geo,a.work.resolve()/'marshall')
+    except Exception as e:
+        source_audit['island_checklist']={'status':'blocked','error':repr(e)[:500]}
+        save(a.output,'V98_RESULT',{'source_audit':source_audit,'local':loc,'island_panels':[],'status':'island_checklist_unavailable'})
+        save(a.output,'V98_SOURCE',source_audit)
+        v.log('V98_ISLAND_BLOCKED',source_audit['island_checklist'])
+        raise
+    source_audit['island_checklist']={'status':'verified'}
     ids=set(supply[(.8,True)][0].query("analysis_regime == 'tropical'").island_id.astype(str))
     # Use exactly the geography that supplied the matched checklist IDs, not an older flora roster.
     centers=supply[(.8,True)][0].copy();centers=centers[centers.island_id.astype(str).isin(ids)].dropna(subset=['island_latitude','island_longitude']).copy();centers['island_id']=centers.island_id.astype(str)
     assert ids<=set(centers.island_id),'missing target centroid'
     def run_island(traits):
         for name,q in raw.items():
+            if name=='KiLi_local':continue
             sources={name:q}
             if name=='Atlantic':sources['Atlantic_reproductive_contact']=q[q.behavior.isin(['effective pollinator','pollinator','occasional pollinator','touched reproductive structures'])]
             for label,d in sources.items():
@@ -385,16 +460,10 @@ def main():
         if row.get('region')=='tropical':v.log('V98_TROPICAL_COVERAGE',row)
     save(a.output,'V98_SUPPLY_COVERAGE',coverage)
     run_island(traits)
-    # Optional FD additions only after tropical analyses have persisted. Never use European visitor demand for tropical profiles.
-    try:
-        f=v.profile(a.fd);s0=f['size'][0];j0=f['joint'][0]
-        extra={'size_measured_plus_FD':{**primary,**s0},'size_extended_female_plus_FD':{**ost.get('size',{}),**kf,**br,**primary,**s0},'joint_measured_plus_FD':{**ew,**j0},'joint_extended_female_plus_FD':{**ost.get('joint',{}),**ew,**j0},'joint_plus_FD_male_sensitivity':{**em,**ew,**j0}}
-        extra['size_KiLi_exact_unknown_sex_plus_FD']={**kili,**extra['size_extended_female_plus_FD']}
+    if extra:
         for row in v.coverage(supply,extra):
             if row.get('region')=='tropical':v.log('V98_TROPICAL_COVERAGE_FD',row)
-        run_local(extra);run_island(extra)
-        source_audit['FD']={'status':'verified','size_species':len(s0),'joint_species':len(j0)}
-    except Exception as e:source_audit['FD']={'status':'blocked','error':repr(e)[:500]}
+        run_island(extra)
     save(a.output,'V98_SOURCE',source_audit)
     save(a.output,'V98_RESULT',{'source_audit':source_audit,'profiles':profile_audit,'local':loc,'island_panels':panels,'scope':'Tropical field visitor morphology, not observed pollen delivery. Sources analyzed separately to avoid duplicate study inflation. Native flora records are not true absences. 100km centroid exclusion is approximate. v97 gates unchanged; no allometry.'})
 if __name__=='__main__':main()
