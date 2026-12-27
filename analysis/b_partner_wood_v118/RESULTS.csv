@@ -1,0 +1,11 @@
+test,units,regions,est,lower,upper,p,shares
+1 woody endemic step,27,18,1.2933,0.6629,1.9237,0.0005,source 39.5 colonist 37.3 endemic 61.1%
+"2 woody endemic step, AM held",26,18,1.561,1.0383,2.0837,0.0,source 44.7 colonist 41.5 endemic 68.2%
+"3 woody endemic step, one vote per genus",24,16,1.062,0.5686,1.5555,0.0004,source 44.3 colonist 39.6 endemic 61.9%
+4 woody arrival step,36,22,-0.1807,-0.6973,0.3359,0.475,source 37.4 colonist 35.5 endemic 61.1%
+"woody endemic step, all habitats",29,18,1.1836,0.6068,1.7604,0.0005,source 38.6 colonist 39.0 endemic 60.3%
+"woody endemic step, pollination held",16,12,1.3592,0.5048,2.2136,0.005,source 39.2 colonist 38.9 endemic 62.1%
+woody raw endemic v arrived,27,18,1.2281,0.6972,1.7589,0.0001,source 39.5 colonist 37.3 endemic 61.1%
+"woody endemic step, no HAW",26,17,1.247,0.5881,1.9058,0.001,source 40.6 colonist 37.7 endemic 60.3%
+"woody endemic step, >300 km",20,14,1.3369,0.6798,1.994,0.0007,source 39.8 colonist 35.1 endemic 60.9%
+"woody arrival step, all habitats",51,22,0.0956,-0.3711,0.5622,0.6745,source 37.4 colonist 41.4 endemic 60.3%

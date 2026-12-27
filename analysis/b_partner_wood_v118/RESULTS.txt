@@ -1,0 +1,31 @@
+                                    test  units  regions    est  lower  upper     p                                  shares
+                    1 woody endemic step     27       18  1.293  0.663  1.924 0.000 source 39.5 colonist 37.3 endemic 61.1%
+           2 woody endemic step, AM held     26       18  1.561  1.038  2.084 0.000 source 44.7 colonist 41.5 endemic 68.2%
+3 woody endemic step, one vote per genus     24       16  1.062  0.569  1.555 0.000 source 44.3 colonist 39.6 endemic 61.9%
+                    4 woody arrival step     36       22 -0.181 -0.697  0.336 0.475 source 37.4 colonist 35.5 endemic 61.1%
+        woody endemic step, all habitats     29       18  1.184  0.607  1.760 0.000 source 38.6 colonist 39.0 endemic 60.3%
+    woody endemic step, pollination held     16       12  1.359  0.505  2.214 0.005 source 39.2 colonist 38.9 endemic 62.1%
+             woody raw endemic v arrived     27       18  1.228  0.697  1.759 0.000 source 39.5 colonist 37.3 endemic 61.1%
+              woody endemic step, no HAW     26       17  1.247  0.588  1.906 0.001 source 40.6 colonist 37.7 endemic 60.3%
+             woody endemic step, >300 km     20       14  1.337  0.680  1.994 0.001 source 39.8 colonist 35.1 endemic 60.9%
+        woody arrival step, all habitats     51       22  0.096 -0.371  0.562 0.674 source 37.4 colonist 41.4 endemic 60.3%
+leave one family out [('Poaceae', np.float64(1.25), np.float64(0.0007)), ('Orchidaceae', np.float64(1.53), np.float64(0.0)), ('Fabaceae', np.float64(1.34), np.float64(0.0003)), ('Rubiaceae', np.float64(1.18), np.float64(0.0016)), ('Asteraceae', np.float64(1.32), np.float64(0.0002)), ('Cyperaceae', np.float64(1.2), np.float64(0.0018)), ('Euphorbiaceae', np.float64(1.27), np.float64(0.0005)), ('Malvaceae', np.float64(1.39), np.float64(0.0001)), ('Myrtaceae', np.float64(1.34), np.float64(0.0003)), ('Apocynaceae', np.float64(1.28), np.float64(0.0005))]
+trait step  control  units  regions    est  lower  upper     p
+ poll    A        0     47       21 -2.064 -2.389 -1.739 0.000
+ poll    A        1     33       20 -1.975 -2.330 -1.621 0.000
+ poll    A        2     32       19 -1.999 -2.364 -1.634 0.000
+   am    A        0     55       22 -0.554 -0.788 -0.319 0.000
+   am    A        1     38       22 -0.395 -0.706 -0.083 0.015
+   am    A        2     37       22 -0.433 -0.699 -0.168 0.003
+   wd    A        0     51       22  0.096 -0.371  0.562 0.674
+   wd    A        1     36       22 -0.181 -0.697  0.336 0.475
+   wd    A        2     36       22 -0.172 -0.735  0.391 0.532
+ poll    S        0     22       14 -0.393 -1.044  0.258 0.215
+ poll    S        1     19       13 -0.554 -1.476  0.369 0.216
+ poll    S        2     19       13 -1.325 -2.210 -0.439 0.007
+   am    S        0     31       19  1.272  0.743  1.801 0.000
+   am    S        1     29       19  1.024  0.470  1.579 0.001
+   am    S        2     28       18  0.419 -0.077  0.915 0.093
+   wd    S        0     29       18  1.184  0.607  1.760 0.000
+   wd    S        1     27       18  1.293  0.663  1.924 0.000
+   wd    S        2     26       18  1.561  1.038  2.084 0.000
