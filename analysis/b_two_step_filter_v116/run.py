@@ -10,7 +10,7 @@ p=pd.read_csv(G+'gift_poll_disp_traits.csv',low_memory=False).drop_duplicates('w
 ms=pd.read_csv(G+'Funroot_species_08092021.csv');ms=ms.assign(l=ms.latin.str.replace('_',' ')).drop_duplicates('l').set_index('l').myc;mg=pd.read_csv(G+'Funroot_genus_08092021.csv').drop_duplicates('genus').set_index('genus').myc;T['am']=pd.Series(SP,index=SP).map(ms).fillna(gen.map(mg)).map({'AM':1.,'AMNM':1.,'AMEM':1.,'NM':0.})
 w=pd.read_csv(G+'Werner_NFix.csv',encoding='latin-1');w['y']=w.data_fixing.eq('Yes')*1.;w['g']=w.species.str.split().str[0];wg=w.groupby('g').y.mean();fx=set(w[w.y>0].family)|{'Fabaceae'};T['nfix']=pd.Series(SP,index=SP).map(w.drop_duplicates('species').set_index('species').y).fillna(gen.map(wg.where((wg<=.1)|(wg>=.9)).round()));T['nfix']=T.nfix.fillna(fam.isin(fx).map({False:0.,True:np.nan}))
 wa=pd.read_csv(wang);m=wa.assign(z=wa.raw_symmetry.eq('BiSymmetry')*1.).groupby('genus').z.mean();T['bil']=gen.map(m.where((m>=.9)|(m<=.1)).round()).where(T.poll.eq(1)&fam.ne('Asteraceae'))
-co=d[d.cont].copy();co['wide']=co.taxon_name.map(nu)>1;ang=set(s.family)|set(co.family[co.family.isin(set(q.index))]);co=co[co.family.isin(ang)]
+co=d[d.cont].copy();co['wide']=co.taxon_name.map(nu)>1;ang=set(s.family)|set(co.family[co.family.isin(set(q.index))]);GY=set('Pinaceae Cupressaceae Taxaceae Podocarpaceae Araucariaceae Cycadaceae Zamiaceae Ginkgoaceae Gnetaceae Ephedraceae Welwitschiaceae Sciadopityaceae'.split());co=co[co.family.isin(ang-GY)]
 src={}
 for u,r in A.assign(u=A.index.to_series().replace(J)).groupby('u'):src[u]=set(r.sort_values('area').src.iloc[-1].split('|'))
 pool={u:co[co.l2.isin(src[u])].drop_duplicates('taxon_name') for u in s.u.unique()}
@@ -26,9 +26,9 @@ def tab(tr,keep=None):
     return pd.DataFrame(R).set_index('u').join(at)
 O=[]
 def est(lab,q,y,x=None):
-    q=q[(q.nk>=20)&((q.ne>=10)|(y in('A','Aw','N')))];Y,v=q[y].to_numpy(),q['v'+y].to_numpy();X=np.ones((len(q),1)) if x is None else np.column_stack([np.ones(len(q))]+[(q[k]-q[k].mean())/q[k].std() for k in x]);g=pd.factorize(q.index.map(reg))[0];n=g.max()+1
+    q=q[(q.nk>=20)&((q['ne']>=10)|(y in('A','Aw','N')))];Y,v=q[y].to_numpy(),q['v'+y].to_numpy();X=np.ones((len(q),1)) if x is None else np.column_stack([np.ones(len(q))]+[(q[k]-q[k].mean())/q[k].std() for k in x]);g=pd.factorize(q.index.map(reg))[0];n=g.max()+1
     if len(q)<15 or n<6:O.append([lab,len(q),n]+[np.nan]*4+['support fails']);return
-    w=1/v;H=lambda w:np.linalg.inv(X.T@(X*w[:,None]));b=H(w)@(X.T@(w*Y));Q=(w*(Y-X@b)**2).sum();tr_=w.sum()-np.trace(H(w)@(X.T@(X*(w**2)[:,None])));t2=max(0,(Q-(len(Y)-X.shape[1]))/tr_);w=1/(v+t2);V=H(w);b=V@(X.T@(w*Y));r=Y-X@b;U=np.array([X[g==i].T@(w*r)[g==i] for i in range(n)]);se=np.sqrt(np.diag(V@(U.T@U)@V)*n/(n-1));i=0 if x is None else 1;tq=td.ppf(.975,n-1);O.append([lab,len(q),n,b[i],b[i]-tq*se[i],b[i]+tq*se[i],2*td.sf(abs(b[i]/se[i]),n-1),f'source {100*q.ps.mean():.1f} colonist {100*q.pk.mean():.1f} endemic {100*q.pe[q.ne>=10].mean():.1f}%'])
+    w=1/v;H=lambda w:np.linalg.inv(X.T@(X*w[:,None]));b=H(w)@(X.T@(w*Y));Q=(w*(Y-X@b)**2).sum();tr_=w.sum()-np.trace(H(w)@(X.T@(X*(w**2)[:,None])));t2=max(0,(Q-(len(Y)-X.shape[1]))/tr_);w=1/(v+t2);V=H(w);b=V@(X.T@(w*Y));r=Y-X@b;U=np.array([X[g==i].T@(w*r)[g==i] for i in range(n)]);se=np.sqrt(np.diag(V@(U.T@U)@V)*n/(n-1));i=0 if x is None else 1;tq=td.ppf(.975,n-1);O.append([lab,len(q),n,b[i],b[i]-tq*se[i],b[i]+tq*se[i],2*td.sf(abs(b[i]/se[i]),n-1),f'source {100*q.ps.mean():.1f} colonist {100*q.pk.mean():.1f} endemic {100*q.pe[q['ne']>=10].mean():.1f}%'])
 TB={k:tab(k) for k in('poll','am','nfix','bil')}
 for k in('poll','am','nfix'):est(f'A {k}',TB[k],'A');est(f'S {k}',TB[k],'S')
 print('PRIMARY Holm',dict(zip([r[0] for r in O],multipletests([r[6] for r in O],method='holm')[1].round(4))))

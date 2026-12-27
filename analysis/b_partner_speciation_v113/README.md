@@ -17,3 +17,5 @@ Protocol committed before any endemic share by partner type was seen. WCVP; 79-8
 
 Limits: floral symmetry is a stand-in for pollinator dependence; no pollinators were measured. Endemic = native to one unit, not a dated origin. Absence of pollinators is one explanation, not a shown cause.
 Overlap: 10.1101/2025.08.15.670609 describes endemics v colonists by mutualism without a test; it does not cover symmetry, or how the contrast changes with distance.
+
+**Update (v116): P3 did not replicate on the GIFT oceanic islands (+0.10 [-0.31, 0.51] per SD of log distance, 21 archipelagos). Dropped from the claims.**

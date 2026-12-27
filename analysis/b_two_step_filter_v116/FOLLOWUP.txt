@@ -1,0 +1,38 @@
+                        test  units  regions    est  lower  upper     p                                  shares
+  poll A, one vote per genus     45       20 -1.418 -1.673 -1.163 0.000 source 95.2 colonist 82.8 endemic 97.0%
+poll raw, one vote per genus     21       14  1.469  0.906  2.033 0.000 source 95.7 colonist 83.1 endemic 97.0%
+  poll S, one vote per genus     21       14  0.034 -0.660  0.729 0.917 source 95.7 colonist 83.1 endemic 97.0%
+    am A, one vote per genus     54       22 -0.404 -0.553 -0.255 0.000 source 92.4 colonist 88.1 endemic 97.0%
+  am raw, one vote per genus     29       18  0.857  0.660  1.054 0.000 source 92.9 colonist 90.3 endemic 97.0%
+    am S, one vote per genus     29       18  0.746  0.417  1.076 0.000 source 92.9 colonist 90.3 endemic 97.0%
+  nfix A, one vote per genus     54       22  0.463  0.273  0.653 0.000    source 4.3 colonist 5.3 endemic 3.2%
+nfix raw, one vote per genus     30       18 -0.373 -0.795  0.049 0.080    source 4.3 colonist 5.9 endemic 3.2%
+  nfix S, one vote per genus     30       18 -0.353 -0.735  0.029 0.068    source 4.3 colonist 5.9 endemic 3.2%
+  poll S, GIFT endemic flags     27       14 -0.685 -1.291 -0.080 0.030 source 97.1 colonist 82.1 endemic 95.4%
+    am S, GIFT endemic flags     32       18  1.173  0.694  1.653 0.000 source 93.6 colonist 89.1 endemic 95.3%
+  nfix S, GIFT endemic flags     34       19 -0.434 -0.828 -0.039 0.033    source 6.7 colonist 5.8 endemic 2.8%
+poll S leaving one family out, range ('poll', 'Rutaceae', np.float64(-0.41), np.float64(0.1882)) ('poll', 'Myrtaceae', np.float64(-0.23), np.float64(0.4833))
+am S leaving one family out, range ('am', 'Rubiaceae', np.float64(1.22), np.float64(0.0002)) ('am', 'Convolvulaceae', np.float64(1.3), np.float64(0.0001))
+nfix S leaving one family out, range ('nfix', 'Urticaceae', np.float64(-0.69), np.float64(0.0223)) ('nfix', 'Fabaceae', np.float64(1.13), np.float64(0.0045))
+non-mycorrhizal species by family                     n  endemic
+f                             
+Cyperaceae        280     0.05
+Brassicaceae      229     0.26
+Loranthaceae       87     0.44
+Caryophyllaceae    72     0.00
+Asteraceae         67     0.15
+Poaceae            57     0.00
+Juncaceae          53     0.04
+Potamogetonaceae   51     0.04
+N-fixing genera              n  endemic
+g                      
+Trifolium   72        0
+Pilea       63       33
+Canavalia   62       11
+Crotalaria  54        1
+Mucuna      52       12
+Vicia       47       12
+Lotus       46       24
+Indigofera  45        2
+Vigna       44        0
+Erythrina   34        2

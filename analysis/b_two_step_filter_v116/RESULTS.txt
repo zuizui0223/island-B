@@ -1,0 +1,49 @@
+PRIMARY Holm {'A poll': np.float64(0.0), 'S poll': np.float64(0.4304), 'A am': np.float64(0.0004), 'S am': np.float64(0.0004), 'A nfix': np.float64(0.5319), 'S nfix': np.float64(0.1515)}
+                            test  units  regions    est  lower  upper     p                                  shares
+                          A poll     47       21 -2.064 -2.389 -1.739 0.000 source 96.6 colonist 81.4 endemic 96.5%
+                          S poll     22       14 -0.393 -1.044  0.258 0.215 source 97.1 colonist 82.3 endemic 96.5%
+                            A am     55       22 -0.554 -0.788 -0.319 0.000 source 93.0 colonist 87.9 endemic 97.1%
+                            S am     31       19  1.272  0.743  1.801 0.000 source 93.5 colonist 89.6 endemic 97.1%
+                          A nfix     55       22 -0.071 -0.304  0.162 0.532    source 7.1 colonist 5.2 endemic 2.6%
+                          S nfix     32       19 -0.523 -1.048  0.001 0.051    source 6.9 colonist 5.7 endemic 2.6%
+CHECK bilateral S along distance     21       14  0.101 -0.305  0.507 0.599 source 45.5 colonist 39.8 endemic 39.1%
+                 same, area held     21       14  0.110 -0.293  0.513 0.567 source 45.5 colonist 39.8 endemic 39.1%
+                           A bil     41       20 -0.373 -0.573 -0.174 0.001 source 46.1 colonist 36.4 endemic 39.1%
+                           S bil     21       14 -0.249 -0.656  0.159 0.211 source 45.5 colonist 39.8 endemic 39.1%
+     poll raw endemic v colonist     22       14  2.054  1.355  2.753 0.000 source 97.1 colonist 82.3 endemic 96.5%
+    poll A v wide source species     47       21 -1.637 -1.971 -1.303 0.000 source 96.6 colonist 81.4 endemic 96.5%
+       poll all natives v source     47       21 -1.850 -2.214 -1.487 0.000 source 96.6 colonist 81.4 endemic 96.5%
+                   poll S no HAW     21       13 -0.476 -1.137  0.185 0.143 source 97.3 colonist 82.8 endemic 96.4%
+                  poll A >300 km     34       15 -2.206 -2.661 -1.750 0.000 source 97.0 colonist 80.3 endemic 95.2%
+           poll A along distance     47       21 -0.163 -0.485  0.160 0.305 source 96.6 colonist 81.4 endemic 96.5%
+           poll A along latitude     47       21  0.063 -0.193  0.318 0.615 source 96.6 colonist 81.4 endemic 96.5%
+                  poll S >300 km     16       11 -0.305 -1.149  0.539 0.439 source 96.9 colonist 79.8 endemic 95.2%
+           poll S along distance     22       14 -0.038 -0.693  0.617 0.902 source 97.1 colonist 82.3 endemic 96.5%
+           poll S along latitude     22       14 -0.350 -1.004  0.304 0.269 source 97.1 colonist 82.3 endemic 96.5%
+        poll A no grasses sedges     46       21 -1.728 -2.033 -1.422 0.000 source 98.0 colonist 91.1 endemic 98.8%
+        poll S no grasses sedges     21       14 -0.194 -0.867  0.479 0.544 source 98.5 colonist 92.6 endemic 98.8%
+       am raw endemic v colonist     31       19  1.263  0.745  1.781 0.000 source 93.5 colonist 89.6 endemic 97.1%
+      am A v wide source species     55       22 -0.602 -0.803 -0.401 0.000 source 93.0 colonist 87.9 endemic 97.1%
+         am all natives v source     55       22 -0.365 -0.608 -0.122 0.005 source 93.0 colonist 87.9 endemic 97.1%
+                     am S no HAW     30       18  1.192  0.667  1.718 0.000 source 93.7 colonist 89.8 endemic 97.0%
+                    am A >300 km     42       16 -0.570 -0.867 -0.273 0.001 source 92.9 colonist 87.7 endemic 97.1%
+             am A along distance     55       22  0.018 -0.168  0.204 0.840 source 93.0 colonist 87.9 endemic 97.1%
+             am A along latitude     55       22 -0.258 -0.424 -0.092 0.004 source 93.0 colonist 87.9 endemic 97.1%
+                    am S >300 km     24       15  1.435  0.864  2.006 0.000 source 93.1 colonist 88.8 endemic 97.1%
+             am S along distance     31       19  0.573  0.179  0.967 0.007 source 93.5 colonist 89.6 endemic 97.1%
+             am S along latitude     31       19  0.137 -0.297  0.570 0.515 source 93.5 colonist 89.6 endemic 97.1%
+          am A no grasses sedges     52       22 -0.446 -0.699 -0.192 0.001 source 92.8 colonist 89.0 endemic 97.5%
+          am S no grasses sedges     29       17  1.387  0.863  1.912 0.000 source 93.1 colonist 89.9 endemic 97.5%
+     nfix raw endemic v colonist     32       19 -0.681 -1.105 -0.257 0.003    source 6.9 colonist 5.7 endemic 2.6%
+    nfix A v wide source species     55       22 -0.094 -0.288  0.100 0.325    source 7.1 colonist 5.2 endemic 2.6%
+       nfix all natives v source     55       22 -0.273 -0.547  0.000 0.050    source 7.1 colonist 5.2 endemic 2.6%
+                   nfix S no HAW     31       18 -0.457 -0.989  0.075 0.087    source 6.8 colonist 5.7 endemic 2.7%
+                  nfix A >300 km     42       16 -0.195 -0.402  0.013 0.064    source 7.4 colonist 4.7 endemic 2.5%
+           nfix A along distance     55       22 -0.154 -0.328  0.019 0.079    source 7.1 colonist 5.2 endemic 2.6%
+           nfix A along latitude     55       22 -0.245 -0.409 -0.081 0.005    source 7.1 colonist 5.2 endemic 2.6%
+                  nfix S >300 km     25       16 -0.550 -1.123  0.022 0.058    source 6.9 colonist 5.2 endemic 2.5%
+           nfix S along distance     32       19 -0.288 -0.731  0.155 0.189    source 6.9 colonist 5.7 endemic 2.6%
+           nfix S along latitude     32       19  0.348 -0.022  0.719 0.064    source 6.9 colonist 5.7 endemic 2.6%
+        nfix A no grasses sedges     52       22  0.046 -0.190  0.282 0.688    source 7.6 colonist 6.6 endemic 2.6%
+        nfix S no grasses sedges     30       18 -0.705 -1.234 -0.176 0.012    source 7.3 colonist 7.2 endemic 2.6%
+           nfix A within legumes     33       18 -1.170 -1.652 -0.687 0.000 source 95.2 colonist 88.6 endemic 97.1%
