@@ -1,0 +1,15 @@
+PRIMARY Holm {'1': np.float64(0.0027), '2': np.float64(0.0554), '3': np.float64(0.0), '4': np.float64(0.0)}
+                                        test  units  regions   est  lower  upper     p                                  shares
+ 1 woody endemic step, animal dispersal held     20       14 1.068  0.501  1.634 0.001 source 70.0 colonist 56.5 endemic 77.6%
+  2 animal-dispersed endemic step, wood held     20       14 0.216 -0.006  0.438 0.055 source 75.2 colonist 81.0 endemic 81.9%
+                  3 animal-dispersed arrival     32       19 0.542  0.382  0.702 0.000 source 46.8 colonist 59.6 endemic 71.6%
+       4 animal-dispersed arrival, wood held     32       19 0.657  0.564  0.751 0.000 source 74.2 colonist 76.5 endemic 81.9%
+    woody endemic step, same species, unheld     20       14 1.328  0.731  1.925 0.000 source 46.1 colonist 44.2 endemic 68.7%
+       animal-dispersed endemic step, unheld     20       14 0.706  0.383  1.030 0.000 source 48.3 colonist 61.6 endemic 71.6%
+  woody endemic step within animal-dispersed     17       12 1.214  0.577  1.851 0.001 source 70.3 colonist 57.5 endemic 81.4%
+          woody endemic step within the rest      8        7   NaN    NaN    NaN   NaN                           support fails
+           woody endemic, one vote per genus     18       13 0.878  0.402  1.354 0.002 source 48.9 colonist 47.8 endemic 69.2%
+animal-dispersed endemic, one vote per genus     18       13 0.283  0.164  0.403 0.000 source 51.6 colonist 63.9 endemic 74.4%
+                            1 without Hawaii     20       14 1.068  0.501  1.634 0.001 source 70.0 colonist 56.5 endemic 77.6%
+                            2 without Hawaii     20       14 0.216 -0.006  0.438 0.055 source 75.2 colonist 81.0 endemic 81.9%
+mode known: endemic 0.6 arrived 0.64 zoochorous among woody 0.79 herbs 0.21
