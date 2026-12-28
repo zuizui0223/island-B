@@ -1,0 +1,33 @@
+run,part,units,regions,est,lower,upper,p
+primary,lineage part,26,18,20.4365,11.9361,28.9369,0.0001
+primary,shift part,26,18,3.7041,-0.8013,8.2094,0.1009
+primary,lineage minus shift,26,18,16.7324,8.4772,24.9875,0.0005
+primary,whole,26,18,24.1406,13.3257,34.9555,0.0002
+island genera: family,lineage part,27,18,19.0809,11.3581,26.8036,0.0001
+island genera: family,shift part,27,18,5.4994,0.849,10.1499,0.0232
+island genera: family,lineage minus shift,27,18,13.5814,6.3985,20.7643,0.0009
+island genera: family,whole,27,18,24.5803,14.0474,35.1131,0.0001
+island genera: shift,lineage part,27,18,14.9052,8.1376,21.6728,0.0002
+island genera: shift,shift part,27,18,9.6673,4.6081,14.7264,0.0009
+island genera: shift,lineage minus shift,27,18,5.238,-0.3991,10.875,0.0665
+island genera: shift,whole,27,18,24.5725,14.0361,35.1089,0.0001
+island genera: lineage,lineage part,27,18,21.624,13.126,30.1221,0.0001
+island genera: lineage,shift part,27,18,2.9484,-0.6805,6.5773,0.1047
+island genera: lineage,lineage minus shift,27,18,18.6756,10.9454,26.4058,0.0001
+island genera: lineage,whole,27,18,24.5725,14.0361,35.1089,0.0001
+one vote per genus,lineage part,23,16,16.253,9.6645,22.8415,0.0001
+one vote per genus,shift part,23,16,3.7209,0.212,7.2299,0.0391
+one vote per genus,lineage minus shift,23,16,12.5321,6.4379,18.6262,0.0005
+one vote per genus,whole,23,16,19.974,11.354,28.5939,0.0002
+no Hawaii,lineage part,25,17,19.2969,10.76,27.8338,0.0002
+no Hawaii,shift part,25,17,3.6151,-1.1125,8.3427,0.1245
+no Hawaii,lineage minus shift,25,17,15.6817,7.4604,23.903,0.0009
+no Hawaii,whole,25,17,22.912,11.8274,33.9966,0.0005
+>300 km,lineage part,19,14,21.8187,12.0626,31.5748,0.0003
+>300 km,shift part,19,14,2.9887,-0.5285,6.506,0.0894
+>300 km,lineage minus shift,19,14,18.83,9.6714,27.9885,0.0007
+>300 km,whole,19,14,24.8074,13.352,36.2629,0.0004
+all habitats,lineage part,28,18,17.8205,11.456,24.185,0.0
+all habitats,shift part,28,18,3.8927,-0.8308,8.6162,0.1002
+all habitats,lineage minus shift,28,18,13.9278,8.1232,19.7323,0.0001
+all habitats,whole,28,18,21.7132,12.1245,31.3019,0.0002

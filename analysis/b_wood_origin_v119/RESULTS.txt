@@ -1,0 +1,72 @@
+PRIMARY Holm {'L': np.float64(0.0003), 'W': np.float64(0.1009), 'L-W': np.float64(0.001)}
+raw means, before the continental contrast {'L': 18.8, 'W': 4.1, 'Lc': -1.6, 'Wc': 0.4}
+                   run                part  units  regions    est  lower  upper     p
+               primary        lineage part     26       18 20.436 11.936 28.937 0.000
+               primary          shift part     26       18  3.704 -0.801  8.209 0.101
+               primary lineage minus shift     26       18 16.732  8.477 24.988 0.001
+               primary               whole     26       18 24.141 13.326 34.955 0.000
+ island genera: family        lineage part     27       18 19.081 11.358 26.804 0.000
+ island genera: family          shift part     27       18  5.499  0.849 10.150 0.023
+ island genera: family lineage minus shift     27       18 13.581  6.399 20.764 0.001
+ island genera: family               whole     27       18 24.580 14.047 35.113 0.000
+  island genera: shift        lineage part     27       18 14.905  8.138 21.673 0.000
+  island genera: shift          shift part     27       18  9.667  4.608 14.726 0.001
+  island genera: shift lineage minus shift     27       18  5.238 -0.399 10.875 0.067
+  island genera: shift               whole     27       18 24.572 14.036 35.109 0.000
+island genera: lineage        lineage part     27       18 21.624 13.126 30.122 0.000
+island genera: lineage          shift part     27       18  2.948 -0.680  6.577 0.105
+island genera: lineage lineage minus shift     27       18 18.676 10.945 26.406 0.000
+island genera: lineage               whole     27       18 24.572 14.036 35.109 0.000
+    one vote per genus        lineage part     23       16 16.253  9.664 22.842 0.000
+    one vote per genus          shift part     23       16  3.721  0.212  7.230 0.039
+    one vote per genus lineage minus shift     23       16 12.532  6.438 18.626 0.001
+    one vote per genus               whole     23       16 19.974 11.354 28.594 0.000
+             no Hawaii        lineage part     25       17 19.297 10.760 27.834 0.000
+             no Hawaii          shift part     25       17  3.615 -1.112  8.343 0.125
+             no Hawaii lineage minus shift     25       17 15.682  7.460 23.903 0.001
+             no Hawaii               whole     25       17 22.912 11.827 33.997 0.000
+               >300 km        lineage part     19       14 21.819 12.063 31.575 0.000
+               >300 km          shift part     19       14  2.989 -0.528  6.506 0.089
+               >300 km lineage minus shift     19       14 18.830  9.671 27.988 0.001
+               >300 km               whole     19       14 24.807 13.352 36.263 0.000
+          all habitats        lineage part     28       18 17.820 11.456 24.185 0.000
+          all habitats          shift part     28       18  3.893 -0.831  8.616 0.100
+          all habitats lineage minus shift     28       18 13.928  8.123 19.732 0.000
+          all habitats               whole     28       18 21.713 12.124 31.302 0.000
+endemic species by genus type and own form
+y             herb  woody
+type                     
+herb genus    1600     44
+island genus   141    981
+mixed genus     57    225
+woody genus      5   2930
+woody endemics in herb genera {'Echium': 12, 'Convolvulus': 7, 'Crambe': 3, 'Pterocephalus': 3, 'Descurainia': 3, 'Nicotiana': 2, 'Rumex': 1, 'Ononis': 1, 'Sanguisorba': 1, 'Schenkia': 1, 'Lysimachia': 1, 'Geranium': 1, 'Bidens': 1, 'Eriogonum': 1, 'Impatiens': 1}
+X by unit
+        Ln    Wn    ne
+u                     
+MXI   14.7  -2.5    22
+MRN   30.2  -2.2    20
+SCI   21.8  -1.8    67
+SAM   12.7  -1.3    28
+XMS  -16.4  -1.3    10
+NCB    7.6  -1.1    15
+PHI    9.6  -0.4  1924
+NZ     6.9  -0.4   131
+AND   -1.1   0.0    53
+ICE   -0.1   0.1   251
+JAP   -3.3   0.4    13
+NFK   33.8   0.6    55
+COM   33.2   1.0    53
+MASC  63.2   1.4   314
+GGI    4.8   1.8    70
+NWC   46.6   1.9  1046
+FIJ   -8.5   2.0    13
+CPI   16.1   2.2    13
+AZO   19.0   2.5    30
+GAL   35.1   5.8    35
+HAW   48.9   5.9   334
+WIN   40.5   8.5    16
+MDR   40.7   9.2    34
+JNF   39.1  11.7    32
+CVI    8.3  21.8    14
+CNY   28.0  30.3   120
