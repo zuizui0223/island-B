@@ -14,3 +14,5 @@ Protocol committed before results. 26 archipelagos, percentage points of woody s
 - Of 2,974 woody endemics in genera of clear continental form, 2,930 belong to woody genera and 44 to herbaceous ones.
 Reading for B: partners matter at arrival; belonging to a woody lineage matters for being endemic.
 Limits: a genus mean is not an ancestral state; woody endemics may be new species, relicts, or survivors of extinct relatives, not told apart here; no dated trees; the insular-woody species list of Zizka et al. 2022 was not used (Zenodo is not reachable from this workspace).
+
+**Update (v122): with ancestral states from the molecular tree the shift part is supported (+6.5 [1.9, 11.1]); lineage remains about three times larger (+20.9).**

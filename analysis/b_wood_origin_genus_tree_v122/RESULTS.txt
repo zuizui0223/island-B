@@ -1,0 +1,49 @@
+v120 synthetic CTMC likelihood, cavity and nearest-connection checks PASS
+GBOTB.tre ER tips 79881 trained on 38556 rates [0.00318]
+CONTROL {'Echium': 0.0, 'Argyranthemum': 0.0, 'Sonchus': 0.0, 'Aeonium': 0.0, 'Limonium': 0.0, 'Dubautia': 0.0, 'Argyroxiphium': nan, 'Bidens': 0.0, 'Cyanea': 0.0, 'Clermontia': 0.0, 'Lobelia': 0.001, 'Metrosideros': 0.997, 'Psychotria': 1.0, 'Pittosporum': 1.0, 'Cyrtandra': 0.0, 'Coprosma': 0.999}
+control passed True
+PRIMARY Holm {'L': np.float64(0.0001), 'W': np.float64(0.0085), 'L-W': np.float64(0.0026)}
+endemics placed {'genus': 3938, 'own': 1099, 'none': 946}
+a                         herb  not placed  unsure  woody
+isl                                                      
+genus also on continents   160         268      37   2905
+island-only genus          123         212      34    441
+woody endemics joining as herb {'Cyrtandra': 78, 'Cyanea': 60, 'Lobelia': 13, 'Echium': 12, 'Kadua': 11, 'Clermontia': 9, 'Coronanthera': 8, 'Pipturus': 6, 'Trematolobelia': 5, 'Convolvulus': 4, 'Delissea': 4, 'Euphorbia': 4, 'Heliotropium': 3, 'Crambe': 3, 'Pterocephalus': 3, 'Bystropogon': 3, 'Descurainia': 3, 'Corokia': 2, 'Malva': 2, 'Campylanthus': 2, 'Salvia': 2, 'Asparagus': 2, 'Parolinia': 2, 'Brighamia': 2, 'Begonia': 2, 'Nicotiana': 2, 'Commidendrum': 2, 'Musschia': 2, 'Strobilanthes': 2, 'Carmichaelia': 1}
+island-only genera joining as woody {'Pycnandra': 55, 'Pancheria': 23, 'Meryta': 17, 'Osmoxylon': 17, 'Plerandra': 16, 'Basselinia': 14, 'Codia': 14, 'Bocquillonia': 14, 'Thiollierea': 14, 'Geissois': 13, 'Beauprea': 13, 'Tambourissa': 12, 'Heterospathe': 11, 'Myodocarpus': 8, 'Hunga': 7}
+not placed {'Discocalyx': 35, 'Phyllostegia': 26, 'Acropogon': 20, 'Lepidocupania': 16, 'Podonephelium': 9, 'Archidendropsis': 8, 'Sclerotheca': 7, 'Kanakomyrtus': 6, 'Storthocalyx': 5, 'Schefflera': 4}
+GBOTB.tre ER tips 79881 trained on 38556 rates [0.00318]
+GBOTB.tre ARD tips 79881 trained on 38556 rates [0.0033  0.00307]
+GBMB.tre ER tips 79874 trained on 38551 rates [0.00318]
+                  run                part  units  regions    est  lower  upper     p
+              primary        lineage part     26       18 20.929 13.266 28.593 0.000
+              primary          shift part     26       18  6.498  1.893 11.104 0.008
+              primary lineage minus shift     26       18 14.431  6.497 22.366 0.001
+              primary               whole     26       18 27.427 17.582 37.273 0.000
+   one vote per genus        lineage part     22       16 16.861  9.753 23.969 0.000
+   one vote per genus          shift part     22       16  5.884  1.582 10.185 0.011
+   one vote per genus lineage minus shift     22       16 10.978  4.394 17.561 0.003
+   one vote per genus               whole     22       16 22.745 13.013 32.477 0.000
+            no Hawaii        lineage part     25       17 20.753 12.736 28.770 0.000
+            no Hawaii          shift part     25       17  5.381  1.053  9.709 0.018
+            no Hawaii lineage minus shift     25       17 15.372  7.270 23.474 0.001
+            no Hawaii               whole     25       17 26.134 16.115 36.152 0.000
+  unmatched all shift        lineage part     27       18 18.264 10.892 25.637 0.000
+  unmatched all shift          shift part     27       18  6.308  1.027 11.589 0.022
+  unmatched all shift lineage minus shift     27       18 11.956  4.643 19.268 0.003
+  unmatched all shift               whole     27       18 24.572 14.036 35.109 0.000
+unmatched all lineage        lineage part     27       18 19.267 11.538 26.997 0.000
+unmatched all lineage          shift part     27       18  5.305  0.693  9.918 0.027
+unmatched all lineage lineage minus shift     27       18 13.962  6.819 21.106 0.001
+unmatched all lineage               whole     27       18 24.572 14.036 35.109 0.000
+   genus rule for all        lineage part     25       17 21.092 13.387 28.797 0.000
+   genus rule for all          shift part     25       17  7.210  1.649 12.770 0.014
+   genus rule for all lineage minus shift     25       17 13.882  4.581 23.184 0.006
+   genus rule for all               whole     25       17 28.301 18.603 38.000 0.000
+        unequal rates        lineage part     26       18 20.970 13.287 28.652 0.000
+        unequal rates          shift part     26       18  6.458  1.819 11.096 0.009
+        unequal rates lineage minus shift     26       18 14.512  6.503 22.520 0.001
+        unequal rates               whole     26       18 27.427 17.582 37.273 0.000
+            GBMB tree        lineage part     26       18 20.932 13.266 28.597 0.000
+            GBMB tree          shift part     26       18  6.496  1.897 11.096 0.008
+            GBMB tree lineage minus shift     26       18 14.435  6.505 22.366 0.001
+            GBMB tree               whole     26       18 27.428 17.583 37.273 0.000
