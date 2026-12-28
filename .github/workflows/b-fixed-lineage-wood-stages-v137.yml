@@ -1,0 +1,85 @@
+name: B v137 independent fixed lineage wood-stage profiles
+on:
+  push:
+    branches: [analysis/b-fixed-lineage-wood-stages-v137]
+    paths: ['analysis/b_fixed_lineage_wood_stages_v137/**', '.github/workflows/b-fixed-lineage-wood-stages-v137.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Install runtime and verify synthetic model
+        run: |
+          pip install numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 statsmodels==0.14.6 pyreadr openpyxl xlrd shapely==2.1.2 dendropy requests
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends r-base-core unzip
+          python -m py_compile analysis/b_dated_wood_origin_v120/*.py
+          python analysis/b_dated_wood_origin_v120/test.py
+          python -m py_compile analysis/b_expanded_dated_wood_v121/*.py
+      - name: Retrieve pinned WCVP
+        uses: actions/checkout@v4
+        with:
+          repository: matildabrown/rWCVPdata
+          ref: c0c0be70f7b27afcf59a253d0a374e102bee293d
+          path: sources/wcvp
+          persist-credentials: false
+          sparse-checkout: |
+            data/wcvp_names.rda
+            data/wcvp_distributions.rda
+          sparse-checkout-cone-mode: false
+      - name: Retrieve published GIFT files
+        uses: actions/checkout@v4
+        with:
+          repository: c383d893/IslandLDG
+          ref: 7edb40fb03229f1c5d29ebb55ecd1ac7c8bbad80
+          path: sources/gift
+          persist-credentials: false
+          sparse-checkout: |
+            data/GIFT_LatGrad_extended.RData
+            data/geo.dat.extended_foranalyses.rds
+          sparse-checkout-cone-mode: false
+      - name: Retrieve WGSRPD geometry
+        uses: actions/checkout@v4
+        with:
+          repository: tdwg/wgsrpd
+          ref: 52da7828aba9d461dd133c27b3bd7a4407161f54
+          path: sources/wgs
+          persist-credentials: false
+          sparse-checkout: geojson/level3.geojson
+          sparse-checkout-cone-mode: false
+      - name: Verify inputs and rebuild public analysis roster
+        run: |
+          set -euo pipefail
+          mkdir -p results137 "$RUNNER_TEMP/b120"
+          B="$RUNNER_TEMP/b120"
+          test "$(git hash-object sources/wcvp/data/wcvp_names.rda)" = f86957610091162870dfce97b5686d06e0f9b488
+          test "$(git hash-object sources/wcvp/data/wcvp_distributions.rda)" = 6c5fcbdf42590e87e10db204e548712fdbc04769
+          test "$(git hash-object sources/gift/data/GIFT_LatGrad_extended.RData)" = 9678bebfa7dcedb5c4cf3e96a037c773bdf06d1b
+          test "$(git hash-object sources/gift/data/geo.dat.extended_foranalyses.rds)" = b6cee4eaab6dbf1634c934f32a657b634619616a
+          curl -fLSs --retry 5 --retry-all-errors --connect-timeout 30 --max-time 300 https://raw.githubusercontent.com/jinlu01/Seed_dispersal_mode/1735259680abfdc6dfe71959ab77dfb85949ffe1/SeedData.csv -o "$B/jin.csv"
+          sha256sum "$B/jin.csv" sources/wgs/geojson/level3.geojson sources/gift/data/* sources/wcvp/data/* > results137/INPUT_SHA256.txt
+          Rscript analysis/b_dated_wood_origin_v120/extract.R sources/gift/data/GIFT_LatGrad_extended.RData sources/gift/data/geo.dat.extended_foranalyses.rds "$B/islands.csv" "$B/geo.csv"
+          python analysis/b_after_arrival_v112/build.py sources/wgs/geojson/level3.geojson sources/wcvp "$B/jin.csv" "$B/base"
+      - name: Decompose wood composition against held-region independent continental profiles
+        run: |
+          set -euo pipefail
+          B="$RUNNER_TEMP/b120"
+          python -m py_compile analysis/b_fixed_lineage_wood_stages_v137/*.py
+          python analysis/b_fixed_lineage_wood_stages_v137/fixed_lineage.py --pre "$B/base" --wgs sources/wgs/geojson/level3.geojson --geo "$B/geo.csv" --isl "$B/islands.csv" --out results137 | tee results137/ANALYSIS.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: B-v137-fixed-lineage-wood-stage-profiles
+          path: results137/
+          if-no-files-found: warn
