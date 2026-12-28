@@ -1,0 +1,27 @@
+PRIMARY Holm {'1': np.float64(0.5595), '2': np.float64(0.6705), '3': np.float64(0.6705), '4': np.float64(0.3708)}
+1 pollination mean effect -1.98 change over range -0.6 [np.float64(-1.51), np.float64(0.32)] half the effect 0.99 not flat or undecided
+2 AM fungi mean effect -0.39 change over range -0.13 [np.float64(-0.61), np.float64(0.36)] half the effect 0.2 not flat or undecided
+3 animal dispersal mean effect 0.49 change over range 0.19 [np.float64(-0.21), np.float64(0.6)] half the effect 0.25 not flat or undecided
+4 dispersal minus pollination mean effect 2.4 change over range 0.64 [np.float64(-0.12), np.float64(1.4)] half the effect 1.2 not flat or undecided
+                          test  units  regions    est  lower  upper     p
+                 1 pollination     33       20 -0.243 -0.614  0.128 0.186
+                    2 AM fungi     38       22 -0.050 -0.238  0.139 0.588
+            3 animal dispersal     36       21  0.075 -0.083  0.232 0.335
+ 4 dispersal minus pollination     33       20  0.261 -0.048  0.569 0.093
+ pollination, growth form held     32       19 -0.182 -0.563  0.198 0.327
+          AM, growth form held     37       22 -0.033 -0.212  0.146 0.704
+          dispersal, wood held     32       19  0.063 -0.053  0.179 0.268
+          poll, distance alone     33       20 -0.234 -0.581  0.113 0.174
+poll, beyond 1,000 km v nearer     33       20 -0.187 -0.586  0.212 0.340
+            am, distance alone     38       22  0.122 -0.161  0.404 0.381
+  am, beyond 1,000 km v nearer     38       22 -0.002 -0.180  0.176 0.982
+           zoo, distance alone     36       21  0.097 -0.057  0.251 0.205
+ zoo, beyond 1,000 km v nearer     36       21  0.077 -0.088  0.242 0.343
+                 woody arrival     36       22 -0.006 -0.286  0.274 0.963
+                 islands: poll     85       32 -0.269 -0.573  0.035 0.081
+                   islands: am    111       36 -0.038 -0.168  0.092 0.561
+                  islands: zoo     95       34  0.143  0.007  0.279 0.040
+0-500 km pollination 97>89% (16); AM 95>91% (16); dispersal 42>54% (16)
+500-1000 km pollination 98>84% (6); AM 95>92% (7); dispersal 50>57% (6)
+1000-2500 km pollination 97>74% (7); AM 93>85% (7); dispersal 47>54% (7)
+2500-9999 km pollination 98>91% (4); AM 92>96% (8); dispersal 46>73% (7)
