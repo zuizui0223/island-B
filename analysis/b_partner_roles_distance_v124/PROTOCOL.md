@@ -1,0 +1,8 @@
+# v124: do the two kinds of partner act more strongly on farther islands? (written after support counts)
+Idea: partners that must be waiting (pollinators, AM fungi) should cost more with distance; the gain from a partner that carries (seed-dispersing animals) may grow or fade.
+**Already seen, against the idea**: v116 secondary slopes of the arrival step on log distance, all habitats, no covariates: pollination -0.16 [-0.48, 0.16], AM +0.02 [-0.17, 0.20] per SD. So this is a stricter re-test, not a blind one. Nothing by distance was seen for animal dispersal.
+- Arrival step A as v116; shore, water and sea-dispersed plants removed; archipelagos with >=20 arrived species (33 pollination, 38 AM, 36 dispersal; 11-15 beyond 1,000 km). Predictor: log10 distance to the nearest continent; log area and absolute latitude held; errors clustered by level-2 region.
+**Primary, Holm over four**: slope for pollination (predicted -), AM (predicted -), animal dispersal (two-sided), and the difference per archipelago A(dispersal) - A(pollination) (predicted to widen, +).
+**Reading a null**: from the 10th to the 90th percentile of distance, if the interval excludes a change of half the mean effect or more, call it flat; otherwise undecided.
+Secondary: growth form held for pollination and AM, wood held for dispersal; without area and latitude; beyond v below 1,000 km; each island as a unit with its own distance and area, clustered by archipelago; woody arrival.
+Limits: distance to a continent ignores stepping stones and past sea levels; source regions change with place; floras of far islands are smaller and noisier.
