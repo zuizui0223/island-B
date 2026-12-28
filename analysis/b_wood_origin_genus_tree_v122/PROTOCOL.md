@@ -1,0 +1,9 @@
+# v122: ancestral wood on the molecular tree, by genus where a species has no sequence (written before any result of this panel)
+Seen: v119 (lineage +20.4, shift +3.7 points, genus means); v120/v121 by the parallel session: species-level molecular trees stop for support (10-11 archipelagos, 15 needed); taxonomy-filled ALLOTB as a sensitivity: lineage +17.5, shift +7.1, difference +10.5. So the direction is partly known; this is a check with molecular placement of genera, not a blind test.
+- Tree: GBOTB (Smith & Brown 2018, molecular, dated). `ctmc.py` copied unchanged from v120: two-state equal-rate model, states only from continental species, own state and own subtree left out at the point where a species joins continental evidence.
+- m for a species: (1) if it is a tip, its own connection; (2) otherwise the state at the common ancestor of its genus's sampled tips, if >=2 tips and they make up >=50% of that clade; with one sampled tip, that tip's connection; (3) otherwise missing. Island-only genera join at their nearest ancestor with continental evidence. The same rule for endemics, arrivals and continental species.
+- Roster, exclusions, woody, L (lineage) and W (shift), continental contrast and inference as v119. >=10 endemics, >=20 arrivals; >=15 archipelagos.
+**Primary, Holm over three**: L, W, L - W.
+**Positive control, checked first**: Echium must join as herbaceous (m <= .2); otherwise the panel is not interpreted.
+Secondary: genus rule for every species; GBMB tree; unequal rates; one vote per genus; without Hawaii; unmatched species all as shift / all as lineage; island-only genera: number of woody endemics by inferred ancestor.
+Limits: one rate for all angiosperms; unsampled species take their genus's state; joining state is not the state at colonisation; extinct relatives unseen.
