@@ -1,0 +1,37 @@
+name: B v144 oceanic island radiation constraints
+on:
+  push:
+    branches: [analysis/b-legume-isolation-v58]
+    paths: ['analysis/b_radiation_constraints_v144/**','.github/workflows/b-radiation-constraints-v144.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  original-data-pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 openpyxl==3.1.5
+      - run: python analysis/b_radiation_constraints_v144/run.py --selftest
+      - name: Acquire original public workbooks and register schema
+        run: python analysis/b_radiation_constraints_v144/fetch.py /tmp/b144-sources
+      - name: Run real-data macro pilot
+        run: |
+          set -o pipefail
+          python analysis/b_radiation_constraints_v144/run.py /tmp/b144-sources /tmp/b144-results | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: B-v144-source-manifest-and-actual-results
+          path: |
+            /tmp/b144-sources/source_manifest.json
+            /tmp/b144-results/
+          if-no-files-found: warn
