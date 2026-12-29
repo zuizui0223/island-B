@@ -76,12 +76,13 @@ def glopl():
     fall=d[author].fillna('').astype(str).str.strip().str.lower()+'|'+d[year].fillna('').astype(str).str.strip()
     dkeys=dkeys.where(dkeys.ne('')&~dkeys.isin(['nan','na','none','n/a']),fall.where(fall.ne('|')))
     v['study']=dkeys.map(lambda s:sha(str(s).encode()) if pd.notna(s) else None)
-    v['plant_genus']=v.Species_accepted_names.astype(str).str.extract(r'^([A-Z][a-zA-Z-]+)\s+[a-z]',expand=False)
+    v['plant_genus']=v.Species_accepted_names.astype(str).str.extract(r'^\s*([A-Z][a-zA-Z-]+)[_\s]+[a-z]',expand=False)
     v=v.dropna(subset=needed[:3]+['study','plant_genus'])
     v=v[np.isfinite(v.PL_Effect_Size)&v.Latitude.between(-90,90)&v.Longitude.between(-180,180)]
     w=v.groupby(['Latitude','Longitude','study','plant_genus'],as_index=False).PL_Effect_Size.agg(['mean','size']).reset_index(drop=False)
     # groupby above may create an index column in some pandas versions: select exact names.
     w=w[['Latitude','Longitude','study','plant_genus','mean','size']]
+    if not len(w):raise ValueError('no finite keyed study-site-genus effects')
     return {'glopl_site_study_genus.csv':w.to_csv(index=False).encode()}, {'source':'GloPL locked raw source '+GLOPL,'source_sha256':sha(data),'rows':len(d),'finite_site_genus_effect_rows':len(v),'derived_study_site_genus_cells':len(w),'publication_keys':int(v.study.nunique()),'note':'Contemporary experimental pollen supplementation, not abundance or historical selection; exclude entire focal plant genus locally.'}
 BEE={'apidae','andrenidae','halictidae','colletidae','megachilidae','melittidae','stenotritidae'}
 BUTTER={'nymphalidae','papilionidae','pieridae','lycaenidae','hesperiidae','riodinidae'}

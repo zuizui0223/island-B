@@ -36,3 +36,27 @@ All five spatial-block folds are evaluable (721/931 rows from genera known in tr
 - `match_external_geography.py`: owner-local exact GSHHG point-in-polygon (unique interior only) and mutual polygon overlap ≥90% (unique both directions) for source summaries. Do not use nearest-centroid matches or treat unmatched surveys as zeros. The next full fit uses the same native congener carrier rows, excluding entire focal genus from direct interaction-source summaries, controls effort, and requires >=200 genus-island rows, >=30 islands and >=15 geographic blocks before inference. Direct interaction metrics are **not yet integrated** into v150 empirical driver fits; acquisition and support first.
 
 No manuscript change. Active work remains in island-B.
+
+## v150.1 — actual independent animal and interaction measurements, exact geography and common carrier tests
+
+Run [52541651582](https://github.com/zuizui0223/island-B/actions/runs/52541651582) successfully refit the two whole-panel anonymous moment models and checked 2,970 coefficients/paired differences, as well as acquiring WOL and the pinned 262 MB Marshall archive. Exact encrypted source artifacts downloaded and byte-verified by the owner. The initial GloPL action recovered the exact bytes but extracted zero genera due to underscore-separated species names; corrected with explicit nonempty extraction assertion, exact source bytes independently retrieved and matched locally (no effect values changed).
+
+| Source | Original support | Exact island match | Fitted common-carrier guild comparison |
+|---|---|---|---|
+| Marshall native bee checklist (CC BY 4.0, DOI 10.5281/zenodo.23222636) | 305 units, 289 eligible unique IDs | 225 islands at >=90% mutual area overlap | 625 island-genus rows, 49 islands |
+| GloPL direct pollen supplementation (pinned 2,969 experiments) | 1,625 site-study-genus cells, 919 studies | 485 experiments, 103 studies, 37 islands | 114 rows, 8 islands, insufficient |
+| Web of Life observed pollination links | 175 georeferenced networks; 174 with explicit observed plant-role links | 78 networks, 18 islands, 11,959 positive unique source network/plant/visitor links | 66 rows, 4 islands, insufficient |
+
+The source-positive network records and GloPL supplement effects are real direct evidence, not predicted interactions. For the regression, remove every source record of the entire focal genus, require >=3 other-genus publications for GloPL and >=2 qualifying other-genus networks for WOL (>=20 positive classified links/network, >=50% classified), and preserve the common congener carrier and effort gates. Coordinate/status panel 226 rows/10 islands for GloPL and 125/5 for WOL; no effect fit because islands and geographic blocks fail. No survey non-record is treated as zero.
+
+Marshall published native bee richness after record count >=10, coverage >=.5, and coverage adjustment is a separate animal-side predictor, not realized interactions. Same-support baseline vs added bee richness evaluated in 18 source-axis panels; 5 bee fits, one constant-response unsupported, all 12 WOL/GloPL fits unsupported. Two comparable primary estimates:
+
+| Common carrier | n, islands | endemic count beta | absolute climate beta | excess climate beta | guild beta |
+|---|---:|---:|---:|---:|---:|
+| coordinate/status | 1,320; 65 | −.112 | +.045 | +.139 | — |
+| reported guild | 625; 49 | −.080 | +.156 | +.279 | +.113 |
+| strict guild | 369; 44 | +.119 | +.035 | +.162 | +.238 |
+
+The availability-adjusted climate slope for bee richness in the reported guild panel has p=.000674, Holm=.04649 across 69 planned source/response slopes (unsupported counted p=1). Coordinate/status and strict guild slopes also positive at nominal p=.0168 and .0211; color unsupported and held-fold scores variable. Bee richness improves climate-excess spatial holdout MSE in 4/5 coordinate/status folds and 3/3 evaluable reported guild folds (+.070 and +.363 mean respectively), but does not improve predicted guild disparity on the reported panel (−.247). Strict guild prediction has only two supported folds; no broad extrapolation. The reported guild sample has just four documented endemic island-species rows and strict one, while coordinate/status has 431; direct count versus climate/functional contrasts are not supported across the 99 planned source-result contrasts. It is premature to attribute ecological partitioning to pollinators, and no realized visitor-network driver fit is supported. Source sampling/coverage do not eliminate shared geography or historical confounding.
+
+`fit_external.py` and `match_external_geography.py` implement the private re-fit and exact source-geography crosswalk; `results/independent_source_results.json.gz` is the aggregate output, with authenticated source receipts and matching digests; `verify_external.py` validates support and all available paired coefficients in CI. There is no source-level position, raw interaction, species row, island ID, or key in the exported results. Corrected GloPL-only Action reacquisition avoids repeating the large already-authenticated bee and WOL transfers on every push. 
