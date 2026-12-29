@@ -32,6 +32,13 @@ def background(df,q):
         x=counts.groupby(['study','visitor_key']).guild.agg(lambda x: sorted(set(x)-{'unresolved'}))
         g=x.map(lambda a:a[0] if len(a)==1 else 'unresolved').rename('guild')
         counts=counts.drop(columns='guild').drop_duplicates().merge(g,on=['study','visitor_key'],validate='many_to_one')
+        # Removing a focal genus cannot increase classified-link counts, so a
+        # study with fewer than five classified links before exclusion cannot
+        # pass any focal comparison. Preserve the same gate and avoid iterating
+        # thousands of single-occurrence citation keys.
+        possible=counts.loc[counts.guild.ne('unresolved')].groupby('study').size()
+        counts=counts[counts.study.isin(possible[possible.ge(5)].index)]
+        if counts.empty:continue
         for gen in focal:
             z=counts[counts.plant_genus.ne(gen)]
             hs=[];links=[];cov=[];genera=set()

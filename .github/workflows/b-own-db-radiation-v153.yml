@@ -1,0 +1,25 @@
+name: B v153 three-source interaction integration and count bridge
+on:
+  push:
+    branches: ['analysis/b-own-db-radiation-v149']
+    paths:
+      - 'analysis/b_own_db_radiation_v153/**'
+      - '.github/workflows/b-own-db-radiation-v153.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 scipy==1.14.1 requests==2.32.3 cryptography==43.0.3 statsmodels==0.14.4
+      - run: |
+          python analysis/b_own_db_radiation_v153/integrate.py --selftest
+          python analysis/b_own_db_radiation_v153/verify.py --union analysis/b_own_db_radiation_v153/results/all_union.json.gz --count analysis/b_own_db_radiation_v153/results/count_bridge.json.gz
+          python analysis/b_own_db_radiation_v151/verify_globi.py --input analysis/b_own_db_radiation_v151/results/globi_results.json.gz
+          python analysis/b_own_db_radiation_v152/verify_realized.py --input analysis/b_own_db_radiation_v152/results/realized_niches_all_sources.json.gz

@@ -30,9 +30,13 @@ def pairs(source,carrier,min_visitors=2):
     t=t[t.map(len).eq(1)].map(lambda a:a[0]).rename('guild')
     d=d.drop(columns='guild').drop_duplicates().merge(t,on=['island_id','site','visitor_key'],validate='many_to_one')
     rows=[]
+    # Sites with only one recorded plant cannot identify a congener pair.
+    d=d.groupby(['island_id','site']).filter(lambda z:z.plant_key.nunique()>=2)
+    carrier_map={i:z.set_index('plant_key')['genus'] for i,z in carrier.groupby('island_id',sort=False)}
     for (island,site),s in d.groupby(['island_id','site'],sort=False):
         pool=s.visitor_key.nunique()
-        mapping=carrier.loc[carrier.island_id.eq(island)].set_index('plant_key')['genus']
+        if island not in carrier_map:continue
+        mapping=carrier_map[island]
         z=s[s.plant_key.isin(mapping.index)]
         if z.empty:continue
         z=z.assign(genus=z.plant_key.map(mapping))
@@ -80,7 +84,7 @@ def main(a):
         cent=pd.read_csv(z.open(meta['member']),low_memory=False).merge(known[['island_id','species','genus','is_endemic']],on=['island_id','species'],validate='one_to_one')
     cent=cent[cent.n_cells.ge(3)].copy();cent['plant_key']=cent.species.map(lambda x:ident('plant',x));cent['island_id']=cent.island_id.astype(str);c['island_id']=c.island_id.astype(str)
     coords=cent.groupby(['island_id','genus']).size().rename('n_coord').reset_index()
-    result={'source_pins':v.PINS,'scope':'Exact native species status and observed climate centroids with positive plant-visitor links at the very same source network/study site. Pair climate distance calculated ONLY for the same observed plant pairs; endemic counts over union of those plants. Unclassified visitor taxa excluded from both measures. Equal site weights within studies and equal study weights for every pair. Guild distance is Jensen-Shannon metric (base 2), taxon distance Sorensen, excess taxon dissimilarity (expected overlap ab/P under uniform sampled visitor pool minus observed overlap)/min(a,b). Null is descriptive; frequency and pollen transfer not measured. No source pooling or missing-equals-absence.','sources':{},'panels':[]}
+    result={'source_pins':v.PINS,'scope':'Exact native species status and observed climate centroids with positive plant-visitor links at the very same source network/study site. Pair climate distance calculated ONLY for the same observed plant pairs; endemic counts over union of those plants. Unclassified visitor taxa excluded from both measures. Equal site weights within studies and equal study weights for every pair. Guild distance is Jensen-Shannon metric (base 2), taxon distance Sorensen, excess taxon dissimilarity (expected overlap ab/P under uniform sampled visitor pool minus observed overlap)/min(a,b). Null is descriptive; frequency and pollen transfer not measured. No source pooling or missing-equals-absence. GloBI shared bibliography key and coordinate are only co-documented site evidence, not independently verified shared field survey or publication.','sources':{},'panels':[]}
     for name in ['eu','wol','globi']:
         path=getattr(a,name,None);rp=getattr(a,name+'_receipt',None)
         if not path:continue
