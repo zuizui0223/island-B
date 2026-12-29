@@ -3,7 +3,7 @@ on:
   push:
     branches: [analysis/b-own-db-radiation-v146]
     paths:
-      - 'analysis/b_own_db_radiation_v146/geography.py'
+      - 'analysis/b_own_db_radiation_v146/**'
       - 'analysis/b_own_db_radiation_v145/run.py'
       - '.github/workflows/b-own-db-radiation-v146.yml'
   workflow_dispatch:
