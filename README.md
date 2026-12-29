@@ -2,6 +2,10 @@
 
 **One paper, one repository.** Article B is the research, code and editorial home of *Joint trait structure and the representation of floral repertoires in island floras* (Ecological Research — Island Biology 2026 special issue, Research Article candidate). This is an author-review workspace, not a submitted paper or approval to distribute protected data.
 
+## Exploratory research — 29 December 2026
+
+[Own-database island radiation analysis v144–v149](https://github.com/zuizui0223/island-B/tree/analysis/b-own-db-radiation-v149/analysis/b_own_db_radiation_v149) has migrated from island to island-B on the dedicated working branch `analysis/b-own-db-radiation-v149`. Species accumulation, realized climatic differentiation and reproductive functional differentiation are compared using matched species sets. This branch is exploratory; it does not replace the existing author-review manuscript or change its claims. Original A source records remain under their canonical custody; no protected raw rows, coordinates, private keys or rights transferred. All future B analysis development belongs in island-B.
+
 ## Current work — 10 December 2026
 
 **Active journal target:** [ER / IB2026 special issue](docs/SUBMISSION_TARGET_ER_IB2026_20261208.md) · [machine-readable target](submission/TARGET.json). Deadline July 2027; [author approval checkpoint](docs/ER_AUTHOR_APPROVAL_CHECKPOINT_20261210.md): author-side participant evidence reviewed, EOI/office-contact route identified; EOI not yet submitted (author-confirmed 11 December); [EOI preparation checkpoint](submission/EOI_PREPARATION_20261211.json). Formal manuscript routing and author/source approvals remain unresolved. JBI-specific preparation is historical.
@@ -102,7 +106,7 @@ How do the representation of rare floral trait combinations and floral trait rep
 
 ## Relationship to the other repositories
 
-- [island](https://github.com/zuizui0223/island): Article A, reproductive and floral assembly along isolation gradients; original own-flora data custody, source rights and protected computation. Article B analyses that require these inputs execute within island's authorized protected runner and only approved aggregate results may be transferred.
+- [island](https://github.com/zuizui0223/island): Article A, reproductive and floral assembly along isolation gradients; original own-flora data custody, source rights and protected computation. Article B analysis development is in island-B; restricted inputs must be obtained through authorized source custody and confidential computation, with only already-approved aggregate results released.
 - **island-B:** Article B manuscript, rare-profile representation, taxonomic composition and repertoire mismatch, its distinct prediction and validation designs, aggregate evidence and rendered review figures.
 - [fd](https://github.com/zuizui0223/fd): separately sourced visitor morphology and interaction reassembly. No transfer of own-flora-selected data or duplicate claims.
 
