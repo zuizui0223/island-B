@@ -1,0 +1,27 @@
+name: B v165 source-targeted local reproductive assurance
+on:
+  push:
+    branches: ['analysis/b-local-assurance-v165']
+    paths:
+      - 'analysis/b_own_db_radiation_v165/acquire.py'
+      - '.github/workflows/b-own-db-radiation-v165-source.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.3
+      - run: python analysis/b_own_db_radiation_v165/acquire.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v165-local-originals
+          path: v165-public/
+          retention-days: 7
