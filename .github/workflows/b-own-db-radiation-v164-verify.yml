@@ -1,0 +1,26 @@
+name: B v164 assurance by isolation and heterogeneity
+on:
+  push:
+    branches: ['analysis/b-assurance-isolation-v164']
+    paths:
+      - 'analysis/b_own_db_radiation_v164/results/**'
+      - '.github/workflows/b-own-db-radiation-v164-verify.yml'
+  pull_request:
+    paths:
+      - 'analysis/b_own_db_radiation_v164/results/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4
+      - run: python -m py_compile analysis/b_own_db_radiation_v164/{sources,conditions,historical,verify}.py
+      - run: cd analysis/b_own_db_radiation_v164/results && cat conditions.json.gz.part-* > conditions.json.gz && sha256sum -c conditions.sha256
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/b_own_db_radiation_v164/verify.py --results analysis/b_own_db_radiation_v164/results/conditions.json.gz
