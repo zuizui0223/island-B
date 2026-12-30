@@ -1,0 +1,27 @@
+name: B v172 multi-area range and niche rates
+on:
+  push:
+    branches: ['analysis/b-multiarea-rates-v172']
+    paths:
+      - 'analysis/b_own_db_radiation_v172/**'
+      - '.github/workflows/b-multiarea-rates-v172.yml'
+  pull_request:
+    paths:
+      - 'analysis/b_own_db_radiation_v172/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4 scipy==1.11.4
+      - run: g++ -std=c++17 -O3 analysis/b_own_db_radiation_v172/ranges.cpp -o /tmp/b172_ranges
+      - run: python -m py_compile analysis/b_own_db_radiation_v172/{replay,matched,functional,fit,verify}.py
+      - run: cd analysis/b_own_db_radiation_v172/results && cat results.json.gz.part-* > results.json.gz && sha256sum -c results.sha256
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/b_own_db_radiation_v172/verify.py --exe /tmp/b172_ranges --results analysis/b_own_db_radiation_v172/results/results.json.gz
