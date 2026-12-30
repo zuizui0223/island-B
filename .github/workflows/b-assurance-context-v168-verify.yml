@@ -1,0 +1,26 @@
+name: B v168 assurance context and independent island test
+on:
+  push:
+    branches: ['analysis/b-assurance-context-v168']
+    paths:
+      - 'analysis/b_own_db_radiation_v168/results/**'
+      - '.github/workflows/b-assurance-context-v168-verify.yml'
+  pull_request:
+    paths:
+      - 'analysis/b_own_db_radiation_v168/results/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4 scipy==1.11.4
+      - run: python -m py_compile analysis/b_own_db_radiation_v168/{acquire,breeding_sources,original_sources,fit_context,fit_original,verify}.py
+      - run: cd analysis/b_own_db_radiation_v168/results && cat results.json.gz.part-* > results.json.gz && sha256sum -c results.sha256
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/b_own_db_radiation_v168/verify.py --results analysis/b_own_db_radiation_v168/results/results.json.gz
