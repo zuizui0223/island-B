@@ -1,0 +1,27 @@
+name: B v174 overlapping vs disjoint island splits
+on:
+  push:
+    branches: ['analysis/b-split-geography-v174']
+    paths:
+      - 'analysis/b_own_db_radiation_v174/**'
+      - '.github/workflows/b-split-geography-v174.yml'
+  pull_request:
+    paths:
+      - 'analysis/b_own_db_radiation_v174/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4 scipy==1.11.4 pandas==2.2.2
+      - run: g++ -std=c++17 -O3 analysis/b_own_db_radiation_v174/partition.cpp -o /tmp/b174_partition
+      - run: python -m py_compile analysis/b_own_db_radiation_v174/*.py
+      - run: cd analysis/b_own_db_radiation_v174/results && cat results.json.gz.part-* > results.json.gz && sha256sum -c results.sha256
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/b_own_db_radiation_v174/verify.py --exe /tmp/b174_partition --results analysis/b_own_db_radiation_v174/results/results.json.gz
