@@ -1,0 +1,26 @@
+name: B v167 evolutionary depth and external climate reference
+on:
+  push:
+    branches: ['analysis/b-history-decoupling-v167']
+    paths:
+      - 'analysis/b_own_db_radiation_v167/**'
+      - '.github/workflows/b-history-decoupling-v167-verify.yml'
+  pull_request:
+    paths:
+      - 'analysis/b_own_db_radiation_v167/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4 scipy==1.11.4
+      - run: python -m py_compile analysis/b_own_db_radiation_v167/{history,fit_history,ledger_age,verify}.py
+      - run: cd analysis/b_own_db_radiation_v167/results && cat results.json.gz.part-* > results.json.gz && sha256sum -c results.sha256
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/b_own_db_radiation_v167/verify.py --results analysis/b_own_db_radiation_v167/results/results.json.gz
