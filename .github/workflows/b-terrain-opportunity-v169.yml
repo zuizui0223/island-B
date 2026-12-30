@@ -1,0 +1,26 @@
+name: B v169 terrain and climate opportunity contrasts
+on:
+  push:
+    branches: ['analysis/b-terrain-opportunity-v169']
+    paths:
+      - 'analysis/b_own_db_radiation_v169/**'
+      - '.github/workflows/b-terrain-opportunity-v169.yml'
+  pull_request:
+    paths:
+      - 'analysis/b_own_db_radiation_v169/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4 scipy==1.11.4
+      - run: python -m py_compile analysis/b_own_db_radiation_v169/{fit,verify}.py
+      - run: cd analysis/b_own_db_radiation_v169/results && cat results.json.gz.part-* > results.json.gz && sha256sum -c results.sha256
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/b_own_db_radiation_v169/verify.py --results analysis/b_own_db_radiation_v169/results/results.json.gz
