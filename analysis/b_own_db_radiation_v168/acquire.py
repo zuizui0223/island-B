@@ -1,5 +1,5 @@
 """Retrieve public original quantified breeding-system dataset; no owner data uploaded."""
-import pathlib,requests,zipfile,io,hashlib,json,concurrent.futures
+import pathlib,requests,zipfile,io,hashlib,json,concurrent.futures,tarfile,xml.etree.ElementTree as ET
 OUT=pathlib.Path('v168-public');OUT.mkdir(exist_ok=True)
 URLS={
  'europepmc':'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5095580/supplementaryFiles',
@@ -29,8 +29,37 @@ def figshare():
                 if f['name'].lower().endswith(('.xlsx','.zip')):out.append(get('figshare_'+str(f['id']),f['downloadUrl']))
         return out
     except Exception as e:return [{'name':'figshare_search','status':'failed','error':repr(e)[:250]}]
-with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
-    fs=[ex.submit(get,n,u) for n,u in URLS.items()];fg=ex.submit(figshare)
-    rec=[f.result() for f in fs]+fg.result()
+def pmc_package():
+    # Public NCBI open access subset (no authentication, no restricted download).
+    a=[]
+    try:
+        r=requests.get('https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi',params={'id':'PMC5095580'},timeout=40);r.raise_for_status()
+        for node in ET.fromstring(r.content).iter('link'):
+            url=node.attrib.get('href','')
+            if node.attrib.get('format')!='tgz' or not url.startswith('ftp://ftp.ncbi.nlm.nih.gov/pub/pmc/'):continue
+            url=url.replace('ftp://','https://',1)
+            z=requests.get(url,timeout=90);z.raise_for_status()
+            with tarfile.open(fileobj=io.BytesIO(z.content),mode='r:gz') as arc:
+                for f in arc.getmembers():
+                    if f.isfile() and f.name.lower().endswith(('.xlsx','.xls','.csv')):
+                        b=arc.extractfile(f).read();p=OUT/('oa_'+pathlib.Path(f.name).name);p.write_bytes(b)
+                        a.append({'name':'PMC_OA_package','status':'acquired','url':url,'filename':p.name,'sha256':hashlib.sha256(b).hexdigest(),'bytes':len(b)})
+    except Exception as e:a.append({'name':'PMC_OA_package','status':'failed','error':repr(e)[:250]})
+    return a
+def pmc_s3():
+    a=[]
+    for prefix in ['oa_comm/PMC5095580','oa_noncomm/PMC5095580','PMC5095580']:
+        try:
+            root='https://pmc-oa-opendata.s3.amazonaws.com/'
+            r=requests.get(root,params={'list-type':'2','prefix':prefix},timeout=35);r.raise_for_status()
+            doc=ET.fromstring(r.content)
+            for node in doc.iter():
+                if not node.tag.endswith('}Key') or not node.text.lower().endswith(('.xlsx','.zip')):continue
+                a.append(get('s3_'+pathlib.Path(node.text).stem,root+node.text))
+        except Exception as e:a.append({'name':'PMC_S3','prefix':prefix,'status':'failed','error':repr(e)[:250]})
+    return a
+with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+    fs=[ex.submit(get,n,u) for n,u in URLS.items()];fg=ex.submit(figshare);oa=ex.submit(pmc_package);s3=ex.submit(pmc_s3)
+    rec=[f.result() for f in fs]+fg.result()+oa.result()+s3.result()
 (OUT/'receipt.json').write_text(json.dumps(rec,indent=2))
 print(json.dumps(rec,indent=2))
