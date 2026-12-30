@@ -1,0 +1,27 @@
+name: B v164 island-local experiment and network acquisition
+on:
+  push:
+    branches: ['analysis/b-assurance-isolation-v164']
+    paths:
+      - 'analysis/b_own_db_radiation_v164/acquire.py'
+      - '.github/workflows/b-own-db-radiation-v164-source.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.3
+      - run: python analysis/b_own_db_radiation_v164/acquire.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v164-public-originals
+          path: v164-public/
+          retention-days: 7
