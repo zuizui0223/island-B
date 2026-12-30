@@ -1,0 +1,42 @@
+{
+  "scope": "Fixed endogenous target roster; exact species only. Number of missing axes and repeated endemic island records used as outcome-independent acquisition priority; no private names published. Newly available source-native axes count separately. Global partner portfolio is not same as legacy guild trait.",
+  "species_island_rows": 622,
+  "distinct_endemic_species": 618,
+  "missing_by_axis": {
+    "pollination_guild": {
+      "rows": 542,
+      "species": 538
+    },
+    "flower_color": {
+      "rows": 463,
+      "species": 462
+    },
+    "flower_shape": {
+      "rows": 593,
+      "species": 589
+    },
+    "self_incompatibility": {
+      "rows": 606,
+      "species": 602
+    },
+    "mating_system": {
+      "rows": 622,
+      "species": 618
+    },
+    "direct_sex_system": {
+      "rows": 499,
+      "species": 495
+    },
+    "direct_pollen_vector_mode": {
+      "rows": 558,
+      "species": 554
+    },
+    "guild_portfolio": {
+      "rows": 595,
+      "species": 591
+    }
+  },
+  "new_source_native_sex_system_with_no_legacy_guild_rows": 101,
+  "global_partner_portfolio_with_no_legacy_guild_rows": 25,
+  "priority_sha256": "50b7193b192d09ba3f913a8657a0a14f5bc39ada9a7fb57f5eb31bdd36e473d1"
+}
