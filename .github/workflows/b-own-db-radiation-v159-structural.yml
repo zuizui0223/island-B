@@ -1,0 +1,26 @@
+name: B v159 public GIFT structural trait raw acquisition
+on:
+  push:
+    branches: ['analysis/b-own-db-radiation-v149']
+    paths:
+      - 'analysis/b_own_db_radiation_v159/gift_structural_source.py'
+      - '.github/workflows/b-own-db-radiation-v159-structural.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  gift-raw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 requests==2.32.3 cryptography==43.0.3
+      - run: python analysis/b_own_db_radiation_v159/gift_structural_source.py --out /tmp/gift-v159 --public-key analysis/b_own_db_radiation_v155/recipient_public.pem
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b-v159-gift-structural-raw-sealed
+          path: /tmp/gift-v159
+          retention-days: 7
