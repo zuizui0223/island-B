@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        source: [fricke_mirror, dore, eu_original]
+        source: [fricke_tidy]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

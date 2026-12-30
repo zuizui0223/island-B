@@ -65,6 +65,7 @@ def run(source,out):
         elif source=='pollimetry':raw,m=pollimetry()
         elif source=='specialization':raw,m=zen(19118146,None,40_000_000)
         elif source=='fricke_mirror':raw,m=github_data('evancf/network-homogenization')
+        elif source=='fricke_tidy':raw,m=github_data('evancf/mutualistic-network-db')
         elif source=='dore':raw,m=github_data('MaelDore/Pollination_networks','v.1.0.0')
         elif source=='eu_original':raw,m=eu_original()
         else:raise ValueError('source')
