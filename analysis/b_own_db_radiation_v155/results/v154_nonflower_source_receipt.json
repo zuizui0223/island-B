@@ -1,0 +1,137 @@
+{
+  "source_doi": "10.5281/zenodo.20546682",
+  "archive_sha256": "095e57398420d1e0746e61233c796beedcfb8e03bd0c6a732aa17ae62043bd17",
+  "complete_scan": true,
+  "source_rows": {
+    "raw_rows": 24577183,
+    "explicit_predicate_rows": 4799312,
+    "coordinate_strings_and_plant": 268422
+  },
+  "observed_predicate_id_pairs": [
+    {
+      "label": "eats",
+      "id": "http://purl.obolibrary.org/obo/RO_0002470",
+      "rows": 3335308
+    },
+    {
+      "label": "hasDispersalVector",
+      "id": "no:match",
+      "rows": 5254
+    },
+    {
+      "label": "parasiteOf",
+      "id": "http://purl.obolibrary.org/obo/RO_0002444",
+      "rows": 803259
+    },
+    {
+      "label": "pathogenOf",
+      "id": "http://purl.obolibrary.org/obo/RO_0002556",
+      "rows": 655491
+    }
+  ],
+  "eligibility_by_relation": [
+    {
+      "relation": "explicit_dispersal",
+      "reason": "eligible",
+      "rows": 446
+    },
+    {
+      "relation": "explicit_dispersal",
+      "reason": "kingdom",
+      "rows": 1220
+    },
+    {
+      "relation": "explicit_dispersal",
+      "reason": "unresolved_taxon",
+      "rows": 123
+    },
+    {
+      "relation": "parasite",
+      "reason": "eligible",
+      "rows": 1485
+    },
+    {
+      "relation": "parasite",
+      "reason": "kingdom",
+      "rows": 6025
+    },
+    {
+      "relation": "parasite",
+      "reason": "unresolved_taxon",
+      "rows": 672
+    },
+    {
+      "relation": "pathogen",
+      "reason": "eligible",
+      "rows": 589
+    },
+    {
+      "relation": "pathogen",
+      "reason": "kingdom",
+      "rows": 1462
+    },
+    {
+      "relation": "pathogen",
+      "reason": "unresolved_taxon",
+      "rows": 290
+    },
+    {
+      "relation": "plant_consumption",
+      "reason": "eligible",
+      "rows": 85781
+    },
+    {
+      "relation": "plant_consumption",
+      "reason": "kingdom",
+      "rows": 121410
+    },
+    {
+      "relation": "plant_consumption",
+      "reason": "unresolved_taxon",
+      "rows": 48919
+    }
+  ],
+  "distinct_cited_positive_site_link_claims": 86003,
+  "by_relation": [
+    {
+      "relation": "explicit_dispersal",
+      "claims": 445,
+      "providers": 1,
+      "references": 19,
+      "plant_species": 151,
+      "partner_species": 123
+    },
+    {
+      "relation": "parasite",
+      "claims": 1126,
+      "providers": 7,
+      "references": 757,
+      "plant_species": 359,
+      "partner_species": 423
+    },
+    {
+      "relation": "pathogen",
+      "claims": 582,
+      "providers": 4,
+      "references": 474,
+      "plant_species": 241,
+      "partner_species": 247
+    },
+    {
+      "relation": "plant_consumption",
+      "claims": 83850,
+      "providers": 27,
+      "references": 67500,
+      "plant_species": 5862,
+      "partner_species": 5209
+    }
+  ],
+  "coordinate_uncertainty_column_present": false,
+  "site_precision_verified": false,
+  "own_db_read": false,
+  "unobserved_links_assigned_zero": false,
+  "sealed_sha256": "6d6b152af33681a5b6d2cfe88e319a352fe089a7ced5023bd9eb205df55cccd6",
+  "archive_bytes": 2730921324,
+  "source_run": 52556121091,
+  "source_artifact": 18161207697
+}
