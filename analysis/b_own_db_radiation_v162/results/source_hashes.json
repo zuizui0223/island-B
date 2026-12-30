@@ -1,0 +1,23 @@
+{
+  "chapter1_status_flora.csv.gz": "6b5006322d15dd87aa3aad3b4dd050d4c6420485521be314ae511f39e05b859a",
+  "master.zip": "4bbb7eeae8ef2c6e7dc2109d7702e674ca226a09e39c2ed398ef7035a7b6d0a0",
+  "corrected_geo.csv": "08218617b5880153986012e79817de65a74dd4e44b5a65e8a537dab8cb2cd0a7",
+  "island_raster_metrics_v1461.csv.gz": "fafeadbfd06147b801482e7acae6c61afc35b835c5a6b4d956a2d79571fbb1cc",
+  "effort.csv": "db044b73faab466b6f5f37e00471844b6cb55dc536ff378909ae214fb968e8d8",
+  "v157_centroid_sealed.zip": "4747c6b0c9569008432cd304c017c85b70ef34fad2f57af56280157ad75e6b4b",
+  "v157_centroid_recovery.zip": "f295fe4ff80db4299a21c10f3546b393076f59cd75a4620b78aeed71b474f7e1",
+  "v1461_geo.zip": "31b9cf8c38c19ca31bfcb28db4a6c6f1821d4b28afcee13349fd694408ae11c8",
+  "v160_carruthers_tree.zip": "0107d0165f79ac46dc1d22a01aaf7a868fe13bc291a5f3f5abf212265ead5eeb",
+  "v161_carrier/coordinate_only.csv.gz": "312f30ce593ab083cac59972a8492333cbc15f91b127f28073501d5392845067",
+  "v161_carrier/native.csv.gz": "ce96950223e933b59cd086e87e345f367d18bf060d9cf8a5317ab7541590b480",
+  "v161_carrier/receipt.json": "521f1911b8127c23f4e68683d7b1994b837cb002dfa75179168534d1c4c9a978",
+  "v155_flower_matched.csv.gz": "a0468f7b21e2e486043b149c33e79e0db4215dfcabcc964e717ff0bd47cb71bf",
+  "v155_eu_matched.csv.gz": "3362b56600aef3eca3bb123472082d35ca42a1caf0a7dbe7d38efce376b65681",
+  "v155_wol_matched.csv.gz": "402cae0906f46bb433c1e3f19a8aadcacdab51b27fef79f318e660729afc2ce7",
+  "v161_sources/noori_local.csv.gz": "859e92a523b68cc15f8ff648ecee19ddb93aed8f6a30cb5620a95b7c182fd078",
+  "v161_sources/globi_global.csv.gz": "6b77c37f0c74442c113b7e8f23e741ec5e79c60c503bc8fe6bf98cd0b8e8705f",
+  "v161_sources/noori_global.csv.gz": "d190b2a651747edf50739ff4e22029ac419d2278d51a33df3cad86bc8ae49b6d",
+  "v161_sources/fontaine_positive.csv.gz": "ed57a891e23526741358196456e8dff393d62afb0fd41a1ce7068f5a08f21ad3",
+  "v161_sources/visitor_traits.csv.gz": "cbd3e0fe3a601a5ba4a9076b78dc389a697c5b1bdcfa382b72bd8ec6898fbcb1",
+  "v161_sources/parse_receipt.json": "eaa47a0b8b563258e791c973449626797925cdd67fc7c686824b0e6e80500c81"
+}

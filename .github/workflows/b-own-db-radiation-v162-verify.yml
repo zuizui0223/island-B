@@ -1,0 +1,26 @@
+name: B v162 pollinator opportunity moderation
+on:
+  push:
+    branches: ['analysis/b-pollination-moderation-v162', main]
+    paths:
+      - 'analysis/b_own_db_radiation_v162/**'
+      - '.github/workflows/b-own-db-radiation-v162-verify.yml'
+  pull_request:
+    paths:
+      - 'analysis/b_own_db_radiation_v162/**'
+      - '.github/workflows/b-own-db-radiation-v162-verify.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 scipy==1.14.1 requests==2.32.3 cryptography==43.0.3 statsmodels==0.14.4
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/b_own_db_radiation_v162/moderation.py --selftest
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/b_own_db_radiation_v162/verify.py --results analysis/b_own_db_radiation_v162/results/moderation.json.gz
