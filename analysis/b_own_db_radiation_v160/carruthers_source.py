@@ -32,8 +32,8 @@ def fetch(out):
         ranked=[]
         for f in files:
             x=f['path'].lower();n=x.rsplit('/',1)[-1]
-            if not f['download'] or 'undated' in x or re.search(r'bootstr|replicat',x):continue
-            if not re.search(r'\.(tre|tree|nwk|newick|nex|nexus|txt|gz|zip|tar)$',n):continue
+            if not f['download'] or 'wcvp' in x or 'undated' in x or re.search(r'bootstr|replicat',x):continue
+            if not re.search(r'\.(tre|tree|nwk|newick|nex|nexus|txt|gz|zip|tar)(?:_dated)?$',n):continue
             if not re.search(r'dat(ed|ing)|time|chronogram|consensus|mcc|best',x):continue
             sc=10*int('dated' in x)+8*int(any(k in x for k in ['consensus','mcc','best','maximum']))+3*int('euphyll' in x)
             if f['size'] and f['size']>300_000_000:continue
