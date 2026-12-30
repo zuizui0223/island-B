@@ -8,3 +8,15 @@ Question: **does a diverse functional portfolio of flower visitors allow climati
 - Minimum unchanged v161 gates: 30 islands, 15 spatial blocks, 20 genera, 200 rows, adequate design rank. Tests on repeated species are not direct mechanisms. Primary family is the full four-metric reported disparity/dated local-native and documentary-potential tests (joint Holm across estimable interaction slopes and paired differences). Other scopes and models are sensitivity/exploratory.
 
 Owner-local original joins run against the protected inputs and exact v160.1/v161 source carriers. The Actions workflow replays anonymous moment matrices, coefficient and pairwise contrasts, support and multiple adjustment; it does not execute the private linkage. No private species names, sites, exact coordinates, interaction rows or keys leave the owner workspace.
+
+## Local checkpoint results (completed)
+
+| Context | Reported disparity cohort | Reported dated guild cohort | Coordinate-only dated comparison |
+|---|---:|---:|---:|
+| Before network linkage | 78 islands / 969 groups | 74 / 851 | 107 / 1516 |
+| Local native flower visits, all four metrics | 21 / 428 | 21 / 381 | 25 / 738 |
+| Local all-origin flower visits, all four metrics | 29 / 481 | 28 / 429 | 34 / 797 |
+
+Only the all-origin coordinate-only dated model met the established local support gate. On that 34-island panel, the heterogeneity × partner guild FD coefficient is +0.070 for endemic accumulation, +0.238 for sampled splitting, +0.485 for absolute climate BM, +0.400 for absolute climate OU10, +0.673 for relative climate BM (95% interval +0.384 to +0.962; within-panel Holm p=0.0088), +0.542 for relative climate OU10 (Holm p=0.0525). No direct cross-response moderation difference passes correction. Held spatial folds do not support the relative BM model extension (positive gain in 1/5; mean gain negative). Thus this is an exploratory climate association, not evidence that pollination opportunity constrains plant pollination-niche divergence.
+
+**Data priority**: recover site-resolved original networks in the nonmatching trait/dated island roster and partner morphometrics; add independent empirical pollen-limitation experiments (e.g. [GloPL](https://doi.org/10.5061/dryad.dt437)) to distinguish reproductive provisioning from selection/guild differentiation. Pollen limitation is not a local network FD measure, and visitation does not necessarily deliver pollen.
