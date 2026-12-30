@@ -1,0 +1,101 @@
+name: B integrated island diversification verification
+on:
+  push:
+    branches: ['main', 'analysis/b-own-db-radiation-v149']
+    paths:
+      - 'analysis/b_own_db_radiation_v*/**'
+      - 'analysis/b_radiation_constraints_v144/**'
+      - 'README.md'
+      - 'README_REPERTOIRE_ARCHIVE.md'
+      - 'docs/B_RESEARCH_DIRECTION_20261230.md'
+      - '.github/workflows/b-radiation-integrated-verify.yml'
+  pull_request:
+    branches: ['main']
+    paths:
+      - 'analysis/b_own_db_radiation_v*/**'
+      - 'analysis/b_radiation_constraints_v144/**'
+      - 'README.md'
+      - 'README_REPERTOIRE_ARCHIVE.md'
+      - 'docs/B_RESEARCH_DIRECTION_20261230.md'
+      - '.github/workflows/b-radiation-integrated-verify.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  migrated:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 cryptography==44.0.3
+      - name: Verify migrated file hashes and results
+        run: |
+          python - <<'PY'
+          import json, pathlib, subprocess
+          for e in json.loads(pathlib.Path('analysis/b_own_db_radiation_v149/migration_manifest.json').read_text())['files']:
+              p=pathlib.Path(e['path'])
+              assert p.stat().st_size==e['bytes'], p
+              assert subprocess.check_output(['git','hash-object',str(p)],text=True).strip()==e['git_blob_sha'], p
+          PY
+          python analysis/b_own_db_radiation_v149/joint_traits.py --selftest
+          python analysis/b_own_db_radiation_v149/biotic_extension.py --selftest
+          python analysis/b_own_db_radiation_v149/verify_summary.py
+      - name: Verify v150 common species comparison
+        run: |
+          python analysis/b_own_db_radiation_v150/compare_drivers.py --selftest
+          mkdir -p outputs/b150
+          python analysis/b_own_db_radiation_v150/verify.py --input analysis/b_own_db_radiation_v150/results/driver_results.json.gz --output outputs/b150/moment_refits.json
+          python analysis/b_own_db_radiation_v150/verify_external.py --input analysis/b_own_db_radiation_v150/results/independent_source_results.json.gz
+  interactions-and-balance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 scipy==1.14.1 requests==2.32.3 cryptography==43.0.3 statsmodels==0.14.4
+      - name: Verify v151–154 recorded interactions and sampling
+        run: |
+          python analysis/b_own_db_radiation_v151/fit_globi.py --selftest
+          python analysis/b_own_db_radiation_v151/globi_source.py --selftest
+          python analysis/b_own_db_radiation_v151/verify_globi.py --input analysis/b_own_db_radiation_v151/results/globi_results.json.gz
+          python analysis/b_own_db_radiation_v152/network_sources.py --selftest
+          python analysis/b_own_db_radiation_v152/fit_realized_niches.py --selftest
+          python analysis/b_own_db_radiation_v152/verify_realized.py --input analysis/b_own_db_radiation_v152/results/realized_niches.json.gz
+          python analysis/b_own_db_radiation_v152/verify_realized.py --input analysis/b_own_db_radiation_v152/results/realized_niches_all_sources.json.gz
+          python analysis/b_own_db_radiation_v153/integrate.py --selftest
+          python analysis/b_own_db_radiation_v153/verify.py --union analysis/b_own_db_radiation_v153/results/all_union.json.gz --count analysis/b_own_db_radiation_v153/results/count_bridge.json.gz
+          python analysis/b_own_db_radiation_v154/verify.py --robustness analysis/b_own_db_radiation_v154/results/robustness.json.gz --geography analysis/b_own_db_radiation_v154/results/geography_balance.json.gz --v153 analysis/b_own_db_radiation_v153/results/all_union.json.gz --v150 analysis/b_own_db_radiation_v150/results/driver_results.json.gz
+          python analysis/b_own_db_radiation_v154/nonflower_source.py --selftest
+  current-synthesis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 scipy==1.14.1 requests==2.32.3 cryptography==43.0.3 statsmodels==0.14.4
+      - name: Verify v155–158 source and matched-carrier results
+        run: |
+          python analysis/b_own_db_radiation_v155/verify.py --past analysis/b_own_db_radiation_v155/results/past_connectivity.json.gz --receipt analysis/b_own_db_radiation_v155/results/v154_nonflower_source_receipt.json --cv analysis/b_own_db_radiation_v155/results/past_cv.json --strata analysis/b_own_db_radiation_v155/results/past_strata.json.gz --interactions analysis/b_own_db_radiation_v155/results/field_only.json
+          python analysis/b_own_db_radiation_v156/verify.py --full analysis/b_own_db_radiation_v156/results/full_interactions.json.gz --common analysis/b_own_db_radiation_v156/results/common_carrier.json.gz
+          python analysis/b_own_db_radiation_v157/verify.py --results analysis/b_own_db_radiation_v157/results/joint_replay.json.gz --coverage analysis/b_own_db_radiation_v157/results/coverage.json
+          python analysis/b_own_db_radiation_v158/verify.py --results analysis/b_own_db_radiation_v158/results/trait_ontology.json.gz --priority analysis/b_own_db_radiation_v158/results/priority_audit.json --regional analysis/b_own_db_radiation_v158/results/regional_source_receipt.json --galapagos analysis/b_own_db_radiation_v158/results/galapagos_supplement.json.gz
+      - name: Verify v159–161 opportunity, traits, rates and interactions
+        run: |
+          python analysis/b_own_db_radiation_v159/verify.py --ontology analysis/b_own_db_radiation_v159/results/all_source_ontology.json.gz --pairs analysis/b_own_db_radiation_v159/results/endemic_pairs.json.gz --raster analysis/b_own_db_radiation_v159/results/raster_availability.json.gz
+          python analysis/b_own_db_radiation_v159/verify_gift.py --results analysis/b_own_db_radiation_v159/results/gift_structural_fit.json.gz
+          python analysis/b_own_db_radiation_v160/verify.py --results analysis/b_own_db_radiation_v160/results/rates.json.gz --alt analysis/b_own_db_radiation_v160/results/covariance_alt.json.gz
+          python analysis/b_own_db_radiation_v160/verify_latest.py --results analysis/b_own_db_radiation_v160/results/latest.json.gz
+          python analysis/b_own_db_radiation_v161/verify.py --results analysis/b_own_db_radiation_v161/results/network_fit.json.gz

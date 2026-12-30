@@ -1,0 +1,31 @@
+name: B v152 observed plant species visitor niche sources
+on:
+  push:
+    branches: ['analysis/b-own-db-radiation-v149']
+    paths:
+      - 'analysis/b_own_db_radiation_v152/network_sources.py'
+      - '.github/workflows/b-own-db-radiation-v152.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [eu, wol]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 requests==2.32.3 cryptography==43.0.3
+      - run: python analysis/b_own_db_radiation_v152/network_sources.py --source ${{ matrix.source }} --out /tmp/network-source --public-key analysis/b_own_db_radiation_v148/recipient_public.pem
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b-v152-${{ matrix.source }}-source-sealed
+          path: /tmp/network-source/
+          if-no-files-found: error
+          retention-days: 7

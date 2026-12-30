@@ -1,0 +1,24 @@
+{
+  "source_receipts": {
+    "canary_morphology": {
+      "status": "unavailable",
+      "doi": "10.5061/dryad.wdbrv15r1",
+      "error_type": "HTTPError",
+      "http_status": 401
+    },
+    "aride_visits": {
+      "status": "unavailable",
+      "doi": "10.5061/dryad.44j0zpcww",
+      "error_type": "HTTPError",
+      "http_status": 401
+    },
+    "galapagos_review": {
+      "status": "unavailable",
+      "pmcid": "PMC3489146",
+      "error_type": "HTTPError",
+      "http_status": 500
+    }
+  },
+  "sealed_sha256": "0d3f1612986265ddffb5006b28a1eaf51600fb66151882ed175c57f41f602f6b",
+  "scope": "source originals only; no private data, no automatic trait extraction; sources requiring credentials/access remain unavailable"
+}

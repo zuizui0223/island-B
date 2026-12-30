@@ -1,0 +1,65 @@
+name: B v150 common-species driver block comparison
+on:
+  push:
+    branches: [analysis/b-own-db-radiation-v149]
+    paths:
+      - 'analysis/b_own_db_radiation_v150/**'
+      - '.github/workflows/b-own-db-radiation-v150.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  refit-anonymous-moments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 cryptography==44.0.3
+      - run: |
+          python analysis/b_own_db_radiation_v149/verify_summary.py
+          python analysis/b_own_db_radiation_v150/compare_drivers.py --selftest
+          mkdir -p outputs/b150
+          python analysis/b_own_db_radiation_v150/verify.py --input analysis/b_own_db_radiation_v150/results/driver_results.json.gz --output outputs/b150/moment_refits.json
+          if test -f analysis/b_own_db_radiation_v150/results/independent_source_results.json.gz; then python analysis/b_own_db_radiation_v150/verify_external.py --input analysis/b_own_db_radiation_v150/results/independent_source_results.json.gz; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b150-driver-results-${{ github.run_id }}
+          path: |
+            outputs/b150/
+            analysis/b_own_db_radiation_v150/results/
+            analysis/b_own_db_radiation_v150/README.md
+          if-no-files-found: error
+  independent-biotic-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        source: ${{ fromJSON(github.event_name == 'workflow_dispatch' && '["bee","glopl","wol"]' || '["glopl"]') }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 requests==2.32.3 cryptography==44.0.3 geopandas==1.0.1 shapely==2.0.7 pyogrio==0.10.0
+      - run: |
+          python analysis/b_own_db_radiation_v150/public_biotic_sources.py --source "${{ matrix.source }}" --out external_source --public-key analysis/b_own_db_radiation_v148/recipient_public.pem
+      - name: Validate corrected GloPL site-study-genus extraction
+        if: matrix.source == 'glopl'
+        run: |
+          python - <<'PY2'
+          import json
+          r=json.load(open('external_source/receipt.json'))
+          assert r['status']=='derived_source_ready' and r['rows']==2969 and r['finite_site_genus_effect_rows']==2969 and r['derived_study_site_genus_cells']==1625 and r['publication_keys']==919,r
+          PY2
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b150-independent-${{ matrix.source }}-${{ github.run_id }}
+          path: external_source/
+          if-no-files-found: error

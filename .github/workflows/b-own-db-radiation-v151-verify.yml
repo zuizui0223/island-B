@@ -1,0 +1,32 @@
+name: B v151 matched direct interaction model verification
+on:
+  push:
+    branches: ['analysis/b-own-db-radiation-v149']
+    paths:
+      - 'analysis/b_own_db_radiation_v151/fit_globi.py'
+      - 'analysis/b_own_db_radiation_v151/verify_globi.py'
+      - 'analysis/b_own_db_radiation_v151/results/**'
+      - '.github/workflows/b-own-db-radiation-v151-verify.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-common-support-model:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 scipy==1.14.1 requests==2.32.3 cryptography==43.0.3 statsmodels==0.14.4
+      - run: |
+          python analysis/b_own_db_radiation_v151/fit_globi.py --selftest
+          python analysis/b_own_db_radiation_v151/globi_source.py --selftest
+      - name: Refit aggregate empirical moments if authenticated results exist
+        run: |
+          if [ -f analysis/b_own_db_radiation_v151/results/globi_results.json.gz ]; then
+            python analysis/b_own_db_radiation_v151/verify_globi.py --input analysis/b_own_db_radiation_v151/results/globi_results.json.gz
+          else
+            echo "Source acquisition pending; synthetic extraction/model-gate checks only. No empirical fit claimed."
+          fi

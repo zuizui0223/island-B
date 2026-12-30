@@ -1,0 +1,132 @@
+{
+  "scope": "Identical fitted coordinate-only genus-island carrier at 500m, >=3 cells per species, >=3 congeners. Trait ascertainment is audited by known endemic status before filtering by trait completeness. Repeated species across islands are species-island rows, not unique species. Descriptive coverage only; not a probability sampling estimate.",
+  "coordinate_model_rows": 1858,
+  "coordinate_species_island_rows": 10132,
+  "coordinate_endemic_rows": 622,
+  "traits": {
+    "reported": {
+      "flower_color": {
+        "endemic": {
+          "coordinate_species_island_rows": 622,
+          "trait_observed_rows": 159,
+          "trait_coverage": 0.25562700964630225
+        },
+        "other_native": {
+          "coordinate_species_island_rows": 9510,
+          "trait_observed_rows": 4760,
+          "trait_coverage": 0.5005257623554153
+        }
+      },
+      "flower_shape": {
+        "endemic": {
+          "coordinate_species_island_rows": 622,
+          "trait_observed_rows": 29,
+          "trait_coverage": 0.04662379421221865
+        },
+        "other_native": {
+          "coordinate_species_island_rows": 9510,
+          "trait_observed_rows": 3310,
+          "trait_coverage": 0.3480546792849632
+        }
+      },
+      "pollination_guild": {
+        "endemic": {
+          "coordinate_species_island_rows": 622,
+          "trait_observed_rows": 80,
+          "trait_coverage": 0.12861736334405144
+        },
+        "other_native": {
+          "coordinate_species_island_rows": 9510,
+          "trait_observed_rows": 5764,
+          "trait_coverage": 0.606098843322818
+        }
+      },
+      "mating_system": {
+        "endemic": {
+          "coordinate_species_island_rows": 622,
+          "trait_observed_rows": 0,
+          "trait_coverage": 0.0
+        },
+        "other_native": {
+          "coordinate_species_island_rows": 9510,
+          "trait_observed_rows": 1740,
+          "trait_coverage": 0.1829652996845426
+        }
+      },
+      "self_incompatibility": {
+        "endemic": {
+          "coordinate_species_island_rows": 622,
+          "trait_observed_rows": 16,
+          "trait_coverage": 0.02572347266881029
+        },
+        "other_native": {
+          "coordinate_species_island_rows": 9510,
+          "trait_observed_rows": 2721,
+          "trait_coverage": 0.2861198738170347
+        }
+      }
+    },
+    "strict": {
+      "flower_color": {
+        "endemic": {
+          "coordinate_species_island_rows": 622,
+          "trait_observed_rows": 52,
+          "trait_coverage": 0.08360128617363344
+        },
+        "other_native": {
+          "coordinate_species_island_rows": 9510,
+          "trait_observed_rows": 2203,
+          "trait_coverage": 0.2316508937960042
+        }
+      },
+      "flower_shape": {
+        "endemic": {
+          "coordinate_species_island_rows": 622,
+          "trait_observed_rows": 7,
+          "trait_coverage": 0.011254019292604502
+        },
+        "other_native": {
+          "coordinate_species_island_rows": 9510,
+          "trait_observed_rows": 2154,
+          "trait_coverage": 0.22649842271293374
+        }
+      },
+      "pollination_guild": {
+        "endemic": {
+          "coordinate_species_island_rows": 622,
+          "trait_observed_rows": 66,
+          "trait_coverage": 0.10610932475884244
+        },
+        "other_native": {
+          "coordinate_species_island_rows": 9510,
+          "trait_observed_rows": 4247,
+          "trait_coverage": 0.4465825446898002
+        }
+      },
+      "mating_system": {
+        "endemic": {
+          "coordinate_species_island_rows": 622,
+          "trait_observed_rows": 0,
+          "trait_coverage": 0.0
+        },
+        "other_native": {
+          "coordinate_species_island_rows": 9510,
+          "trait_observed_rows": 1635,
+          "trait_coverage": 0.1719242902208202
+        }
+      },
+      "self_incompatibility": {
+        "endemic": {
+          "coordinate_species_island_rows": 622,
+          "trait_observed_rows": 15,
+          "trait_coverage": 0.024115755627009645
+        },
+        "other_native": {
+          "coordinate_species_island_rows": 9510,
+          "trait_observed_rows": 2661,
+          "trait_coverage": 0.2798107255520505
+        }
+      }
+    }
+  }
+}
