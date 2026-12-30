@@ -1,0 +1,19 @@
+{
+  "GloPL": {
+    "status": "verified",
+    "url": "https://raw.githubusercontent.com/idiv-biodiversity/pollen-limitation-data-descriptor/abbe193770981b2c61713e75a0f01e004bdded8e/Output/GloPL.csv",
+    "sha256": "264ca8c2237f126b3c209fcba039e19b291324ddf6e7a96992dc8235a55984de",
+    "bytes": 1160586,
+    "attempts": [],
+    "experiments": 2969,
+    "accepted_species": 1265
+  },
+  "Rodger_full_original": {
+    "status": "verified",
+    "url": "https://api.figshare.com/v2/file/download/28041726",
+    "sha256": "38ffb9b6438e8e0f683c0f1504ff500c59603b641dcf6936e4e29f232bc66e6a",
+    "bytes": 688699,
+    "attempts": []
+  },
+  "Rodger_fallback": "Owner-local previously verified exclusion snapshot; no natural denominator or coordinates in snapshot."
+}
