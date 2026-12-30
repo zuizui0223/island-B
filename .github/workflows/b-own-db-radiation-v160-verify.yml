@@ -19,3 +19,4 @@ jobs:
           python-version: '3.11'
       - run: pip install pandas==2.2.3 numpy==1.26.4 scipy==1.14.1 requests==2.32.3 cryptography==43.0.3 statsmodels==0.14.4
       - run: OPENBLAS_NUM_THREADS=1 python analysis/b_own_db_radiation_v160/verify.py --results analysis/b_own_db_radiation_v160/results/rates.json.gz --alt analysis/b_own_db_radiation_v160/results/covariance_alt.json.gz
+      - run: OPENBLAS_NUM_THREADS=1 python analysis/b_own_db_radiation_v160/verify_latest.py --results analysis/b_own_db_radiation_v160/results/latest.json.gz

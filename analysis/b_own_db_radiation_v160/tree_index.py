@@ -6,7 +6,7 @@ NAMES={'GBOTB.tre':79881,'GBMB.tre':79874}
 TOK=re.compile(r"\(|\)|,|:|;|'(?:''|[^'])*'|[^\s(),:;]+")
 EXACT=re.compile(r'[A-Z][A-Za-z-]+ [a-z][a-z-]+')
 class Tree:
-    def __init__(self,txt):
+    def __init__(self,txt, allow_zero=False, normalize=None):
         tokens=TOK.findall(txt);i=0;parents=[];length=[];labels=[];children=[]
         sys.setrecursionlimit(100000)
         def take(p):
@@ -26,7 +26,7 @@ class Tree:
         root=take(-1);assert root==0 and tokens[i]==';' and i==len(tokens)-1
         self.parent=np.array(parents,int);self.length=np.array(length,float);self.length[0]=0
         self.labels=labels;self.children=children;self.depth=np.zeros(len(parents));self.ntips=np.zeros(len(parents),int);self.sub_length=np.zeros(len(parents));self.nonbinary=np.zeros(len(parents),int)
-        assert (self.length[1:]>0).all()
+        assert (self.length[1:]>=0).all() if allow_zero else (self.length[1:]>0).all()
         for u in range(1,len(parents)):self.depth[u]=self.depth[self.parent[u]]+self.length[u]
         for u in range(len(parents)-1,-1,-1):
             if not children[u]:self.ntips[u]=1
@@ -36,7 +36,7 @@ class Tree:
         self.root_age=float(tipdepth.mean());self.root_tip_range=float(tipdepth.max()-tipdepth.min())
         nm=collections.defaultdict(list)
         for u in tipidx:
-            n=labels[u].replace('_',' ')
+            n=normalize(labels[u]) if normalize else labels[u].replace('_',' ')
             if EXACT.fullmatch(n):nm[n].append(u)
         self.byname={n:ids[0] for n,ids in nm.items() if len(ids)==1}
         self.taxonomy_audit={'tips':len(tipidx),'exact_unique_binomials':len(self.byname),'ambiguous_binomials':sum(len(ids)>1 for ids in nm.values()),'nonbinomial_tips':len(tipidx)-sum(map(len,nm.values())),'root_age_Ma':self.root_age,'root_tip_range_Ma':self.root_tip_range}
