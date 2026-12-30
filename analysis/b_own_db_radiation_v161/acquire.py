@@ -38,6 +38,23 @@ def pollimetry():
     raw={n:get('https://raw.githubusercontent.com/'+repo+'/'+commit+'/'+urllib.parse.quote(n)).content for n in names}
     assert raw
     return raw,{'source_doi':'10.5281/zenodo.1313905','source_git_commit':commit,'retrieved_names':names}
+def github_data(repo,ref=None):
+    api='https://api.github.com/repos/'+repo
+    meta=get(api).json();ref=ref or meta['default_branch'];commit=get(api+'/commits/'+ref).json()['sha']
+    tree=get(api+'/git/trees/'+commit+'?recursive=1').json();assert not tree['truncated']
+    files=[{'name':x['path'],'bytes':x.get('size',0)} for x in tree['tree'] if x['type']=='blob']
+    raw={};n=0
+    for f in files:
+        name=f['name'];size=f['bytes'];ext=pathlib.Path(name).suffix.lower()
+        if ext not in ('.csv','.tsv','.txt','.rda','.rdata','.rds','.xlsx','.r','.md','.zip') or size>80_000_000 or n+size>100_000_000:continue
+        raw[name]=get('https://raw.githubusercontent.com/'+repo+'/'+commit+'/'+urllib.parse.quote(name)).content;n+=size
+    return raw,{'source_repo':repo,'source_commit':commit,'listed_files':files}
+def eu_original():
+    base='https://raw.githubusercontent.com/joseblanuza/EuPPollNet/v1.3.0/Data/3_Final_data/'
+    expected={'Interaction_data.csv.gz':'cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61','Metadata.csv':'adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833'}
+    raw={k:get(base+k).content for k in expected}
+    assert all(hashlib.sha256(raw[k]).hexdigest()==v for k,v in expected.items())
+    return raw,{'source_doi':'10.5281/zenodo.15183272','source_pins':expected}
 def run(source,out):
     out=pathlib.Path(out);out.mkdir(parents=True,exist_ok=True)
     rec={'source':source,'status':'not_acquired'}
@@ -47,6 +64,9 @@ def run(source,out):
         elif source=='fricke':raw,m=dryad()
         elif source=='pollimetry':raw,m=pollimetry()
         elif source=='specialization':raw,m=zen(19118146,None,40_000_000)
+        elif source=='fricke_mirror':raw,m=github_data('evancf/network-homogenization')
+        elif source=='dore':raw,m=github_data('MaelDore/Pollination_networks','v.1.0.0')
+        elif source=='eu_original':raw,m=eu_original()
         else:raise ValueError('source')
         assert raw
         rec.update(m,status='acquired',files=[{'name':k,'bytes':len(v),'sha256':hashlib.sha256(v).hexdigest()} for k,v in raw.items()])
