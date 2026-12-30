@@ -8,6 +8,10 @@ Do geographical isolation and fragmentation, abiotic opportunity, and the divers
 
 This direction supersedes the repertoire-only **research priority**, not the numerical results or author-review status of the earlier floral-repertoire manuscript. Keep that manuscript, SI, figures, source and editorial records unchanged. Do not present the combined analyses as an already approved or submitted paper.
 
+## Literature positioning
+
+See [the targeted precedent comparison and claim ledger](B_LITERATURE_POSITIONING_20261230.md). Existing research establishes taxonomic–functional decoupling, effects of island geography on radiation richness and climatic niche rates, and mutualistic filtering/network simplification. The proposed contribution is the **same-support, cross-outcome comparison of environmental and biotic drivers**, separating the amount and spatial configuration of available opportunity from realized differentiation. None of the individual drivers or BM/OU models is novel by itself.
+
 ## Current evidence and interpretation
 
 1. **Endemic accumulation is not a diversification rate.** v155, on 279 source-matched islands (8,090 genus–island groups), supports a stronger heterogeneity association with endemic than total native congeners (standardized slopes +0.216 vs +0.002; paired contrast +0.213, Holm p=7.56e-5). Historical mainland nonconnection alone was not supported. Endemic status is not proof of island-origin speciation.

@@ -15,7 +15,7 @@ The own-database radiation work (v144–v161) is the active scientific line. It 
 | Dated-tree contrasts | Across 107 islands, heterogeneity predicts absolute climate BM and fixed-OU diffusion scores but not sampled splitting density; tree sensitivity supports the differential association | [v160 / v160.1](analysis/b_own_db_radiation_v160/README.md) |
 | Interaction structure | Globally documented potential partner guild diversity is positively associated with endemic counts, not rate scores; actual local network and measured morphology support remains limited | [v161](analysis/b_own_db_radiation_v161/README.md) |
 
-[Scientific synthesis and manuscript roadmap](docs/B_RESEARCH_DIRECTION_20261230.md) is the current entry point for interpretation and next tests. [Migration and v149 baseline](analysis/b_own_db_radiation_v149/README.md) records the provenance of the new research line. Earlier results and scripts remain available in versioned analysis folders; later versions supersede only explicitly corresponding estimates.
+[Literature positioning and explicit novelty boundaries](docs/B_LITERATURE_POSITIONING_20261230.md) compares the closest studies and defines the claim and next discriminating tests. [Scientific synthesis and manuscript roadmap](docs/B_RESEARCH_DIRECTION_20261230.md) is the current entry point for interpretation and next tests. [Migration and v149 baseline](analysis/b_own_db_radiation_v149/README.md) records the provenance of the new research line. Earlier results and scripts remain available in versioned analysis folders; later versions supersede only explicitly corresponding estimates.
 
 ### Scope of inference
 
