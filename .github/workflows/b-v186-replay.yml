@@ -1,0 +1,19 @@
+name: B v186 public effectiveness and weighted network replay
+on:
+  push:
+    branches: ['analysis/b-efficiency-v186']
+    paths: ['analysis/b_own_db_radiation_v186/replay_public.py','analysis/b_own_db_radiation_v186/weighted.py','analysis/b_own_db_radiation_v186/results/**','.github/workflows/b-v186-replay.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas numpy scipy openpyxl geopandas
+      - run: python -u analysis/b_own_db_radiation_v186/replay_public.py

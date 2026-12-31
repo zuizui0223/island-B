@@ -1,0 +1,52 @@
+{
+  "GloPL": {
+    "sha256": "264ca8c2237f126b3c209fcba039e19b291324ddf6e7a96992dc8235a55984de",
+    "on_network_islands": 205,
+    "on_network_species": 107,
+    "arms": {
+      "open_vs_hand_open": {
+        "valid_local_experiment_rows": 133,
+        "matched_rows": 6,
+        "study_count": 2,
+        "plant_islands": 6,
+        "plants": 6,
+        "islands": 2,
+        "blocks": 2,
+        "median_difference": -0.011730000000000008,
+        "median_numerator": 0.16155,
+        "median_denominator": 0.20807
+      },
+      "open_vs_hand_bagged": {
+        "valid_local_experiment_rows": 22,
+        "matched_rows": 3,
+        "study_count": 2,
+        "plant_islands": 2,
+        "plants": 2,
+        "islands": 2,
+        "blocks": 2,
+        "median_difference": 0.065,
+        "median_numerator": 0.8300000000000001,
+        "median_denominator": 0.765
+      }
+    }
+  },
+  "Rodger": {
+    "sha256": "38ffb9b6438e8e0f683c0f1504ff500c59603b641dcf6936e4e29f232bc66e6a",
+    "on_network_islands": 121,
+    "on_network_species": 74,
+    "arms": {
+      "autonomous_vs_open": {
+        "valid_local_experiment_rows": 111,
+        "matched_rows": 11,
+        "study_count": 4,
+        "plant_islands": 10,
+        "plants": 10,
+        "islands": 4,
+        "blocks": 4,
+        "median_difference": -0.119,
+        "median_numerator": 0.0055,
+        "median_denominator": 0.157
+      }
+    }
+  }
+}
