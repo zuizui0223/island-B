@@ -1,0 +1,70 @@
+name: B v177 public mating-system sources
+on:
+  push:
+    branches: ['analysis/b-focal-reproductive-assurance-v177']
+    paths: ['.github/workflows/b-v177-mating-sources.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve original public data with provenance
+        run: |
+          mkdir -p mating-original
+          python - <<'PY'
+          import urllib.request, urllib.parse, json, pathlib, hashlib, subprocess, re
+          p=pathlib.Path('mating-original'); report={}
+          def get(url):
+              req=urllib.request.Request(url,headers={'User-Agent':'island-B-research-reproducibility/1.0','Accept':'*/*'})
+              with urllib.request.urlopen(req,timeout=45) as f: return f.read()
+          def put(name,url,raw):
+              (p/name).write_bytes(raw);report[name]={'url':url,'sha256':hashlib.sha256(raw).hexdigest(),'bytes':len(raw)}
+          # The authors explicitly link this GitHub mirror from Dryad.
+          try:
+              info=json.loads(get('https://api.github.com/repos/elenacicada/interesting_flowers/commits/main'))
+              sha=info['sha']
+              tree=json.loads(get('https://api.github.com/repos/elenacicada/interesting_flowers/git/trees/'+sha+'?recursive=1'))['tree']
+              for x in tree:
+                  n=x['path']
+                  if x['type']=='blob' and re.search(r'Input_Data_MS\.xlsx$|AnalysisMatingSyst\.R$|Output.*\.xlsx$|README',n,re.I) and x.get('size',0)<20000000:
+                      url='https://raw.githubusercontent.com/elenacicada/interesting_flowers/'+sha+'/'+urllib.parse.quote(n)
+                      put('meyer_'+pathlib.Path(n).name,url,get(url))
+              report['meyer_commit']=sha
+          except Exception as e:report['meyer_error']=str(e)
+          # Dryad metadata and file links. Do not circumvent authentication.
+          try:
+              u='https://datadryad.org/api/v2/datasets/'+urllib.parse.quote('doi:10.5061/dryad.577q1',safe='')
+              d=json.loads(get(u));link=d['_links']['stash:version']['href'];url=urllib.parse.urljoin(u,link)
+              v=json.loads(get(url));furl=urllib.parse.urljoin(url,v['_links']['stash:files']['href'])
+              files=json.loads(get(furl))['_embedded']['stash:files']
+              for f in files:
+                  n=f['path']
+                  if n.endswith('.csv'):
+                      l=f['_links']['stash:download']['href'];u=urllib.parse.urljoin(furl,l)
+                      b=get(u)
+                      if b[:1]==b'<':raise ValueError('not CSV')
+                      put('moeller_'+pathlib.Path(n).name,u,b)
+          except Exception as e: report['moeller_error']=str(e)
+          # Frontiers Figshare public supplementary collection, if discoverable.
+          try:
+              u='https://api.figshare.com/v2/articles?resource_doi=10.3389%2Ffevo.2018.00038'
+              arts=json.loads(get(u))
+              for a in arts:
+                  d=json.loads(get('https://api.figshare.com/v2/articles/'+str(a['id'])))
+                  if '10.3389/fevo.2018.00038' not in str(d):continue
+                  for f in d.get('files',[]):
+                      if re.search(r'\.(zip|xlsx|csv|txt|rar)$',f['name'],re.I) and f.get('size',0)<20000000:
+                          put('whitehead_'+pathlib.Path(f['name']).name,f['downloadUrl'],get(f['downloadUrl']))
+          except Exception as e:report['whitehead_error']=str(e)
+          (p/'receipt.json').write_text(json.dumps(report,indent=2))
+          print(json.dumps(report,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v177-public-mating-original
+          path: mating-original/
+          retention-days: 14
