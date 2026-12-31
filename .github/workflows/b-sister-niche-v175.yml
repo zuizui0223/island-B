@@ -1,0 +1,19 @@
+name: B v175 fixed sister pairs, climate opportunity and niche disparity
+on:
+  push:
+    paths:
+      - 'analysis/b_own_db_radiation_v175/**'
+      - '.github/workflows/b-sister-niche-v175.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy
+      - run: python analysis/b_own_db_radiation_v175/verify.py
