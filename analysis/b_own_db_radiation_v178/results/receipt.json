@@ -1,0 +1,1021 @@
+{
+  "sources": {
+    "meyer_genetic": {
+      "sha256": "d6f30a8ad728a3b1b3c8ac5a5143fb935ffc64a38ce06708f6f2df4331737647",
+      "sources": {
+        "Moeller": {
+          "valid_exact_rows": 561,
+          "species": 438
+        },
+        "Prior": {
+          "valid_exact_rows": 757,
+          "species": 96
+        },
+        "Whitehead": {
+          "valid_exact_rows": 733,
+          "species": 105
+        }
+      },
+      "union": 502,
+      "note": "Species medians per review; equal review mean, overlapping reviews are not replication. Exact binomials only; no extrapolation to unmeasured populations."
+    }
+  },
+  "matched": {
+    "rank": {
+      "native_species": 19,
+      "genera": 18,
+      "correlation": 0.00933945387548113
+    },
+    "FS": {
+      "native_species": 12,
+      "genera": 11,
+      "correlation": 0.2346703679254545
+    },
+    "Rodger": {
+      "native_species": 10,
+      "genera": 10,
+      "correlation": 0.1592678443932518
+    },
+    "both_sources": {
+      "native_species": 3,
+      "genera": 3,
+      "correlation": -0.9998667945037818
+    },
+    "Moeller": {
+      "native_species": 16,
+      "genera": 15,
+      "correlation": 0.013518423027344822
+    },
+    "Whitehead": {
+      "native_species": 6,
+      "genera": 6,
+      "correlation": -0.6538322508591237
+    },
+    "Prior": {
+      "native_species": 8,
+      "genera": 8,
+      "correlation": -0.31901289741305033
+    }
+  },
+  "roster": {
+    "250": {
+      "rows": 2388,
+      "unique_pairs": 1342,
+      "regions": 68,
+      "disjoint": 188
+    },
+    "500": {
+      "rows": 3036,
+      "unique_pairs": 1789,
+      "regions": 54,
+      "disjoint": 255
+    }
+  },
+  "supports": {
+    "range250": {
+      "rank": {
+        "2": {
+          "rows": 314,
+          "unique_pairs": 254,
+          "regions": 11,
+          "color_guild_rows": 75,
+          "color_guild_pairs": 47,
+          "color_guild_regions": 9,
+          "color_guild_blocks": 7
+        },
+        "3": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "5": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        }
+      },
+      "FS": {
+        "2": {
+          "rows": 215,
+          "unique_pairs": 167,
+          "regions": 4,
+          "color_guild_rows": 67,
+          "color_guild_pairs": 43,
+          "color_guild_regions": 4,
+          "color_guild_blocks": 3
+        },
+        "3": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "5": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        }
+      },
+      "Rodger": {
+        "2": {
+          "rows": 24,
+          "unique_pairs": 24,
+          "regions": 1,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "3": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "5": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        }
+      },
+      "both_sources": {
+        "2": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "3": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "5": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        }
+      },
+      "Moeller": {
+        "2": {
+          "rows": 64,
+          "unique_pairs": 64,
+          "regions": 2,
+          "color_guild_rows": 3,
+          "color_guild_pairs": 3,
+          "color_guild_regions": 2,
+          "color_guild_blocks": 2
+        },
+        "3": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "5": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        }
+      },
+      "Whitehead": {
+        "2": {
+          "rows": 24,
+          "unique_pairs": 24,
+          "regions": 1,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "3": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "5": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        }
+      },
+      "Prior": {
+        "2": {
+          "rows": 202,
+          "unique_pairs": 154,
+          "regions": 4,
+          "color_guild_rows": 65,
+          "color_guild_pairs": 41,
+          "color_guild_regions": 3,
+          "color_guild_blocks": 2
+        },
+        "3": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "5": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        }
+      }
+    },
+    "range500": {
+      "rank": {
+        "2": {
+          "rows": 812,
+          "unique_pairs": 632,
+          "regions": 11,
+          "color_guild_rows": 91,
+          "color_guild_pairs": 55,
+          "color_guild_regions": 10,
+          "color_guild_blocks": 7
+        },
+        "3": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "5": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        }
+      },
+      "FS": {
+        "2": {
+          "rows": 243,
+          "unique_pairs": 195,
+          "regions": 4,
+          "color_guild_rows": 67,
+          "color_guild_pairs": 43,
+          "color_guild_regions": 4,
+          "color_guild_blocks": 3
+        },
+        "3": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "5": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        }
+      },
+      "Rodger": {
+        "2": {
+          "rows": 74,
+          "unique_pairs": 74,
+          "regions": 1,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "3": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "5": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        }
+      },
+      "both_sources": {
+        "2": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "3": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "5": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        }
+      },
+      "Moeller": {
+        "2": {
+          "rows": 92,
+          "unique_pairs": 92,
+          "regions": 2,
+          "color_guild_rows": 3,
+          "color_guild_pairs": 3,
+          "color_guild_regions": 2,
+          "color_guild_blocks": 2
+        },
+        "3": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "5": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        }
+      },
+      "Whitehead": {
+        "2": {
+          "rows": 74,
+          "unique_pairs": 74,
+          "regions": 1,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "3": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "5": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        }
+      },
+      "Prior": {
+        "2": {
+          "rows": 252,
+          "unique_pairs": 204,
+          "regions": 4,
+          "color_guild_rows": 65,
+          "color_guild_pairs": 41,
+          "color_guild_regions": 3,
+          "color_guild_blocks": 2
+        },
+        "3": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        },
+        "5": {
+          "rows": 0,
+          "unique_pairs": 0,
+          "regions": 0,
+          "color_guild_rows": 0,
+          "color_guild_pairs": 0,
+          "color_guild_regions": 0,
+          "color_guild_blocks": 0
+        }
+      }
+    }
+  },
+  "source_sha256": "d6f30a8ad728a3b1b3c8ac5a5143fb935ffc64a38ce06708f6f2df4331737647",
+  "expanded": {
+    "verified_synonyms": 177,
+    "sources": {
+      "syn_rank": {
+        "native_species": 19,
+        "genera": 18,
+        "corr": 0.00933945387548113
+      },
+      "ext_rank": {
+        "native_species": 21,
+        "genera": 20,
+        "corr": 0.013223671377818094
+      },
+      "syn_ext_rank": {
+        "native_species": 21,
+        "genera": 20,
+        "corr": 0.013223671377818094
+      },
+      "SFL": {
+        "native_species": 8,
+        "genera": 7,
+        "corr": 0.47956695307110836
+      }
+    },
+    "supports": {
+      "range250": {
+        "syn_rank": {
+          "2": {
+            "rows": 314,
+            "regions": 11,
+            "color_guild_rows": 75,
+            "color_guild_pairs": 47,
+            "color_guild_regions": 9,
+            "color_guild_blocks": 7
+          },
+          "3": {
+            "rows": 0,
+            "regions": 0,
+            "color_guild_rows": 0,
+            "color_guild_pairs": 0,
+            "color_guild_regions": 0,
+            "color_guild_blocks": 0
+          },
+          "5": {
+            "rows": 0,
+            "regions": 0,
+            "color_guild_rows": 0,
+            "color_guild_pairs": 0,
+            "color_guild_regions": 0,
+            "color_guild_blocks": 0
+          }
+        },
+        "ext_rank": {
+          "2": {
+            "rows": 528,
+            "regions": 13,
+            "color_guild_rows": 96,
+            "color_guild_pairs": 57,
+            "color_guild_regions": 11,
+            "color_guild_blocks": 8
+          },
+          "3": {
+            "rows": 304,
+            "regions": 3,
+            "color_guild_rows": 67,
+            "color_guild_pairs": 47,
+            "color_guild_regions": 3,
+            "color_guild_blocks": 2
+          },
+          "5": {
+            "rows": 0,
+            "regions": 0,
+            "color_guild_rows": 0,
+            "color_guild_pairs": 0,
+            "color_guild_regions": 0,
+            "color_guild_blocks": 0
+          }
+        },
+        "syn_ext_rank": {
+          "2": {
+            "rows": 528,
+            "regions": 13,
+            "color_guild_rows": 96,
+            "color_guild_pairs": 57,
+            "color_guild_regions": 11,
+            "color_guild_blocks": 8
+          },
+          "3": {
+            "rows": 304,
+            "regions": 3,
+            "color_guild_rows": 67,
+            "color_guild_pairs": 47,
+            "color_guild_regions": 3,
+            "color_guild_blocks": 2
+          },
+          "5": {
+            "rows": 0,
+            "regions": 0,
+            "color_guild_rows": 0,
+            "color_guild_pairs": 0,
+            "color_guild_regions": 0,
+            "color_guild_blocks": 0
+          }
+        },
+        "SFL": {
+          "2": {
+            "rows": 378,
+            "regions": 4,
+            "color_guild_rows": 75,
+            "color_guild_pairs": 49,
+            "color_guild_regions": 4,
+            "color_guild_blocks": 2
+          },
+          "3": {
+            "rows": 140,
+            "regions": 1,
+            "color_guild_rows": 13,
+            "color_guild_pairs": 13,
+            "color_guild_regions": 1,
+            "color_guild_blocks": 1
+          },
+          "5": {
+            "rows": 0,
+            "regions": 0,
+            "color_guild_rows": 0,
+            "color_guild_pairs": 0,
+            "color_guild_regions": 0,
+            "color_guild_blocks": 0
+          }
+        }
+      },
+      "range500": {
+        "syn_rank": {
+          "2": {
+            "rows": 812,
+            "regions": 11,
+            "color_guild_rows": 91,
+            "color_guild_pairs": 55,
+            "color_guild_regions": 10,
+            "color_guild_blocks": 7
+          },
+          "3": {
+            "rows": 0,
+            "regions": 0,
+            "color_guild_rows": 0,
+            "color_guild_pairs": 0,
+            "color_guild_regions": 0,
+            "color_guild_blocks": 0
+          },
+          "5": {
+            "rows": 0,
+            "regions": 0,
+            "color_guild_rows": 0,
+            "color_guild_pairs": 0,
+            "color_guild_regions": 0,
+            "color_guild_blocks": 0
+          }
+        },
+        "ext_rank": {
+          "2": {
+            "rows": 1361,
+            "regions": 14,
+            "color_guild_rows": 149,
+            "color_guild_pairs": 73,
+            "color_guild_regions": 13,
+            "color_guild_blocks": 9
+          },
+          "3": {
+            "rows": 370,
+            "regions": 3,
+            "color_guild_rows": 71,
+            "color_guild_pairs": 49,
+            "color_guild_regions": 3,
+            "color_guild_blocks": 2
+          },
+          "5": {
+            "rows": 0,
+            "regions": 0,
+            "color_guild_rows": 0,
+            "color_guild_pairs": 0,
+            "color_guild_regions": 0,
+            "color_guild_blocks": 0
+          }
+        },
+        "syn_ext_rank": {
+          "2": {
+            "rows": 1361,
+            "regions": 14,
+            "color_guild_rows": 149,
+            "color_guild_pairs": 73,
+            "color_guild_regions": 13,
+            "color_guild_blocks": 9
+          },
+          "3": {
+            "rows": 370,
+            "regions": 3,
+            "color_guild_rows": 71,
+            "color_guild_pairs": 49,
+            "color_guild_regions": 3,
+            "color_guild_blocks": 2
+          },
+          "5": {
+            "rows": 0,
+            "regions": 0,
+            "color_guild_rows": 0,
+            "color_guild_pairs": 0,
+            "color_guild_regions": 0,
+            "color_guild_blocks": 0
+          }
+        },
+        "SFL": {
+          "2": {
+            "rows": 713,
+            "regions": 5,
+            "color_guild_rows": 112,
+            "color_guild_pairs": 57,
+            "color_guild_regions": 5,
+            "color_guild_blocks": 3
+          },
+          "3": {
+            "rows": 206,
+            "regions": 1,
+            "color_guild_rows": 17,
+            "color_guild_pairs": 17,
+            "color_guild_regions": 1,
+            "color_guild_blocks": 1
+          },
+          "5": {
+            "rows": 0,
+            "regions": 0,
+            "color_guild_rows": 0,
+            "color_guild_pairs": 0,
+            "color_guild_regions": 0,
+            "color_guild_blocks": 0
+          }
+        }
+      }
+    }
+  },
+  "complete_case": {
+    "range250/rank/3/full/flower_color": {
+      "n": 0,
+      "pairs": 0,
+      "regions": 0,
+      "blocks": 0
+    },
+    "range250/rank/3/full/flower_color_augmented": {
+      "n": 0,
+      "pairs": 0,
+      "regions": 0,
+      "blocks": 0
+    },
+    "range250/rank/2/full/flower_color": {
+      "n": 53,
+      "pairs": 29,
+      "regions": 7,
+      "blocks": 5
+    },
+    "range250/rank/2/row/flower_color": {
+      "n": 53,
+      "pairs": 29,
+      "regions": 7,
+      "blocks": 5
+    },
+    "range250/rank/2/region/flower_color": {
+      "n": 53,
+      "pairs": 29,
+      "regions": 7,
+      "blocks": 5
+    },
+    "range250/rank/2/full/flower_color_augmented": {
+      "n": 75,
+      "pairs": 47,
+      "regions": 9,
+      "blocks": 7
+    },
+    "range250/rank/2/row/flower_color_augmented": {
+      "n": 75,
+      "pairs": 47,
+      "regions": 9,
+      "blocks": 7
+    },
+    "range250/rank/2/region/flower_color_augmented": {
+      "n": 75,
+      "pairs": 47,
+      "regions": 9,
+      "blocks": 7
+    },
+    "range250/ext_rank/3/full/flower_color": {
+      "n": 48,
+      "pairs": 32,
+      "regions": 3,
+      "blocks": 2
+    },
+    "range250/ext_rank/3/full/flower_color_augmented": {
+      "n": 67,
+      "pairs": 47,
+      "regions": 3,
+      "blocks": 2
+    },
+    "range250/ext_rank/2/full/flower_color": {
+      "n": 70,
+      "pairs": 36,
+      "regions": 9,
+      "blocks": 6
+    },
+    "range250/ext_rank/2/row/flower_color": {
+      "n": 70,
+      "pairs": 36,
+      "regions": 9,
+      "blocks": 6
+    },
+    "range250/ext_rank/2/region/flower_color": {
+      "n": 70,
+      "pairs": 36,
+      "regions": 9,
+      "blocks": 6
+    },
+    "range250/ext_rank/2/full/flower_color_augmented": {
+      "n": 96,
+      "pairs": 57,
+      "regions": 11,
+      "blocks": 8
+    },
+    "range250/ext_rank/2/row/flower_color_augmented": {
+      "n": 96,
+      "pairs": 57,
+      "regions": 11,
+      "blocks": 8
+    },
+    "range250/ext_rank/2/region/flower_color_augmented": {
+      "n": 96,
+      "pairs": 57,
+      "regions": 11,
+      "blocks": 8
+    },
+    "range250/syn_ext_rank/3/full/flower_color": {
+      "n": 48,
+      "pairs": 32,
+      "regions": 3,
+      "blocks": 2
+    },
+    "range250/syn_ext_rank/3/full/flower_color_augmented": {
+      "n": 67,
+      "pairs": 47,
+      "regions": 3,
+      "blocks": 2
+    },
+    "range250/syn_ext_rank/2/full/flower_color": {
+      "n": 70,
+      "pairs": 36,
+      "regions": 9,
+      "blocks": 6
+    },
+    "range250/syn_ext_rank/2/row/flower_color": {
+      "n": 70,
+      "pairs": 36,
+      "regions": 9,
+      "blocks": 6
+    },
+    "range250/syn_ext_rank/2/region/flower_color": {
+      "n": 70,
+      "pairs": 36,
+      "regions": 9,
+      "blocks": 6
+    },
+    "range250/syn_ext_rank/2/full/flower_color_augmented": {
+      "n": 96,
+      "pairs": 57,
+      "regions": 11,
+      "blocks": 8
+    },
+    "range250/syn_ext_rank/2/row/flower_color_augmented": {
+      "n": 96,
+      "pairs": 57,
+      "regions": 11,
+      "blocks": 8
+    },
+    "range250/syn_ext_rank/2/region/flower_color_augmented": {
+      "n": 96,
+      "pairs": 57,
+      "regions": 11,
+      "blocks": 8
+    },
+    "range500/rank/3/full/flower_color": {
+      "n": 0,
+      "pairs": 0,
+      "regions": 0,
+      "blocks": 0
+    },
+    "range500/rank/3/full/flower_color_augmented": {
+      "n": 0,
+      "pairs": 0,
+      "regions": 0,
+      "blocks": 0
+    },
+    "range500/rank/2/full/flower_color": {
+      "n": 59,
+      "pairs": 33,
+      "regions": 8,
+      "blocks": 5
+    },
+    "range500/rank/2/row/flower_color": {
+      "n": 59,
+      "pairs": 33,
+      "regions": 8,
+      "blocks": 5
+    },
+    "range500/rank/2/region/flower_color": {
+      "n": 59,
+      "pairs": 33,
+      "regions": 8,
+      "blocks": 5
+    },
+    "range500/rank/2/full/flower_color_augmented": {
+      "n": 91,
+      "pairs": 55,
+      "regions": 10,
+      "blocks": 7
+    },
+    "range500/rank/2/row/flower_color_augmented": {
+      "n": 91,
+      "pairs": 55,
+      "regions": 10,
+      "blocks": 7
+    },
+    "range500/rank/2/region/flower_color_augmented": {
+      "n": 91,
+      "pairs": 55,
+      "regions": 10,
+      "blocks": 7
+    },
+    "range500/ext_rank/3/full/flower_color": {
+      "n": 52,
+      "pairs": 34,
+      "regions": 3,
+      "blocks": 2
+    },
+    "range500/ext_rank/3/full/flower_color_augmented": {
+      "n": 71,
+      "pairs": 49,
+      "regions": 3,
+      "blocks": 2
+    },
+    "range500/ext_rank/2/full/flower_color": {
+      "n": 106,
+      "pairs": 45,
+      "regions": 11,
+      "blocks": 7
+    },
+    "range500/ext_rank/2/row/flower_color": {
+      "n": 106,
+      "pairs": 45,
+      "regions": 11,
+      "blocks": 7
+    },
+    "range500/ext_rank/2/region/flower_color": {
+      "n": 106,
+      "pairs": 45,
+      "regions": 11,
+      "blocks": 7
+    },
+    "range500/ext_rank/2/full/flower_color_augmented": {
+      "n": 149,
+      "pairs": 73,
+      "regions": 13,
+      "blocks": 9
+    },
+    "range500/ext_rank/2/row/flower_color_augmented": {
+      "n": 149,
+      "pairs": 73,
+      "regions": 13,
+      "blocks": 9
+    },
+    "range500/ext_rank/2/region/flower_color_augmented": {
+      "n": 149,
+      "pairs": 73,
+      "regions": 13,
+      "blocks": 9
+    },
+    "range500/syn_ext_rank/3/full/flower_color": {
+      "n": 52,
+      "pairs": 34,
+      "regions": 3,
+      "blocks": 2
+    },
+    "range500/syn_ext_rank/3/full/flower_color_augmented": {
+      "n": 71,
+      "pairs": 49,
+      "regions": 3,
+      "blocks": 2
+    },
+    "range500/syn_ext_rank/2/full/flower_color": {
+      "n": 106,
+      "pairs": 45,
+      "regions": 11,
+      "blocks": 7
+    },
+    "range500/syn_ext_rank/2/row/flower_color": {
+      "n": 106,
+      "pairs": 45,
+      "regions": 11,
+      "blocks": 7
+    },
+    "range500/syn_ext_rank/2/region/flower_color": {
+      "n": 106,
+      "pairs": 45,
+      "regions": 11,
+      "blocks": 7
+    },
+    "range500/syn_ext_rank/2/full/flower_color_augmented": {
+      "n": 149,
+      "pairs": 73,
+      "regions": 13,
+      "blocks": 9
+    },
+    "range500/syn_ext_rank/2/row/flower_color_augmented": {
+      "n": 149,
+      "pairs": 73,
+      "regions": 13,
+      "blocks": 9
+    },
+    "range500/syn_ext_rank/2/region/flower_color_augmented": {
+      "n": 149,
+      "pairs": 73,
+      "regions": 13,
+      "blocks": 9
+    }
+  },
+  "models": {
+    "attempted": 96,
+    "fitted": 44,
+    "primary_fitted": 0
+  }
+}
