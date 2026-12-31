@@ -1,0 +1,94 @@
+{
+  "native_species": 51881,
+  "native_islands": 425,
+  "native_rows": 150531,
+  "native_local_islands": 111,
+  "native_positive_pairs": 12984,
+  "source": {
+    "source_physical_lines": 4058,
+    "strict_species_visit_rows": 2757,
+    "species_pairs": 407,
+    "native_species_pairs": 162,
+    "already_observed_native_pairs": 0,
+    "new_native_pairs": 162,
+    "new_native_plants": 51,
+    "new_native_visitors": 36,
+    "source_git_blob": "79b0034491fe52055eae1edc917afcfbdad1dc4a",
+    "source_sha256": "6e1f9c971e5d750a9288f2a81552fd48d0150640dc407b8d6eceef575fd25acd"
+  },
+  "refresh": false,
+  "thresholds": {
+    "strict": {
+      "context_rows": 15753,
+      "islands": 41,
+      "panels": {
+        "climate": {
+          "rows": 1300,
+          "islands": 29,
+          "blocks": 16
+        },
+        "color_augmented": {
+          "rows": 555,
+          "islands": 26,
+          "blocks": 15
+        },
+        "dated": {
+          "rows": 1026,
+          "islands": 29,
+          "blocks": 16
+        },
+        "form_augmented": {
+          "rows": 80,
+          "islands": 12,
+          "blocks": 8
+        },
+        "full": {
+          "rows": 15753,
+          "islands": 41,
+          "blocks": 20
+        },
+        "symmetry_augmented": {
+          "rows": 219,
+          "islands": 16,
+          "blocks": 8
+        }
+      }
+    },
+    "moderate": {
+      "context_rows": 19897,
+      "islands": 53,
+      "panels": {
+        "climate": {
+          "rows": 1439,
+          "islands": 40,
+          "blocks": 18
+        },
+        "color_augmented": {
+          "rows": 606,
+          "islands": 34,
+          "blocks": 17
+        },
+        "dated": {
+          "rows": 1127,
+          "islands": 39,
+          "blocks": 18
+        },
+        "form_augmented": {
+          "rows": 88,
+          "islands": 13,
+          "blocks": 8
+        },
+        "full": {
+          "rows": 19802,
+          "islands": 52,
+          "blocks": 22
+        },
+        "symmetry_augmented": {
+          "rows": 247,
+          "islands": 21,
+          "blocks": 8
+        }
+      }
+    }
+  }
+}

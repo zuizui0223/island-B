@@ -1,0 +1,26 @@
+name: B v189 September GloBI full scan
+on:
+  push:
+    paths:
+      - 'analysis/b_own_db_radiation_v189/globi_source.py'
+      - '.github/workflows/b-v189-globi.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas requests cryptography
+      - name: Scan pinned GloBI September SUPPORTS archive
+        run: python analysis/b_own_db_radiation_v189/globi_source.py --out /tmp/v189-source --public-key analysis/b_own_db_radiation_v189/public.pem
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v189-globi-september-sealed
+          path: /tmp/v189-source/
+          retention-days: 14
