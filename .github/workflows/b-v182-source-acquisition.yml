@@ -1,0 +1,74 @@
+name: B v182 independent public reproductive evidence
+on:
+  push:
+    branches: ['analysis/b-observed-evidence-v182']
+    paths: ['.github/workflows/b-v182-source-acquisition.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download public original data, preserve provenance
+        run: |
+          mkdir -p acquired
+          python - <<'PY'
+          import urllib.request, urllib.parse, json, pathlib, hashlib, re, zipfile, io, base64
+          p=pathlib.Path('acquired');receipt={}
+          def get(url):
+              with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'island-B research reproducibility','Accept':'*/*'}),timeout=35) as f:return f.read()
+          def put(name,url,b):
+              if b[:1]==b'<' and not name.endswith('.pdf'):raise ValueError('HTML instead of data')
+              (p/name).write_bytes(b);receipt[name]={'url':url,'bytes':len(b),'sha256':hashlib.sha256(b).hexdigest()}
+          # Nature Communications 2025 publishes coded AF, separate from measured autofertility indices.
+          for fid,label in [(27123633,'threatened_AF')]:
+              try:
+                  d=json.loads(get('https://api.figshare.com/v2/articles/'+str(fid)))
+                  receipt[label+'_metadata']={'title':d['title'],'doi':d['doi'],'version':d['version'],'license':d.get('license')}
+                  for f in d['files']:
+                      if f.get('size',0)<25000000 and re.search(r'\.(csv|tsv|txt|xlsx|zip|RData|rds|R|md)$',f['name'],re.I):
+                          put(label+'_'+pathlib.Path(f['name']).name,f['downloadUrl'],get(f['downloadUrl']))
+              except Exception as e:receipt[label+'_error']=str(e)
+          # Separate published island-colonization catalogue; source overlap will be measured.
+          try:
+              u='https://datadryad.org/api/v2/datasets/'+urllib.parse.quote('doi:10.5061/dryad.89pd54f',safe='')
+              d=json.loads(get(u));vurl=urllib.parse.urljoin(u,d['_links']['stash:version']['href'])
+              v=json.loads(get(vurl));furl=urllib.parse.urljoin(vurl,v['_links']['stash:files']['href'])
+              for f in json.loads(get(furl))['_embedded']['stash:files']:
+                  n=f['path'];u=urllib.parse.urljoin(furl,f['_links']['stash:download']['href'])
+                  if n.endswith(('.csv','.txt')):put('razanajatovo2019_'+pathlib.Path(n).name,u,get(u))
+          except Exception as e:receipt['razanajatovo2019_error']=str(e)
+          # Original published 5-island networks: public supplement URLs from PMC metadata.
+          # Retrieve only machine-readable actual tables when linked; no treating figures as raw edges.
+          for pmcid,label in [('PMC3619457','galapagos2013'),('PMC4522039','galapagos2015')]:
+              try:
+                  api='https://www.ebi.ac.uk/europepmc/webservices/rest/'+pmcid+'/supplementaryFiles'
+                  b=get(api)
+                  z=zipfile.ZipFile(io.BytesIO(b))
+                  receipt[label+'_supplement_members']=z.namelist()
+                  for n in z.namelist():
+                      if re.search(r'\.(csv|tsv|xlsx|xls|txt|zip)$',n,re.I) and z.getinfo(n).file_size<10000000:
+                          put(label+'_'+pathlib.Path(n).name,api+'#'+n,z.read(n))
+              except Exception as e:receipt[label+'_error']=str(e)
+          (p/'receipt.json').write_text(json.dumps(receipt,indent=2))
+          print(json.dumps(receipt,indent=2))
+          # Public-source transport only: small compressed archive in logs to allow
+          # owner-side recovery without credentials, private data or third-party uploads.
+          s=io.BytesIO()
+          with zipfile.ZipFile(s,'w',zipfile.ZIP_DEFLATED) as z:
+              for f in p.iterdir():
+                  if f.is_file():z.write(f,f.name)
+          raw=s.getvalue()
+          print('SOURCE_ZIP_SHA256',hashlib.sha256(raw).hexdigest(),len(raw))
+          if len(raw)<=1500000:
+              b=base64.b64encode(raw).decode()
+              for i in range(0,len(b),4000):print('SOURCE_B64',i,b[i:i+4000])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v182-public-source-original
+          path: acquired/
+          retention-days: 14
