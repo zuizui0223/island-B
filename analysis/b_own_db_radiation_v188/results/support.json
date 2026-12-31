@@ -1,0 +1,260 @@
+{
+  "native_species": 51881,
+  "native_islands": 425,
+  "native_rows": 150531,
+  "old_profiles": 1342,
+  "updated_profiles": 1370,
+  "raw_matched_islands": 111,
+  "source": {
+    "source_physical_lines": 4058,
+    "strict_species_visit_rows": 2757,
+    "species_pairs": 407,
+    "native_species_pairs": 162,
+    "already_observed_native_pairs": 0,
+    "new_native_pairs": 162,
+    "new_native_plants": 51,
+    "new_native_visitors": 36,
+    "source_git_blob": "79b0034491fe52055eae1edc917afcfbdad1dc4a",
+    "source_sha256": "6e1f9c971e5d750a9288f2a81552fd48d0150640dc407b8d6eceef575fd25acd"
+  },
+  "baseline_rebuild": {
+    "old_context_rows": 10644,
+    "recovered_context_rows": 10644,
+    "shared_rows": 10644,
+    "max_abs": {
+      "local_backup": 1.1102230246251565e-16,
+      "local_retention": 8.326672684688674e-17,
+      "local_portfolio_FD": 8.326672684688674e-17,
+      "local_log_degree": 4.440892098500626e-16,
+      "local_log_studies": 2.220446049250313e-16,
+      "local_classified": 1.1102230246251565e-16,
+      "local_coverage": 9.8879238130678e-17,
+      "local_nprofiles": 8.881784197001252e-16,
+      "local_ngenera": 4.440892098500626e-16
+    }
+  },
+  "thresholds": {
+    "existing/10_5": {
+      "context_rows": 11374,
+      "context_islands": 31,
+      "context_plant_profiles": 1342,
+      "panels": {
+        "climate": {
+          "rows": 988,
+          "islands": 20,
+          "blocks": 14
+        },
+        "color_augmented": {
+          "rows": 465,
+          "islands": 19,
+          "blocks": 13
+        },
+        "dated": {
+          "rows": 783,
+          "islands": 20,
+          "blocks": 14
+        },
+        "form_augmented": {
+          "rows": 68,
+          "islands": 8,
+          "blocks": 6
+        },
+        "full": {
+          "rows": 10644,
+          "islands": 31,
+          "blocks": 18
+        },
+        "symmetry_augmented": {
+          "rows": 195,
+          "islands": 14,
+          "blocks": 8
+        }
+      }
+    },
+    "existing/5_3": {
+      "context_rows": 15078,
+      "context_islands": 38,
+      "context_plant_profiles": 1342,
+      "panels": {
+        "climate": {
+          "rows": 1173,
+          "islands": 26,
+          "blocks": 16
+        },
+        "color_augmented": {
+          "rows": 525,
+          "islands": 23,
+          "blocks": 14
+        },
+        "dated": {
+          "rows": 931,
+          "islands": 26,
+          "blocks": 16
+        },
+        "form_augmented": {
+          "rows": 77,
+          "islands": 10,
+          "blocks": 7
+        },
+        "full": {
+          "rows": 14230,
+          "islands": 38,
+          "blocks": 20
+        },
+        "symmetry_augmented": {
+          "rows": 219,
+          "islands": 16,
+          "blocks": 8
+        }
+      }
+    },
+    "existing/3_2": {
+      "context_rows": 18905,
+      "context_islands": 49,
+      "context_plant_profiles": 1342,
+      "panels": {
+        "climate": {
+          "rows": 1386,
+          "islands": 35,
+          "blocks": 17
+        },
+        "color_augmented": {
+          "rows": 589,
+          "islands": 29,
+          "blocks": 16
+        },
+        "dated": {
+          "rows": 1086,
+          "islands": 34,
+          "blocks": 17
+        },
+        "form_augmented": {
+          "rows": 88,
+          "islands": 13,
+          "blocks": 8
+        },
+        "full": {
+          "rows": 17678,
+          "islands": 48,
+          "blocks": 21
+        },
+        "symmetry_augmented": {
+          "rows": 240,
+          "islands": 18,
+          "blocks": 8
+        }
+      }
+    },
+    "expanded/10_5": {
+      "context_rows": 11935,
+      "context_islands": 32,
+      "context_plant_profiles": 1370,
+      "panels": {
+        "climate": {
+          "rows": 1000,
+          "islands": 21,
+          "blocks": 14
+        },
+        "color_augmented": {
+          "rows": 469,
+          "islands": 20,
+          "blocks": 13
+        },
+        "dated": {
+          "rows": 793,
+          "islands": 21,
+          "blocks": 14
+        },
+        "form_augmented": {
+          "rows": 68,
+          "islands": 8,
+          "blocks": 6
+        },
+        "full": {
+          "rows": 11190,
+          "islands": 32,
+          "blocks": 18
+        },
+        "symmetry_augmented": {
+          "rows": 195,
+          "islands": 14,
+          "blocks": 8
+        }
+      }
+    },
+    "expanded/5_3": {
+      "context_rows": 15639,
+      "context_islands": 39,
+      "context_plant_profiles": 1370,
+      "panels": {
+        "climate": {
+          "rows": 1185,
+          "islands": 27,
+          "blocks": 16
+        },
+        "color_augmented": {
+          "rows": 529,
+          "islands": 24,
+          "blocks": 14
+        },
+        "dated": {
+          "rows": 941,
+          "islands": 27,
+          "blocks": 16
+        },
+        "form_augmented": {
+          "rows": 77,
+          "islands": 10,
+          "blocks": 7
+        },
+        "full": {
+          "rows": 14776,
+          "islands": 39,
+          "blocks": 20
+        },
+        "symmetry_augmented": {
+          "rows": 219,
+          "islands": 16,
+          "blocks": 8
+        }
+      }
+    },
+    "expanded/3_2": {
+      "context_rows": 19466,
+      "context_islands": 50,
+      "context_plant_profiles": 1370,
+      "panels": {
+        "climate": {
+          "rows": 1398,
+          "islands": 36,
+          "blocks": 17
+        },
+        "color_augmented": {
+          "rows": 593,
+          "islands": 30,
+          "blocks": 16
+        },
+        "dated": {
+          "rows": 1096,
+          "islands": 35,
+          "blocks": 17
+        },
+        "form_augmented": {
+          "rows": 88,
+          "islands": 13,
+          "blocks": 8
+        },
+        "full": {
+          "rows": 18224,
+          "islands": 49,
+          "blocks": 21
+        },
+        "symmetry_augmented": {
+          "rows": 240,
+          "islands": 18,
+          "blocks": 8
+        }
+      }
+    }
+  }
+}

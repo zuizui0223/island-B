@@ -1,0 +1,854 @@
+{
+  "draws": 40,
+  "seed": 20261231,
+  "models": {
+    "climate/base": {
+      "support": {
+        "rows": 704,
+        "islands": 21,
+        "genera": 204,
+        "blocks": 14,
+        "species_rows": 4422,
+        "endemic_rows": 377
+      },
+      "baseline": {
+        "endemic_log": {
+          "beta": 0.26645469923099396,
+          "block": [
+            0.18461973382611133,
+            0.34828966463587663
+          ],
+          "genus": [
+            0.08625943573989844,
+            0.44664996272208946
+          ]
+        },
+        "climate_log": {
+          "beta": -0.021211639276725452,
+          "block": [
+            -0.16494457383248004,
+            0.12252129527902914
+          ],
+          "genus": [
+            -0.22095246569524252,
+            0.1785291871417916
+          ]
+        },
+        "endemic_log_minus_climate_log": {
+          "beta": 0.2876663385077196,
+          "block": [
+            0.1343150727085621,
+            0.4410176043068771
+          ],
+          "genus": [
+            0.07814458625379209,
+            0.49718809076164716
+          ]
+        }
+      },
+      "draws": [
+        {
+          "endemic_log": 0.3762673593354171,
+          "climate_log": 0.25208427947626655,
+          "endemic_log_minus_climate_log": 0.12418307985915178
+        },
+        {
+          "endemic_log": 0.1270674743968902,
+          "climate_log": 0.30791551481739815,
+          "endemic_log_minus_climate_log": -0.1808480404205074
+        },
+        {
+          "endemic_log": 0.16475398749092118,
+          "climate_log": -0.020054556814675592,
+          "endemic_log_minus_climate_log": 0.1848085443055969
+        },
+        {
+          "endemic_log": 0.17151577445015806,
+          "climate_log": -0.0647559692681902,
+          "endemic_log_minus_climate_log": 0.23627174371834841
+        },
+        {
+          "endemic_log": 0.2187376995146859,
+          "climate_log": -0.1504387298820422,
+          "endemic_log_minus_climate_log": 0.3691764293967288
+        },
+        {
+          "endemic_log": 0.22878652765548857,
+          "climate_log": 0.17901077721473846,
+          "endemic_log_minus_climate_log": 0.04977575044075122
+        },
+        {
+          "endemic_log": 0.16249998131674964,
+          "climate_log": -0.1029618532514967,
+          "endemic_log_minus_climate_log": 0.26546183456824707
+        },
+        {
+          "endemic_log": 0.05489427971669136,
+          "climate_log": 0.3826173896251686,
+          "endemic_log_minus_climate_log": -0.3277231099084771
+        },
+        {
+          "endemic_log": 0.17542552708920778,
+          "climate_log": 0.07273955042974345,
+          "endemic_log_minus_climate_log": 0.10268597665946477
+        },
+        {
+          "endemic_log": 0.183381842120935,
+          "climate_log": -0.17402731946675343,
+          "endemic_log_minus_climate_log": 0.35740916158768954
+        },
+        {
+          "endemic_log": 0.169770907249976,
+          "climate_log": 0.08590146718182562,
+          "endemic_log_minus_climate_log": 0.08386944006815078
+        },
+        {
+          "endemic_log": 0.15203718419896017,
+          "climate_log": -0.04526743259521304,
+          "endemic_log_minus_climate_log": 0.19730461679417344
+        },
+        {
+          "endemic_log": 0.1570498663798151,
+          "climate_log": 0.1391959258266935,
+          "endemic_log_minus_climate_log": 0.01785394055312206
+        },
+        {
+          "endemic_log": -0.0201137300625418,
+          "climate_log": 0.1797572240013171,
+          "endemic_log_minus_climate_log": -0.19987095406385813
+        },
+        {
+          "endemic_log": 0.20257767151768158,
+          "climate_log": 0.06138040529294969,
+          "endemic_log_minus_climate_log": 0.14119726622473217
+        },
+        {
+          "endemic_log": 0.48553778745210785,
+          "climate_log": -0.1780524622373726,
+          "endemic_log_minus_climate_log": 0.6635902496894825
+        },
+        {
+          "endemic_log": 0.16373352223021637,
+          "climate_log": 0.05828250603354046,
+          "endemic_log_minus_climate_log": 0.10545101619667602
+        },
+        {
+          "endemic_log": 0.1675936064826491,
+          "climate_log": -0.24498900297597437,
+          "endemic_log_minus_climate_log": 0.41258260945862446
+        },
+        {
+          "endemic_log": 0.06370413741337821,
+          "climate_log": 0.10182937562530275,
+          "endemic_log_minus_climate_log": -0.0381252382119247
+        },
+        {
+          "endemic_log": 0.06495239233612198,
+          "climate_log": -0.13467834982339183,
+          "endemic_log_minus_climate_log": 0.19963074215951399
+        },
+        {
+          "endemic_log": 0.16276027429860745,
+          "climate_log": -0.022969500716761654,
+          "endemic_log_minus_climate_log": 0.18572977501536897
+        },
+        {
+          "endemic_log": 0.322738222685634,
+          "climate_log": -0.07488519208852237,
+          "endemic_log_minus_climate_log": 0.39762341477415686
+        },
+        {
+          "endemic_log": 0.14023326398865033,
+          "climate_log": 0.01342977377600061,
+          "endemic_log_minus_climate_log": 0.12680349021264964
+        },
+        {
+          "endemic_log": 0.13134598191690017,
+          "climate_log": 0.07810603010807393,
+          "endemic_log_minus_climate_log": 0.05323995180882679
+        },
+        {
+          "endemic_log": 0.1673965436028162,
+          "climate_log": -0.08868138154061067,
+          "endemic_log_minus_climate_log": 0.2560779251434273
+        },
+        {
+          "endemic_log": 0.055474957223477284,
+          "climate_log": 0.023444996892107994,
+          "endemic_log_minus_climate_log": 0.03202996033136951
+        },
+        {
+          "endemic_log": 0.17358159066820023,
+          "climate_log": -0.12906257633302487,
+          "endemic_log_minus_climate_log": 0.30264416700122576
+        },
+        {
+          "endemic_log": 0.11935973690218804,
+          "climate_log": -0.14809973436592305,
+          "endemic_log_minus_climate_log": 0.2674594712681111
+        },
+        {
+          "endemic_log": 0.1738847008818355,
+          "climate_log": -0.11314456761868265,
+          "endemic_log_minus_climate_log": 0.28702926850051824
+        },
+        {
+          "endemic_log": 0.15335441060934565,
+          "climate_log": -0.07113581545516387,
+          "endemic_log_minus_climate_log": 0.2244902260645095
+        },
+        {
+          "endemic_log": 0.21305835326289302,
+          "climate_log": -0.06812289707810032,
+          "endemic_log_minus_climate_log": 0.2811812503409933
+        },
+        {
+          "endemic_log": 0.10929742047681013,
+          "climate_log": -0.06374550193838366,
+          "endemic_log_minus_climate_log": 0.17304292241519392
+        },
+        {
+          "endemic_log": 0.20504682970474317,
+          "climate_log": 0.029830286689190272,
+          "endemic_log_minus_climate_log": 0.1752165430155529
+        },
+        {
+          "endemic_log": 0.09911639620121049,
+          "climate_log": -0.019286531952025898,
+          "endemic_log_minus_climate_log": 0.11840292815323661
+        },
+        {
+          "endemic_log": 0.1788596198966636,
+          "climate_log": -0.012765845832628311,
+          "endemic_log_minus_climate_log": 0.19162546572929207
+        },
+        {
+          "endemic_log": 0.20603886846933583,
+          "climate_log": 0.012511216253710433,
+          "endemic_log_minus_climate_log": 0.19352765221562584
+        },
+        {
+          "endemic_log": 0.019094401360030544,
+          "climate_log": 0.12643442288607043,
+          "endemic_log_minus_climate_log": -0.10734002152604016
+        },
+        {
+          "endemic_log": 0.051153497335727716,
+          "climate_log": 0.0006157910030542835,
+          "endemic_log_minus_climate_log": 0.050537706332673626
+        },
+        {
+          "endemic_log": 0.12895430225910892,
+          "climate_log": -0.04808598180783652,
+          "endemic_log_minus_climate_log": 0.17704028406694583
+        },
+        {
+          "endemic_log": 0.1142847091829127,
+          "climate_log": -0.09656187565804517,
+          "endemic_log_minus_climate_log": 0.21084658484095797
+        }
+      ],
+      "quantiles": {
+        "endemic_log": [
+          0.05541688947279869,
+          0.1632468982644119,
+          0.2197425823287662
+        ],
+        "climate_log": [
+          -0.14833363391753496,
+          -0.019670544383350745,
+          0.17908542189339632
+        ],
+        "endemic_log_minus_climate_log": [
+          -0.045046716543336224,
+          0.18092441418627137,
+          0.3585858883685935
+        ]
+      },
+      "fraction_positive": {
+        "endemic_log": 0.975,
+        "climate_log": 0.45,
+        "endemic_log_minus_climate_log": 0.875
+      }
+    },
+    "climate/reduced": {
+      "support": {
+        "rows": 704,
+        "islands": 21,
+        "genera": 204,
+        "blocks": 14,
+        "species_rows": 4422,
+        "endemic_rows": 377
+      },
+      "baseline": {
+        "endemic_log": {
+          "beta": 0.1737929740301798,
+          "block": [
+            0.0526060999957826,
+            0.294979848064577
+          ],
+          "genus": [
+            0.006205794288599409,
+            0.3413801537717602
+          ]
+        },
+        "climate_log": {
+          "beta": -0.0337195882226116,
+          "block": [
+            -0.17125812602402915,
+            0.10381894957880597
+          ],
+          "genus": [
+            -0.17563941612537473,
+            0.10820023968015155
+          ]
+        },
+        "endemic_log_minus_climate_log": {
+          "beta": 0.20751256225279127,
+          "block": [
+            0.0476105412622099,
+            0.3674145832433726
+          ],
+          "genus": [
+            0.06523547863652407,
+            0.3497896458690585
+          ]
+        }
+      },
+      "draws": [
+        {
+          "endemic_log": 0.16006430922688836,
+          "climate_log": -0.040594314922207525,
+          "endemic_log_minus_climate_log": 0.20065862414909583
+        },
+        {
+          "endemic_log": 0.11709008279995077,
+          "climate_log": 0.06811388263871147,
+          "endemic_log_minus_climate_log": 0.048976200161239256
+        },
+        {
+          "endemic_log": 0.06754551891133706,
+          "climate_log": -0.031513095370915636,
+          "endemic_log_minus_climate_log": 0.09905861428225263
+        },
+        {
+          "endemic_log": 0.1755724953064513,
+          "climate_log": -0.07871277916581954,
+          "endemic_log_minus_climate_log": 0.25428527447227084
+        },
+        {
+          "endemic_log": 0.09882271982069761,
+          "climate_log": -0.05975711203870687,
+          "endemic_log_minus_climate_log": 0.15857983185940447
+        },
+        {
+          "endemic_log": 0.11108483765936213,
+          "climate_log": 0.02194987224009469,
+          "endemic_log_minus_climate_log": 0.08913496541926742
+        },
+        {
+          "endemic_log": 0.1745083396083263,
+          "climate_log": -0.07620373277059606,
+          "endemic_log_minus_climate_log": 0.2507120723789224
+        },
+        {
+          "endemic_log": 0.09143312197144299,
+          "climate_log": 0.02072657389070088,
+          "endemic_log_minus_climate_log": 0.07070654808074202
+        },
+        {
+          "endemic_log": 0.0845978790808553,
+          "climate_log": -0.04006643431194497,
+          "endemic_log_minus_climate_log": 0.12466431339280028
+        },
+        {
+          "endemic_log": 0.053216277058584435,
+          "climate_log": 0.012292945948712324,
+          "endemic_log_minus_climate_log": 0.040923331109872056
+        },
+        {
+          "endemic_log": 0.08892947430605874,
+          "climate_log": 0.07277454804047866,
+          "endemic_log_minus_climate_log": 0.01615492626558009
+        },
+        {
+          "endemic_log": 0.0950477584249601,
+          "climate_log": -0.02785458516916104,
+          "endemic_log_minus_climate_log": 0.1229023435941211
+        },
+        {
+          "endemic_log": 0.11309017952430214,
+          "climate_log": -0.015270687264463208,
+          "endemic_log_minus_climate_log": 0.12836086678876532
+        },
+        {
+          "endemic_log": 0.007477210166955776,
+          "climate_log": 0.06698645932182576,
+          "endemic_log_minus_climate_log": -0.059509249154870054
+        },
+        {
+          "endemic_log": 0.2280594832716662,
+          "climate_log": 0.06372265973752143,
+          "endemic_log_minus_climate_log": 0.1643368235341446
+        },
+        {
+          "endemic_log": 0.15005610286419607,
+          "climate_log": -0.07043892718590108,
+          "endemic_log_minus_climate_log": 0.2204950300500971
+        },
+        {
+          "endemic_log": 0.1501871248255427,
+          "climate_log": 0.055570428165566274,
+          "endemic_log_minus_climate_log": 0.09461669665997642
+        },
+        {
+          "endemic_log": 0.0696034413957726,
+          "climate_log": -0.0384888503475553,
+          "endemic_log_minus_climate_log": 0.10809229174332761
+        },
+        {
+          "endemic_log": 0.0907151431640239,
+          "climate_log": 0.026415739759703266,
+          "endemic_log_minus_climate_log": 0.06429940340432055
+        },
+        {
+          "endemic_log": 0.11453307054106784,
+          "climate_log": -0.034776049402443554,
+          "endemic_log_minus_climate_log": 0.1493091199435113
+        },
+        {
+          "endemic_log": 0.17413362831549245,
+          "climate_log": -0.013956102342359236,
+          "endemic_log_minus_climate_log": 0.18808973065785145
+        },
+        {
+          "endemic_log": 0.1495218291650898,
+          "climate_log": -0.09827732237130198,
+          "endemic_log_minus_climate_log": 0.24779915153639168
+        },
+        {
+          "endemic_log": 0.17925079581108122,
+          "climate_log": -0.041102147747138384,
+          "endemic_log_minus_climate_log": 0.22035294355821947
+        },
+        {
+          "endemic_log": 0.06717446447702269,
+          "climate_log": -0.06375875087923366,
+          "endemic_log_minus_climate_log": 0.13093321535625635
+        },
+        {
+          "endemic_log": -0.0005738589833928627,
+          "climate_log": -0.13503119065265917,
+          "endemic_log_minus_climate_log": 0.13445733166926624
+        },
+        {
+          "endemic_log": 0.07469313109110019,
+          "climate_log": -0.05364946578338059,
+          "endemic_log_minus_climate_log": 0.12834259687448066
+        },
+        {
+          "endemic_log": 0.10987480641553046,
+          "climate_log": -0.13147352008789798,
+          "endemic_log_minus_climate_log": 0.24134832650342833
+        },
+        {
+          "endemic_log": 0.0823118570952254,
+          "climate_log": -0.16233147539167397,
+          "endemic_log_minus_climate_log": 0.24464333248689932
+        },
+        {
+          "endemic_log": 0.13706372816268156,
+          "climate_log": -0.04172415564088486,
+          "endemic_log_minus_climate_log": 0.17878788380356642
+        },
+        {
+          "endemic_log": 0.09943239623067554,
+          "climate_log": -0.08931633609824367,
+          "endemic_log_minus_climate_log": 0.18874873232891914
+        },
+        {
+          "endemic_log": 0.012648721535666008,
+          "climate_log": -0.050962167588755256,
+          "endemic_log_minus_climate_log": 0.06361088912442125
+        },
+        {
+          "endemic_log": 0.05490610152507389,
+          "climate_log": -0.06890031310482071,
+          "endemic_log_minus_climate_log": 0.12380641462989463
+        },
+        {
+          "endemic_log": 0.197319522889839,
+          "climate_log": 0.029857190187394238,
+          "endemic_log_minus_climate_log": 0.1674623327024447
+        },
+        {
+          "endemic_log": 0.06452805921983341,
+          "climate_log": -0.05207581957907128,
+          "endemic_log_minus_climate_log": 0.11660387879890452
+        },
+        {
+          "endemic_log": 0.1561610233747589,
+          "climate_log": -0.07807674803453662,
+          "endemic_log_minus_climate_log": 0.2342377714092955
+        },
+        {
+          "endemic_log": 0.2403019205639493,
+          "climate_log": -0.045816146166722006,
+          "endemic_log_minus_climate_log": 0.2861180667306712
+        },
+        {
+          "endemic_log": 0.02704659668478964,
+          "climate_log": 0.0957204081635922,
+          "endemic_log_minus_climate_log": -0.06867381147880265
+        },
+        {
+          "endemic_log": 0.11299450803564617,
+          "climate_log": 0.05546188924076413,
+          "endemic_log_minus_climate_log": 0.0575326187948819
+        },
+        {
+          "endemic_log": 0.2016812651926351,
+          "climate_log": -0.09867855727198457,
+          "endemic_log_minus_climate_log": 0.30035982246461956
+        },
+        {
+          "endemic_log": 0.10776963693401892,
+          "climate_log": -0.10165746098589248,
+          "endemic_log_minus_climate_log": 0.20942709791991118
+        }
+      ],
+      "quantiles": {
+        "endemic_log": [
+          0.05059930902120496,
+          0.10882222167477469,
+          0.18105766851895702
+        ],
+        "climate_log": [
+          -0.09897644764337536,
+          -0.040848231334672955,
+          0.06404903969595187
+        ],
+        "endemic_log_minus_climate_log": [
+          0.04817091325610254,
+          0.13269527351276128,
+          0.24809044362064475
+        ]
+      },
+      "fraction_positive": {
+        "endemic_log": 0.975,
+        "climate_log": 0.3,
+        "endemic_log_minus_climate_log": 0.95
+      }
+    },
+    "full/base": {
+      "support": {
+        "rows": 9950,
+        "islands": 32,
+        "genera": 1920,
+        "blocks": 18,
+        "species_rows": 23819,
+        "endemic_rows": 2128
+      },
+      "baseline": {
+        "endemic_log": {
+          "beta": 0.08121074992401237,
+          "block": [
+            0.0163741827236763,
+            0.14604731712434843
+          ],
+          "genus": [
+            0.031708032137801954,
+            0.13071346771022277
+          ]
+        }
+      },
+      "draws": [
+        {
+          "endemic_log": 0.05474894819763794
+        },
+        {
+          "endemic_log": 0.0772070371555984
+        },
+        {
+          "endemic_log": 0.08246790416421731
+        },
+        {
+          "endemic_log": 0.04903367578382123
+        },
+        {
+          "endemic_log": 0.048174351934661803
+        },
+        {
+          "endemic_log": 0.03492141059506742
+        },
+        {
+          "endemic_log": 0.09894111325485255
+        },
+        {
+          "endemic_log": -0.001887489189497188
+        },
+        {
+          "endemic_log": 0.06568322988564435
+        },
+        {
+          "endemic_log": 0.03411365969670249
+        },
+        {
+          "endemic_log": 0.03332682228912736
+        },
+        {
+          "endemic_log": 0.047613588588974465
+        },
+        {
+          "endemic_log": 0.026530573989691636
+        },
+        {
+          "endemic_log": -0.0009723318040817386
+        },
+        {
+          "endemic_log": 0.09484774474717056
+        },
+        {
+          "endemic_log": 0.05451308369258909
+        },
+        {
+          "endemic_log": 0.04590221924991698
+        },
+        {
+          "endemic_log": 0.053171557913829215
+        },
+        {
+          "endemic_log": 0.038671122118885216
+        },
+        {
+          "endemic_log": 0.05606772830446502
+        },
+        {
+          "endemic_log": 0.03477027839636666
+        },
+        {
+          "endemic_log": 0.03464485728748187
+        },
+        {
+          "endemic_log": 0.04695705165017425
+        },
+        {
+          "endemic_log": 0.028613687041162184
+        },
+        {
+          "endemic_log": 0.05723197317118947
+        },
+        {
+          "endemic_log": 0.04471957761918494
+        },
+        {
+          "endemic_log": 0.045904123021439924
+        },
+        {
+          "endemic_log": 0.04047943635113656
+        },
+        {
+          "endemic_log": 0.0656725998309349
+        },
+        {
+          "endemic_log": 0.03948194973380368
+        },
+        {
+          "endemic_log": 0.08642579539967712
+        },
+        {
+          "endemic_log": 0.07992461971511323
+        },
+        {
+          "endemic_log": 0.054422651051658076
+        },
+        {
+          "endemic_log": 0.022334001245507495
+        },
+        {
+          "endemic_log": 0.025134848269419585
+        },
+        {
+          "endemic_log": 0.03560717281976078
+        },
+        {
+          "endemic_log": 0.014711658889657522
+        },
+        {
+          "endemic_log": 0.03665047060386356
+        },
+        {
+          "endemic_log": 0.11358869078614064
+        },
+        {
+          "endemic_log": 0.07593778996096956
+        }
+      ],
+      "quantiles": {
+        "endemic_log": [
+          0.024854763567028378,
+          0.046430587335807086,
+          0.0828636932877633
+        ]
+      },
+      "fraction_positive": {
+        "endemic_log": 0.95
+      }
+    },
+    "full/reduced": {
+      "support": {
+        "rows": 9950,
+        "islands": 32,
+        "genera": 1920,
+        "blocks": 18,
+        "species_rows": 23819,
+        "endemic_rows": 2128
+      },
+      "baseline": {
+        "endemic_log": {
+          "beta": 0.0548605278969211,
+          "block": [
+            0.005200875047988239,
+            0.10452018074585395
+          ],
+          "genus": [
+            0.020385532932549175,
+            0.08933552286129302
+          ]
+        }
+      },
+      "draws": [
+        {
+          "endemic_log": 0.06694409108233691
+        },
+        {
+          "endemic_log": 0.07410287351560921
+        },
+        {
+          "endemic_log": 0.04218698120083198
+        },
+        {
+          "endemic_log": 0.05841970342326991
+        },
+        {
+          "endemic_log": 0.028358653487497446
+        },
+        {
+          "endemic_log": 0.03989942891110071
+        },
+        {
+          "endemic_log": 0.10264046898944416
+        },
+        {
+          "endemic_log": 0.014021342684344053
+        },
+        {
+          "endemic_log": 0.032552475374118484
+        },
+        {
+          "endemic_log": -0.023008918763815882
+        },
+        {
+          "endemic_log": 0.029490064924908726
+        },
+        {
+          "endemic_log": 0.02329606294060022
+        },
+        {
+          "endemic_log": 0.04556125406382425
+        },
+        {
+          "endemic_log": -0.01969938598019113
+        },
+        {
+          "endemic_log": 0.07620566713551873
+        },
+        {
+          "endemic_log": 0.044062788980852176
+        },
+        {
+          "endemic_log": 0.04475226977142439
+        },
+        {
+          "endemic_log": 0.008472125076286368
+        },
+        {
+          "endemic_log": 0.03652417005685476
+        },
+        {
+          "endemic_log": 0.040363147384287756
+        },
+        {
+          "endemic_log": 0.03358242430063756
+        },
+        {
+          "endemic_log": 0.04212354067658704
+        },
+        {
+          "endemic_log": 0.07251336810698346
+        },
+        {
+          "endemic_log": 0.003055455007212756
+        },
+        {
+          "endemic_log": -0.002464242337764725
+        },
+        {
+          "endemic_log": 0.045878399607023605
+        },
+        {
+          "endemic_log": 0.03439865608921303
+        },
+        {
+          "endemic_log": 0.024321336505275563
+        },
+        {
+          "endemic_log": 0.05446227158701189
+        },
+        {
+          "endemic_log": 0.028855313885751774
+        },
+        {
+          "endemic_log": 0.008290320358417563
+        },
+        {
+          "endemic_log": 0.03571957078144774
+        },
+        {
+          "endemic_log": 0.04271582968452901
+        },
+        {
+          "endemic_log": 0.0002613273421418958
+        },
+        {
+          "endemic_log": 0.021894513542093253
+        },
+        {
+          "endemic_log": 0.03781697430533878
+        },
+        {
+          "endemic_log": 0.013477167974688856
+        },
+        {
+          "endemic_log": 0.017651446631532466
+        },
+        {
+          "endemic_log": 0.06756595597682885
+        },
+        {
+          "endemic_log": 0.05551187153228684
+        }
+      ],
+      "quantiles": {
+        "endemic_log": [
+          0.002776042240705671,
+          0.03612187041915125,
+          0.06806069718984432
+        ]
+      },
+      "fraction_positive": {
+        "endemic_log": 0.925
+      }
+    }
+  }
+}
