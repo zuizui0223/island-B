@@ -1,0 +1,18 @@
+{
+  "filename": "taxonMap.tsv.gz",
+  "archive_bytes": 89450342,
+  "sha256": "3c44dde5503c6b73961162750b8d802ac99c3237b530dfcc6925038695f85734",
+  "zenodo_checksum": "md5:948bbeccbc89e5852600408eed7e49b6",
+  "kind": "strict_alias",
+  "source_doi": "10.5281/zenodo.22691479",
+  "complete_scan": true,
+  "counts": {
+    "raw_rows": 8027888,
+    "gbif_plant_rows": 72962,
+    "exact_plant_labels": 11628,
+    "nonidentity": 3294
+  },
+  "output_rows": 11628,
+  "own_db_read": false,
+  "sealed_sha256": "9059a64195166df8bbda12c1c2cedcbf4813ac9c916477c4d7b0ab31dc4d0975"
+}

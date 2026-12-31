@@ -1,0 +1,25 @@
+name: B v191 strict GBIF plant-name alignment
+on:
+  push:
+    branches: [analysis/b-global-source-resolution-v191]
+    paths:
+      - 'analysis/b_own_db_radiation_v191/strict_alias.py'
+      - '.github/workflows/b-v191-strict-alias.yml'
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas numpy requests cryptography
+      - run: python analysis/b_own_db_radiation_v191/strict_alias.py --out source-out --public-key analysis/b_own_db_radiation_v191/source_recipient_public.pem
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b-v191-strict-alias
+          path: source-out/
+          retention-days: 14
