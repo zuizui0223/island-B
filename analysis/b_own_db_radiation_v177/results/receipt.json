@@ -1,0 +1,1238 @@
+{
+  "base": {
+    "FS_species": 834,
+    "Rodger_species": 1101,
+    "rank_union_species": 1553,
+    "native_rank_species": 415
+  },
+  "categorical": {
+    "SC": {
+      "records": 5324,
+      "unambiguous_species": 3929,
+      "ambiguous_or_conflicting_species": 385
+    },
+    "MS_selfing": {
+      "records": 1821,
+      "unambiguous_species": 1338,
+      "ambiguous_or_conflicting_species": 483
+    },
+    "auto_binary": {
+      "records": 428,
+      "unambiguous_species": 299,
+      "ambiguous_or_conflicting_species": 129
+    }
+  },
+  "glopl_source_sha256": "264ca8c2237f126b3c209fcba039e19b291324ddf6e7a96992dc8235a55984de",
+  "external": {
+    "meyer_genetic": {
+      "sha256": "d6f30a8ad728a3b1b3c8ac5a5143fb935ffc64a38ce06708f6f2df4331737647",
+      "sources": {
+        "Moeller": {
+          "valid_exact_rows": 561,
+          "species": 438
+        },
+        "Prior": {
+          "valid_exact_rows": 757,
+          "species": 96
+        },
+        "Whitehead": {
+          "valid_exact_rows": 733,
+          "species": 105
+        }
+      },
+      "union": 502,
+      "note": "Species medians per review; equal review mean, overlapping reviews are not replication. Exact binomials only; no extrapolation to unmeasured populations."
+    }
+  },
+  "species_support": {
+    "FS": {
+      "all": 834,
+      "native": 259,
+      "focal": 46
+    },
+    "Rodger": {
+      "all": 1101,
+      "native": 268,
+      "focal": 50
+    },
+    "assurance_rank": {
+      "all": 1553,
+      "native": 415,
+      "focal": 77
+    },
+    "AF_SFL": {
+      "all": 267,
+      "native": 95,
+      "focal": 16
+    },
+    "AF_rank": {
+      "all": 1553,
+      "native": 415,
+      "focal": 77
+    },
+    "PL_Sup": {
+      "all": 482,
+      "native": 216,
+      "focal": 37
+    },
+    "PL_Bagout": {
+      "all": 566,
+      "native": 150,
+      "focal": 26
+    },
+    "SC": {
+      "all": 3929,
+      "native": 2355,
+      "focal": 564
+    },
+    "SC_ferrer": {
+      "all": 2131,
+      "native": 1347,
+      "focal": 333
+    },
+    "SC_meyer": {
+      "all": 2430,
+      "native": 1405,
+      "focal": 329
+    },
+    "SC_pladias": {
+      "all": 256,
+      "native": 190,
+      "focal": 46
+    },
+    "SC_razanajatovo": {
+      "all": 187,
+      "native": 128,
+      "focal": 28
+    },
+    "MS_selfing": {
+      "all": 1338,
+      "native": 1003,
+      "focal": 296
+    },
+    "MS_selfing_pladias": {
+      "all": 1338,
+      "native": 1003,
+      "focal": 296
+    },
+    "auto_binary": {
+      "all": 299,
+      "native": 186,
+      "focal": 36
+    },
+    "auto_binary_razanajatovo": {
+      "all": 299,
+      "native": 186,
+      "focal": 36
+    },
+    "genetic_Moeller": {
+      "all": 438,
+      "native": 169,
+      "focal": 34
+    },
+    "genetic_Prior": {
+      "all": 96,
+      "native": 41,
+      "focal": 6
+    },
+    "genetic_Whitehead": {
+      "all": 105,
+      "native": 50,
+      "focal": 13
+    },
+    "genetic_selfing": {
+      "all": 502,
+      "native": 195,
+      "focal": 40
+    },
+    "genetic_sources": {
+      "all": 502,
+      "native": 195,
+      "focal": 40
+    }
+  },
+  "panels": {
+    "range250": {
+      "AF_rank": {
+        "any": 122,
+        "both": 9,
+        "one": 113,
+        "unique_any": 62,
+        "joint_color_guild": 27,
+        "joint_color_guild_both": 5
+      },
+      "FS": {
+        "any": 83,
+        "both": 3,
+        "one": 80,
+        "unique_any": 40,
+        "joint_color_guild": 23,
+        "joint_color_guild_both": 0
+      },
+      "Rodger": {
+        "any": 71,
+        "both": 9,
+        "one": 62,
+        "unique_any": 38,
+        "joint_color_guild": 12,
+        "joint_color_guild_both": 5
+      },
+      "AF_SFL": {
+        "any": 25,
+        "both": 0,
+        "one": 25,
+        "unique_any": 13,
+        "joint_color_guild": 5,
+        "joint_color_guild_both": 0
+      },
+      "SC": {
+        "any": 806,
+        "both": 312,
+        "one": 494,
+        "unique_any": 356,
+        "joint_color_guild": 166,
+        "joint_color_guild_both": 98
+      },
+      "MS_selfing": {
+        "any": 452,
+        "both": 124,
+        "one": 328,
+        "unique_any": 176,
+        "joint_color_guild": 145,
+        "joint_color_guild_both": 46
+      },
+      "auto_binary": {
+        "any": 61,
+        "both": 3,
+        "one": 58,
+        "unique_any": 31,
+        "joint_color_guild": 13,
+        "joint_color_guild_both": 0
+      },
+      "PL_Sup": {
+        "any": 46,
+        "both": 7,
+        "one": 39,
+        "unique_any": 28,
+        "joint_color_guild": 11,
+        "joint_color_guild_both": 0
+      },
+      "PL_Bagout": {
+        "any": 39,
+        "both": 1,
+        "one": 38,
+        "unique_any": 21,
+        "joint_color_guild": 7,
+        "joint_color_guild_both": 0
+      },
+      "genetic_selfing": {
+        "any": 87,
+        "both": 1,
+        "one": 86,
+        "unique_any": 31,
+        "joint_color_guild": 28,
+        "joint_color_guild_both": 1
+      },
+      "context": {
+        "ctx_SC": 2388,
+        "ctx_MS_selfing": 2304,
+        "ctx_genetic_selfing": 2167,
+        "ctx_genetic_Moeller": 2044,
+        "ctx_AF_rank": 2327,
+        "ctx_PL_Sup": 2159,
+        "ctx_PL_Bagout": 2004,
+        "ctx_genetic_Whitehead": 1241,
+        "ctx_genetic_Prior": 779
+      }
+    },
+    "range500": {
+      "AF_rank": {
+        "any": 140,
+        "both": 12,
+        "one": 128,
+        "unique_any": 73,
+        "joint_color_guild": 28,
+        "joint_color_guild_both": 6
+      },
+      "FS": {
+        "any": 93,
+        "both": 5,
+        "one": 88,
+        "unique_any": 44,
+        "joint_color_guild": 23,
+        "joint_color_guild_both": 0
+      },
+      "Rodger": {
+        "any": 88,
+        "both": 12,
+        "one": 76,
+        "unique_any": 46,
+        "joint_color_guild": 15,
+        "joint_color_guild_both": 6
+      },
+      "AF_SFL": {
+        "any": 29,
+        "both": 0,
+        "one": 29,
+        "unique_any": 16,
+        "joint_color_guild": 4,
+        "joint_color_guild_both": 0
+      },
+      "SC": {
+        "any": 895,
+        "both": 307,
+        "one": 588,
+        "unique_any": 439,
+        "joint_color_guild": 165,
+        "joint_color_guild_both": 89
+      },
+      "MS_selfing": {
+        "any": 529,
+        "both": 139,
+        "one": 390,
+        "unique_any": 241,
+        "joint_color_guild": 137,
+        "joint_color_guild_both": 43
+      },
+      "auto_binary": {
+        "any": 71,
+        "both": 5,
+        "one": 66,
+        "unique_any": 34,
+        "joint_color_guild": 13,
+        "joint_color_guild_both": 0
+      },
+      "PL_Sup": {
+        "any": 55,
+        "both": 9,
+        "one": 46,
+        "unique_any": 33,
+        "joint_color_guild": 10,
+        "joint_color_guild_both": 0
+      },
+      "PL_Bagout": {
+        "any": 50,
+        "both": 1,
+        "one": 49,
+        "unique_any": 25,
+        "joint_color_guild": 10,
+        "joint_color_guild_both": 0
+      },
+      "genetic_selfing": {
+        "any": 89,
+        "both": 3,
+        "one": 86,
+        "unique_any": 39,
+        "joint_color_guild": 27,
+        "joint_color_guild_both": 3
+      },
+      "context": {
+        "ctx_SC": 3036,
+        "ctx_MS_selfing": 2928,
+        "ctx_genetic_selfing": 2849,
+        "ctx_genetic_Moeller": 2698,
+        "ctx_AF_rank": 2987,
+        "ctx_PL_Sup": 2839,
+        "ctx_PL_Bagout": 2611,
+        "ctx_genetic_Whitehead": 1969,
+        "ctx_genetic_Prior": 1628
+      }
+    }
+  },
+  "roster": {
+    "range250": {
+      "total": 2388,
+      "disjoint": 188
+    },
+    "range500": {
+      "total": 3036,
+      "disjoint": 255
+    }
+  },
+  "models": {
+    "fitted": 327,
+    "attempted": 478
+  },
+  "holm_families": {
+    "range250/ctx_genetic_selfing/FD_projected/geo_effect": [
+      [
+        "range250/ctx_genetic_selfing/FD_projected/geography",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range250/ctx_genetic_selfing/FD_projected/contrast": [
+      [
+        "range250/ctx_genetic_selfing/FD_projected/flower_color/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_projected/flower_color_augmented/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_projected/global_guild/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_projected/global_identity/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_projected/climate_union/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_projected/height_max/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_projected/seed_mass_mean/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_projected/structural_all/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range250/ctx_genetic_selfing/FD_projected/BM_contrast": [
+      [
+        "range250/ctx_genetic_selfing/FD_projected/climate_union/BM_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_projected/height_max/BM_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_projected/seed_mass_mean/BM_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_projected/structural_all/BM_contrast",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range250/ctx_genetic_selfing/FD_projected/OU10_contrast": [
+      [
+        "range250/ctx_genetic_selfing/FD_projected/climate_union/OU10_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_projected/height_max/OU10_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_projected/seed_mass_mean/OU10_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_projected/structural_all/OU10_contrast",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range250/ctx_genetic_selfing/FD_projected/coupling": [
+      [
+        "range250/ctx_genetic_selfing/FD_projected/flower_color/global_guild/coupling",
+        "flower_color:ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_projected/flower_color/global_identity/coupling",
+        "flower_color:ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_projected/flower_color/global_strict_guild/coupling",
+        "flower_color:ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_projected/flower_color_augmented/global_guild/coupling",
+        "flower_color_augmented:ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_projected/flower_color_augmented/global_identity/coupling",
+        "flower_color_augmented:ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_projected/flower_color_augmented/global_strict_guild/coupling",
+        "flower_color_augmented:ctx_genetic_selfing"
+      ]
+    ],
+    "range250/ctx_genetic_selfing/FD_local/geo_effect": [
+      [
+        "range250/ctx_genetic_selfing/FD_local/geography",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range250/ctx_genetic_selfing/FD_local/contrast": [
+      [
+        "range250/ctx_genetic_selfing/FD_local/flower_color_augmented/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_local/global_guild/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_local/global_identity/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/FD_local/climate_union/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range250/ctx_genetic_selfing/FD_local/coupling": [
+      [
+        "range250/ctx_genetic_selfing/FD_local/flower_color_augmented/global_guild/coupling",
+        "flower_color_augmented:ctx_genetic_selfing"
+      ]
+    ],
+    "range250/ctx_genetic_selfing/none/geo_effect": [
+      [
+        "range250/ctx_genetic_selfing/none/geography",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range250/ctx_genetic_selfing/none/contrast": [
+      [
+        "range250/ctx_genetic_selfing/none/flower_color/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/none/flower_color_augmented/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/none/global_guild/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/none/global_identity/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/none/climate_union/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/none/height_max/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/none/seed_mass_mean/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/none/structural_all/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range250/ctx_genetic_selfing/none/BM_contrast": [
+      [
+        "range250/ctx_genetic_selfing/none/climate_union/BM_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/none/height_max/BM_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/none/seed_mass_mean/BM_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/none/structural_all/BM_contrast",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range250/ctx_genetic_selfing/none/OU10_contrast": [
+      [
+        "range250/ctx_genetic_selfing/none/climate_union/OU10_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/none/height_max/OU10_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/none/seed_mass_mean/OU10_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/none/structural_all/OU10_contrast",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range250/ctx_genetic_selfing/none/coupling": [
+      [
+        "range250/ctx_genetic_selfing/none/flower_color/global_guild/coupling",
+        "flower_color:ctx_genetic_selfing"
+      ],
+      [
+        "range250/ctx_genetic_selfing/none/flower_color_augmented/global_guild/coupling",
+        "flower_color_augmented:ctx_genetic_selfing"
+      ]
+    ],
+    "range250/ctx_SC/FD_projected/geo_effect": [
+      [
+        "range250/ctx_SC/FD_projected/geography",
+        "ctx_SC"
+      ]
+    ],
+    "range250/ctx_SC/FD_projected/contrast": [
+      [
+        "range250/ctx_SC/FD_projected/flower_color_augmented/geo_minus_niche",
+        "ctx_SC"
+      ],
+      [
+        "range250/ctx_SC/FD_projected/global_guild/geo_minus_niche",
+        "ctx_SC"
+      ],
+      [
+        "range250/ctx_SC/FD_projected/global_identity/geo_minus_niche",
+        "ctx_SC"
+      ],
+      [
+        "range250/ctx_SC/FD_projected/climate_union/geo_minus_niche",
+        "ctx_SC"
+      ]
+    ],
+    "range250/ctx_SC/FD_projected/coupling": [
+      [
+        "range250/ctx_SC/FD_projected/flower_color/global_guild/coupling",
+        "flower_color:ctx_SC"
+      ],
+      [
+        "range250/ctx_SC/FD_projected/flower_color_augmented/global_guild/coupling",
+        "flower_color_augmented:ctx_SC"
+      ]
+    ],
+    "range250/f_SC_both/none/geo_effect": [
+      [
+        "range250/f_SC_both/none/geography",
+        "f_SC_both"
+      ]
+    ],
+    "range250/f_SC_both/none/contrast": [
+      [
+        "range250/f_SC_both/none/flower_color/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/none/flower_color_augmented/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/none/global_guild/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/none/global_identity/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/none/climate_union/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/none/height_max/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/none/seed_mass_mean/geo_minus_niche",
+        "f_SC_both"
+      ]
+    ],
+    "range250/f_SC_both/none/BM_contrast": [
+      [
+        "range250/f_SC_both/none/climate_union/BM_contrast",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/none/height_max/BM_contrast",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/none/seed_mass_mean/BM_contrast",
+        "f_SC_both"
+      ]
+    ],
+    "range250/f_SC_both/none/OU10_contrast": [
+      [
+        "range250/f_SC_both/none/climate_union/OU10_contrast",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/none/height_max/OU10_contrast",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/none/seed_mass_mean/OU10_contrast",
+        "f_SC_both"
+      ]
+    ],
+    "range250/f_SC_both/FD_projected/geo_effect": [
+      [
+        "range250/f_SC_both/FD_projected/geography",
+        "f_SC_both"
+      ]
+    ],
+    "range250/f_SC_both/FD_projected/contrast": [
+      [
+        "range250/f_SC_both/FD_projected/flower_color/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/FD_projected/flower_color_augmented/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/FD_projected/global_guild/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/FD_projected/global_identity/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/FD_projected/climate_union/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/FD_projected/height_max/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/FD_projected/seed_mass_mean/geo_minus_niche",
+        "f_SC_both"
+      ]
+    ],
+    "range250/f_SC_both/FD_projected/BM_contrast": [
+      [
+        "range250/f_SC_both/FD_projected/climate_union/BM_contrast",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/FD_projected/height_max/BM_contrast",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/FD_projected/seed_mass_mean/BM_contrast",
+        "f_SC_both"
+      ]
+    ],
+    "range250/f_SC_both/FD_projected/OU10_contrast": [
+      [
+        "range250/f_SC_both/FD_projected/climate_union/OU10_contrast",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/FD_projected/height_max/OU10_contrast",
+        "f_SC_both"
+      ],
+      [
+        "range250/f_SC_both/FD_projected/seed_mass_mean/OU10_contrast",
+        "f_SC_both"
+      ]
+    ],
+    "range250/f_SC_obs/FD_projected/geo_effect": [
+      [
+        "range250/f_SC_obs/FD_projected/geography",
+        "f_SC_obs"
+      ]
+    ],
+    "range250/f_SC_obs/FD_projected/contrast": [
+      [
+        "range250/f_SC_obs/FD_projected/flower_color_augmented/geo_minus_niche",
+        "f_SC_obs"
+      ],
+      [
+        "range250/f_SC_obs/FD_projected/global_guild/geo_minus_niche",
+        "f_SC_obs"
+      ],
+      [
+        "range250/f_SC_obs/FD_projected/global_identity/geo_minus_niche",
+        "f_SC_obs"
+      ],
+      [
+        "range250/f_SC_obs/FD_projected/climate_union/geo_minus_niche",
+        "f_SC_obs"
+      ]
+    ],
+    "range250/f_SC_obs/FD_projected/coupling": [
+      [
+        "range250/f_SC_obs/FD_projected/flower_color/global_guild/coupling",
+        "flower_color:f_SC_obs"
+      ],
+      [
+        "range250/f_SC_obs/FD_projected/flower_color_augmented/global_guild/coupling",
+        "flower_color_augmented:f_SC_obs"
+      ]
+    ],
+    "range250/f_MS_selfing_both/none/geo_effect": [
+      [
+        "range250/f_MS_selfing_both/none/geography",
+        "f_MS_selfing_both"
+      ]
+    ],
+    "range250/f_MS_selfing_both/none/contrast": [
+      [
+        "range250/f_MS_selfing_both/none/flower_color_augmented/geo_minus_niche",
+        "f_MS_selfing_both"
+      ]
+    ],
+    "range250/f_AF_rank_obs/none/geo_effect": [
+      [
+        "range250/f_AF_rank_obs/none/geography",
+        "f_AF_rank_obs"
+      ]
+    ],
+    "range250/f_genetic_selfing_obs/none/geo_effect": [
+      [
+        "range250/f_genetic_selfing_obs/none/geography",
+        "f_genetic_selfing_obs"
+      ]
+    ],
+    "range500/ctx_genetic_selfing/FD_projected/geo_effect": [
+      [
+        "range500/ctx_genetic_selfing/FD_projected/geography",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range500/ctx_genetic_selfing/FD_projected/contrast": [
+      [
+        "range500/ctx_genetic_selfing/FD_projected/flower_color/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_projected/flower_color_augmented/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_projected/global_guild/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_projected/global_identity/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_projected/climate_union/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_projected/height_max/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_projected/seed_mass_mean/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_projected/structural_all/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range500/ctx_genetic_selfing/FD_projected/BM_contrast": [
+      [
+        "range500/ctx_genetic_selfing/FD_projected/climate_union/BM_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_projected/height_max/BM_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_projected/seed_mass_mean/BM_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_projected/structural_all/BM_contrast",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range500/ctx_genetic_selfing/FD_projected/OU10_contrast": [
+      [
+        "range500/ctx_genetic_selfing/FD_projected/climate_union/OU10_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_projected/height_max/OU10_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_projected/seed_mass_mean/OU10_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_projected/structural_all/OU10_contrast",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range500/ctx_genetic_selfing/FD_projected/coupling": [
+      [
+        "range500/ctx_genetic_selfing/FD_projected/flower_color/global_guild/coupling",
+        "flower_color:ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_projected/flower_color/global_identity/coupling",
+        "flower_color:ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_projected/flower_color/global_strict_guild/coupling",
+        "flower_color:ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_projected/flower_color_augmented/global_guild/coupling",
+        "flower_color_augmented:ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_projected/flower_color_augmented/global_identity/coupling",
+        "flower_color_augmented:ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_projected/flower_color_augmented/global_strict_guild/coupling",
+        "flower_color_augmented:ctx_genetic_selfing"
+      ]
+    ],
+    "range500/ctx_genetic_selfing/FD_local/geo_effect": [
+      [
+        "range500/ctx_genetic_selfing/FD_local/geography",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range500/ctx_genetic_selfing/FD_local/contrast": [
+      [
+        "range500/ctx_genetic_selfing/FD_local/flower_color_augmented/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_local/global_guild/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_local/global_identity/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_local/climate_union/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range500/ctx_genetic_selfing/FD_local/coupling": [
+      [
+        "range500/ctx_genetic_selfing/FD_local/flower_color/global_guild/coupling",
+        "flower_color:ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/FD_local/flower_color_augmented/global_guild/coupling",
+        "flower_color_augmented:ctx_genetic_selfing"
+      ]
+    ],
+    "range500/ctx_genetic_selfing/none/geo_effect": [
+      [
+        "range500/ctx_genetic_selfing/none/geography",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range500/ctx_genetic_selfing/none/contrast": [
+      [
+        "range500/ctx_genetic_selfing/none/flower_color/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/none/flower_color_augmented/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/none/global_guild/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/none/global_identity/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/none/climate_union/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/none/height_max/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/none/seed_mass_mean/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/none/structural_all/geo_minus_niche",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range500/ctx_genetic_selfing/none/BM_contrast": [
+      [
+        "range500/ctx_genetic_selfing/none/climate_union/BM_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/none/height_max/BM_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/none/seed_mass_mean/BM_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/none/structural_all/BM_contrast",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range500/ctx_genetic_selfing/none/OU10_contrast": [
+      [
+        "range500/ctx_genetic_selfing/none/climate_union/OU10_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/none/height_max/OU10_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/none/seed_mass_mean/OU10_contrast",
+        "ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/none/structural_all/OU10_contrast",
+        "ctx_genetic_selfing"
+      ]
+    ],
+    "range500/ctx_genetic_selfing/none/coupling": [
+      [
+        "range500/ctx_genetic_selfing/none/flower_color/global_guild/coupling",
+        "flower_color:ctx_genetic_selfing"
+      ],
+      [
+        "range500/ctx_genetic_selfing/none/flower_color_augmented/global_guild/coupling",
+        "flower_color_augmented:ctx_genetic_selfing"
+      ]
+    ],
+    "range500/ctx_SC/FD_projected/geo_effect": [
+      [
+        "range500/ctx_SC/FD_projected/geography",
+        "ctx_SC"
+      ]
+    ],
+    "range500/ctx_SC/FD_projected/contrast": [
+      [
+        "range500/ctx_SC/FD_projected/flower_color_augmented/geo_minus_niche",
+        "ctx_SC"
+      ],
+      [
+        "range500/ctx_SC/FD_projected/global_guild/geo_minus_niche",
+        "ctx_SC"
+      ],
+      [
+        "range500/ctx_SC/FD_projected/global_identity/geo_minus_niche",
+        "ctx_SC"
+      ],
+      [
+        "range500/ctx_SC/FD_projected/climate_union/geo_minus_niche",
+        "ctx_SC"
+      ]
+    ],
+    "range500/ctx_SC/FD_projected/coupling": [
+      [
+        "range500/ctx_SC/FD_projected/flower_color/global_guild/coupling",
+        "flower_color:ctx_SC"
+      ],
+      [
+        "range500/ctx_SC/FD_projected/flower_color_augmented/global_guild/coupling",
+        "flower_color_augmented:ctx_SC"
+      ]
+    ],
+    "range500/f_SC_both/none/geo_effect": [
+      [
+        "range500/f_SC_both/none/geography",
+        "f_SC_both"
+      ]
+    ],
+    "range500/f_SC_both/none/contrast": [
+      [
+        "range500/f_SC_both/none/flower_color/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/none/flower_color_augmented/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/none/global_guild/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/none/global_identity/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/none/climate_union/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/none/height_max/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/none/seed_mass_mean/geo_minus_niche",
+        "f_SC_both"
+      ]
+    ],
+    "range500/f_SC_both/none/BM_contrast": [
+      [
+        "range500/f_SC_both/none/climate_union/BM_contrast",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/none/height_max/BM_contrast",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/none/seed_mass_mean/BM_contrast",
+        "f_SC_both"
+      ]
+    ],
+    "range500/f_SC_both/none/OU10_contrast": [
+      [
+        "range500/f_SC_both/none/climate_union/OU10_contrast",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/none/height_max/OU10_contrast",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/none/seed_mass_mean/OU10_contrast",
+        "f_SC_both"
+      ]
+    ],
+    "range500/f_SC_both/FD_projected/geo_effect": [
+      [
+        "range500/f_SC_both/FD_projected/geography",
+        "f_SC_both"
+      ]
+    ],
+    "range500/f_SC_both/FD_projected/contrast": [
+      [
+        "range500/f_SC_both/FD_projected/flower_color/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/FD_projected/flower_color_augmented/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/FD_projected/global_guild/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/FD_projected/global_identity/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/FD_projected/climate_union/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/FD_projected/height_max/geo_minus_niche",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/FD_projected/seed_mass_mean/geo_minus_niche",
+        "f_SC_both"
+      ]
+    ],
+    "range500/f_SC_both/FD_projected/BM_contrast": [
+      [
+        "range500/f_SC_both/FD_projected/climate_union/BM_contrast",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/FD_projected/height_max/BM_contrast",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/FD_projected/seed_mass_mean/BM_contrast",
+        "f_SC_both"
+      ]
+    ],
+    "range500/f_SC_both/FD_projected/OU10_contrast": [
+      [
+        "range500/f_SC_both/FD_projected/climate_union/OU10_contrast",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/FD_projected/height_max/OU10_contrast",
+        "f_SC_both"
+      ],
+      [
+        "range500/f_SC_both/FD_projected/seed_mass_mean/OU10_contrast",
+        "f_SC_both"
+      ]
+    ],
+    "range500/f_SC_obs/FD_projected/geo_effect": [
+      [
+        "range500/f_SC_obs/FD_projected/geography",
+        "f_SC_obs"
+      ]
+    ],
+    "range500/f_SC_obs/FD_projected/contrast": [
+      [
+        "range500/f_SC_obs/FD_projected/flower_color_augmented/geo_minus_niche",
+        "f_SC_obs"
+      ],
+      [
+        "range500/f_SC_obs/FD_projected/global_guild/geo_minus_niche",
+        "f_SC_obs"
+      ],
+      [
+        "range500/f_SC_obs/FD_projected/global_identity/geo_minus_niche",
+        "f_SC_obs"
+      ],
+      [
+        "range500/f_SC_obs/FD_projected/climate_union/geo_minus_niche",
+        "f_SC_obs"
+      ]
+    ],
+    "range500/f_SC_obs/FD_projected/coupling": [
+      [
+        "range500/f_SC_obs/FD_projected/flower_color/global_guild/coupling",
+        "flower_color:f_SC_obs"
+      ],
+      [
+        "range500/f_SC_obs/FD_projected/flower_color_augmented/global_guild/coupling",
+        "flower_color_augmented:f_SC_obs"
+      ]
+    ],
+    "range500/f_MS_selfing_both/none/geo_effect": [
+      [
+        "range500/f_MS_selfing_both/none/geography",
+        "f_MS_selfing_both"
+      ]
+    ],
+    "range500/f_MS_selfing_both/none/contrast": [
+      [
+        "range500/f_MS_selfing_both/none/flower_color_augmented/geo_minus_niche",
+        "f_MS_selfing_both"
+      ]
+    ],
+    "range500/f_AF_rank_obs/none/geo_effect": [
+      [
+        "range500/f_AF_rank_obs/none/geography",
+        "f_AF_rank_obs"
+      ]
+    ],
+    "range500/f_genetic_selfing_obs/none/geo_effect": [
+      [
+        "range500/f_genetic_selfing_obs/none/geography",
+        "f_genetic_selfing_obs"
+      ]
+    ]
+  }
+}
