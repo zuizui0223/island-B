@@ -1,0 +1,112 @@
+{
+  "fixed_rows": 5424,
+  "local_source_sha256": "bd9f2d9fa27f011ce5869b7ac8b54e70a579e67f73a56d8271b9601c04dda666",
+  "supports": {
+    "250": {
+      "rows": 328,
+      "blocks": 7,
+      "genera": 243,
+      "metrics": {
+        "realization_alpha": {
+          "mean": -0.16754911106310844,
+          "ci": [
+            -0.308556822648752,
+            -0.026541399477464866
+          ],
+          "positive": 0,
+          "negative": 7,
+          "blocks": 7,
+          "sign_p": 0.015625,
+          "sum": -1.172843777441759,
+          "sum2": 0.335984574801784
+        },
+        "realization_beta": {
+          "mean": 0.0830116857129241,
+          "ci": [
+            -0.06942384950143023,
+            0.23544722092727843
+          ],
+          "positive": 5,
+          "negative": 2,
+          "blocks": 7,
+          "sign_p": 0.453125,
+          "sum": 0.5810817999904687,
+          "sum2": 0.211235632870656
+        },
+        "realization_identity": {
+          "mean": 0.30539870272477837,
+          "ci": [
+            0.16639760984332524,
+            0.4443997956062315
+          ],
+          "positive": 7,
+          "negative": 0,
+          "blocks": 7,
+          "sign_p": 0.015625,
+          "sum": 2.1377909190734488,
+          "sum2": 0.7884128279022474
+        }
+      },
+      "pair_rows": 435,
+      "baseline_contexts": 328,
+      "added_contexts": 0,
+      "informative_rows": 290,
+      "informative_geographic_blocks": 6,
+      "informative_regions": 6,
+      "same_contexts": 328
+    },
+    "500": {
+      "rows": 435,
+      "blocks": 6,
+      "genera": 306,
+      "metrics": {
+        "realization_alpha": {
+          "mean": -0.18626670972688322,
+          "ci": [
+            -0.35191282531311674,
+            -0.020620594140649706
+          ],
+          "positive": 0,
+          "negative": 6,
+          "blocks": 6,
+          "sign_p": 0.03125,
+          "sum": -1.1176002583612994,
+          "sum2": 0.33274385516403815
+        },
+        "realization_beta": {
+          "mean": 0.09479875022104477,
+          "ci": [
+            -0.0900869456233047,
+            0.2796844460653942
+          ],
+          "positive": 4,
+          "negative": 2,
+          "blocks": 6,
+          "sign_p": 0.6875,
+          "sum": 0.5687925013262686,
+          "sum2": 0.20911127462829737
+        },
+        "realization_identity": {
+          "mean": 0.2766257426526567,
+          "ci": [
+            0.12778374476851365,
+            0.4254677405367998
+          ],
+          "positive": 6,
+          "negative": 0,
+          "blocks": 6,
+          "sign_p": 0.03125,
+          "sum": 1.6597544559159403,
+          "sum2": 0.559710284750313
+        }
+      },
+      "pair_rows": 598,
+      "baseline_contexts": 435,
+      "added_contexts": 0,
+      "informative_rows": 481,
+      "informative_geographic_blocks": 6,
+      "informative_regions": 6,
+      "same_contexts": 435
+    }
+  }
+}

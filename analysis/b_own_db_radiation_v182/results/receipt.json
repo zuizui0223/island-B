@@ -1,0 +1,184 @@
+{
+  "source_sha256": "1c595644a9886255adb53ea0dab070e9d6e5b810c7946b6f46f4d221b6467725",
+  "records": 2633,
+  "coded_records_exact_binomial": 2508,
+  "unambiguous_species": 1020,
+  "conflicting_species": 4,
+  "native_species": 330,
+  "focal_species": 66,
+  "paired_support": {
+    "range250": {
+      "rows": 2388,
+      "old_both_numeric_rows": 9,
+      "new_both_binary_rows": 2,
+      "new_both_not_old": 1,
+      "new_both_unique_pairs": 2,
+      "new_both_blocks": 2,
+      "informative_new_both_rows": 2,
+      "informative_ctx_rows": 1938,
+      "flower_color_augmented": {
+        "focal_rows": 0,
+        "pairs": 0,
+        "blocks": 0
+      },
+      "global_guild": {
+        "focal_rows": 0,
+        "pairs": 0,
+        "blocks": 0
+      },
+      "climate_union": {
+        "focal_rows": 1,
+        "pairs": 1,
+        "blocks": 1
+      }
+    },
+    "range500": {
+      "rows": 3036,
+      "old_both_numeric_rows": 12,
+      "new_both_binary_rows": 4,
+      "new_both_not_old": 3,
+      "new_both_unique_pairs": 3,
+      "new_both_blocks": 3,
+      "informative_new_both_rows": 4,
+      "informative_ctx_rows": 2438,
+      "flower_color_augmented": {
+        "focal_rows": 0,
+        "pairs": 0,
+        "blocks": 0
+      },
+      "global_guild": {
+        "focal_rows": 0,
+        "pairs": 0,
+        "blocks": 0
+      },
+      "climate_union": {
+        "focal_rows": 2,
+        "pairs": 2,
+        "blocks": 2
+      }
+    }
+  },
+  "source_definition": "Binary AF: ratio bagged/supplemented >=0.2 or author-stated information; not a numeric direct experiment",
+  "acquisition": {
+    "threatened_AF_metadata": {
+      "title": "Dataset of pollen limitation from 2633 pollen-supplementation experiments combined with plant threat status and values for thirteen reproduction and life history traits",
+      "doi": "10.6084/m9.figshare.27123633.v1",
+      "version": 1,
+      "license": {
+        "value": null,
+        "name": null,
+        "url": null
+      }
+    },
+    "threatened_AF_files": [
+      {
+        "id": 49461303,
+        "name": "2633_upload.xlsx",
+        "size": 432479,
+        "download_url": "https://ndownloader.figshare.com/files/49461303"
+      }
+    ],
+    "threatened_AF_2633_upload.xlsx": {
+      "url": "https://ndownloader.figshare.com/files/49461303",
+      "bytes": 432479,
+      "sha256": "1c595644a9886255adb53ea0dab070e9d6e5b810c7946b6f46f4d221b6467725"
+    },
+    "razanajatovo2019_error": "HTTP Error 403: Forbidden",
+    "galapagos2013_error": "HTTP Error 500: Internal Server Error",
+    "galapagos2015_error": "HTTP Error 500: Internal Server Error"
+  },
+  "models": {
+    "attempted": 60,
+    "fitted": 40
+  },
+  "decompositions": [
+    [
+      "range250/coded_context/flower_color_augmented/geo",
+      "range250/coded_context/flower_color_augmented/niche",
+      "range250/coded_context/flower_color_augmented/contrast"
+    ],
+    [
+      "range250/coded_context/global_guild/geo",
+      "range250/coded_context/global_guild/niche",
+      "range250/coded_context/global_guild/contrast"
+    ],
+    [
+      "range250/coded_context/climate_union/geo",
+      "range250/coded_context/climate_union/niche",
+      "range250/coded_context/climate_union/contrast"
+    ],
+    [
+      "range250/numeric_context/flower_color_augmented/geo",
+      "range250/numeric_context/flower_color_augmented/niche",
+      "range250/numeric_context/flower_color_augmented/contrast"
+    ],
+    [
+      "range250/numeric_context/global_guild/geo",
+      "range250/numeric_context/global_guild/niche",
+      "range250/numeric_context/global_guild/contrast"
+    ],
+    [
+      "range250/numeric_context/climate_union/geo",
+      "range250/numeric_context/climate_union/niche",
+      "range250/numeric_context/climate_union/contrast"
+    ],
+    [
+      "range500/coded_context/flower_color_augmented/geo",
+      "range500/coded_context/flower_color_augmented/niche",
+      "range500/coded_context/flower_color_augmented/contrast"
+    ],
+    [
+      "range500/coded_context/global_guild/geo",
+      "range500/coded_context/global_guild/niche",
+      "range500/coded_context/global_guild/contrast"
+    ],
+    [
+      "range500/coded_context/climate_union/geo",
+      "range500/coded_context/climate_union/niche",
+      "range500/coded_context/climate_union/contrast"
+    ],
+    [
+      "range500/numeric_context/flower_color_augmented/geo",
+      "range500/numeric_context/flower_color_augmented/niche",
+      "range500/numeric_context/flower_color_augmented/contrast"
+    ],
+    [
+      "range500/numeric_context/global_guild/geo",
+      "range500/numeric_context/global_guild/niche",
+      "range500/numeric_context/global_guild/contrast"
+    ],
+    [
+      "range500/numeric_context/climate_union/geo",
+      "range500/numeric_context/climate_union/niche",
+      "range500/numeric_context/climate_union/contrast"
+    ]
+  ],
+  "holm_families": {
+    "coded_primary": [
+      [
+        "range250/coded_context/flower_color_augmented/contrast",
+        "functional:assurance"
+      ],
+      [
+        "range250/coded_context/global_guild/contrast",
+        "functional:assurance"
+      ],
+      [
+        "range250/coded_context/climate_union/contrast",
+        "functional:assurance"
+      ],
+      [
+        "range500/coded_context/flower_color_augmented/contrast",
+        "functional:assurance"
+      ],
+      [
+        "range500/coded_context/global_guild/contrast",
+        "functional:assurance"
+      ],
+      [
+        "range500/coded_context/climate_union/contrast",
+        "functional:assurance"
+      ]
+    ]
+  }
+}

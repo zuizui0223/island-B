@@ -1,0 +1,161 @@
+{
+  "old_claims": 51581,
+  "new_claims": 51759,
+  "new_exact_native_links": 178,
+  "new_link_islands": 7,
+  "recovered_located_native_records": 191,
+  "old_islands": 333,
+  "new_islands": 333,
+  "audit": [
+    {
+      "study": "emln16_multiplex_pocock_2012",
+      "positive_pollination_rows": 577,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln17_multiplex_traveset_2020",
+      "positive_pollination_rows": 375,
+      "recovered_exact_label_records": 17
+    },
+    {
+      "study": "emln21_spatial_arroyo_1982",
+      "positive_pollination_rows": 638,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln25_spatial_carstensen_2014",
+      "positive_pollination_rows": 1736,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln26_spatial_chacoff_2020",
+      "positive_pollination_rows": 219,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln28_spatial_dicks_2002",
+      "positive_pollination_rows": 231,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln29_spatial_dupont_olesen_2009",
+      "positive_pollination_rows": 1096,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln2_environment_benadi_jae_2013",
+      "positive_pollination_rows": 10504,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln30_spatial_elberling_1999",
+      "positive_pollination_rows": 698,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln35_spatial_ingversen_2006",
+      "positive_pollination_rows": 259,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln38_spatial_kyoto",
+      "positive_pollination_rows": 6902,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln40_spatial_medan_2002",
+      "positive_pollination_rows": 208,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln43_spatial_montero_2005",
+      "positive_pollination_rows": 151,
+      "recovered_exact_label_records": 5
+    },
+    {
+      "study": "emln44_spatial_olesen_2003",
+      "positive_pollination_rows": 251,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln45_spatial_olesen_2002",
+      "positive_pollination_rows": 82,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln48_environment_perturbation_bartomeus_2008",
+      "positive_pollination_rows": 577,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln49_spatial_perturbation_vazquez_2002",
+      "positive_pollination_rows": 332,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln51_spatial_primack_1983",
+      "positive_pollination_rows": 840,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln54_spatial_snow_b_k_snow_1988",
+      "positive_pollination_rows": 281,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln60_spatial_trojelsgaard_2015",
+      "positive_pollination_rows": 969,
+      "recovered_exact_label_records": 246
+    },
+    {
+      "study": "emln64_temporal_caradona_2020",
+      "positive_pollination_rows": 5150,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln65_temporal_chacoff_2020",
+      "positive_pollination_rows": 1653,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln69_temporal_fang_2012",
+      "positive_pollination_rows": 3140,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln6_environment_kohler_2011",
+      "positive_pollination_rows": 60,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln71_temporal_perturbation_kaiser_bunbury_2009",
+      "positive_pollination_rows": 1953,
+      "recovered_exact_label_records": 3
+    },
+    {
+      "study": "emln72_temporal_ponisio_2017",
+      "positive_pollination_rows": 3864,
+      "recovered_exact_label_records": 0
+    },
+    {
+      "study": "emln78_temporal_zackenberg_2013",
+      "positive_pollination_rows": 2804,
+      "recovered_exact_label_records": 0
+    }
+  ],
+  "ogasawara": {
+    "source_sha256": "4e0c4a293e2a522e67bc1f87f567249d45b42000b78eaef9d355e8658b1987a6",
+    "native_island_summaries": [
+      {
+        "island": "Chichijima",
+        "native_plants": 10,
+        "original_visits": 554,
+        "classified_visits": 541,
+        "source_morphotype_labels": 14,
+        "known_species_labels": 11
+      }
+    ],
+    "same_plant_pairs": 0,
+    "all_seasons": []
+  }
+}
