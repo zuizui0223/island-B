@@ -1,0 +1,14 @@
+{
+  "source": "https://download.geonames.org/export/dump/allCountries.zip",
+  "archive_sha256": "d3bc5c24d61dbff2acc8d40a54d7fec95967ebfc8a0f78d110cbcc3c9357dfac",
+  "archive_bytes": 422644129,
+  "counts": {
+    "raw_rows": 13485852,
+    "islands": 166983
+  },
+  "candidate_rows": 343805,
+  "ambiguous_nonisland_names": 32137,
+  "unique_exact_name_rows": 202834,
+  "complete_scan": true,
+  "license": "CC BY 4.0 GeoNames"
+}

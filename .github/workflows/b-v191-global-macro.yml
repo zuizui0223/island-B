@@ -1,0 +1,21 @@
+name: B v191 matched geographic-turnover macro replay
+on:
+  push:
+    branches: [analysis/b-global-source-resolution-v191]
+    paths:
+      - 'analysis/b_own_db_radiation_v191/verify.py'
+      - 'analysis/b_own_db_radiation_v191/results/**'
+      - '.github/workflows/b-v191-global-macro.yml'
+permissions:
+  contents: read
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy pandas
+      - run: python -m py_compile analysis/b_own_db_radiation_v191/*.py
+      - run: python analysis/b_own_db_radiation_v191/verify.py
