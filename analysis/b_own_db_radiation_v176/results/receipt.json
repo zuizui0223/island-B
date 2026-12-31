@@ -1,0 +1,928 @@
+{
+  "roster": {
+    "rows": 150531,
+    "native_species": 51881,
+    "islands": 425
+  },
+  "flower": {
+    "color": {
+      "strict_native_species": 3630,
+      "legacy_added_native_species": 533,
+      "expanded_native_species": 4163,
+      "legacy_strict_disagreement": 19
+    },
+    "symmetry": {
+      "strict_native_species": 1903,
+      "legacy_added_native_species": 18,
+      "expanded_native_species": 1921,
+      "legacy_strict_disagreement": 0
+    },
+    "form": {
+      "strict_native_species": 427,
+      "legacy_added_native_species": 226,
+      "expanded_native_species": 653,
+      "legacy_strict_disagreement": 7
+    },
+    "display": {
+      "strict_native_species": 1602,
+      "legacy_added_native_species": 205,
+      "expanded_native_species": 1807,
+      "legacy_strict_disagreement": 10
+    }
+  },
+  "assurance": {
+    "FS_species": 834,
+    "Rodger_species": 1101,
+    "rank_union_species": 1553,
+    "native_rank_species": 415
+  },
+  "global_native": {
+    "claims": 248134,
+    "plants": 4626,
+    "edges": 92428
+  },
+  "local_native": {
+    "claims": 17757,
+    "plants": 1443,
+    "islands": 111,
+    "edges": 11812
+  },
+  "network_source": {
+    "GloBI": {
+      "claims": 322409,
+      "edges": 114493,
+      "plants": 9117,
+      "partners": 9210,
+      "islands": null
+    },
+    "flower_local": {
+      "claims": 30863,
+      "edges": 13531,
+      "plants": 2318,
+      "partners": 2468,
+      "islands": 315
+    },
+    "eu_local": {
+      "claims": 8079,
+      "edges": 4478,
+      "plants": 468,
+      "partners": 803,
+      "islands": 13
+    },
+    "wol_local": {
+      "claims": 7037,
+      "edges": 5896,
+      "plants": 893,
+      "partners": 1504,
+      "islands": 18
+    },
+    "noori": {
+      "global": {
+        "claims": 53357,
+        "edges": 26402,
+        "plants": 4521,
+        "partners": 2107,
+        "islands": null
+      },
+      "local": {
+        "claims": 7493,
+        "edges": 3219,
+        "plants": 938,
+        "partners": 500,
+        "islands": 147
+      },
+      "audit": {
+        "source_rows": 483440,
+        "explicit_positive_species_level_rows": 85875
+      }
+    },
+    "fontaine": {
+      "global": {
+        "claims": 58433,
+        "edges": 49319,
+        "plants": 4489,
+        "partners": 7168,
+        "islands": null
+      },
+      "audit": {
+        "source_rows": 87385,
+        "source_networks": 435,
+        "source_aggregates": 185,
+        "identified_both": 61060,
+        "strict_species_rows": 58433
+      }
+    },
+    "v164_named": {
+      "counts": {
+        "claims": 321,
+        "edges": 261,
+        "plants": 55,
+        "partners": 57,
+        "islands": 5
+      },
+      "audit": {
+        "ogasawara_original_rows": 2745,
+        "ogasawara_positive_species_pairs_named_island": 318,
+        "lotus_positive_legitimate_species_pairs": 3,
+        "exact_named_island_claims": 321,
+        "named_islands_matched": [
+          "Anijima",
+          "Chichijima",
+          "Hahajima",
+          "Ototojima",
+          "Tenerife"
+        ]
+      }
+    },
+    "EMLN": {
+      "counts": {
+        "claims": 2115,
+        "edges": 1956,
+        "plants": 423,
+        "partners": 408,
+        "islands": 12
+      },
+      "audit": {
+        "emln16_multiplex_pocock_2012": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 577,
+          "verified_located_species_claims": 0
+        },
+        "emln17_multiplex_traveset_2020": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 375,
+          "verified_located_species_claims": 288
+        },
+        "emln21_spatial_arroyo_1982": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 638,
+          "verified_located_species_claims": 97
+        },
+        "emln25_spatial_carstensen_2014": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 1736,
+          "verified_located_species_claims": 0
+        },
+        "emln26_spatial_chacoff_2020": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 219,
+          "verified_located_species_claims": 0
+        },
+        "emln28_spatial_dicks_2002": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 231,
+          "verified_located_species_claims": 0
+        },
+        "emln29_spatial_dupont_olesen_2009": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 1096,
+          "verified_located_species_claims": 812
+        },
+        "emln2_environment_benadi_jae_2013": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 10504,
+          "verified_located_species_claims": 0
+        },
+        "emln30_spatial_elberling_1999": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 698,
+          "verified_located_species_claims": 0
+        },
+        "emln35_spatial_ingversen_2006": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 259,
+          "verified_located_species_claims": 61
+        },
+        "emln38_spatial_kyoto": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 6902,
+          "verified_located_species_claims": 1667
+        },
+        "emln40_spatial_medan_2002": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 208,
+          "verified_located_species_claims": 24
+        },
+        "emln43_spatial_montero_2005": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 151,
+          "verified_located_species_claims": 65
+        },
+        "emln44_spatial_olesen_2003": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 251,
+          "verified_located_species_claims": 0
+        },
+        "emln45_spatial_olesen_2002": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 82,
+          "verified_located_species_claims": 0
+        },
+        "emln48_environment_perturbation_bartomeus_2008": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 577,
+          "verified_located_species_claims": 0
+        },
+        "emln49_spatial_perturbation_vazquez_2002": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 332,
+          "verified_located_species_claims": 0
+        },
+        "emln51_spatial_primack_1983": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 840,
+          "verified_located_species_claims": 0
+        },
+        "emln54_spatial_snow_b_k_snow_1988": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 281,
+          "verified_located_species_claims": 0
+        },
+        "emln60_spatial_trojelsgaard_2015": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 969,
+          "verified_located_species_claims": 106
+        },
+        "emln64_temporal_caradona_2020": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 5150,
+          "verified_located_species_claims": 0
+        },
+        "emln65_temporal_chacoff_2020": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 1653,
+          "verified_located_species_claims": 0
+        },
+        "emln69_temporal_fang_2012": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 3140,
+          "verified_located_species_claims": 0
+        },
+        "emln6_environment_kohler_2011": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 60,
+          "verified_located_species_claims": 0
+        },
+        "emln71_temporal_perturbation_kaiser_bunbury_2009": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 1953,
+          "verified_located_species_claims": 1
+        },
+        "emln72_temporal_ponisio_2017": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 3864,
+          "verified_located_species_claims": 0
+        },
+        "emln78_temporal_zackenberg_2013": {
+          "status": "parsed",
+          "source_positive_pollination_rows": 2804,
+          "verified_located_species_claims": 0
+        }
+      }
+    },
+    "v165": {
+      "counts": {
+        "claims": 2053,
+        "edges": 1914,
+        "plants": 334,
+        "partners": 588,
+        "islands": 19
+      },
+      "audit": {
+        "life4": {
+          "original_rows": 2203,
+          "species_point_claims": 645,
+          "island_claims": 184
+        },
+        "canterbury": {
+          "original_rows": 2090,
+          "positive_rows": 2077,
+          "named_location_strict_species_pairs": 226,
+          "island_claims": 226,
+          "named_islands": [
+            "North Island",
+            "South Island"
+          ],
+          "historical_flower_associations_not_effective_pollination": true
+        },
+        "fontaine": {
+          "source_rows": 87385,
+          "source_networks": 435,
+          "source_aggregates": 185,
+          "identified_both": 61060,
+          "strict_species_rows": 58433,
+          "explicit_named_aggregate_ids": {
+            "4": "Tenerife",
+            "30": "Chiloe",
+            "119": "Miyake",
+            "181": "Miyake",
+            "182": "Miyake",
+            "118": "Honshu"
+          },
+          "island_claims": 1643
+        }
+      }
+    },
+    "pollimetry": {
+      "mass": 429,
+      "itd": 429,
+      "body_length": 197,
+      "tongue": 110
+    },
+    "global_union": {
+      "claims": 443882,
+      "edges": 176450,
+      "plants": 13034,
+      "partners": 14928,
+      "islands": null
+    },
+    "local_union": {
+      "claims": 48419,
+      "edges": 25473,
+      "plants": 3469,
+      "partners": 4367,
+      "islands": 333
+    }
+  },
+  "panels": {
+    "range250": {
+      "total": 2388,
+      "disjoint": 188,
+      "axes": {
+        "flower_primary_color": {
+          "rows": 351,
+          "unique_pairs": 143,
+          "disjoint": 22,
+          "regions": 41
+        },
+        "FD_projected": {
+          "rows": 2388,
+          "unique_pairs": 1342,
+          "disjoint": 188,
+          "regions": 68
+        },
+        "FD_projected_bee": {
+          "rows": 2276,
+          "unique_pairs": 1247,
+          "disjoint": 168,
+          "regions": 59
+        },
+        "global_identity": {
+          "rows": 395,
+          "unique_pairs": 156,
+          "disjoint": 26,
+          "regions": 49
+        },
+        "global_guild": {
+          "rows": 393,
+          "unique_pairs": 154,
+          "disjoint": 26,
+          "regions": 49
+        },
+        "global_guild_set": {
+          "rows": 393,
+          "unique_pairs": 154,
+          "disjoint": 26,
+          "regions": 49
+        },
+        "flower_color": {
+          "rows": 376,
+          "unique_pairs": 155,
+          "disjoint": 26,
+          "regions": 44
+        },
+        "flower_color_strict": {
+          "rows": 351,
+          "unique_pairs": 143,
+          "disjoint": 22,
+          "regions": 41
+        },
+        "global_strict_identity": {
+          "rows": 369,
+          "unique_pairs": 139,
+          "disjoint": 26,
+          "regions": 47
+        },
+        "global_strict_guild": {
+          "rows": 367,
+          "unique_pairs": 137,
+          "disjoint": 26,
+          "regions": 47
+        },
+        "global_strict_guild_set": {
+          "rows": 367,
+          "unique_pairs": 137,
+          "disjoint": 26,
+          "regions": 47
+        },
+        "flower_symmetry_strict": {
+          "rows": 248,
+          "unique_pairs": 78,
+          "disjoint": 14,
+          "regions": 25
+        },
+        "flower_symmetry": {
+          "rows": 248,
+          "unique_pairs": 78,
+          "disjoint": 14,
+          "regions": 25
+        },
+        "flower_color_symmetry": {
+          "rows": 194,
+          "unique_pairs": 66,
+          "disjoint": 12,
+          "regions": 23
+        },
+        "flower_form": {
+          "rows": 71,
+          "unique_pairs": 32,
+          "disjoint": 3,
+          "regions": 22
+        },
+        "FD_local": {
+          "rows": 1595,
+          "unique_pairs": 1008,
+          "disjoint": 99,
+          "regions": 23
+        },
+        "flower_display": {
+          "rows": 272,
+          "unique_pairs": 98,
+          "disjoint": 17,
+          "regions": 32
+        },
+        "flower_display_strict": {
+          "rows": 256,
+          "unique_pairs": 91,
+          "disjoint": 14,
+          "regions": 26
+        },
+        "global_bee_trait": {
+          "rows": 185,
+          "unique_pairs": 69,
+          "disjoint": 10,
+          "regions": 23
+        },
+        "global_strict_bee_trait": {
+          "rows": 181,
+          "unique_pairs": 65,
+          "disjoint": 10,
+          "regions": 23
+        },
+        "FD_local_bee": {
+          "rows": 925,
+          "unique_pairs": 633,
+          "disjoint": 65,
+          "regions": 12
+        },
+        "flower_form_strict": {
+          "rows": 69,
+          "unique_pairs": 30,
+          "disjoint": 3,
+          "regions": 20
+        },
+        "flower_color_form": {
+          "rows": 56,
+          "unique_pairs": 27,
+          "disjoint": 2,
+          "regions": 19
+        },
+        "pollination_identity": {
+          "rows": 69,
+          "unique_pairs": 18,
+          "disjoint": 2,
+          "regions": 20
+        },
+        "pollination_guild": {
+          "rows": 67,
+          "unique_pairs": 17,
+          "disjoint": 2,
+          "regions": 18
+        },
+        "pollination_guild_set": {
+          "rows": 67,
+          "unique_pairs": 17,
+          "disjoint": 2,
+          "regions": 18
+        },
+        "pollination_bee_trait": {
+          "rows": 30,
+          "unique_pairs": 10,
+          "disjoint": 1,
+          "regions": 13
+        },
+        "local_identity": {
+          "rows": 10,
+          "unique_pairs": 10,
+          "disjoint": 0,
+          "regions": 3
+        },
+        "local_guild": {
+          "rows": 10,
+          "unique_pairs": 10,
+          "disjoint": 0,
+          "regions": 3
+        },
+        "local_guild_set": {
+          "rows": 10,
+          "unique_pairs": 10,
+          "disjoint": 0,
+          "regions": 3
+        },
+        "local_bee_trait": {
+          "rows": 4,
+          "unique_pairs": 4,
+          "disjoint": 0,
+          "regions": 2
+        },
+        "flower_color_nhm": {
+          "rows": 272,
+          "disjoint": 21,
+          "regions": 47,
+          "unique_pairs": 130
+        },
+        "flower_color_augmented": {
+          "rows": 645,
+          "disjoint": 47,
+          "regions": 57,
+          "unique_pairs": 292
+        },
+        "flower_form_nhm": {
+          "rows": 15,
+          "disjoint": 2,
+          "regions": 11,
+          "unique_pairs": 7
+        },
+        "flower_form_augmented": {
+          "rows": 87,
+          "disjoint": 5,
+          "regions": 29,
+          "unique_pairs": 40
+        },
+        "flower_symmetry_nhm": {
+          "rows": 2,
+          "disjoint": 0,
+          "regions": 2,
+          "unique_pairs": 2
+        },
+        "flower_symmetry_augmented": {
+          "rows": 252,
+          "disjoint": 14,
+          "regions": 25,
+          "unique_pairs": 81
+        },
+        "flower_orientation_nhm": {
+          "rows": 14,
+          "disjoint": 2,
+          "regions": 9,
+          "unique_pairs": 9
+        },
+        "flower_orientation_augmented": {
+          "rows": 14,
+          "disjoint": 2,
+          "regions": 9,
+          "unique_pairs": 9
+        },
+        "flower_corolla_length_nhm": {
+          "rows": 138,
+          "disjoint": 9,
+          "regions": 39,
+          "unique_pairs": 68
+        },
+        "flower_petal_width_nhm": {
+          "rows": 101,
+          "disjoint": 6,
+          "regions": 34,
+          "unique_pairs": 42
+        }
+      }
+    },
+    "range500": {
+      "total": 3036,
+      "disjoint": 255,
+      "axes": {
+        "flower_primary_color": {
+          "rows": 388,
+          "unique_pairs": 180,
+          "disjoint": 27,
+          "regions": 35
+        },
+        "FD_projected": {
+          "rows": 3036,
+          "unique_pairs": 1789,
+          "disjoint": 255,
+          "regions": 54
+        },
+        "FD_projected_bee": {
+          "rows": 2894,
+          "unique_pairs": 1660,
+          "disjoint": 223,
+          "regions": 47
+        },
+        "global_identity": {
+          "rows": 415,
+          "unique_pairs": 188,
+          "disjoint": 26,
+          "regions": 40
+        },
+        "global_guild": {
+          "rows": 412,
+          "unique_pairs": 186,
+          "disjoint": 26,
+          "regions": 40
+        },
+        "global_guild_set": {
+          "rows": 412,
+          "unique_pairs": 186,
+          "disjoint": 26,
+          "regions": 40
+        },
+        "flower_color": {
+          "rows": 418,
+          "unique_pairs": 199,
+          "disjoint": 32,
+          "regions": 36
+        },
+        "flower_color_strict": {
+          "rows": 388,
+          "unique_pairs": 180,
+          "disjoint": 27,
+          "regions": 35
+        },
+        "global_strict_identity": {
+          "rows": 382,
+          "unique_pairs": 164,
+          "disjoint": 24,
+          "regions": 38
+        },
+        "global_strict_guild": {
+          "rows": 379,
+          "unique_pairs": 162,
+          "disjoint": 24,
+          "regions": 38
+        },
+        "global_strict_guild_set": {
+          "rows": 379,
+          "unique_pairs": 162,
+          "disjoint": 24,
+          "regions": 38
+        },
+        "flower_symmetry_strict": {
+          "rows": 252,
+          "unique_pairs": 94,
+          "disjoint": 11,
+          "regions": 20
+        },
+        "flower_symmetry": {
+          "rows": 252,
+          "unique_pairs": 94,
+          "disjoint": 11,
+          "regions": 20
+        },
+        "flower_color_symmetry": {
+          "rows": 200,
+          "unique_pairs": 79,
+          "disjoint": 9,
+          "regions": 18
+        },
+        "flower_form": {
+          "rows": 80,
+          "unique_pairs": 37,
+          "disjoint": 0,
+          "regions": 18
+        },
+        "FD_local": {
+          "rows": 2353,
+          "unique_pairs": 1473,
+          "disjoint": 162,
+          "regions": 23
+        },
+        "flower_display": {
+          "rows": 302,
+          "unique_pairs": 122,
+          "disjoint": 17,
+          "regions": 25
+        },
+        "flower_display_strict": {
+          "rows": 283,
+          "unique_pairs": 113,
+          "disjoint": 13,
+          "regions": 20
+        },
+        "global_bee_trait": {
+          "rows": 183,
+          "unique_pairs": 85,
+          "disjoint": 10,
+          "regions": 18
+        },
+        "global_strict_bee_trait": {
+          "rows": 176,
+          "unique_pairs": 78,
+          "disjoint": 9,
+          "regions": 18
+        },
+        "FD_local_bee": {
+          "rows": 1462,
+          "unique_pairs": 993,
+          "disjoint": 101,
+          "regions": 10
+        },
+        "flower_form_strict": {
+          "rows": 78,
+          "unique_pairs": 35,
+          "disjoint": 0,
+          "regions": 16
+        },
+        "flower_color_form": {
+          "rows": 66,
+          "unique_pairs": 31,
+          "disjoint": 0,
+          "regions": 16
+        },
+        "pollination_identity": {
+          "rows": 68,
+          "unique_pairs": 27,
+          "disjoint": 2,
+          "regions": 17
+        },
+        "pollination_guild": {
+          "rows": 66,
+          "unique_pairs": 26,
+          "disjoint": 1,
+          "regions": 15
+        },
+        "pollination_guild_set": {
+          "rows": 66,
+          "unique_pairs": 26,
+          "disjoint": 1,
+          "regions": 15
+        },
+        "pollination_bee_trait": {
+          "rows": 32,
+          "unique_pairs": 14,
+          "disjoint": 1,
+          "regions": 11
+        },
+        "local_identity": {
+          "rows": 13,
+          "unique_pairs": 13,
+          "disjoint": 0,
+          "regions": 4
+        },
+        "local_guild": {
+          "rows": 13,
+          "unique_pairs": 13,
+          "disjoint": 0,
+          "regions": 4
+        },
+        "local_guild_set": {
+          "rows": 13,
+          "unique_pairs": 13,
+          "disjoint": 0,
+          "regions": 4
+        },
+        "local_bee_trait": {
+          "rows": 4,
+          "unique_pairs": 4,
+          "disjoint": 0,
+          "regions": 2
+        },
+        "flower_color_nhm": {
+          "rows": 342,
+          "disjoint": 22,
+          "regions": 42,
+          "unique_pairs": 151
+        },
+        "flower_color_augmented": {
+          "rows": 759,
+          "disjoint": 55,
+          "regions": 48,
+          "unique_pairs": 359
+        },
+        "flower_form_nhm": {
+          "rows": 18,
+          "disjoint": 2,
+          "regions": 12,
+          "unique_pairs": 7
+        },
+        "flower_form_augmented": {
+          "rows": 99,
+          "disjoint": 2,
+          "regions": 24,
+          "unique_pairs": 45
+        },
+        "flower_symmetry_nhm": {
+          "rows": 3,
+          "disjoint": 0,
+          "regions": 3,
+          "unique_pairs": 2
+        },
+        "flower_symmetry_augmented": {
+          "rows": 258,
+          "disjoint": 11,
+          "regions": 20,
+          "unique_pairs": 97
+        },
+        "flower_orientation_nhm": {
+          "rows": 21,
+          "disjoint": 2,
+          "regions": 12,
+          "unique_pairs": 10
+        },
+        "flower_orientation_augmented": {
+          "rows": 21,
+          "disjoint": 2,
+          "regions": 12,
+          "unique_pairs": 10
+        },
+        "flower_corolla_length_nhm": {
+          "rows": 166,
+          "disjoint": 7,
+          "regions": 33,
+          "unique_pairs": 80
+        },
+        "flower_petal_width_nhm": {
+          "rows": 129,
+          "disjoint": 9,
+          "regions": 31,
+          "unique_pairs": 52
+        }
+      }
+    }
+  },
+  "NHM": {
+    "source_commit": "4843c22bb2fc91018d9828dcddebf067c83b1097",
+    "source_acquisition_run": 52885600744,
+    "source_records": {
+      "bhl.csv": {
+        "rows": 106433,
+        "exact_native_rows": 40537
+      },
+      "ecoflora.csv": {
+        "rows": 1989,
+        "exact_native_rows": 1666
+      },
+      "efloras.flora_of_china.csv": {
+        "rows": 23622,
+        "exact_native_rows": 6290
+      },
+      "efloras.flora_of_north_america.csv": {
+        "rows": 9482,
+        "exact_native_rows": 2427
+      },
+      "efloras.flora_of_pakistan.csv": {
+        "rows": 3537,
+        "exact_native_rows": 1398
+      }
+    },
+    "trait_audit": {
+      "color": {
+        "native_NHM_species": 6293,
+        "prior_species": 4163,
+        "novel_native_species": 5064,
+        "shared_species": 1229,
+        "shared_disjoint_category_sets": 130
+      },
+      "form": {
+        "native_NHM_species": 235,
+        "prior_species": 653,
+        "novel_native_species": 222,
+        "shared_species": 13,
+        "shared_disjoint_category_sets": 5
+      },
+      "symmetry": {
+        "native_NHM_species": 77,
+        "prior_species": 1921,
+        "novel_native_species": 49,
+        "shared_species": 28,
+        "shared_disjoint_category_sets": 2
+      },
+      "orientation": {
+        "native_NHM_species": 484,
+        "prior_species": 0,
+        "novel_native_species": 484,
+        "shared_species": 0,
+        "shared_disjoint_category_sets": 0
+      },
+      "corolla_length": {
+        "native_NHM_species": 2480,
+        "original_source_disagreement_over_4fold_excluded": 10
+      },
+      "petal_width": {
+        "native_NHM_species": 1468,
+        "original_source_disagreement_over_4fold_excluded": 6
+      }
+    },
+    "scope": "NHM text-extracted flora description; exact source taxon matches plus nonmissing WFO ID, not verified experimental measurement; original direct data take precedence in augmented sensitivity; uncertain/unknown tokens excluded."
+  },
+  "models": {
+    "fitted": 201,
+    "attempted": 488
+  },
+  "supplement": {
+    "island_fd_rows": 3347,
+    "min1_local_guild_rows": 47,
+    "fitted": 70,
+    "exploratory": true
+  }
+}

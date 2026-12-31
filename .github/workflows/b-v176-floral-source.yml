@@ -1,0 +1,36 @@
+name: B v176 independent public floral-trait source
+on:
+  push:
+    branches: ['analysis/b-floral-pollination-coupling-v176']
+    paths: ['.github/workflows/b-v176-floral-source.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Acquire pinned original public OCR trait repository subset
+        run: |
+          set -euo pipefail
+          mkdir -p floral-original
+          git init nhm
+          git -C nhm remote add origin https://github.com/NaturalHistoryMuseum/plant-traits.git
+          git -C nhm config core.sparseCheckout true
+          printf '/output/raw/ocr-traits/\n/README.md\n/LICENSE*\n' > nhm/.git/info/sparse-checkout
+          git -C nhm fetch --depth=1 --filter=blob:none origin 4843c22bb2fc91018d9828dcddebf067c83b1097
+          git -C nhm checkout --detach FETCH_HEAD
+          test "$(git -C nhm rev-parse HEAD)" = 4843c22bb2fc91018d9828dcddebf067c83b1097
+          cp -r nhm/output/raw/ocr-traits floral-original/
+          cp nhm/README.md floral-original/
+          find floral-original -type f -print0 | sort -z | xargs -0 sha256sum > floral-original/sha256.txt
+          echo 4843c22bb2fc91018d9828dcddebf067c83b1097 > floral-original/source_commit.txt
+          du -sh floral-original
+          find floral-original -type f | head -40
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v176-nhm-ocr-floral-original
+          path: floral-original/
+          retention-days: 7
