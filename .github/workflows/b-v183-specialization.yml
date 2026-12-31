@@ -1,0 +1,24 @@
+name: B v183 independent observed network specialization metadata
+on:
+  push:
+    branches: ['analysis/b-independent-network-v183']
+    paths: ['analysis/b_own_db_radiation_v183/acquire_specialization.py','.github/workflows/b-v183-specialization.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas pyreadr openpyxl
+      - run: python -u analysis/b_own_db_radiation_v183/acquire_specialization.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v183-observed-specialization-metadata
+          path: specialization/
+          retention-days: 14

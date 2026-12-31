@@ -1,0 +1,20 @@
+name: B v183 public independent network acquisition
+on:
+  push:
+    branches: ['analysis/b-independent-network-v183']
+    paths: ['analysis/b_own_db_radiation_v183/acquire.py','.github/workflows/b-v183-public-networks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u analysis/b_own_db_radiation_v183/acquire.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v183-public-network-source
+          path: acquired/
+          retention-days: 14

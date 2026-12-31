@@ -1,0 +1,20 @@
+name: B v183 exact-island Mangal recovery
+on:
+  push:
+    branches: ['analysis/b-independent-network-v183']
+    paths: ['analysis/b_own_db_radiation_v183/retry_mangal.py','.github/workflows/b-v183-mangal-retry.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -u analysis/b_own_db_radiation_v183/retry_mangal.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v183-mangal-recovered-public
+          path: retry/
+          retention-days: 14

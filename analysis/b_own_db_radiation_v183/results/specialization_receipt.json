@@ -1,0 +1,75 @@
+{
+  "source_archive": {
+    "doi": "10.5281/zenodo.19118146",
+    "file": "pollination_latitudinal_specialisation_gradient-review_version(1).zip",
+    "size": 109278293,
+    "sha256": "a9aca24e81d85e4f56a060d0bfa7a31a086bc4d27b77e57e5cb60b1ef0d01b0e",
+    "md5": "0d6f1d9f6583ea50a23dea9c170681df"
+  },
+  "complete_quantitative_networks": 752,
+  "valid_group_reconciled": 616,
+  "coverage_qualified_global": 444,
+  "island_networks": 36,
+  "islands": 15,
+  "studies": 16,
+  "full_networks": 33,
+  "full_islands": 13,
+  "full_studies": 14,
+  "group_count_classes": [
+    "bees",
+    "beetles",
+    "birds",
+    "butterflies",
+    "flies",
+    "hoverflies",
+    "moths",
+    "wasps/sawflies"
+  ],
+  "source_location_conflicts_excluded": 1,
+  "raw_edges_available": false,
+  "scope": "published aggregate network metrics; focal genus cannot be excluded",
+  "support": {
+    "full/250": {
+      "pair_rows": 343,
+      "regions": 7,
+      "blocks": 4,
+      "unique_pairs": 218,
+      "source_regions": 10,
+      "focal_color_rows": 125,
+      "multi_island_rows": 52
+    },
+    "full/500": {
+      "pair_rows": 772,
+      "regions": 7,
+      "blocks": 6,
+      "unique_pairs": 662,
+      "source_regions": 8,
+      "focal_color_rows": 188,
+      "multi_island_rows": 208
+    },
+    "all_quantitative/250": {
+      "pair_rows": 343,
+      "regions": 7,
+      "blocks": 4,
+      "unique_pairs": 218,
+      "source_regions": 12,
+      "focal_color_rows": 125,
+      "multi_island_rows": 52
+    },
+    "all_quantitative/500": {
+      "pair_rows": 842,
+      "regions": 8,
+      "blocks": 7,
+      "unique_pairs": 732,
+      "source_regions": 10,
+      "focal_color_rows": 196,
+      "multi_island_rows": 208
+    }
+  },
+  "models": {
+    "attempted": 40,
+    "fitted": 0
+  },
+  "decompositions": [],
+  "holm_families": {}
+}
