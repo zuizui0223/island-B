@@ -1,0 +1,25 @@
+name: B v192 published island network acquisition
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths:
+      - 'analysis/b_own_db_radiation_v192/published_sources.py'
+      - '.github/workflows/b-v192-published-acquisition.yml'
+permissions:
+  contents: read
+jobs:
+  published:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - run: python analysis/b_own_db_radiation_v192/published_sources.py --out network-source
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b-v192-published-island-networks
+          path: network-source/
+          retention-days: 14
