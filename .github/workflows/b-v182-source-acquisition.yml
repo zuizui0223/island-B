@@ -28,9 +28,11 @@ jobs:
               try:
                   d=json.loads(get('https://api.figshare.com/v2/articles/'+str(fid)))
                   receipt[label+'_metadata']={'title':d['title'],'doi':d['doi'],'version':d['version'],'license':d.get('license')}
+                  receipt[label+'_files']=[{k:f[k] for k in f if k in ['id','name','size','downloadUrl','download_url']} for f in d['files']]
                   for f in d['files']:
                       if f.get('size',0)<25000000 and re.search(r'\.(csv|tsv|txt|xlsx|zip|RData|rds|R|md)$',f['name'],re.I):
-                          put(label+'_'+pathlib.Path(f['name']).name,f['downloadUrl'],get(f['downloadUrl']))
+                          url=f.get('downloadUrl') or f.get('download_url') or ('https://ndownloader.figshare.com/files/'+str(f['id']))
+                          put(label+'_'+pathlib.Path(f['name']).name,url,get(url))
               except Exception as e:receipt[label+'_error']=str(e)
           # Separate published island-colonization catalogue; source overlap will be measured.
           try:
