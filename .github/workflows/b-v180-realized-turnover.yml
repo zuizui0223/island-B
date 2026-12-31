@@ -1,0 +1,20 @@
+name: B v180 realized guild turnover
+on:
+  push:
+    branches: ['analysis/b-realized-turnover-v180']
+    paths:
+      - 'analysis/b_own_db_radiation_v180/**'
+      - '.github/workflows/b-v180-realized-turnover.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  aggregate-replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy
+      - run: python analysis/b_own_db_radiation_v180/verify.py
