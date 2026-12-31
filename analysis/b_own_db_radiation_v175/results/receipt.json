@@ -1,0 +1,1032 @@
+{
+  "source_rows": {
+    "climate500": 34176,
+    "climate1000": 37709,
+    "climate_union": 37709,
+    "elevation_union": 37709
+  },
+  "axes": [
+    "climate500",
+    "climate1000",
+    "climate_union",
+    "elevation_union",
+    "height_max",
+    "seed_mass_mean",
+    "SLA_mean",
+    "structural_all",
+    "partner_portfolio1",
+    "partner_portfolio2",
+    "woodiness",
+    "growth_form",
+    "dispersal",
+    "floral_symmetry",
+    "floral_form",
+    "flower_primary_color",
+    "pollen_vector_mode",
+    "sex_system"
+  ],
+  "source_trait_audit": {
+    "autonomous_selfing_capacity": {
+      "source_rows": 428,
+      "species_with_any": 428,
+      "unambiguous_species": 428,
+      "source_databases": 1
+    },
+    "floral_form": {
+      "source_rows": 639,
+      "species_with_any": 639,
+      "unambiguous_species": 639,
+      "source_databases": 1
+    },
+    "floral_symmetry": {
+      "source_rows": 3280,
+      "species_with_any": 3017,
+      "unambiguous_species": 3006,
+      "source_databases": 2
+    },
+    "flower_primary_color": {
+      "source_rows": 11165,
+      "species_with_any": 6916,
+      "unambiguous_species": 6177,
+      "source_databases": 5
+    },
+    "mating_system": {
+      "source_rows": 1821,
+      "species_with_any": 1821,
+      "unambiguous_species": 1821,
+      "source_databases": 1
+    },
+    "pollen_vector_mode": {
+      "source_rows": 15240,
+      "species_with_any": 8563,
+      "unambiguous_species": 8323,
+      "source_databases": 3
+    },
+    "pollination_functional_guild": {
+      "source_rows": 14442,
+      "species_with_any": 8646,
+      "unambiguous_species": 8264,
+      "source_databases": 2
+    },
+    "self_incompatibility": {
+      "source_rows": 5324,
+      "species_with_any": 4314,
+      "unambiguous_species": 4064,
+      "source_databases": 4
+    },
+    "sex_system": {
+      "source_rows": 13081,
+      "species_with_any": 9929,
+      "unambiguous_species": 9690,
+      "source_databases": 3
+    }
+  },
+  "panels": {
+    "range250": {
+      "total": 2388,
+      "disjoint": 188,
+      "regions": 68,
+      "unique_pairs": 1342,
+      "axes": {
+        "climate500": {
+          "rows": 445,
+          "disjoint": 16,
+          "regions": 38,
+          "unique_pairs": 328
+        },
+        "climate1000": {
+          "rows": 534,
+          "disjoint": 18,
+          "regions": 39,
+          "unique_pairs": 395
+        },
+        "climate_union": {
+          "rows": 534,
+          "disjoint": 18,
+          "regions": 39,
+          "unique_pairs": 395
+        },
+        "elevation_union": {
+          "rows": 534,
+          "disjoint": 18,
+          "regions": 39,
+          "unique_pairs": 395
+        },
+        "height_max": {
+          "rows": 842,
+          "disjoint": 72,
+          "regions": 53,
+          "unique_pairs": 354
+        },
+        "seed_mass_mean": {
+          "rows": 724,
+          "disjoint": 48,
+          "regions": 51,
+          "unique_pairs": 267
+        },
+        "SLA_mean": {
+          "rows": 186,
+          "disjoint": 10,
+          "regions": 20,
+          "unique_pairs": 79
+        },
+        "structural_all": {
+          "rows": 158,
+          "disjoint": 8,
+          "regions": 20,
+          "unique_pairs": 68
+        },
+        "partner_portfolio1": {
+          "rows": 332,
+          "disjoint": 23,
+          "regions": 45,
+          "unique_pairs": 121
+        },
+        "partner_portfolio2": {
+          "rows": 229,
+          "disjoint": 18,
+          "regions": 34,
+          "unique_pairs": 76
+        },
+        "woodiness": {
+          "rows": 1135,
+          "disjoint": 83,
+          "regions": 58,
+          "unique_pairs": 485
+        },
+        "growth_form": {
+          "rows": 236,
+          "disjoint": 23,
+          "regions": 49,
+          "unique_pairs": 159
+        },
+        "dispersal": {
+          "rows": 93,
+          "disjoint": 7,
+          "regions": 33,
+          "unique_pairs": 26
+        },
+        "floral_symmetry": {
+          "rows": 248,
+          "disjoint": 14,
+          "regions": 25,
+          "unique_pairs": 78
+        },
+        "floral_form": {
+          "rows": 69,
+          "disjoint": 3,
+          "regions": 20,
+          "unique_pairs": 30
+        },
+        "flower_primary_color": {
+          "rows": 351,
+          "disjoint": 22,
+          "regions": 41,
+          "unique_pairs": 143
+        },
+        "pollen_vector_mode": {
+          "rows": 435,
+          "disjoint": 23,
+          "regions": 43,
+          "unique_pairs": 167
+        },
+        "sex_system": {
+          "rows": 332,
+          "disjoint": 22,
+          "regions": 45,
+          "unique_pairs": 129
+        },
+        "availability_actual": {
+          "rows": 534,
+          "disjoint": 18,
+          "regions": 39,
+          "unique_pairs": 395
+        },
+        "availability_island_mean": {
+          "rows": 534,
+          "disjoint": 18,
+          "regions": 39,
+          "unique_pairs": 395
+        },
+        "availability_residual": {
+          "rows": 534,
+          "disjoint": 18,
+          "regions": 39,
+          "unique_pairs": 395
+        }
+      },
+      "FS_rows": 2119,
+      "FD_rows": 2387,
+      "FD_disjoint": 188,
+      "age_support": {
+        "climate500": {
+          "0\u20132": {
+            "rows": 176,
+            "disjoint": 10
+          },
+          "2\u20135": {
+            "rows": 115,
+            "disjoint": 5
+          },
+          "5\u201310": {
+            "rows": 88,
+            "disjoint": 1
+          },
+          "10+": {
+            "rows": 66,
+            "disjoint": 0
+          }
+        },
+        "climate_union": {
+          "0\u20132": {
+            "rows": 215,
+            "disjoint": 12
+          },
+          "2\u20135": {
+            "rows": 135,
+            "disjoint": 5
+          },
+          "5\u201310": {
+            "rows": 108,
+            "disjoint": 1
+          },
+          "10+": {
+            "rows": 76,
+            "disjoint": 0
+          }
+        },
+        "elevation_union": {
+          "0\u20132": {
+            "rows": 215,
+            "disjoint": 12
+          },
+          "2\u20135": {
+            "rows": 135,
+            "disjoint": 5
+          },
+          "5\u201310": {
+            "rows": 108,
+            "disjoint": 1
+          },
+          "10+": {
+            "rows": 76,
+            "disjoint": 0
+          }
+        },
+        "height_max": {
+          "0\u20132": {
+            "rows": 304,
+            "disjoint": 32
+          },
+          "2\u20135": {
+            "rows": 260,
+            "disjoint": 21
+          },
+          "5\u201310": {
+            "rows": 147,
+            "disjoint": 11
+          },
+          "10+": {
+            "rows": 131,
+            "disjoint": 8
+          }
+        },
+        "seed_mass_mean": {
+          "0\u20132": {
+            "rows": 259,
+            "disjoint": 14
+          },
+          "2\u20135": {
+            "rows": 252,
+            "disjoint": 16
+          },
+          "5\u201310": {
+            "rows": 101,
+            "disjoint": 11
+          },
+          "10+": {
+            "rows": 112,
+            "disjoint": 7
+          }
+        },
+        "SLA_mean": {
+          "0\u20132": {
+            "rows": 76,
+            "disjoint": 3
+          },
+          "2\u20135": {
+            "rows": 60,
+            "disjoint": 4
+          },
+          "5\u201310": {
+            "rows": 33,
+            "disjoint": 1
+          },
+          "10+": {
+            "rows": 17,
+            "disjoint": 2
+          }
+        }
+      }
+    },
+    "range500": {
+      "total": 3036,
+      "disjoint": 255,
+      "regions": 54,
+      "unique_pairs": 1789,
+      "axes": {
+        "climate500": {
+          "rows": 679,
+          "disjoint": 25,
+          "regions": 32,
+          "unique_pairs": 506
+        },
+        "climate1000": {
+          "rows": 807,
+          "disjoint": 29,
+          "regions": 33,
+          "unique_pairs": 571
+        },
+        "climate_union": {
+          "rows": 807,
+          "disjoint": 29,
+          "regions": 33,
+          "unique_pairs": 571
+        },
+        "elevation_union": {
+          "rows": 807,
+          "disjoint": 29,
+          "regions": 33,
+          "unique_pairs": 571
+        },
+        "height_max": {
+          "rows": 985,
+          "disjoint": 77,
+          "regions": 45,
+          "unique_pairs": 465
+        },
+        "seed_mass_mean": {
+          "rows": 753,
+          "disjoint": 39,
+          "regions": 43,
+          "unique_pairs": 317
+        },
+        "SLA_mean": {
+          "rows": 213,
+          "disjoint": 9,
+          "regions": 17,
+          "unique_pairs": 89
+        },
+        "structural_all": {
+          "rows": 188,
+          "disjoint": 8,
+          "regions": 17,
+          "unique_pairs": 76
+        },
+        "partner_portfolio1": {
+          "rows": 348,
+          "disjoint": 22,
+          "regions": 38,
+          "unique_pairs": 142
+        },
+        "partner_portfolio2": {
+          "rows": 227,
+          "disjoint": 17,
+          "regions": 29,
+          "unique_pairs": 92
+        },
+        "woodiness": {
+          "rows": 1326,
+          "disjoint": 83,
+          "regions": 49,
+          "unique_pairs": 626
+        },
+        "growth_form": {
+          "rows": 336,
+          "disjoint": 32,
+          "regions": 42,
+          "unique_pairs": 217
+        },
+        "dispersal": {
+          "rows": 105,
+          "disjoint": 5,
+          "regions": 26,
+          "unique_pairs": 54
+        },
+        "floral_symmetry": {
+          "rows": 252,
+          "disjoint": 11,
+          "regions": 20,
+          "unique_pairs": 94
+        },
+        "floral_form": {
+          "rows": 78,
+          "disjoint": 0,
+          "regions": 16,
+          "unique_pairs": 35
+        },
+        "flower_primary_color": {
+          "rows": 388,
+          "disjoint": 27,
+          "regions": 35,
+          "unique_pairs": 180
+        },
+        "pollen_vector_mode": {
+          "rows": 492,
+          "disjoint": 23,
+          "regions": 35,
+          "unique_pairs": 227
+        },
+        "sex_system": {
+          "rows": 339,
+          "disjoint": 24,
+          "regions": 38,
+          "unique_pairs": 166
+        },
+        "availability_actual": {
+          "rows": 807,
+          "disjoint": 29,
+          "regions": 33,
+          "unique_pairs": 571
+        },
+        "availability_island_mean": {
+          "rows": 807,
+          "disjoint": 29,
+          "regions": 33,
+          "unique_pairs": 571
+        },
+        "availability_residual": {
+          "rows": 807,
+          "disjoint": 29,
+          "regions": 33,
+          "unique_pairs": 571
+        }
+      },
+      "FS_rows": 2746,
+      "FD_rows": 3036,
+      "FD_disjoint": 255,
+      "age_support": {
+        "climate500": {
+          "0\u20132": {
+            "rows": 265,
+            "disjoint": 15
+          },
+          "2\u20135": {
+            "rows": 183,
+            "disjoint": 5
+          },
+          "5\u201310": {
+            "rows": 134,
+            "disjoint": 3
+          },
+          "10+": {
+            "rows": 97,
+            "disjoint": 2
+          }
+        },
+        "climate_union": {
+          "0\u20132": {
+            "rows": 318,
+            "disjoint": 17
+          },
+          "2\u20135": {
+            "rows": 219,
+            "disjoint": 5
+          },
+          "5\u201310": {
+            "rows": 163,
+            "disjoint": 5
+          },
+          "10+": {
+            "rows": 107,
+            "disjoint": 2
+          }
+        },
+        "elevation_union": {
+          "0\u20132": {
+            "rows": 318,
+            "disjoint": 17
+          },
+          "2\u20135": {
+            "rows": 219,
+            "disjoint": 5
+          },
+          "5\u201310": {
+            "rows": 163,
+            "disjoint": 5
+          },
+          "10+": {
+            "rows": 107,
+            "disjoint": 2
+          }
+        },
+        "height_max": {
+          "0\u20132": {
+            "rows": 384,
+            "disjoint": 41
+          },
+          "2\u20135": {
+            "rows": 295,
+            "disjoint": 18
+          },
+          "5\u201310": {
+            "rows": 169,
+            "disjoint": 13
+          },
+          "10+": {
+            "rows": 137,
+            "disjoint": 5
+          }
+        },
+        "seed_mass_mean": {
+          "0\u20132": {
+            "rows": 298,
+            "disjoint": 15
+          },
+          "2\u20135": {
+            "rows": 229,
+            "disjoint": 11
+          },
+          "5\u201310": {
+            "rows": 113,
+            "disjoint": 10
+          },
+          "10+": {
+            "rows": 113,
+            "disjoint": 3
+          }
+        },
+        "SLA_mean": {
+          "0\u20132": {
+            "rows": 96,
+            "disjoint": 4
+          },
+          "2\u20135": {
+            "rows": 62,
+            "disjoint": 3
+          },
+          "5\u201310": {
+            "rows": 35,
+            "disjoint": 0
+          },
+          "10+": {
+            "rows": 20,
+            "disjoint": 2
+          }
+        }
+      }
+    }
+  },
+  "availability_scope": "Exact own species-island climate centroids, island polygon climate coverage >=60%; subtract occupied-island mean (same measurement-island subset), then average across islands/species. Residual disparity not fundamental niche.",
+  "FD_scope": "GloBI-only globally reported positive visitor links projected onto regional native flora, exclude focal genus, conflicting guild unresolved; no claim of local realization or pollination effectiveness.",
+  "influence": {
+    "range250/climate_union/raw_age/block": {
+      "disjoint": {
+        "n": 4,
+        "min": 0.5452187432093364,
+        "max": 0.74784037995519,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 4,
+        "min": -0.21533047886716383,
+        "max": -0.03471291348556463,
+        "fraction_positive": 0.0
+      }
+    },
+    "range250/climate_union/raw_age/genus": {
+      "disjoint": {
+        "n": 14,
+        "min": 0.5660814699672662,
+        "max": 0.850681152054381,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 14,
+        "min": -0.1320720478110295,
+        "max": 0.1740747436533393,
+        "fraction_positive": 0.14285714285714285
+      }
+    },
+    "range250/climate_union/BM/block": {
+      "disjoint": {
+        "n": 4,
+        "min": -0.30188112714849313,
+        "max": 0.152613652286145,
+        "fraction_positive": 0.75
+      },
+      "disjoint:logage": {
+        "n": 4,
+        "min": -1.1704085519324479,
+        "max": -0.7218364125749622,
+        "fraction_positive": 0.0
+      }
+    },
+    "range250/climate_union/BM/genus": {
+      "disjoint": {
+        "n": 14,
+        "min": -0.007345756612412944,
+        "max": 0.24783722933461033,
+        "fraction_positive": 0.9285714285714286
+      },
+      "disjoint:logage": {
+        "n": 14,
+        "min": -0.8208422829974801,
+        "max": -0.46829616403388674,
+        "fraction_positive": 0.0
+      }
+    },
+    "range250/availability_actual/raw_age/block": {
+      "disjoint": {
+        "n": 4,
+        "min": 0.5452187432093364,
+        "max": 0.74784037995519,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 4,
+        "min": -0.21533047886716383,
+        "max": -0.03471291348556463,
+        "fraction_positive": 0.0
+      }
+    },
+    "range250/availability_actual/raw_age/genus": {
+      "disjoint": {
+        "n": 14,
+        "min": 0.5660814699672662,
+        "max": 0.850681152054381,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 14,
+        "min": -0.1320720478110295,
+        "max": 0.1740747436533393,
+        "fraction_positive": 0.14285714285714285
+      }
+    },
+    "range250/availability_actual/BM/block": {
+      "disjoint": {
+        "n": 4,
+        "min": -0.30188112714849313,
+        "max": 0.152613652286145,
+        "fraction_positive": 0.75
+      },
+      "disjoint:logage": {
+        "n": 4,
+        "min": -1.1704085519324479,
+        "max": -0.7218364125749622,
+        "fraction_positive": 0.0
+      }
+    },
+    "range250/availability_actual/BM/genus": {
+      "disjoint": {
+        "n": 14,
+        "min": -0.007345756612412944,
+        "max": 0.24783722933461033,
+        "fraction_positive": 0.9285714285714286
+      },
+      "disjoint:logage": {
+        "n": 14,
+        "min": -0.8208422829974801,
+        "max": -0.46829616403388674,
+        "fraction_positive": 0.0
+      }
+    },
+    "range250/availability_island_mean/raw_age/block": {
+      "disjoint": {
+        "n": 4,
+        "min": 1.9958351603599274,
+        "max": 2.116699020472131,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 4,
+        "min": -0.08756213841170635,
+        "max": -0.0008646760095103646,
+        "fraction_positive": 0.0
+      }
+    },
+    "range250/availability_island_mean/raw_age/genus": {
+      "disjoint": {
+        "n": 14,
+        "min": 1.9721819897296629,
+        "max": 2.1945369887230517,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 14,
+        "min": -0.11869721530182303,
+        "max": 0.03304372787791287,
+        "fraction_positive": 0.07142857142857142
+      }
+    },
+    "range250/availability_island_mean/BM/block": {
+      "disjoint": {
+        "n": 4,
+        "min": 0.46104713809104453,
+        "max": 0.787189797094736,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 4,
+        "min": -2.0575500732497134,
+        "max": -1.5863412381186697,
+        "fraction_positive": 0.0
+      }
+    },
+    "range250/availability_island_mean/BM/genus": {
+      "disjoint": {
+        "n": 14,
+        "min": 0.6592018319617707,
+        "max": 0.8671858187936529,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 14,
+        "min": -1.7729720549045862,
+        "max": -1.5863412381186697,
+        "fraction_positive": 0.0
+      }
+    },
+    "range250/availability_residual/raw_age/block": {
+      "disjoint": {
+        "n": 4,
+        "min": 0.255785253844776,
+        "max": 0.4261181598652005,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 4,
+        "min": -0.2820092608061343,
+        "max": -0.23546959169702555,
+        "fraction_positive": 0.0
+      }
+    },
+    "range250/availability_residual/raw_age/genus": {
+      "disjoint": {
+        "n": 14,
+        "min": 0.13173203943061365,
+        "max": 0.39928654353679666,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 14,
+        "min": -0.31893234311788415,
+        "max": -0.14282561433564298,
+        "fraction_positive": 0.0
+      }
+    },
+    "range250/availability_residual/BM/block": {
+      "disjoint": {
+        "n": 4,
+        "min": -0.5800909168947028,
+        "max": 0.01982166646341437,
+        "fraction_positive": 0.25
+      },
+      "disjoint:logage": {
+        "n": 4,
+        "min": -1.271158372614071,
+        "max": -0.8333932065035017,
+        "fraction_positive": 0.0
+      }
+    },
+    "range250/availability_residual/BM/genus": {
+      "disjoint": {
+        "n": 14,
+        "min": -0.21260918755478678,
+        "max": 0.01935864897122268,
+        "fraction_positive": 0.21428571428571427
+      },
+      "disjoint:logage": {
+        "n": 14,
+        "min": -0.9279723816174487,
+        "max": -0.6571327434536717,
+        "fraction_positive": 0.0
+      }
+    },
+    "range500/climate_union/raw_age/block": {
+      "disjoint": {
+        "n": 9,
+        "min": 0.6592463168636647,
+        "max": 0.7731298653018024,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 9,
+        "min": -0.12084734401494265,
+        "max": 0.022968719856207083,
+        "fraction_positive": 0.1111111111111111
+      }
+    },
+    "range500/climate_union/raw_age/genus": {
+      "disjoint": {
+        "n": 25,
+        "min": 0.6526659554003071,
+        "max": 0.7732758677626197,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 25,
+        "min": -0.07840254835634661,
+        "max": 0.04350099278372054,
+        "fraction_positive": 0.08
+      }
+    },
+    "range500/climate_union/BM/block": {
+      "disjoint": {
+        "n": 9,
+        "min": 0.2849283453354146,
+        "max": 0.47283850560765767,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 9,
+        "min": -0.6522963281595511,
+        "max": -0.47364682447677836,
+        "fraction_positive": 0.0
+      }
+    },
+    "range500/climate_union/BM/genus": {
+      "disjoint": {
+        "n": 25,
+        "min": 0.291084199744306,
+        "max": 0.40208657187150654,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 25,
+        "min": -0.5811827731597061,
+        "max": -0.4482843469057566,
+        "fraction_positive": 0.0
+      }
+    },
+    "range500/availability_actual/raw_age/block": {
+      "disjoint": {
+        "n": 9,
+        "min": 0.6592463168636647,
+        "max": 0.7731298653018024,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 9,
+        "min": -0.12084734401494265,
+        "max": 0.022968719856207083,
+        "fraction_positive": 0.1111111111111111
+      }
+    },
+    "range500/availability_actual/raw_age/genus": {
+      "disjoint": {
+        "n": 25,
+        "min": 0.6526659554003071,
+        "max": 0.7732758677626197,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 25,
+        "min": -0.07840254835634661,
+        "max": 0.04350099278372054,
+        "fraction_positive": 0.08
+      }
+    },
+    "range500/availability_actual/BM/block": {
+      "disjoint": {
+        "n": 9,
+        "min": 0.2849283453354146,
+        "max": 0.47283850560765767,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 9,
+        "min": -0.6522963281595511,
+        "max": -0.47364682447677836,
+        "fraction_positive": 0.0
+      }
+    },
+    "range500/availability_actual/BM/genus": {
+      "disjoint": {
+        "n": 25,
+        "min": 0.291084199744306,
+        "max": 0.40208657187150654,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 25,
+        "min": -0.5811827731597061,
+        "max": -0.4482843469057566,
+        "fraction_positive": 0.0
+      }
+    },
+    "range500/availability_island_mean/raw_age/block": {
+      "disjoint": {
+        "n": 9,
+        "min": 1.7616754126042555,
+        "max": 2.22847945566095,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 9,
+        "min": -0.015269880218269513,
+        "max": 0.12685646129591344,
+        "fraction_positive": 0.8888888888888888
+      }
+    },
+    "range500/availability_island_mean/raw_age/genus": {
+      "disjoint": {
+        "n": 25,
+        "min": 1.966314470583882,
+        "max": 2.077492664410508,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 25,
+        "min": 0.02882657368697809,
+        "max": 0.1047539192367301,
+        "fraction_positive": 1.0
+      }
+    },
+    "range500/availability_island_mean/BM/block": {
+      "disjoint": {
+        "n": 9,
+        "min": 0.8609818825878917,
+        "max": 1.329592861544533,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 9,
+        "min": -1.3597318564944483,
+        "max": -1.1967330006466128,
+        "fraction_positive": 0.0
+      }
+    },
+    "range500/availability_island_mean/BM/genus": {
+      "disjoint": {
+        "n": 25,
+        "min": 0.960542714342177,
+        "max": 1.0829461105572462,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 25,
+        "min": -1.3151439813175139,
+        "max": -1.1999459183023584,
+        "fraction_positive": 0.0
+      }
+    },
+    "range500/availability_residual/raw_age/block": {
+      "disjoint": {
+        "n": 9,
+        "min": -0.12730911584089621,
+        "max": 0.17029280572412062,
+        "fraction_positive": 0.8888888888888888
+      },
+      "disjoint:logage": {
+        "n": 9,
+        "min": -0.2587123218249471,
+        "max": -0.13734377067359832,
+        "fraction_positive": 0.0
+      }
+    },
+    "range500/availability_residual/raw_age/genus": {
+      "disjoint": {
+        "n": 25,
+        "min": 0.023701163885102,
+        "max": 0.1678150531413338,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 25,
+        "min": -0.28976463331900043,
+        "max": -0.18063644582043095,
+        "fraction_positive": 0.0
+      }
+    },
+    "range500/availability_residual/BM/block": {
+      "disjoint": {
+        "n": 9,
+        "min": 0.010927974762388938,
+        "max": 0.1805928213380379,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 9,
+        "min": -0.653493063808302,
+        "max": -0.3787045735258565,
+        "fraction_positive": 0.0
+      }
+    },
+    "range500/availability_residual/BM/genus": {
+      "disjoint": {
+        "n": 25,
+        "min": 0.041893794904571256,
+        "max": 0.14151201186495557,
+        "fraction_positive": 1.0
+      },
+      "disjoint:logage": {
+        "n": 25,
+        "min": -0.6138905932402832,
+        "max": -0.48954602253445356,
+        "fraction_positive": 0.0
+      }
+    }
+  }
+}
