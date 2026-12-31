@@ -2,7 +2,7 @@
 import gzip,json,pathlib,numpy as np
 from scipy.stats import t
 a=json.loads(gzip.decompress(b''.join(f.read_bytes() for f in sorted((pathlib.Path(__file__).parent/'results').glob('replay.gz.part*')))))
-for panel in ['baseline','recent']:
+for panel in ['baseline','recent']+(['canary'] if 'canary' in a else []):
     z=a[panel];r=z['result'];m=z['model_moments']
     assert len(r['models'])==r['attempted'] and len(m)==r['fitted']
     for key,q in r['models'].items():
@@ -34,3 +34,10 @@ assert r['native_links']-b['native_links']==j['additional_pairs']
 assert s['complete_scope'] and s['output_rows']>=j['exact_polygon_claims']>=j['native_pairs']>=j['additional_pairs']
 assert a['locality']['raw_named_claims']==54418 and a['locality']['addition_pairs']==0
 print('PASS source receipts, fixed endemic roster and actual positive-link additions')
+
+if 'canary' in a:
+    c=a['canary']['result']['receipt'];j=a['canary_join'];s=a['canary_source']
+    assert s['no_shuffled_edges'] and 2*s['actual_site_edges']==s['directed_site_edges']
+    assert s['positive_binomial_island_edges']>=j['native_pairs']>=j['additional_pairs']
+    assert c['native_links']==r['native_links']+j['additional_pairs'] and c['single_island_endemic_species']==17203
+    print('PASS Canary empirical edge accounting, deduplication and endemic carrier')

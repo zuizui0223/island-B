@@ -35,9 +35,16 @@ do not demonstrate ancestral ranges, geographical speciation mode or magic trait
   a claim that high FD promotes divergence. No adjusted global model has adequate
   regional and outcome coverage; 0/192 fit attempts per baseline/refresh.
 * Independent additional historical observation acquisition (36 public geographic
-  windows), and published network raw-file acquisition (Canary data repository
-  and five Dryad dataset DOI candidates), initiated; not counted until received,
-  deduplicated and matched to own flora.
+  windows), is still running; not counted until received, deduplicated and matched to own flora.
+* **v192.1 published network refresh:** acquisition complete. Canary empirical raw-derived
+  source data (five islands, 12 sites; 844 actual bipartite links, not null/randomized
+  layers), 576 site links with binomial names, 413 island links, 339 own-native links;
+  87 new native positive links including 3 endemic species-island rows. Five Dryad
+  dataset metadata records were retrieved but file downloads returned authorization
+  errors, so no unreceived data were counted. Combined native links 15,838 (+134),
+  single-island endemic links 499 (+2), recorded endemic species 121 (+1), 18 islands.
+  Focal pair counts unchanged. Updated color correlation -0.066; guild dissimilarity
+  correlation -0.605. This remains an exploratory and geographically sparse result.
 
 The owner-side code runs on the private DB. CI replays only aggregate statistics
 and source receipts; no private species pairs, coordinates, taxon keys, or

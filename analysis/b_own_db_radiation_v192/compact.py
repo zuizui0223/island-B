@@ -17,6 +17,12 @@ def moments(p):
     return {'result':r,'model_moments':m,'descriptive_moments':desc}
 def main(p,out):
     r={'baseline':moments(p),'recent':moments(p/'with_recent'),'locality':json.loads((p/'locality_receipt.json').read_text()),'locality_source':json.loads((p/'locality_source_receipt.json').read_text()),'recent_source':json.loads((p/'inat_recent/source_receipts.json').read_text())[0],'recent_join':json.loads((p/'inat_recent/join_receipt.json').read_text())}
+    if (p/'with_canary/endemic_pairs.json').exists():
+        r['canary']=moments(p/'with_canary')
+        r['canary_source']=json.loads((p/'canary/canary_source_receipt.json').read_text())
+        r['canary_join']=json.loads((p/'canary/join_receipt.json').read_text())
+        src=json.loads((p/'published_receipt.json').read_text())
+        r['published_manifest']=[{'source':x['source'],'title':x.get('title'),'files_listed':len(x.get('files',[])),'files_received':sum('bytes' in v for v in x.get('files',[])),'unauthorized_files':sum('401 Client Error' in v.get('error','') for v in x.get('files',[]))} for x in src]
     out.mkdir(parents=True,exist_ok=True)
     a=gzip.compress(json.dumps(r,separators=(',',':'),allow_nan=False).encode(),mtime=0)
     for i in range(0,len(a),45000):(out/f'replay.gz.part{i//45000:02d}').write_bytes(a[i:i+45000])
