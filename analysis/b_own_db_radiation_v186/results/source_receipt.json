@@ -1,0 +1,84 @@
+{
+  "figshare_articles": [
+    {
+      "id": 16337136,
+      "title": "Meta-data_information_column-names",
+      "doi": "10.6084/m9.figshare.16337136.v1",
+      "url_public_html": "https://figshare.com/articles/dataset/Meta-data_information_column-names/16337136",
+      "license": {
+        "value": null,
+        "name": null,
+        "url": null
+      },
+      "description": "Meta-data for column names in the three datasets associated with this meta-analysis.",
+      "files": []
+    },
+    {
+      "id": 16160265,
+      "title": "SVE-visit-regression_data",
+      "doi": "10.6084/m9.figshare.16160265.v1",
+      "url_public_html": "https://figshare.com/articles/dataset/SVE-visit-regression_data/16160265",
+      "license": {
+        "value": null,
+        "name": null,
+        "url": null
+      },
+      "description": "Data used for the regression assessing the relationship between a pollinator's relative visit frequency and single visit effectiveness (for which r squared values were calculated) and associated data for all studies which reported paired visit frequency and effectiveness data.",
+      "files": [
+        {
+          "name": "16160265_PageNicholson2021_SVE-visit-regression_data.csv",
+          "bytes": 157105,
+          "sha256": "e28ebe99e0dfb27b73fbe6638e568bf98fa95b92c920e1d3d981e8eaea27519a"
+        }
+      ]
+    },
+    {
+      "id": 15811362,
+      "title": "SMD_values_AverageEffectivePollination",
+      "doi": "10.6084/m9.figshare.15811362.v2",
+      "url_public_html": "https://figshare.com/articles/dataset/SMD_values_AverageEffectivePollination/15811362",
+      "license": {
+        "value": null,
+        "name": null,
+        "url": null
+      },
+      "description": "<div>These data include Standardized mean differences (SMD, i.e. Hedges g) for different measures of single visit effectiveness (SVE) between Apis mellifera and the average difference between honeybees and non-honeybee taxa (AEP) for each unique plant, site, and year combination within a given study. </div><div><br></div><div>The SMD value is > 0 when other pollinators are more effective than honeybees and < 0 if the opposite occurs. We calculated each effect size in R (R Core Development Team, 2020) using the escalc function in the \u2018metafor\u2019 package (v. 2.1\u20100, Viechtbauer, 2010).</div><div><br></div><div>We also include data of different 'moderators' (i.e. factors) that we tested. These include the pollinator group, whether the plant was a crop species, and whether the observations occurred in the native range of Apis mellifera.</div><div><br></div><div><br></div><div>For more information on columns, please refer to the meta-data document within this project repository</div>",
+      "files": [
+        {
+          "name": "15811362_SMD_values_Apis_AEP_08202021.csv",
+          "bytes": 40918,
+          "sha256": "476760103873cb5887e90bb3b42af902a1299ccec4abbd4e8b6b51ec7210f876"
+        }
+      ]
+    },
+    {
+      "id": 15801282,
+      "title": "SMD_values_MostEffectivePollinator",
+      "doi": "10.6084/m9.figshare.15801282.v1",
+      "url_public_html": "https://figshare.com/articles/dataset/SMD_values_MostEffectivePollinator/15801282",
+      "license": {
+        "value": null,
+        "name": null,
+        "url": null
+      },
+      "description": "<div>These data include Standardized mean differences (SMD, i.e. Hedges g) for different measures of single visit effectiveness (SVE) between Apis mellifera and the most effective pollinator (MEP) for each unique plant, site, and year combination within a given study. </div><div><br></div><div>The SMD value is > 0 when other pollinators are more effective than honeybees and < 0 if the opposite occurs. We calculated each effect size in R (R Core Development Team, 2020) using the escalc function in the \u2018metafor\u2019 package (v. 2.1\u20100, Viechtbauer, 2010).<br></div><div><br></div><div>We also include data of different 'moderators' (i.e. factors) that we tested. These include the pollinator group, whether the plant was a crop species, and whether the observations occurred in the native range of Apis mellifera.</div><div><br></div><div><br></div><div>For more information on columns, please refer to the meta-data document within this project repository</div>",
+      "files": [
+        {
+          "name": "15801282_SMD_values_Apis_MEP_08202021.df.csv",
+          "bytes": 49282,
+          "sha256": "de7a255a49b405eae3658167e2415175395467ca2dd45dd5851db86e89339dff"
+        }
+      ]
+    }
+  ],
+  "seychelles_links": [
+    "http://www.ecologia.ib.usp.br/iwdb/data/plant_pollinator/excel/Kaiser_Bunbury_et_al_2017.xlsx"
+  ],
+  "seychelles_files": [
+    {
+      "name": "seychelles_Kaiser_Bunbury_et_al_2017.xlsx",
+      "bytes": 1368158,
+      "sha256": "24ba0b77712906f25e112a88005209f95f0fd87f9dd24fb651bb87ed84016f6c"
+    }
+  ]
+}
