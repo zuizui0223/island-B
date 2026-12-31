@@ -1,0 +1,49 @@
+{
+  "fixed_rows": 5424,
+  "native_species": 51881,
+  "native_islands": 425,
+  "max_abs_v179_beta_difference": 2.8189256484623115e-16,
+  "inputs": {
+    "v179_alpha_beta_pairs.csv.gz": "2c6f8afd9ad5318748ff231be69009ec99d1c22a6037ad181665a272df219ec1",
+    "v180_network/local.csv.gz": "f819815962dcb08df1d0584d4cff89394b0f4098583444ad348dcb35fcf6b372",
+    "v180_network/global.csv.gz": "3cef6c030d0fa3b28ccbde633a3d93346185e764928289698becff2523b24fce"
+  },
+  "supports": {
+    "250/matched": {
+      "contexts": 328,
+      "pair_rows": 435,
+      "regions": 7,
+      "blocks": 7
+    },
+    "250/nonlocal": {
+      "contexts": 1944,
+      "pair_rows": 2387,
+      "regions": 67,
+      "blocks": 33
+    },
+    "250/projected": {
+      "contexts": 1945,
+      "pair_rows": 2388,
+      "regions": 68,
+      "blocks": 33
+    },
+    "500/matched": {
+      "contexts": 435,
+      "pair_rows": 598,
+      "regions": 6,
+      "blocks": 6
+    },
+    "500/nonlocal": {
+      "contexts": 2344,
+      "pair_rows": 3036,
+      "regions": 54,
+      "blocks": 31
+    },
+    "500/projected": {
+      "contexts": 2344,
+      "pair_rows": 3036,
+      "regions": 54,
+      "blocks": 31
+    }
+  }
+}
