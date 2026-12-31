@@ -1,0 +1,491 @@
+{
+  "source_screen": {
+    "datasets": 175,
+    "networks": 1487,
+    "candidate_networks": 82,
+    "download_bound": 120,
+    "successful": 73
+  },
+  "retried": true,
+  "retrieval_success": 73,
+  "exact_island_source_records": 1043,
+  "matched_distinct_links": 452,
+  "matched_islands": 4,
+  "matched_studies": 4,
+  "new_exact_native_links": 77,
+  "new_islands": 0,
+  "old_all_claims": 51759,
+  "new_all_claims": 51836,
+  "old_islands": 333,
+  "all_islands": 333,
+  "source_audit": [
+    {
+      "public_source_study": "kaiser-bunbury_et_al_2010",
+      "native_links": 278,
+      "previously_absent_links": 49,
+      "islands": 1,
+      "source_networks": 19
+    },
+    {
+      "public_source_study": "kaiser-bunbury_et_al_2014",
+      "native_links": 124,
+      "previously_absent_links": 24,
+      "islands": 1,
+      "source_networks": 46
+    },
+    {
+      "public_source_study": "percival_1974",
+      "native_links": 42,
+      "previously_absent_links": 2,
+      "islands": 1,
+      "source_networks": 1
+    },
+    {
+      "public_source_study": "philipp_et_al_2006",
+      "native_links": 8,
+      "previously_absent_links": 2,
+      "islands": 1,
+      "source_networks": 1
+    }
+  ],
+  "network_audit": [
+    {
+      "network_id": 18,
+      "source_study": "mosquin_martin_1967",
+      "positive_records": 38,
+      "classified_exact_plant_visitor_records": 11
+    },
+    {
+      "network_id": 935,
+      "source_study": "olesen_al_2002",
+      "positive_records": 0,
+      "classified_exact_plant_visitor_records": 0
+    },
+    {
+      "network_id": 934,
+      "source_study": "olesen_al_2002",
+      "positive_records": 0,
+      "classified_exact_plant_visitor_records": 0
+    },
+    {
+      "network_id": 938,
+      "source_study": "percival_1974",
+      "positive_records": 178,
+      "classified_exact_plant_visitor_records": 44
+    },
+    {
+      "network_id": 940,
+      "source_study": "mccullen_1993",
+      "positive_records": 200,
+      "classified_exact_plant_visitor_records": 0
+    },
+    {
+      "network_id": 1599,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 95,
+      "classified_exact_plant_visitor_records": 34
+    },
+    {
+      "network_id": 1603,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 144,
+      "classified_exact_plant_visitor_records": 61
+    },
+    {
+      "network_id": 1604,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 96,
+      "classified_exact_plant_visitor_records": 45
+    },
+    {
+      "network_id": 1605,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 108,
+      "classified_exact_plant_visitor_records": 56
+    },
+    {
+      "network_id": 1606,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 72,
+      "classified_exact_plant_visitor_records": 36
+    },
+    {
+      "network_id": 1607,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 78,
+      "classified_exact_plant_visitor_records": 42
+    },
+    {
+      "network_id": 1608,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 51,
+      "classified_exact_plant_visitor_records": 18
+    },
+    {
+      "network_id": 1609,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 43,
+      "classified_exact_plant_visitor_records": 14
+    },
+    {
+      "network_id": 1610,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 60,
+      "classified_exact_plant_visitor_records": 34
+    },
+    {
+      "network_id": 1611,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 48,
+      "classified_exact_plant_visitor_records": 22
+    },
+    {
+      "network_id": 1612,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 99,
+      "classified_exact_plant_visitor_records": 33
+    },
+    {
+      "network_id": 1615,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 100,
+      "classified_exact_plant_visitor_records": 38
+    },
+    {
+      "network_id": 1616,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 75,
+      "classified_exact_plant_visitor_records": 23
+    },
+    {
+      "network_id": 1617,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 41,
+      "classified_exact_plant_visitor_records": 17
+    },
+    {
+      "network_id": 1618,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 37,
+      "classified_exact_plant_visitor_records": 9
+    },
+    {
+      "network_id": 1619,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 32,
+      "classified_exact_plant_visitor_records": 13
+    },
+    {
+      "network_id": 1620,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 64,
+      "classified_exact_plant_visitor_records": 32
+    },
+    {
+      "network_id": 1621,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 57,
+      "classified_exact_plant_visitor_records": 26
+    },
+    {
+      "network_id": 1622,
+      "source_study": "kaiser-bunbury_et_al_2010",
+      "positive_records": 46,
+      "classified_exact_plant_visitor_records": 23
+    },
+    {
+      "network_id": 1623,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 17,
+      "classified_exact_plant_visitor_records": 0
+    },
+    {
+      "network_id": 1624,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 27,
+      "classified_exact_plant_visitor_records": 6
+    },
+    {
+      "network_id": 1625,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 24,
+      "classified_exact_plant_visitor_records": 5
+    },
+    {
+      "network_id": 1626,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 29,
+      "classified_exact_plant_visitor_records": 9
+    },
+    {
+      "network_id": 1627,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 51,
+      "classified_exact_plant_visitor_records": 26
+    },
+    {
+      "network_id": 1628,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 58,
+      "classified_exact_plant_visitor_records": 33
+    },
+    {
+      "network_id": 1629,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 62,
+      "classified_exact_plant_visitor_records": 24
+    },
+    {
+      "network_id": 1630,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 35,
+      "classified_exact_plant_visitor_records": 10
+    },
+    {
+      "network_id": 1631,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 15,
+      "classified_exact_plant_visitor_records": 2
+    },
+    {
+      "network_id": 1632,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 20,
+      "classified_exact_plant_visitor_records": 6
+    },
+    {
+      "network_id": 1633,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 17,
+      "classified_exact_plant_visitor_records": 7
+    },
+    {
+      "network_id": 1634,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 24,
+      "classified_exact_plant_visitor_records": 10
+    },
+    {
+      "network_id": 1635,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 39,
+      "classified_exact_plant_visitor_records": 15
+    },
+    {
+      "network_id": 1636,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 18,
+      "classified_exact_plant_visitor_records": 5
+    },
+    {
+      "network_id": 1637,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 33,
+      "classified_exact_plant_visitor_records": 8
+    },
+    {
+      "network_id": 1638,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 41,
+      "classified_exact_plant_visitor_records": 12
+    },
+    {
+      "network_id": 1639,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 19,
+      "classified_exact_plant_visitor_records": 9
+    },
+    {
+      "network_id": 1640,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 35,
+      "classified_exact_plant_visitor_records": 14
+    },
+    {
+      "network_id": 1641,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 44,
+      "classified_exact_plant_visitor_records": 19
+    },
+    {
+      "network_id": 1642,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 25,
+      "classified_exact_plant_visitor_records": 14
+    },
+    {
+      "network_id": 1643,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 43,
+      "classified_exact_plant_visitor_records": 20
+    },
+    {
+      "network_id": 1644,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 28,
+      "classified_exact_plant_visitor_records": 12
+    },
+    {
+      "network_id": 1645,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 45,
+      "classified_exact_plant_visitor_records": 20
+    },
+    {
+      "network_id": 1646,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 46,
+      "classified_exact_plant_visitor_records": 15
+    },
+    {
+      "network_id": 1647,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 21,
+      "classified_exact_plant_visitor_records": 6
+    },
+    {
+      "network_id": 1648,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 28,
+      "classified_exact_plant_visitor_records": 12
+    },
+    {
+      "network_id": 1649,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 21,
+      "classified_exact_plant_visitor_records": 9
+    },
+    {
+      "network_id": 1650,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 36,
+      "classified_exact_plant_visitor_records": 4
+    },
+    {
+      "network_id": 1651,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 39,
+      "classified_exact_plant_visitor_records": 16
+    },
+    {
+      "network_id": 1652,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 30,
+      "classified_exact_plant_visitor_records": 14
+    },
+    {
+      "network_id": 1653,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 35,
+      "classified_exact_plant_visitor_records": 11
+    },
+    {
+      "network_id": 1654,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 28,
+      "classified_exact_plant_visitor_records": 6
+    },
+    {
+      "network_id": 1655,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 6,
+      "classified_exact_plant_visitor_records": 6
+    },
+    {
+      "network_id": 1656,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 9,
+      "classified_exact_plant_visitor_records": 7
+    },
+    {
+      "network_id": 1657,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 19,
+      "classified_exact_plant_visitor_records": 10
+    },
+    {
+      "network_id": 1658,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 31,
+      "classified_exact_plant_visitor_records": 10
+    },
+    {
+      "network_id": 1659,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 43,
+      "classified_exact_plant_visitor_records": 26
+    },
+    {
+      "network_id": 1660,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 49,
+      "classified_exact_plant_visitor_records": 20
+    },
+    {
+      "network_id": 1661,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 46,
+      "classified_exact_plant_visitor_records": 23
+    },
+    {
+      "network_id": 1662,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 58,
+      "classified_exact_plant_visitor_records": 25
+    },
+    {
+      "network_id": 1663,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 11,
+      "classified_exact_plant_visitor_records": 2
+    },
+    {
+      "network_id": 1664,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 16,
+      "classified_exact_plant_visitor_records": 7
+    },
+    {
+      "network_id": 1665,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 26,
+      "classified_exact_plant_visitor_records": 8
+    },
+    {
+      "network_id": 1666,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 23,
+      "classified_exact_plant_visitor_records": 11
+    },
+    {
+      "network_id": 1667,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 50,
+      "classified_exact_plant_visitor_records": 21
+    },
+    {
+      "network_id": 1668,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 45,
+      "classified_exact_plant_visitor_records": 24
+    },
+    {
+      "network_id": 1669,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 57,
+      "classified_exact_plant_visitor_records": 25
+    },
+    {
+      "network_id": 1670,
+      "source_study": "kaiser-bunbury_et_al_2014",
+      "positive_records": 32,
+      "classified_exact_plant_visitor_records": 13
+    },
+    {
+      "network_id": 1674,
+      "source_study": "philipp_et_al_2006",
+      "positive_records": 25,
+      "classified_exact_plant_visitor_records": 9
+    }
+  ]
+}
