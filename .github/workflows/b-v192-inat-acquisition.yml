@@ -1,0 +1,30 @@
+name: B v192 global observation-field flower visits
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths:
+      - 'analysis/b_own_db_radiation_v192/inat_source.py'
+      - '.github/workflows/b-v192-inat-acquisition.yml'
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        scope: [recent, archipelagos]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas numpy requests cryptography
+      - run: python analysis/b_own_db_radiation_v192/inat_source.py ${{ matrix.scope }} --out source-out --public-key analysis/b_own_db_radiation_v192/source_recipient_public.pem
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b-v192-inat-${{ matrix.scope }}
+          path: source-out/
+          retention-days: 14
