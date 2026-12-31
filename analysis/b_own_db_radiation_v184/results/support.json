@@ -1,0 +1,204 @@
+{
+  "source_sha256": "b4c0bf92599c02b708980e5128ab8de93f5c66d1c404e99f866c54d99cb86bc3",
+  "native_roster_islands": 425,
+  "native_roster_species": 51881,
+  "native_local_claims": 19858,
+  "guilds": [
+    "beetle",
+    "bombus",
+    "diptera",
+    "flower_visiting_birds",
+    "lepidoptera",
+    "mammal",
+    "non_bombus_bees",
+    "nonbee_hymenoptera"
+  ],
+  "support": {
+    "explicit_pollination": {
+      "all": {
+        "dyads": 618,
+        "unique_pairs": 593,
+        "plants": 116,
+        "networks": 18,
+        "islands": 14,
+        "studies": 13,
+        "blocks": 8
+      },
+      "same_genus": {
+        "dyads": 9,
+        "unique_pairs": 9,
+        "plants": 18,
+        "networks": 7,
+        "islands": 7,
+        "studies": 7,
+        "blocks": 6
+      },
+      "sister": {
+        "dyads": 0,
+        "unique_pairs": 0,
+        "plants": 0,
+        "networks": 0,
+        "islands": 0,
+        "studies": 0,
+        "blocks": 0
+      },
+      "axes": {
+        "color": {
+          "dyads": 90,
+          "unique_pairs": 85,
+          "plants": 33,
+          "networks": 9,
+          "islands": 7,
+          "studies": 6,
+          "blocks": 3
+        },
+        "form": {
+          "dyads": 15,
+          "unique_pairs": 14,
+          "plants": 9,
+          "networks": 4,
+          "islands": 3,
+          "studies": 4,
+          "blocks": 2
+        },
+        "symmetry": {
+          "dyads": 78,
+          "unique_pairs": 73,
+          "plants": 31,
+          "networks": 10,
+          "islands": 8,
+          "studies": 7,
+          "blocks": 4
+        },
+        "display": {
+          "dyads": 52,
+          "unique_pairs": 49,
+          "plants": 24,
+          "networks": 9,
+          "islands": 7,
+          "studies": 6,
+          "blocks": 3
+        },
+        "AF_code": {
+          "dyads": 4,
+          "unique_pairs": 4,
+          "plants": 7,
+          "networks": 3,
+          "islands": 2,
+          "studies": 3,
+          "blocks": 2
+        },
+        "AF_rank": {
+          "dyads": 0,
+          "unique_pairs": 0,
+          "plants": 0,
+          "networks": 0,
+          "islands": 0,
+          "studies": 0,
+          "blocks": 0
+        }
+      }
+    },
+    "visitation": {
+      "all": {
+        "dyads": 34210,
+        "unique_pairs": 23322,
+        "plants": 841,
+        "networks": 131,
+        "islands": 34,
+        "studies": 111,
+        "blocks": 19
+      },
+      "same_genus": {
+        "dyads": 323,
+        "unique_pairs": 209,
+        "plants": 217,
+        "networks": 63,
+        "islands": 19,
+        "studies": 60,
+        "blocks": 14
+      },
+      "sister": {
+        "dyads": 11,
+        "unique_pairs": 9,
+        "plants": 18,
+        "networks": 7,
+        "islands": 4,
+        "studies": 7,
+        "blocks": 3
+      },
+      "axes": {
+        "color": {
+          "dyads": 7403,
+          "unique_pairs": 5609,
+          "plants": 301,
+          "networks": 90,
+          "islands": 24,
+          "studies": 76,
+          "blocks": 11
+        },
+        "form": {
+          "dyads": 604,
+          "unique_pairs": 451,
+          "plants": 75,
+          "networks": 43,
+          "islands": 12,
+          "studies": 41,
+          "blocks": 7
+        },
+        "symmetry": {
+          "dyads": 6858,
+          "unique_pairs": 5049,
+          "plants": 235,
+          "networks": 75,
+          "islands": 18,
+          "studies": 64,
+          "blocks": 7
+        },
+        "display": {
+          "dyads": 5079,
+          "unique_pairs": 3742,
+          "plants": 218,
+          "networks": 76,
+          "islands": 20,
+          "studies": 63,
+          "blocks": 8
+        },
+        "AF_code": {
+          "dyads": 264,
+          "unique_pairs": 165,
+          "plants": 44,
+          "networks": 37,
+          "islands": 11,
+          "studies": 33,
+          "blocks": 6
+        },
+        "AF_rank": {
+          "dyads": 166,
+          "unique_pairs": 127,
+          "plants": 45,
+          "networks": 33,
+          "islands": 13,
+          "studies": 30,
+          "blocks": 8
+        }
+      }
+    },
+    "250": {
+      "fixed_rows": 2388,
+      "observed_pair_rows": 6,
+      "observed_pairs": 6,
+      "observed_blocks": 2,
+      "informative_rows": 1,
+      "disjoint_observed_rows": 0
+    },
+    "500": {
+      "fixed_rows": 3036,
+      "observed_pair_rows": 9,
+      "observed_pairs": 9,
+      "observed_blocks": 3,
+      "informative_rows": 3,
+      "disjoint_observed_rows": 0
+    }
+  }
+}

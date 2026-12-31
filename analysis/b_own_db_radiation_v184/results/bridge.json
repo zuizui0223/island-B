@@ -1,0 +1,76 @@
+{
+  "250": {
+    "all": {
+      "records": 6,
+      "pair_region_rows": 6,
+      "pairs": 6,
+      "blocks": 2,
+      "studies": 4
+    },
+    "cross_island": {
+      "records": 0,
+      "pair_region_rows": 0,
+      "pairs": 0,
+      "blocks": 0,
+      "studies": 0
+    },
+    "disjoint": {
+      "records": 0,
+      "pair_region_rows": 0,
+      "pairs": 0,
+      "blocks": 0,
+      "studies": 0
+    },
+    "informative_both_FD": {
+      "records": 1,
+      "pair_region_rows": 1,
+      "pairs": 1,
+      "blocks": 1,
+      "studies": 1
+    },
+    "disjoint_both_FD": {
+      "records": 0,
+      "pair_region_rows": 0,
+      "pairs": 0,
+      "blocks": 0,
+      "studies": 0
+    }
+  },
+  "500": {
+    "all": {
+      "records": 11,
+      "pair_region_rows": 9,
+      "pairs": 9,
+      "blocks": 3,
+      "studies": 7
+    },
+    "cross_island": {
+      "records": 0,
+      "pair_region_rows": 0,
+      "pairs": 0,
+      "blocks": 0,
+      "studies": 0
+    },
+    "disjoint": {
+      "records": 0,
+      "pair_region_rows": 0,
+      "pairs": 0,
+      "blocks": 0,
+      "studies": 0
+    },
+    "informative_both_FD": {
+      "records": 5,
+      "pair_region_rows": 3,
+      "pairs": 3,
+      "blocks": 2,
+      "studies": 4
+    },
+    "disjoint_both_FD": {
+      "records": 0,
+      "pair_region_rows": 0,
+      "pairs": 0,
+      "blocks": 0,
+      "studies": 0
+    }
+  }
+}
