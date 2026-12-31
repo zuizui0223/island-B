@@ -1,0 +1,19 @@
+name: B v190 integrated GloBI macro replay
+on:
+  push:
+    paths:
+      - 'analysis/b_own_db_radiation_v190/**'
+      - '.github/workflows/b-v190-refresh-replay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy scipy pandas
+      - run: python analysis/b_own_db_radiation_v190/verify.py

@@ -1,0 +1,45 @@
+{
+  "source": {
+    "source_doi": "10.5281/zenodo.22691479",
+    "archive_sha256": "021a206a1459bcca7e251c73f5bd180fc3ac342a09c499855fe42e21fc09edcf",
+    "complete_scan": true,
+    "source_rows": {
+      "raw_rows": 24407707,
+      "four_positive_flower_predicate_rows": 2122161,
+      "positive_predicates_with_coordinate_strings": 1593038,
+      "kingdom": 1387281,
+      "eligible": 142695,
+      "unresolved_taxon": 59970,
+      "ungrounded": 3092
+    },
+    "distinct_cited_positive_site_link_claims": 97052,
+    "distinct_source_studies": 63704,
+    "distinct_providers": 42,
+    "distinct_plant_genera": 2197,
+    "by_relation": {
+      "flower_visit": 76990,
+      "pollination": 20062
+    },
+    "guild_counts": {
+      "non_bombus_bees": 29945,
+      "lepidoptera": 25130,
+      "bombus": 14607,
+      "diptera": 9188,
+      "beetle": 6253,
+      "nonbee_hymenoptera": 5238,
+      "flower_visiting_birds": 4881,
+      "unresolved": 1638,
+      "mammal": 172
+    },
+    "coordinate_uncertainty_column_present": false,
+    "site_precision_verified": false,
+    "own_db_read": false,
+    "unobserved_links_assigned_zero": false,
+    "sealed_sha256": "fc60e95d0477a2e178251019a56ca848324264092c86e70e2b67c7c6a12e0933",
+    "archive_bytes": 2459603806
+  },
+  "exact_matched_claims": 13752,
+  "islands": 253,
+  "source_archive_sha256": "44026d0c8a687755382c277ed15315da3bca3a81a1ddcc820e79710bac122c88",
+  "exact_matched_points": 6297
+}
