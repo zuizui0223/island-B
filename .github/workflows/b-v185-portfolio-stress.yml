@@ -1,0 +1,18 @@
+name: B v185 portfolio stress and macro context
+on:
+  push:
+    branches: ['analysis/b-portfolio-stress-v185']
+    paths: ['analysis/b_own_db_radiation_v185/**','.github/workflows/b-v185-portfolio-stress.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  aggregate-model-replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy pandas scipy
+      - run: python analysis/b_own_db_radiation_v185/verify.py

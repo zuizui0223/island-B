@@ -1,0 +1,121 @@
+{
+  "fixed_rows": 5424,
+  "native_species": 51881,
+  "native_islands": 425,
+  "native_dedup_claims": 19858,
+  "guilds": [
+    "beetle",
+    "bombus",
+    "diptera",
+    "flower_visiting_birds",
+    "lepidoptera",
+    "mammal",
+    "non_bombus_bees",
+    "nonbee_hymenoptera"
+  ],
+  "source_sha256": "b4c0bf92599c02b708980e5128ab8de93f5c66d1c404e99f866c54d99cb86bc3",
+  "portfolio_support": {
+    "explicit_pollination/all": {
+      "rows": 257,
+      "plants": 197,
+      "networks": 21,
+      "islands": 16,
+      "blocks": 9,
+      "studies": 15
+    },
+    "explicit_pollination/degree2": {
+      "rows": 149,
+      "plants": 117,
+      "networks": 20,
+      "islands": 15,
+      "blocks": 8,
+      "studies": 14
+    },
+    "explicit_pollination/degree2_null": {
+      "rows": 147,
+      "plants": 115,
+      "networks": 20,
+      "islands": 15,
+      "blocks": 8,
+      "studies": 14
+    },
+    "explicit_pollination/degree3_null": {
+      "rows": 88,
+      "plants": 73,
+      "networks": 20,
+      "islands": 15,
+      "blocks": 8,
+      "studies": 14
+    },
+    "visitation/all": {
+      "rows": 3030,
+      "plants": 1114,
+      "networks": 147,
+      "islands": 34,
+      "blocks": 19,
+      "studies": 126
+    },
+    "visitation/degree2": {
+      "rows": 2140,
+      "plants": 842,
+      "networks": 145,
+      "islands": 34,
+      "blocks": 19,
+      "studies": 124
+    },
+    "visitation/degree2_null": {
+      "rows": 2126,
+      "plants": 840,
+      "networks": 145,
+      "islands": 34,
+      "blocks": 19,
+      "studies": 124
+    },
+    "visitation/degree3_null": {
+      "rows": 1585,
+      "plants": 678,
+      "networks": 141,
+      "islands": 34,
+      "blocks": 19,
+      "studies": 120
+    }
+  },
+  "region_support": {
+    "250/one": {
+      "rows": 919,
+      "informative_rows": 726,
+      "pairs": 563,
+      "regions": 14,
+      "blocks": 11,
+      "genera": 376,
+      "disjoint": 96
+    },
+    "250/two": {
+      "rows": 391,
+      "informative_rows": 276,
+      "pairs": 255,
+      "regions": 5,
+      "blocks": 5,
+      "genera": 165,
+      "disjoint": 34
+    },
+    "500/one": {
+      "rows": 1485,
+      "informative_rows": 1346,
+      "pairs": 1019,
+      "regions": 14,
+      "blocks": 12,
+      "genera": 593,
+      "disjoint": 137
+    },
+    "500/two": {
+      "rows": 571,
+      "informative_rows": 467,
+      "pairs": 416,
+      "regions": 5,
+      "blocks": 5,
+      "genera": 250,
+      "disjoint": 69
+    }
+  }
+}
