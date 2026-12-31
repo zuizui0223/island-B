@@ -1,0 +1,22 @@
+name: B v181 functional preservation and reproductive assurance
+on:
+  push:
+    branches: ['analysis/b-functional-preservation-v181']
+    paths:
+      - 'analysis/b_own_db_radiation_v181/**'
+      - '.github/workflows/b-v181-functional-preservation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  aggregate-replay:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy
+      - run: python analysis/b_own_db_radiation_v181/verify.py

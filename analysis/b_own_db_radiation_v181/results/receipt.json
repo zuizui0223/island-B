@@ -1,0 +1,441 @@
+{
+  "fixed_rows": 5424,
+  "native_species": 51881,
+  "native_islands": 425,
+  "max_abs_v179_beta_difference": 2.8189256484623115e-16,
+  "inputs": {
+    "v179_alpha_beta_pairs.csv.gz": "2c6f8afd9ad5318748ff231be69009ec99d1c22a6037ad181665a272df219ec1",
+    "v180_network/local.csv.gz": "f819815962dcb08df1d0584d4cff89394b0f4098583444ad348dcb35fcf6b372",
+    "v180_network/global.csv.gz": "3cef6c030d0fa3b28ccbde633a3d93346185e764928289698becff2523b24fce"
+  },
+  "supports": {
+    "250/matched": {
+      "contexts": 328,
+      "pair_rows": 435,
+      "regions": 7,
+      "blocks": 7
+    },
+    "250/nonlocal": {
+      "contexts": 1944,
+      "pair_rows": 2387,
+      "regions": 67,
+      "blocks": 33
+    },
+    "250/projected": {
+      "contexts": 1945,
+      "pair_rows": 2388,
+      "regions": 68,
+      "blocks": 33
+    },
+    "500/matched": {
+      "contexts": 435,
+      "pair_rows": 598,
+      "regions": 6,
+      "blocks": 6
+    },
+    "500/nonlocal": {
+      "contexts": 2344,
+      "pair_rows": 3036,
+      "regions": 54,
+      "blocks": 31
+    },
+    "500/projected": {
+      "contexts": 2344,
+      "pair_rows": 3036,
+      "regions": 54,
+      "blocks": 31
+    }
+  },
+  "models": {
+    "attempted": 200,
+    "fitted": 128
+  },
+  "holm_families": {
+    "all_geography": [
+      [
+        "range250/projected/beta/assurance_rank/all/geography",
+        "functional:assurance"
+      ],
+      [
+        "range250/projected/beta/assurance_rank/all/geography",
+        "taxonomic:assurance"
+      ],
+      [
+        "range500/projected/beta/assurance_rank/all/geography",
+        "functional:assurance"
+      ],
+      [
+        "range500/projected/beta/assurance_rank/all/geography",
+        "taxonomic:assurance"
+      ]
+    ],
+    "primary_contrast": [
+      [
+        "range250/projected/beta/assurance_rank/flower_color_augmented/row/contrast",
+        "functional:assurance"
+      ],
+      [
+        "range250/projected/beta/assurance_rank/flower_color_augmented/row/contrast",
+        "taxonomic:assurance"
+      ],
+      [
+        "range250/projected/beta/assurance_rank/flower_color_augmented/row/contrast",
+        "functional"
+      ],
+      [
+        "range250/projected/beta/assurance_rank/flower_color_augmented/row/contrast",
+        "taxonomic"
+      ],
+      [
+        "range250/projected/beta/assurance_rank/global_guild/row/contrast",
+        "functional:assurance"
+      ],
+      [
+        "range250/projected/beta/assurance_rank/global_guild/row/contrast",
+        "taxonomic:assurance"
+      ],
+      [
+        "range250/projected/beta/assurance_rank/global_guild/row/contrast",
+        "functional"
+      ],
+      [
+        "range250/projected/beta/assurance_rank/global_guild/row/contrast",
+        "taxonomic"
+      ],
+      [
+        "range500/projected/beta/assurance_rank/flower_color_augmented/row/contrast",
+        "functional:assurance"
+      ],
+      [
+        "range500/projected/beta/assurance_rank/flower_color_augmented/row/contrast",
+        "taxonomic:assurance"
+      ],
+      [
+        "range500/projected/beta/assurance_rank/flower_color_augmented/row/contrast",
+        "functional"
+      ],
+      [
+        "range500/projected/beta/assurance_rank/flower_color_augmented/row/contrast",
+        "taxonomic"
+      ],
+      [
+        "range500/projected/beta/assurance_rank/global_guild/row/contrast",
+        "functional:assurance"
+      ],
+      [
+        "range500/projected/beta/assurance_rank/global_guild/row/contrast",
+        "taxonomic:assurance"
+      ],
+      [
+        "range500/projected/beta/assurance_rank/global_guild/row/contrast",
+        "functional"
+      ],
+      [
+        "range500/projected/beta/assurance_rank/global_guild/row/contrast",
+        "taxonomic"
+      ]
+    ],
+    "same_climate_contrast": [
+      [
+        "range250/projected/beta/assurance_rank/same_climate/flower_color_augmented/climate_minus_niche",
+        "functional:assurance"
+      ],
+      [
+        "range500/projected/beta/assurance_rank/same_climate/flower_color_augmented/climate_minus_niche",
+        "functional:assurance"
+      ]
+    ]
+  },
+  "decompositions": [
+    [
+      "range250/projected/beta/assurance_rank/flower_color_augmented/row/geo",
+      "range250/projected/beta/assurance_rank/flower_color_augmented/row/niche",
+      "range250/projected/beta/assurance_rank/flower_color_augmented/row/contrast"
+    ],
+    [
+      "range250/projected/beta/assurance_rank/flower_color_augmented/region/geo",
+      "range250/projected/beta/assurance_rank/flower_color_augmented/region/niche",
+      "range250/projected/beta/assurance_rank/flower_color_augmented/region/contrast"
+    ],
+    [
+      "range250/projected/beta/assurance_rank/flower_color_augmented/pair/geo",
+      "range250/projected/beta/assurance_rank/flower_color_augmented/pair/niche",
+      "range250/projected/beta/assurance_rank/flower_color_augmented/pair/contrast"
+    ],
+    [
+      "range250/projected/beta/assurance_rank/global_guild/row/geo",
+      "range250/projected/beta/assurance_rank/global_guild/row/niche",
+      "range250/projected/beta/assurance_rank/global_guild/row/contrast"
+    ],
+    [
+      "range250/projected/beta/assurance_rank/global_guild/region/geo",
+      "range250/projected/beta/assurance_rank/global_guild/region/niche",
+      "range250/projected/beta/assurance_rank/global_guild/region/contrast"
+    ],
+    [
+      "range250/projected/beta/assurance_rank/global_guild/pair/geo",
+      "range250/projected/beta/assurance_rank/global_guild/pair/niche",
+      "range250/projected/beta/assurance_rank/global_guild/pair/contrast"
+    ],
+    [
+      "range250/projected/beta/assurance_rank/flower_symmetry_augmented/row/geo",
+      "range250/projected/beta/assurance_rank/flower_symmetry_augmented/row/niche",
+      "range250/projected/beta/assurance_rank/flower_symmetry_augmented/row/contrast"
+    ],
+    [
+      "range250/projected/beta/assurance_rank/flower_corolla_length_nhm/row/geo",
+      "range250/projected/beta/assurance_rank/flower_corolla_length_nhm/row/niche",
+      "range250/projected/beta/assurance_rank/flower_corolla_length_nhm/row/contrast"
+    ],
+    [
+      "range250/projected/beta/assurance_rank/climate_union/row/geo",
+      "range250/projected/beta/assurance_rank/climate_union/row/niche",
+      "range250/projected/beta/assurance_rank/climate_union/row/contrast"
+    ],
+    [
+      "range250/projected/beta/assurance_rank/availability_residual/row/geo",
+      "range250/projected/beta/assurance_rank/availability_residual/row/niche",
+      "range250/projected/beta/assurance_rank/availability_residual/row/contrast"
+    ],
+    [
+      "range250/projected/beta/assurance_rank/same_climate/flower_color_augmented/geo",
+      "range250/projected/beta/assurance_rank/same_climate/flower_color_augmented/niche",
+      "range250/projected/beta/assurance_rank/same_climate/flower_color_augmented/geo_minus_niche"
+    ],
+    [
+      "range250/projected/beta/assurance_rank/same_climate/flower_color_augmented/geo",
+      "range250/projected/beta/assurance_rank/same_climate/flower_color_augmented/climate",
+      "range250/projected/beta/assurance_rank/same_climate/flower_color_augmented/geo_minus_climate"
+    ],
+    [
+      "range250/projected/beta/assurance_rank/same_climate/flower_color_augmented/climate",
+      "range250/projected/beta/assurance_rank/same_climate/flower_color_augmented/niche",
+      "range250/projected/beta/assurance_rank/same_climate/flower_color_augmented/climate_minus_niche"
+    ],
+    [
+      "range250/projected/beta/assurance_rank/same_climate/flower_color_augmented/geo_minus_niche",
+      "range250/projected/beta/assurance_rank/same_climate/flower_color_augmented/geo_minus_climate",
+      "range250/projected/beta/assurance_rank/same_climate/flower_color_augmented/climate_minus_niche"
+    ],
+    [
+      "range250/projected/beta/ctx_genetic_selfing/flower_color_augmented/row/geo",
+      "range250/projected/beta/ctx_genetic_selfing/flower_color_augmented/row/niche",
+      "range250/projected/beta/ctx_genetic_selfing/flower_color_augmented/row/contrast"
+    ],
+    [
+      "range250/projected/beta/ctx_genetic_selfing/global_guild/row/geo",
+      "range250/projected/beta/ctx_genetic_selfing/global_guild/row/niche",
+      "range250/projected/beta/ctx_genetic_selfing/global_guild/row/contrast"
+    ],
+    [
+      "range250/projected/excess_beta/assurance_rank/flower_color_augmented/row/geo",
+      "range250/projected/excess_beta/assurance_rank/flower_color_augmented/row/niche",
+      "range250/projected/excess_beta/assurance_rank/flower_color_augmented/row/contrast"
+    ],
+    [
+      "range250/projected/excess_beta/assurance_rank/global_guild/row/geo",
+      "range250/projected/excess_beta/assurance_rank/global_guild/row/niche",
+      "range250/projected/excess_beta/assurance_rank/global_guild/row/contrast"
+    ],
+    [
+      "range250/nonlocal/beta/assurance_rank/flower_color_augmented/row/geo",
+      "range250/nonlocal/beta/assurance_rank/flower_color_augmented/row/niche",
+      "range250/nonlocal/beta/assurance_rank/flower_color_augmented/row/contrast"
+    ],
+    [
+      "range250/nonlocal/beta/assurance_rank/global_guild/row/geo",
+      "range250/nonlocal/beta/assurance_rank/global_guild/row/niche",
+      "range250/nonlocal/beta/assurance_rank/global_guild/row/contrast"
+    ],
+    [
+      "range250/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/geo",
+      "range250/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/niche",
+      "range250/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/geo_minus_niche"
+    ],
+    [
+      "range250/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/geo",
+      "range250/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/climate",
+      "range250/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/geo_minus_climate"
+    ],
+    [
+      "range250/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/climate",
+      "range250/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/niche",
+      "range250/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/climate_minus_niche"
+    ],
+    [
+      "range250/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/geo_minus_niche",
+      "range250/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/geo_minus_climate",
+      "range250/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/climate_minus_niche"
+    ],
+    [
+      "range500/projected/beta/assurance_rank/flower_color_augmented/row/geo",
+      "range500/projected/beta/assurance_rank/flower_color_augmented/row/niche",
+      "range500/projected/beta/assurance_rank/flower_color_augmented/row/contrast"
+    ],
+    [
+      "range500/projected/beta/assurance_rank/flower_color_augmented/region/geo",
+      "range500/projected/beta/assurance_rank/flower_color_augmented/region/niche",
+      "range500/projected/beta/assurance_rank/flower_color_augmented/region/contrast"
+    ],
+    [
+      "range500/projected/beta/assurance_rank/flower_color_augmented/pair/geo",
+      "range500/projected/beta/assurance_rank/flower_color_augmented/pair/niche",
+      "range500/projected/beta/assurance_rank/flower_color_augmented/pair/contrast"
+    ],
+    [
+      "range500/projected/beta/assurance_rank/global_guild/row/geo",
+      "range500/projected/beta/assurance_rank/global_guild/row/niche",
+      "range500/projected/beta/assurance_rank/global_guild/row/contrast"
+    ],
+    [
+      "range500/projected/beta/assurance_rank/global_guild/region/geo",
+      "range500/projected/beta/assurance_rank/global_guild/region/niche",
+      "range500/projected/beta/assurance_rank/global_guild/region/contrast"
+    ],
+    [
+      "range500/projected/beta/assurance_rank/global_guild/pair/geo",
+      "range500/projected/beta/assurance_rank/global_guild/pair/niche",
+      "range500/projected/beta/assurance_rank/global_guild/pair/contrast"
+    ],
+    [
+      "range500/projected/beta/assurance_rank/flower_symmetry_augmented/row/geo",
+      "range500/projected/beta/assurance_rank/flower_symmetry_augmented/row/niche",
+      "range500/projected/beta/assurance_rank/flower_symmetry_augmented/row/contrast"
+    ],
+    [
+      "range500/projected/beta/assurance_rank/flower_corolla_length_nhm/row/geo",
+      "range500/projected/beta/assurance_rank/flower_corolla_length_nhm/row/niche",
+      "range500/projected/beta/assurance_rank/flower_corolla_length_nhm/row/contrast"
+    ],
+    [
+      "range500/projected/beta/assurance_rank/climate_union/row/geo",
+      "range500/projected/beta/assurance_rank/climate_union/row/niche",
+      "range500/projected/beta/assurance_rank/climate_union/row/contrast"
+    ],
+    [
+      "range500/projected/beta/assurance_rank/availability_residual/row/geo",
+      "range500/projected/beta/assurance_rank/availability_residual/row/niche",
+      "range500/projected/beta/assurance_rank/availability_residual/row/contrast"
+    ],
+    [
+      "range500/projected/beta/assurance_rank/same_climate/flower_color_augmented/geo",
+      "range500/projected/beta/assurance_rank/same_climate/flower_color_augmented/niche",
+      "range500/projected/beta/assurance_rank/same_climate/flower_color_augmented/geo_minus_niche"
+    ],
+    [
+      "range500/projected/beta/assurance_rank/same_climate/flower_color_augmented/geo",
+      "range500/projected/beta/assurance_rank/same_climate/flower_color_augmented/climate",
+      "range500/projected/beta/assurance_rank/same_climate/flower_color_augmented/geo_minus_climate"
+    ],
+    [
+      "range500/projected/beta/assurance_rank/same_climate/flower_color_augmented/climate",
+      "range500/projected/beta/assurance_rank/same_climate/flower_color_augmented/niche",
+      "range500/projected/beta/assurance_rank/same_climate/flower_color_augmented/climate_minus_niche"
+    ],
+    [
+      "range500/projected/beta/assurance_rank/same_climate/flower_color_augmented/geo_minus_niche",
+      "range500/projected/beta/assurance_rank/same_climate/flower_color_augmented/geo_minus_climate",
+      "range500/projected/beta/assurance_rank/same_climate/flower_color_augmented/climate_minus_niche"
+    ],
+    [
+      "range500/projected/beta/ctx_genetic_selfing/flower_color_augmented/row/geo",
+      "range500/projected/beta/ctx_genetic_selfing/flower_color_augmented/row/niche",
+      "range500/projected/beta/ctx_genetic_selfing/flower_color_augmented/row/contrast"
+    ],
+    [
+      "range500/projected/beta/ctx_genetic_selfing/global_guild/row/geo",
+      "range500/projected/beta/ctx_genetic_selfing/global_guild/row/niche",
+      "range500/projected/beta/ctx_genetic_selfing/global_guild/row/contrast"
+    ],
+    [
+      "range500/projected/excess_beta/assurance_rank/flower_color_augmented/row/geo",
+      "range500/projected/excess_beta/assurance_rank/flower_color_augmented/row/niche",
+      "range500/projected/excess_beta/assurance_rank/flower_color_augmented/row/contrast"
+    ],
+    [
+      "range500/projected/excess_beta/assurance_rank/global_guild/row/geo",
+      "range500/projected/excess_beta/assurance_rank/global_guild/row/niche",
+      "range500/projected/excess_beta/assurance_rank/global_guild/row/contrast"
+    ],
+    [
+      "range500/nonlocal/beta/assurance_rank/flower_color_augmented/row/geo",
+      "range500/nonlocal/beta/assurance_rank/flower_color_augmented/row/niche",
+      "range500/nonlocal/beta/assurance_rank/flower_color_augmented/row/contrast"
+    ],
+    [
+      "range500/nonlocal/beta/assurance_rank/global_guild/row/geo",
+      "range500/nonlocal/beta/assurance_rank/global_guild/row/niche",
+      "range500/nonlocal/beta/assurance_rank/global_guild/row/contrast"
+    ],
+    [
+      "range500/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/geo",
+      "range500/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/niche",
+      "range500/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/geo_minus_niche"
+    ],
+    [
+      "range500/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/geo",
+      "range500/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/climate",
+      "range500/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/geo_minus_climate"
+    ],
+    [
+      "range500/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/climate",
+      "range500/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/niche",
+      "range500/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/climate_minus_niche"
+    ],
+    [
+      "range500/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/geo_minus_niche",
+      "range500/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/geo_minus_climate",
+      "range500/nonlocal/beta/assurance_rank/same_climate/flower_color_augmented/climate_minus_niche"
+    ]
+  ],
+  "informative_panels": {
+    "range250/projected": {
+      "rows": 2030,
+      "regions": 62,
+      "blocks": 29,
+      "pairs": 1192
+    },
+    "range250/nonlocal": {
+      "rows": 2029,
+      "regions": 61,
+      "blocks": 28,
+      "pairs": 1191
+    },
+    "range250/local": {
+      "rows": 290,
+      "regions": 6,
+      "blocks": 6,
+      "pairs": 269
+    },
+    "range250/sampled": {
+      "rows": 290,
+      "regions": 6,
+      "blocks": 6,
+      "pairs": 269
+    },
+    "range500/projected": {
+      "rows": 2560,
+      "regions": 51,
+      "blocks": 30,
+      "pairs": 1590
+    },
+    "range500/nonlocal": {
+      "rows": 2560,
+      "regions": 51,
+      "blocks": 30,
+      "pairs": 1590
+    },
+    "range500/local": {
+      "rows": 481,
+      "regions": 6,
+      "blocks": 6,
+      "pairs": 430
+    },
+    "range500/sampled": {
+      "rows": 481,
+      "regions": 6,
+      "blocks": 6,
+      "pairs": 430
+    }
+  }
+}
