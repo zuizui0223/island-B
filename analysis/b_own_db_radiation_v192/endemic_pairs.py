@@ -1,7 +1,7 @@
 """Global distinct-island endemic congener and frozen sampled sister-pair analysis.
 Nonfocal observed guild diversity, not projected species distributions.
 """
-import ast, argparse, itertools, json, gzip, pathlib, sys, zipfile
+import ast, argparse, itertools, json, gzip, pathlib, sys, zipfile, functools
 import numpy as np
 import pandas as pd
 ROOT=pathlib.Path(__file__).resolve().parents[1]
@@ -62,6 +62,11 @@ def main(p,o,extra=None):
     mm=mm[mm.panel.eq('full')][['island_id','genus']+gcols+['assurance']].drop_duplicates(['island_id','genus'])
     C=C.merge(mm,on=['island_id','genus'],validate='one_to_one')
     ss=s.merge(C,on=['island_id','genus'],validate='many_to_one')
+    pool_links={i:q[['genus','visitor_key']].drop_duplicates().assign(guild=lambda z:z.visitor_key.map(reg)).dropna(subset=['guild']) for i,q in l.groupby('island_id')}
+    @functools.lru_cache(maxsize=None)
+    def pool_profile(i,g):
+        q=pool_links[i];q=q[q.genus.ne(g)][['visitor_key','guild']].drop_duplicates()
+        return set(q.visitor_key),q.guild.value_counts().to_dict(),set()
     rr['pool_supported_endemic_species']=ss.species.nunique();rr['pool_supported_islands']=ss.island_id.nunique()
     rr['pool_supported_cross_island_genera']=int(ss.groupby('genus').island_id.nunique().gt(1).sum())
     ll=l.merge(s[['island_id','species']],on=['island_id','species'],validate='many_to_one')
@@ -87,6 +92,7 @@ def main(p,o,extra=None):
             cd=[f'climate_pc{k}' for k in range(1,5)]
             env=np.linalg.norm(ga[cd].to_numpy(float)-gb[cd].to_numpy(float))
             base=dict(island_id=ia+'|'+ib,genus=genus,block=f'{int((midlat+90)//15)}:{int((midlon+180)//15)}',km=km,log_distance=np.log1p(km),climate_distance=env,strict=bool(x.strict and y.strict),fd=(x.fd+y.fd)/2,fd_difference=abs(x.fd-y.fd))
+            base['pool_identity_turnover'],base['pool_guild_turnover'],_=metrics(pool_profile(ia,genus),pool_profile(ib,genus))
             for c in gcols+['pool_log_visitors','pool_coverage','pool_log_studies','assurance']:
                 base[c]=(x[c]+y[c])/2
             for sa,sb in itertools.product(a.species,b.species):
@@ -131,7 +137,7 @@ def main(p,o,extra=None):
                 if not len(zz):continue
                 base=['fd','log_distance','climate_distance','pool_log_visitors','pool_coverage']
                 if scope=='sisters':base+=['patristic']
-                terms={'fd':['fd'],'adjusted':base,'geography':base+['area','outer_gap','nearest_island','fragment','climate_heterogeneity','relief']}
+                terms={'fd':['fd'],'adjusted':base,'turnover_adjusted':base+['pool_guild_turnover'],'geography':base+['area','outer_gap','nearest_island','fragment','climate_heterogeneity','relief']}
                 if panel.startswith('matched'):terms['adjusted']+=['log_degree','log_studies']
                 cols=list(dict.fromkeys([y]+[k for v in terms.values() for k in v]))
                 u=zz.groupby(['island_id','genus','block'])[cols].mean().reset_index()
@@ -139,7 +145,25 @@ def main(p,o,extra=None):
                     k4=f'{key}/{k3}/{spec}'
                     res,m=model(u,y,tt,['fd']);models[k4]=res
                     if m is not None:mom[k4]=m
-    result=dict(receipt=rr,support=support,models=models,attempted=len(models),fitted=len(mom))
+    # Exploratory descriptive slopes: cluster-balanced units even if global
+    # inference is underidentified. No p-values from sparse regional samples.
+    descriptive={}
+    for radius in [500,1000]:
+      dd=d[d.km.le(radius)]
+      for y in ['color','hellinger','jaccard']:
+       for label,w in [('available',dd),('two_visitors',dd[dd.min_degree.ge(2)])]:
+        if y not in w:continue
+        q=w.dropna(subset=[y]);u=q.groupby(['island_id','genus','block'])[['fd','pool_guild_turnover',y]].mean().reset_index()
+        def stats(z):
+            return {'units':len(z),'island_pairs':z.island_id.nunique(),'genera':z.genus.nunique(),'blocks':z.block.nunique(),'mean':float(z[y].mean()) if len(z) else None,'fd_correlation':float(z.fd.corr(z[y])) if len(z)>=3 and z.fd.std()>0 and z[y].std()>0 else None,'pool_turnover_correlation':float(z.pool_guild_turnover.corr(z[y])) if len(z)>=3 and z.pool_guild_turnover.std()>0 and z[y].std()>0 else None}
+        descriptive[f'{radius}/{y}/{label}']={'all':stats(u),'by_block':{k:stats(z) for k,z in u.groupby('block')}}
+    common={}
+    for mn in [1,2,3]:
+      for y in ['color','form','symmetry']:
+        if y not in d:continue
+        z=d[d.min_degree.ge(mn)].dropna(subset=[y,'hellinger'])
+        common[f'{mn}/{y}']={'species_pairs':len(z),'genera':z.genus.nunique(),'island_pairs':z.island_id.nunique(),'blocks':z.block.nunique()}
+    result=dict(receipt=rr,support=support,models=models,attempted=len(models),fitted=len(mom),exploratory=descriptive,common_outcomes=common)
     (o/'endemic_pairs.json').write_text(json.dumps(result,indent=2,allow_nan=False,default=lambda x:x.item()))
     (o/'endemic_moments.gz').write_bytes(gzip.compress(json.dumps(mom,allow_nan=False,separators=(',',':'),default=lambda x:x.item()).encode(),mtime=0))
     print('models',len(mom),'/',len(models),flush=True)
