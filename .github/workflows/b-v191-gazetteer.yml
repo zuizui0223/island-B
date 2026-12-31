@@ -1,0 +1,25 @@
+name: B v191 global island-name gazetteer
+on:
+  push:
+    branches: [analysis/b-global-source-resolution-v191]
+    paths:
+      - 'analysis/b_own_db_radiation_v191/gazetteer.py'
+      - '.github/workflows/b-v191-gazetteer.yml'
+permissions:
+  contents: read
+jobs:
+  gazetteer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests
+      - run: python analysis/b_own_db_radiation_v191/gazetteer.py --out source-out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b-v191-gazetteer
+          path: source-out/
+          retention-days: 14
