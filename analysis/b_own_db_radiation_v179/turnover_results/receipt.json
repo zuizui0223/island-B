@@ -1,0 +1,125 @@
+{
+  "sources": {
+    "global.csv.gz": "3cef6c030d0fa3b28ccbde633a3d93346185e764928289698becff2523b24fce",
+    "local.csv.gz": "469db9121ceb32d077696716663acbe91d7de80651fe11d46584e2eddeb4bc26"
+  },
+  "guilds": [
+    "beetle",
+    "bombus",
+    "diptera",
+    "flower_visiting_birds",
+    "lepidoptera",
+    "mammal",
+    "non_bombus_bees",
+    "nonbee_hymenoptera"
+  ],
+  "supports": {
+    "range250": {
+      "projected": {
+        "rows": 2388,
+        "pairs": 1342,
+        "regions": 68,
+        "blocks": 33,
+        "informative_rows": 2030,
+        "informative_regions": 62,
+        "informative_blocks": 29,
+        "alpha_mean": 0.7592428338417099,
+        "beta_mean": 0.00788125240333758
+      },
+      "local": {
+        "rows": 435,
+        "pairs": 385,
+        "regions": 7,
+        "blocks": 7,
+        "informative_rows": 290,
+        "informative_regions": 6,
+        "informative_blocks": 6,
+        "alpha_mean": 0.6097719368116237,
+        "beta_mean": 0.15386155879523639
+      }
+    },
+    "range500": {
+      "projected": {
+        "rows": 3036,
+        "pairs": 1789,
+        "regions": 54,
+        "blocks": 31,
+        "informative_rows": 2560,
+        "informative_regions": 51,
+        "informative_blocks": 30,
+        "alpha_mean": 0.7625450720800693,
+        "beta_mean": 0.005286229333091036
+      },
+      "local": {
+        "rows": 598,
+        "pairs": 515,
+        "regions": 6,
+        "blocks": 6,
+        "informative_rows": 481,
+        "informative_regions": 6,
+        "informative_blocks": 6,
+        "alpha_mean": 0.6076153289685862,
+        "beta_mean": 0.11537828317047291
+      }
+    }
+  },
+  "models": {
+    "attempted": 124,
+    "fitted": 68
+  },
+  "holm_families": {
+    "geo_alpha_beta": [
+      [
+        "range250/projected/row/excess_weighted/alpha_beta",
+        "projected_alpha"
+      ],
+      [
+        "range250/projected/row/excess_weighted/alpha_beta",
+        "projected_beta"
+      ],
+      [
+        "range500/projected/row/excess_weighted/alpha_beta",
+        "projected_alpha"
+      ],
+      [
+        "range500/projected/row/excess_weighted/alpha_beta",
+        "projected_beta"
+      ]
+    ],
+    "contrast_alpha_beta": [
+      [
+        "range250/projected/matched/flower_color_augmented/difference",
+        "projected_alpha"
+      ],
+      [
+        "range250/projected/matched/flower_color_augmented/difference",
+        "projected_beta"
+      ],
+      [
+        "range250/projected/matched/global_guild/difference",
+        "projected_alpha"
+      ],
+      [
+        "range250/projected/matched/global_guild/difference",
+        "projected_beta"
+      ],
+      [
+        "range500/projected/matched/flower_color_augmented/difference",
+        "projected_alpha"
+      ],
+      [
+        "range500/projected/matched/flower_color_augmented/difference",
+        "projected_beta"
+      ],
+      [
+        "range500/projected/matched/global_guild/difference",
+        "projected_alpha"
+      ],
+      [
+        "range500/projected/matched/global_guild/difference",
+        "projected_beta"
+      ]
+    ]
+  },
+  "decompositions": []
+}

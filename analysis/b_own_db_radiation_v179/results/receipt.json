@@ -1,0 +1,465 @@
+{
+  "population": "fixed v177 pair-region roster",
+  "native_species": 51881,
+  "native_islands": 425,
+  "sha256": {
+    "v177_pairs.csv.gz": "88086e09292e4c4e7fd4555dde609b0576423c6484e1fadd369b7f40767f571a",
+    "chapter1_status_flora.csv.gz": "6b5006322d15dd87aa3aad3b4dd050d4c6420485521be314ae511f39e05b859a",
+    "corrected_geo.csv": "08218617b5880153986012e79817de65a74dd4e44b5a65e8a537dab8cb2cd0a7",
+    "master.zip": "4bbb7eeae8ef2c6e7dc2109d7702e674ca226a09e39c2ed398ef7035a7b6d0a0"
+  },
+  "panels": {
+    "range250": {
+      "rows": 2388,
+      "regions": 68,
+      "pairs": 1342,
+      "disjoint": 188,
+      "informative": 2030,
+      "informative_pairs": 1192,
+      "informative_regions": 62,
+      "informative_disjoint": 188,
+      "forced_overlap": 358,
+      "expected_disjoint": 1018.9651198045161,
+      "mean_actual_overlap_deficit_uniform": -0.46541379665763905,
+      "mean_actual_overlap_deficit_weighted": -0.25143358394386994
+    },
+    "range500": {
+      "rows": 3036,
+      "regions": 54,
+      "pairs": 1789,
+      "disjoint": 255,
+      "informative": 2560,
+      "informative_pairs": 1590,
+      "informative_regions": 51,
+      "informative_disjoint": 255,
+      "forced_overlap": 476,
+      "expected_disjoint": 1386.4169841818307,
+      "mean_actual_overlap_deficit_uniform": -0.48778888043843355,
+      "mean_actual_overlap_deficit_weighted": -0.27314798727366985
+    }
+  },
+  "models": {
+    "attempted": 412,
+    "fitted": 412
+  },
+  "holm_families": {
+    "excess_main": [
+      [
+        "range250/FD_projected/assurance_rank/row/decomposition/excess_jaccard",
+        "FD_projected"
+      ],
+      [
+        "range250/FD_projected/assurance_rank/row/decomposition/excess_jaccard",
+        "assurance_rank"
+      ],
+      [
+        "range250/FD_local/assurance_rank/row/decomposition/excess_jaccard",
+        "FD_local"
+      ],
+      [
+        "range250/FD_local/assurance_rank/row/decomposition/excess_jaccard",
+        "assurance_rank"
+      ],
+      [
+        "range500/FD_projected/assurance_rank/row/decomposition/excess_jaccard",
+        "FD_projected"
+      ],
+      [
+        "range500/FD_projected/assurance_rank/row/decomposition/excess_jaccard",
+        "assurance_rank"
+      ],
+      [
+        "range500/FD_local/assurance_rank/row/decomposition/excess_jaccard",
+        "FD_local"
+      ],
+      [
+        "range500/FD_local/assurance_rank/row/decomposition/excess_jaccard",
+        "assurance_rank"
+      ]
+    ],
+    "weighted_geometry": [
+      [
+        "range250/FD_projected/assurance_rank/row/excess_weighted",
+        "FD_projected"
+      ],
+      [
+        "range250/FD_projected/assurance_rank/row/excess_weighted",
+        "assurance_rank"
+      ],
+      [
+        "range250/FD_projected/assurance_rank/row/excess_weighted",
+        "within_fragment:FD_projected"
+      ],
+      [
+        "range250/FD_projected/assurance_rank/row/excess_weighted",
+        "within_fragment:assurance_rank"
+      ],
+      [
+        "range250/FD_local/assurance_rank/row/excess_weighted",
+        "FD_local"
+      ],
+      [
+        "range250/FD_local/assurance_rank/row/excess_weighted",
+        "assurance_rank"
+      ],
+      [
+        "range250/FD_local/assurance_rank/row/excess_weighted",
+        "within_fragment:FD_local"
+      ],
+      [
+        "range250/FD_local/assurance_rank/row/excess_weighted",
+        "within_fragment:assurance_rank"
+      ],
+      [
+        "range500/FD_projected/assurance_rank/row/excess_weighted",
+        "FD_projected"
+      ],
+      [
+        "range500/FD_projected/assurance_rank/row/excess_weighted",
+        "assurance_rank"
+      ],
+      [
+        "range500/FD_projected/assurance_rank/row/excess_weighted",
+        "within_fragment:FD_projected"
+      ],
+      [
+        "range500/FD_projected/assurance_rank/row/excess_weighted",
+        "within_fragment:assurance_rank"
+      ],
+      [
+        "range500/FD_local/assurance_rank/row/excess_weighted",
+        "FD_local"
+      ],
+      [
+        "range500/FD_local/assurance_rank/row/excess_weighted",
+        "assurance_rank"
+      ],
+      [
+        "range500/FD_local/assurance_rank/row/excess_weighted",
+        "within_fragment:FD_local"
+      ],
+      [
+        "range500/FD_local/assurance_rank/row/excess_weighted",
+        "within_fragment:assurance_rank"
+      ]
+    ],
+    "niche_contrast": [
+      [
+        "range250/FD_projected/assurance_rank/same_support/flower_color/excess_minus_niche",
+        "FD_projected"
+      ],
+      [
+        "range250/FD_projected/assurance_rank/same_support/flower_color/excess_minus_niche",
+        "assurance_rank"
+      ],
+      [
+        "range250/FD_projected/assurance_rank/same_support/flower_color_augmented/excess_minus_niche",
+        "FD_projected"
+      ],
+      [
+        "range250/FD_projected/assurance_rank/same_support/flower_color_augmented/excess_minus_niche",
+        "assurance_rank"
+      ],
+      [
+        "range250/FD_projected/assurance_rank/same_support/global_guild/excess_minus_niche",
+        "FD_projected"
+      ],
+      [
+        "range250/FD_projected/assurance_rank/same_support/global_guild/excess_minus_niche",
+        "assurance_rank"
+      ],
+      [
+        "range250/FD_projected/assurance_rank/same_support/global_identity/excess_minus_niche",
+        "FD_projected"
+      ],
+      [
+        "range250/FD_projected/assurance_rank/same_support/global_identity/excess_minus_niche",
+        "assurance_rank"
+      ],
+      [
+        "range250/FD_local/assurance_rank/same_support/flower_color/excess_minus_niche",
+        "FD_local"
+      ],
+      [
+        "range250/FD_local/assurance_rank/same_support/flower_color/excess_minus_niche",
+        "assurance_rank"
+      ],
+      [
+        "range250/FD_local/assurance_rank/same_support/flower_color_augmented/excess_minus_niche",
+        "FD_local"
+      ],
+      [
+        "range250/FD_local/assurance_rank/same_support/flower_color_augmented/excess_minus_niche",
+        "assurance_rank"
+      ],
+      [
+        "range250/FD_local/assurance_rank/same_support/global_guild/excess_minus_niche",
+        "FD_local"
+      ],
+      [
+        "range250/FD_local/assurance_rank/same_support/global_guild/excess_minus_niche",
+        "assurance_rank"
+      ],
+      [
+        "range250/FD_local/assurance_rank/same_support/global_identity/excess_minus_niche",
+        "FD_local"
+      ],
+      [
+        "range250/FD_local/assurance_rank/same_support/global_identity/excess_minus_niche",
+        "assurance_rank"
+      ],
+      [
+        "range500/FD_projected/assurance_rank/same_support/flower_color/excess_minus_niche",
+        "FD_projected"
+      ],
+      [
+        "range500/FD_projected/assurance_rank/same_support/flower_color/excess_minus_niche",
+        "assurance_rank"
+      ],
+      [
+        "range500/FD_projected/assurance_rank/same_support/flower_color_augmented/excess_minus_niche",
+        "FD_projected"
+      ],
+      [
+        "range500/FD_projected/assurance_rank/same_support/flower_color_augmented/excess_minus_niche",
+        "assurance_rank"
+      ],
+      [
+        "range500/FD_projected/assurance_rank/same_support/global_guild/excess_minus_niche",
+        "FD_projected"
+      ],
+      [
+        "range500/FD_projected/assurance_rank/same_support/global_guild/excess_minus_niche",
+        "assurance_rank"
+      ],
+      [
+        "range500/FD_projected/assurance_rank/same_support/global_identity/excess_minus_niche",
+        "FD_projected"
+      ],
+      [
+        "range500/FD_projected/assurance_rank/same_support/global_identity/excess_minus_niche",
+        "assurance_rank"
+      ],
+      [
+        "range500/FD_local/assurance_rank/same_support/flower_color/excess_minus_niche",
+        "FD_local"
+      ],
+      [
+        "range500/FD_local/assurance_rank/same_support/flower_color/excess_minus_niche",
+        "assurance_rank"
+      ],
+      [
+        "range500/FD_local/assurance_rank/same_support/flower_color_augmented/excess_minus_niche",
+        "FD_local"
+      ],
+      [
+        "range500/FD_local/assurance_rank/same_support/flower_color_augmented/excess_minus_niche",
+        "assurance_rank"
+      ],
+      [
+        "range500/FD_local/assurance_rank/same_support/global_guild/excess_minus_niche",
+        "FD_local"
+      ],
+      [
+        "range500/FD_local/assurance_rank/same_support/global_guild/excess_minus_niche",
+        "assurance_rank"
+      ],
+      [
+        "range500/FD_local/assurance_rank/same_support/global_identity/excess_minus_niche",
+        "FD_local"
+      ],
+      [
+        "range500/FD_local/assurance_rank/same_support/global_identity/excess_minus_niche",
+        "assurance_rank"
+      ]
+    ],
+    "coupling": [
+      [
+        "range250/FD_projected/assurance_rank/coupling/flower_color/excess_weighted",
+        "excess_weighted:FD_projected"
+      ],
+      [
+        "range250/FD_projected/assurance_rank/coupling/flower_color/excess_weighted",
+        "excess_weighted:assurance_rank"
+      ],
+      [
+        "range250/FD_projected/assurance_rank/coupling/global_guild/excess_weighted",
+        "excess_weighted:FD_projected"
+      ],
+      [
+        "range250/FD_projected/assurance_rank/coupling/global_guild/excess_weighted",
+        "excess_weighted:assurance_rank"
+      ],
+      [
+        "range250/FD_local/assurance_rank/coupling/flower_color/excess_weighted",
+        "excess_weighted:FD_local"
+      ],
+      [
+        "range250/FD_local/assurance_rank/coupling/flower_color/excess_weighted",
+        "excess_weighted:assurance_rank"
+      ],
+      [
+        "range250/FD_local/assurance_rank/coupling/global_guild/excess_weighted",
+        "excess_weighted:FD_local"
+      ],
+      [
+        "range250/FD_local/assurance_rank/coupling/global_guild/excess_weighted",
+        "excess_weighted:assurance_rank"
+      ],
+      [
+        "range500/FD_projected/assurance_rank/coupling/flower_color/excess_weighted",
+        "excess_weighted:FD_projected"
+      ],
+      [
+        "range500/FD_projected/assurance_rank/coupling/flower_color/excess_weighted",
+        "excess_weighted:assurance_rank"
+      ],
+      [
+        "range500/FD_projected/assurance_rank/coupling/global_guild/excess_weighted",
+        "excess_weighted:FD_projected"
+      ],
+      [
+        "range500/FD_projected/assurance_rank/coupling/global_guild/excess_weighted",
+        "excess_weighted:assurance_rank"
+      ],
+      [
+        "range500/FD_local/assurance_rank/coupling/flower_color/excess_weighted",
+        "excess_weighted:FD_local"
+      ],
+      [
+        "range500/FD_local/assurance_rank/coupling/flower_color/excess_weighted",
+        "excess_weighted:assurance_rank"
+      ],
+      [
+        "range500/FD_local/assurance_rank/coupling/global_guild/excess_weighted",
+        "excess_weighted:FD_local"
+      ],
+      [
+        "range500/FD_local/assurance_rank/coupling/global_guild/excess_weighted",
+        "excess_weighted:assurance_rank"
+      ]
+    ]
+  },
+  "decompositions": [
+    [
+      "range250/FD_projected/assurance_rank/row/decomposition/geo_jaccard",
+      "range250/FD_projected/assurance_rank/row/decomposition/expected_jaccard",
+      "range250/FD_projected/assurance_rank/row/decomposition/excess_jaccard"
+    ],
+    [
+      "range250/FD_projected/assurance_rank/region/decomposition/geo_jaccard",
+      "range250/FD_projected/assurance_rank/region/decomposition/expected_jaccard",
+      "range250/FD_projected/assurance_rank/region/decomposition/excess_jaccard"
+    ],
+    [
+      "range250/FD_projected/assurance_rank/pair/decomposition/geo_jaccard",
+      "range250/FD_projected/assurance_rank/pair/decomposition/expected_jaccard",
+      "range250/FD_projected/assurance_rank/pair/decomposition/excess_jaccard"
+    ],
+    [
+      "range250/FD_projected/assurance_rank/within_pair/decomposition/geo_jaccard",
+      "range250/FD_projected/assurance_rank/within_pair/decomposition/expected_jaccard",
+      "range250/FD_projected/assurance_rank/within_pair/decomposition/excess_jaccard"
+    ],
+    [
+      "range250/FD_projected/ctx_AF_rank/row/decomposition/geo_jaccard",
+      "range250/FD_projected/ctx_AF_rank/row/decomposition/expected_jaccard",
+      "range250/FD_projected/ctx_AF_rank/row/decomposition/excess_jaccard"
+    ],
+    [
+      "range250/FD_projected/ctx_genetic_selfing/row/decomposition/geo_jaccard",
+      "range250/FD_projected/ctx_genetic_selfing/row/decomposition/expected_jaccard",
+      "range250/FD_projected/ctx_genetic_selfing/row/decomposition/excess_jaccard"
+    ],
+    [
+      "range250/FD_local/assurance_rank/row/decomposition/geo_jaccard",
+      "range250/FD_local/assurance_rank/row/decomposition/expected_jaccard",
+      "range250/FD_local/assurance_rank/row/decomposition/excess_jaccard"
+    ],
+    [
+      "range250/FD_local/assurance_rank/region/decomposition/geo_jaccard",
+      "range250/FD_local/assurance_rank/region/decomposition/expected_jaccard",
+      "range250/FD_local/assurance_rank/region/decomposition/excess_jaccard"
+    ],
+    [
+      "range250/FD_local/assurance_rank/pair/decomposition/geo_jaccard",
+      "range250/FD_local/assurance_rank/pair/decomposition/expected_jaccard",
+      "range250/FD_local/assurance_rank/pair/decomposition/excess_jaccard"
+    ],
+    [
+      "range250/FD_local/assurance_rank/within_pair/decomposition/geo_jaccard",
+      "range250/FD_local/assurance_rank/within_pair/decomposition/expected_jaccard",
+      "range250/FD_local/assurance_rank/within_pair/decomposition/excess_jaccard"
+    ],
+    [
+      "range250/FD_local/ctx_AF_rank/row/decomposition/geo_jaccard",
+      "range250/FD_local/ctx_AF_rank/row/decomposition/expected_jaccard",
+      "range250/FD_local/ctx_AF_rank/row/decomposition/excess_jaccard"
+    ],
+    [
+      "range250/FD_local/ctx_genetic_selfing/row/decomposition/geo_jaccard",
+      "range250/FD_local/ctx_genetic_selfing/row/decomposition/expected_jaccard",
+      "range250/FD_local/ctx_genetic_selfing/row/decomposition/excess_jaccard"
+    ],
+    [
+      "range500/FD_projected/assurance_rank/row/decomposition/geo_jaccard",
+      "range500/FD_projected/assurance_rank/row/decomposition/expected_jaccard",
+      "range500/FD_projected/assurance_rank/row/decomposition/excess_jaccard"
+    ],
+    [
+      "range500/FD_projected/assurance_rank/region/decomposition/geo_jaccard",
+      "range500/FD_projected/assurance_rank/region/decomposition/expected_jaccard",
+      "range500/FD_projected/assurance_rank/region/decomposition/excess_jaccard"
+    ],
+    [
+      "range500/FD_projected/assurance_rank/pair/decomposition/geo_jaccard",
+      "range500/FD_projected/assurance_rank/pair/decomposition/expected_jaccard",
+      "range500/FD_projected/assurance_rank/pair/decomposition/excess_jaccard"
+    ],
+    [
+      "range500/FD_projected/assurance_rank/within_pair/decomposition/geo_jaccard",
+      "range500/FD_projected/assurance_rank/within_pair/decomposition/expected_jaccard",
+      "range500/FD_projected/assurance_rank/within_pair/decomposition/excess_jaccard"
+    ],
+    [
+      "range500/FD_projected/ctx_AF_rank/row/decomposition/geo_jaccard",
+      "range500/FD_projected/ctx_AF_rank/row/decomposition/expected_jaccard",
+      "range500/FD_projected/ctx_AF_rank/row/decomposition/excess_jaccard"
+    ],
+    [
+      "range500/FD_projected/ctx_genetic_selfing/row/decomposition/geo_jaccard",
+      "range500/FD_projected/ctx_genetic_selfing/row/decomposition/expected_jaccard",
+      "range500/FD_projected/ctx_genetic_selfing/row/decomposition/excess_jaccard"
+    ],
+    [
+      "range500/FD_local/assurance_rank/row/decomposition/geo_jaccard",
+      "range500/FD_local/assurance_rank/row/decomposition/expected_jaccard",
+      "range500/FD_local/assurance_rank/row/decomposition/excess_jaccard"
+    ],
+    [
+      "range500/FD_local/assurance_rank/region/decomposition/geo_jaccard",
+      "range500/FD_local/assurance_rank/region/decomposition/expected_jaccard",
+      "range500/FD_local/assurance_rank/region/decomposition/excess_jaccard"
+    ],
+    [
+      "range500/FD_local/assurance_rank/pair/decomposition/geo_jaccard",
+      "range500/FD_local/assurance_rank/pair/decomposition/expected_jaccard",
+      "range500/FD_local/assurance_rank/pair/decomposition/excess_jaccard"
+    ],
+    [
+      "range500/FD_local/assurance_rank/within_pair/decomposition/geo_jaccard",
+      "range500/FD_local/assurance_rank/within_pair/decomposition/expected_jaccard",
+      "range500/FD_local/assurance_rank/within_pair/decomposition/excess_jaccard"
+    ],
+    [
+      "range500/FD_local/ctx_AF_rank/row/decomposition/geo_jaccard",
+      "range500/FD_local/ctx_AF_rank/row/decomposition/expected_jaccard",
+      "range500/FD_local/ctx_AF_rank/row/decomposition/excess_jaccard"
+    ],
+    [
+      "range500/FD_local/ctx_genetic_selfing/row/decomposition/geo_jaccard",
+      "range500/FD_local/ctx_genetic_selfing/row/decomposition/expected_jaccard",
+      "range500/FD_local/ctx_genetic_selfing/row/decomposition/excess_jaccard"
+    ]
+  ]
+}
