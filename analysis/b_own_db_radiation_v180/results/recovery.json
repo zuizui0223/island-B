@@ -1,0 +1,93 @@
+{
+  "source": "https://zenodo.org/records/6630184",
+  "mapped_aggregates": 10,
+  "mapped_islands": 7,
+  "old_local_claims": 48419,
+  "new_local_claims": 51581,
+  "added_claims": 3162,
+  "new_distinct_island_plant_visitor_edges": 1298,
+  "old_islands": 333,
+  "union_islands": 333,
+  "sources": [
+    {
+      "aggregate_id": "9",
+      "island": "Honshu",
+      "anchor_lat": 35.03,
+      "anchor_lon": 135.76,
+      "evidence": "Ashu Kyoto; original metadata",
+      "claims": 642
+    },
+    {
+      "aggregate_id": "36",
+      "island": "Mauritius",
+      "anchor_lat": -20.4,
+      "anchor_lon": 57.46,
+      "evidence": "10.1016/j.ppees.2009.04.001; Black River Gorges",
+      "claims": 867
+    },
+    {
+      "aggregate_id": "46",
+      "island": "Borneo",
+      "anchor_lat": 4.2,
+      "anchor_lon": 114.02,
+      "evidence": "10.1002/j.1537-2197.1996.tb12762.x; Lambir Hills Sarawak",
+      "claims": 27
+    },
+    {
+      "aggregate_id": "47",
+      "island": "Oahu",
+      "anchor_lat": 21.51,
+      "anchor_lon": -158.21,
+      "evidence": "Shay et al. 2016 Pacific Science 70:409–429; Kaena Point",
+      "claims": 64
+    },
+    {
+      "aggregate_id": "72",
+      "island": "Cuba",
+      "anchor_lat": 20.02,
+      "anchor_lon": -75.81,
+      "evidence": "PMID 12189784; Santiago de Cuba",
+      "claims": 41
+    },
+    {
+      "aggregate_id": "107",
+      "island": "Kyushu",
+      "anchor_lat": 33.19,
+      "anchor_lon": 131.42,
+      "evidence": "Yamazaki & Kato 2003; Mt Yufu",
+      "claims": 333
+    },
+    {
+      "aggregate_id": "110",
+      "island": "Tasmania",
+      "anchor_lat": -42.88,
+      "anchor_lon": 147.32,
+      "evidence": "Hingston 1999 Australian Journal of Zoology 47:361–384; Hobart",
+      "claims": 115
+    },
+    {
+      "aggregate_id": "115",
+      "island": "Honshu",
+      "anchor_lat": 35.63,
+      "anchor_lon": 138.37,
+      "evidence": "Mt Kushigata; original metadata",
+      "claims": 445
+    },
+    {
+      "aggregate_id": "116",
+      "island": "Honshu",
+      "anchor_lat": 35.65,
+      "anchor_lon": 136.07,
+      "evidence": "Nakaikemi Tsuruga; original metadata",
+      "claims": 299
+    },
+    {
+      "aggregate_id": "117",
+      "island": "Honshu",
+      "anchor_lat": 35.03,
+      "anchor_lon": 135.78,
+      "evidence": "Kyoto University campus; original metadata",
+      "claims": 500
+    }
+  ]
+}
