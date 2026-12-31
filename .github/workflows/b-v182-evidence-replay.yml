@@ -1,0 +1,22 @@
+name: B v182 observed source expansion and reproductive assurance
+on:
+  push:
+    branches: ['analysis/b-observed-evidence-v182']
+    paths:
+      - 'analysis/b_own_db_radiation_v182/**'
+      - '.github/workflows/b-v182-evidence-replay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  aggregate-replay:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy
+      - run: python analysis/b_own_db_radiation_v182/verify.py
