@@ -1,0 +1,354 @@
+{
+  "native_species": 51881,
+  "native_islands": 425,
+  "native_rows": 150531,
+  "known_endemism_rows": 135873,
+  "global_documented_multi_partner_species": 3523,
+  "local_documented_multi_partner_plant_islands": 1342,
+  "global_context_units": 72456,
+  "global_context_islands": 347,
+  "local_context_units": 11374,
+  "local_context_islands": 31,
+  "panels": {
+    "climate": {
+      "all": {
+        "rows": 2456,
+        "islands": 119,
+        "genera": 806,
+        "blocks": 43,
+        "species_island_rows": 13050,
+        "endemic_rows": 2015
+      },
+      "projected": {
+        "rows": 2455,
+        "islands": 118,
+        "genera": 806,
+        "blocks": 43,
+        "species_island_rows": 13047,
+        "endemic_rows": 2015
+      },
+      "projected_assurance": {
+        "rows": 2289,
+        "islands": 87,
+        "genera": 789,
+        "blocks": 32,
+        "species_island_rows": 12340,
+        "endemic_rows": 1884
+      },
+      "local": {
+        "rows": 988,
+        "islands": 20,
+        "genera": 494,
+        "blocks": 14,
+        "species_island_rows": 5824,
+        "endemic_rows": 696
+      }
+    },
+    "color_augmented": {
+      "all": {
+        "rows": 971,
+        "islands": 87,
+        "genera": 273,
+        "blocks": 35,
+        "species_island_rows": 4557,
+        "endemic_rows": 126
+      },
+      "projected": {
+        "rows": 971,
+        "islands": 87,
+        "genera": 273,
+        "blocks": 35,
+        "species_island_rows": 4557,
+        "endemic_rows": 126
+      },
+      "projected_assurance": {
+        "rows": 913,
+        "islands": 65,
+        "genera": 268,
+        "blocks": 28,
+        "species_island_rows": 4343,
+        "endemic_rows": 106
+      },
+      "local": {
+        "rows": 465,
+        "islands": 19,
+        "genera": 224,
+        "blocks": 13,
+        "species_island_rows": 2321,
+        "endemic_rows": 111
+      }
+    },
+    "dated": {
+      "all": {
+        "rows": 1886,
+        "islands": 116,
+        "genera": 573,
+        "blocks": 43,
+        "species_island_rows": 9309,
+        "endemic_rows": 827
+      },
+      "projected": {
+        "rows": 1885,
+        "islands": 115,
+        "genera": 573,
+        "blocks": 43,
+        "species_island_rows": 9306,
+        "endemic_rows": 827
+      },
+      "projected_assurance": {
+        "rows": 1766,
+        "islands": 86,
+        "genera": 559,
+        "blocks": 32,
+        "species_island_rows": 8813,
+        "endemic_rows": 749
+      },
+      "local": {
+        "rows": 783,
+        "islands": 20,
+        "genera": 385,
+        "blocks": 14,
+        "species_island_rows": 4176,
+        "endemic_rows": 327
+      }
+    },
+    "documented_guild_set": {
+      "all": {
+        "rows": 625,
+        "islands": 71,
+        "genera": 141,
+        "blocks": 29,
+        "species_island_rows": 2669,
+        "endemic_rows": 17
+      },
+      "projected": {
+        "rows": 625,
+        "islands": 71,
+        "genera": 141,
+        "blocks": 29,
+        "species_island_rows": 2669,
+        "endemic_rows": 17
+      },
+      "projected_assurance": {
+        "rows": 609,
+        "islands": 60,
+        "genera": 140,
+        "blocks": 25,
+        "species_island_rows": 2617,
+        "endemic_rows": 12
+      },
+      "local": {
+        "rows": 263,
+        "islands": 19,
+        "genera": 115,
+        "blocks": 13,
+        "species_island_rows": 1192,
+        "endemic_rows": 15
+      }
+    },
+    "floral_form": {
+      "all": {
+        "rows": 120,
+        "islands": 23,
+        "genera": 37,
+        "blocks": 12,
+        "species_island_rows": 485,
+        "endemic_rows": 0
+      },
+      "projected": {
+        "rows": 120,
+        "islands": 23,
+        "genera": 37,
+        "blocks": 12,
+        "species_island_rows": 485,
+        "endemic_rows": 0
+      },
+      "projected_assurance": {
+        "rows": 120,
+        "islands": 23,
+        "genera": 37,
+        "blocks": 12,
+        "species_island_rows": 485,
+        "endemic_rows": 0
+      },
+      "local": {
+        "rows": 62,
+        "islands": 7,
+        "genera": 34,
+        "blocks": 5,
+        "species_island_rows": 262,
+        "endemic_rows": 0
+      }
+    },
+    "floral_symmetry": {
+      "all": {
+        "rows": 426,
+        "islands": 45,
+        "genera": 99,
+        "blocks": 16,
+        "species_island_rows": 1967,
+        "endemic_rows": 1
+      },
+      "projected": {
+        "rows": 426,
+        "islands": 45,
+        "genera": 99,
+        "blocks": 16,
+        "species_island_rows": 1967,
+        "endemic_rows": 1
+      },
+      "projected_assurance": {
+        "rows": 414,
+        "islands": 34,
+        "genera": 99,
+        "blocks": 14,
+        "species_island_rows": 1924,
+        "endemic_rows": 1
+      },
+      "local": {
+        "rows": 192,
+        "islands": 14,
+        "genera": 90,
+        "blocks": 8,
+        "species_island_rows": 948,
+        "endemic_rows": 1
+      }
+    },
+    "flower_primary_color": {
+      "all": {
+        "rows": 593,
+        "islands": 62,
+        "genera": 154,
+        "blocks": 23,
+        "species_island_rows": 2824,
+        "endemic_rows": 41
+      },
+      "projected": {
+        "rows": 593,
+        "islands": 62,
+        "genera": 154,
+        "blocks": 23,
+        "species_island_rows": 2824,
+        "endemic_rows": 41
+      },
+      "projected_assurance": {
+        "rows": 551,
+        "islands": 44,
+        "genera": 151,
+        "blocks": 19,
+        "species_island_rows": 2666,
+        "endemic_rows": 21
+      },
+      "local": {
+        "rows": 276,
+        "islands": 15,
+        "genera": 129,
+        "blocks": 9,
+        "species_island_rows": 1389,
+        "endemic_rows": 39
+      }
+    },
+    "form_augmented": {
+      "all": {
+        "rows": 139,
+        "islands": 28,
+        "genera": 43,
+        "blocks": 16,
+        "species_island_rows": 565,
+        "endemic_rows": 14
+      },
+      "projected": {
+        "rows": 139,
+        "islands": 28,
+        "genera": 43,
+        "blocks": 16,
+        "species_island_rows": 565,
+        "endemic_rows": 14
+      },
+      "projected_assurance": {
+        "rows": 139,
+        "islands": 28,
+        "genera": 43,
+        "blocks": 16,
+        "species_island_rows": 565,
+        "endemic_rows": 14
+      },
+      "local": {
+        "rows": 68,
+        "islands": 8,
+        "genera": 37,
+        "blocks": 6,
+        "species_island_rows": 295,
+        "endemic_rows": 8
+      }
+    },
+    "full": {
+      "all": {
+        "rows": 69571,
+        "islands": 425,
+        "genera": 5847,
+        "blocks": 85,
+        "species_island_rows": 135873,
+        "endemic_rows": 17444
+      },
+      "projected": {
+        "rows": 68136,
+        "islands": 347,
+        "genera": 5815,
+        "blocks": 65,
+        "species_island_rows": 134201,
+        "endemic_rows": 17363
+      },
+      "projected_assurance": {
+        "rows": 54460,
+        "islands": 193,
+        "genera": 5520,
+        "blocks": 43,
+        "species_island_rows": 115811,
+        "endemic_rows": 15895
+      },
+      "local": {
+        "rows": 10644,
+        "islands": 31,
+        "genera": 3115,
+        "blocks": 18,
+        "species_island_rows": 24698,
+        "endemic_rows": 2558
+      }
+    },
+    "symmetry_augmented": {
+      "all": {
+        "rows": 429,
+        "islands": 45,
+        "genera": 100,
+        "blocks": 16,
+        "species_island_rows": 1983,
+        "endemic_rows": 1
+      },
+      "projected": {
+        "rows": 429,
+        "islands": 45,
+        "genera": 100,
+        "blocks": 16,
+        "species_island_rows": 1983,
+        "endemic_rows": 1
+      },
+      "projected_assurance": {
+        "rows": 417,
+        "islands": 34,
+        "genera": 100,
+        "blocks": 14,
+        "species_island_rows": 1940,
+        "endemic_rows": 1
+      },
+      "local": {
+        "rows": 195,
+        "islands": 14,
+        "genera": 91,
+        "blocks": 8,
+        "species_island_rows": 963,
+        "endemic_rows": 1
+      }
+    }
+  }
+}
