@@ -1,0 +1,4008 @@
+{
+  "floral": {
+    "attempts": 1655,
+    "fits": 481
+  },
+  "coverage": {
+    "db12_floral_symmetry": {
+      "type": "nominal",
+      "source_species": 77724,
+      "native_species": 42264,
+      "observed_species": 1689,
+      "strict": {
+        "pairs": 10621,
+        "units": 465,
+        "geographic_pairs": 48,
+        "genera": 225,
+        "blocks": 14,
+        "strict_pairs": 10621
+      },
+      "all": {
+        "pairs": 12773,
+        "units": 1203,
+        "geographic_pairs": 127,
+        "genera": 356,
+        "blocks": 17,
+        "strict_pairs": 10621
+      },
+      "different_strict": 3,
+      "median_strict": 0.0,
+      "m1": {
+        "pairs": 783,
+        "units": 293,
+        "geographic_pairs": 82,
+        "genera": 129,
+        "blocks": 15,
+        "strict_pairs": 27,
+        "strict_both": 27,
+        "anchor_pairs": 563,
+        "strict_mean": {
+          "floral_gap": 0.0,
+          "guild_excess": -0.062253076380615543,
+          "replacement_excess": 0.055420842867861614,
+          "identity_excess": 0.0068322335127539435
+        }
+      },
+      "m2": {
+        "pairs": 368,
+        "units": 157,
+        "geographic_pairs": 57,
+        "genera": 85,
+        "blocks": 12,
+        "strict_pairs": 14,
+        "strict_both": 14,
+        "anchor_pairs": 258,
+        "strict_mean": {
+          "floral_gap": 0.0,
+          "guild_excess": -0.014184636579385793,
+          "replacement_excess": 0.001876532551493151,
+          "identity_excess": 0.012308104027892636
+        }
+      },
+      "m3": {
+        "pairs": 252,
+        "units": 108,
+        "geographic_pairs": 37,
+        "genera": 67,
+        "blocks": 11,
+        "strict_pairs": 6,
+        "strict_both": 6,
+        "anchor_pairs": 174,
+        "strict_mean": {
+          "floral_gap": 0.0,
+          "guild_excess": 0.014145677390896,
+          "replacement_excess": -0.020016667275059186,
+          "identity_excess": 0.005870989884163183
+        }
+      }
+    },
+    "db10_floral_symmetry": {
+      "type": "nominal",
+      "source_species": 77724,
+      "native_species": 42264,
+      "observed_species": 1689,
+      "strict": {
+        "pairs": 10621,
+        "units": 465,
+        "geographic_pairs": 48,
+        "genera": 225,
+        "blocks": 14,
+        "strict_pairs": 10621
+      },
+      "all": {
+        "pairs": 12773,
+        "units": 1203,
+        "geographic_pairs": 127,
+        "genera": 356,
+        "blocks": 17,
+        "strict_pairs": 10621
+      },
+      "different_strict": 3,
+      "median_strict": 0.0
+    },
+    "db12_floral_form": {
+      "type": "nominal",
+      "source_species": 7504,
+      "native_species": 3583,
+      "observed_species": 604,
+      "strict": {
+        "pairs": 51,
+        "units": 8,
+        "geographic_pairs": 5,
+        "genera": 6,
+        "blocks": 4,
+        "strict_pairs": 51
+      },
+      "all": {
+        "pairs": 1205,
+        "units": 441,
+        "geographic_pairs": 87,
+        "genera": 80,
+        "blocks": 14,
+        "strict_pairs": 51
+      },
+      "different_strict": 3,
+      "median_strict": 0.0,
+      "m1": {
+        "pairs": 366,
+        "units": 113,
+        "geographic_pairs": 26,
+        "genera": 59,
+        "blocks": 10,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 324
+      },
+      "m2": {
+        "pairs": 187,
+        "units": 70,
+        "geographic_pairs": 16,
+        "genera": 42,
+        "blocks": 6,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 169
+      },
+      "m3": {
+        "pairs": 130,
+        "units": 47,
+        "geographic_pairs": 10,
+        "genera": 35,
+        "blocks": 5,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 120
+      }
+    },
+    "db10_floral_form": {
+      "type": "nominal",
+      "source_species": 7488,
+      "native_species": 3567,
+      "observed_species": 599,
+      "strict": {
+        "pairs": 51,
+        "units": 8,
+        "geographic_pairs": 5,
+        "genera": 6,
+        "blocks": 4,
+        "strict_pairs": 51
+      },
+      "all": {
+        "pairs": 1199,
+        "units": 441,
+        "geographic_pairs": 87,
+        "genera": 80,
+        "blocks": 14,
+        "strict_pairs": 51
+      },
+      "different_strict": 3,
+      "median_strict": 0.0
+    },
+    "db12_flower_primary_color": {
+      "type": "nominal",
+      "source_species": 27284,
+      "native_species": 13879,
+      "observed_species": 908,
+      "strict": {
+        "pairs": 1014,
+        "units": 216,
+        "geographic_pairs": 37,
+        "genera": 61,
+        "blocks": 10,
+        "strict_pairs": 1014
+      },
+      "all": {
+        "pairs": 1695,
+        "units": 558,
+        "geographic_pairs": 112,
+        "genera": 117,
+        "blocks": 14,
+        "strict_pairs": 1014
+      },
+      "different_strict": 418,
+      "median_strict": 0.0,
+      "m1": {
+        "pairs": 184,
+        "units": 106,
+        "geographic_pairs": 46,
+        "genera": 55,
+        "blocks": 11,
+        "strict_pairs": 21,
+        "strict_both": 21,
+        "anchor_pairs": 95,
+        "strict_mean": {
+          "floral_gap": 0.5714285714285714,
+          "guild_excess": -0.08421562819642213,
+          "replacement_excess": 0.07437307966186073,
+          "identity_excess": 0.00984254853456141
+        }
+      },
+      "m2": {
+        "pairs": 75,
+        "units": 48,
+        "geographic_pairs": 20,
+        "genera": 36,
+        "blocks": 10,
+        "strict_pairs": 11,
+        "strict_both": 11,
+        "anchor_pairs": 35,
+        "strict_mean": {
+          "floral_gap": 0.5454545454545454,
+          "guild_excess": -0.06689643484241095,
+          "replacement_excess": 0.05033465464900419,
+          "identity_excess": 0.016561780193406747
+        }
+      },
+      "m3": {
+        "pairs": 53,
+        "units": 33,
+        "geographic_pairs": 11,
+        "genera": 29,
+        "blocks": 8,
+        "strict_pairs": 4,
+        "strict_both": 4,
+        "anchor_pairs": 24,
+        "strict_mean": {
+          "floral_gap": 0.75,
+          "guild_excess": -0.041650357497693496,
+          "replacement_excess": 0.033032526249446574,
+          "identity_excess": 0.008617831248246898
+        }
+      }
+    },
+    "db10_flower_primary_color": {
+      "type": "nominal",
+      "source_species": 27284,
+      "native_species": 13879,
+      "observed_species": 908,
+      "strict": {
+        "pairs": 1014,
+        "units": 216,
+        "geographic_pairs": 37,
+        "genera": 61,
+        "blocks": 10,
+        "strict_pairs": 1014
+      },
+      "all": {
+        "pairs": 1695,
+        "units": 558,
+        "geographic_pairs": 112,
+        "genera": 117,
+        "blocks": 14,
+        "strict_pairs": 1014
+      },
+      "different_strict": 418,
+      "median_strict": 0.0
+    },
+    "db12_inflorescence_display": {
+      "type": "nominal",
+      "source_species": 21578,
+      "native_species": 11185,
+      "observed_species": 931,
+      "strict": {
+        "pairs": 117,
+        "units": 23,
+        "geographic_pairs": 6,
+        "genera": 16,
+        "blocks": 4,
+        "strict_pairs": 117
+      },
+      "all": {
+        "pairs": 1031,
+        "units": 379,
+        "geographic_pairs": 75,
+        "genera": 109,
+        "blocks": 15,
+        "strict_pairs": 117
+      },
+      "different_strict": 19,
+      "median_strict": 0.0,
+      "m1": {
+        "pairs": 427,
+        "units": 145,
+        "geographic_pairs": 42,
+        "genera": 74,
+        "blocks": 12,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 362
+      },
+      "m2": {
+        "pairs": 188,
+        "units": 73,
+        "geographic_pairs": 19,
+        "genera": 49,
+        "blocks": 9,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 168
+      },
+      "m3": {
+        "pairs": 135,
+        "units": 52,
+        "geographic_pairs": 11,
+        "genera": 39,
+        "blocks": 7,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 120
+      }
+    },
+    "db10_inflorescence_display": {
+      "type": "nominal",
+      "source_species": 21578,
+      "native_species": 11185,
+      "observed_species": 931,
+      "strict": {
+        "pairs": 117,
+        "units": 23,
+        "geographic_pairs": 6,
+        "genera": 16,
+        "blocks": 4,
+        "strict_pairs": 117
+      },
+      "all": {
+        "pairs": 1031,
+        "units": 379,
+        "geographic_pairs": 75,
+        "genera": 109,
+        "blocks": 15,
+        "strict_pairs": 117
+      },
+      "different_strict": 19,
+      "median_strict": 0.0
+    },
+    "db12_tube_depth_class": {
+      "type": "ordinal",
+      "source_species": 5079,
+      "native_species": 2900,
+      "observed_species": 431,
+      "strict": {
+        "pairs": 30,
+        "units": 11,
+        "geographic_pairs": 4,
+        "genera": 6,
+        "blocks": 2,
+        "strict_pairs": 30
+      },
+      "all": {
+        "pairs": 567,
+        "units": 296,
+        "geographic_pairs": 75,
+        "genera": 62,
+        "blocks": 14,
+        "strict_pairs": 30
+      },
+      "different_strict": 3,
+      "median_strict": 0.0,
+      "m1": {
+        "pairs": 178,
+        "units": 75,
+        "geographic_pairs": 23,
+        "genera": 45,
+        "blocks": 10,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 167
+      },
+      "m2": {
+        "pairs": 100,
+        "units": 43,
+        "geographic_pairs": 11,
+        "genera": 30,
+        "blocks": 6,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 88
+      },
+      "m3": {
+        "pairs": 72,
+        "units": 30,
+        "geographic_pairs": 8,
+        "genera": 24,
+        "blocks": 4,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 68
+      }
+    },
+    "db10_tube_depth_class": {
+      "type": "ordinal",
+      "source_species": 4988,
+      "native_species": 2818,
+      "observed_species": 385,
+      "strict": {
+        "pairs": 30,
+        "units": 11,
+        "geographic_pairs": 4,
+        "genera": 6,
+        "blocks": 2,
+        "strict_pairs": 30
+      },
+      "all": {
+        "pairs": 527,
+        "units": 281,
+        "geographic_pairs": 75,
+        "genera": 58,
+        "blocks": 14,
+        "strict_pairs": 30
+      },
+      "different_strict": 3,
+      "median_strict": 0.0
+    },
+    "db12_flower_size_class": {
+      "type": "ordinal",
+      "source_species": 7726,
+      "native_species": 3981,
+      "observed_species": 444,
+      "strict": {
+        "pairs": 121,
+        "units": 12,
+        "geographic_pairs": 5,
+        "genera": 7,
+        "blocks": 3,
+        "strict_pairs": 121
+      },
+      "all": {
+        "pairs": 860,
+        "units": 332,
+        "geographic_pairs": 91,
+        "genera": 48,
+        "blocks": 15,
+        "strict_pairs": 121
+      },
+      "different_strict": 63,
+      "median_strict": 0.25,
+      "m1": {
+        "pairs": 127,
+        "units": 61,
+        "geographic_pairs": 29,
+        "genera": 29,
+        "blocks": 9,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 117
+      },
+      "m2": {
+        "pairs": 58,
+        "units": 27,
+        "geographic_pairs": 10,
+        "genera": 18,
+        "blocks": 4,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 51
+      },
+      "m3": {
+        "pairs": 43,
+        "units": 21,
+        "geographic_pairs": 8,
+        "genera": 16,
+        "blocks": 4,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 41
+      }
+    },
+    "db10_flower_size_class": {
+      "type": "ordinal",
+      "source_species": 7726,
+      "native_species": 3981,
+      "observed_species": 444,
+      "strict": {
+        "pairs": 121,
+        "units": 12,
+        "geographic_pairs": 5,
+        "genera": 7,
+        "blocks": 3,
+        "strict_pairs": 121
+      },
+      "all": {
+        "pairs": 860,
+        "units": 332,
+        "geographic_pairs": 91,
+        "genera": 48,
+        "blocks": 15,
+        "strict_pairs": 121
+      },
+      "different_strict": 63,
+      "median_strict": 0.25
+    },
+    "db12_tube_depth_class_positive_only": {
+      "type": "ordinal",
+      "source_species": 4955,
+      "native_species": 2799,
+      "observed_species": 385,
+      "strict": {
+        "pairs": 30,
+        "units": 11,
+        "geographic_pairs": 4,
+        "genera": 6,
+        "blocks": 2,
+        "strict_pairs": 30
+      },
+      "all": {
+        "pairs": 528,
+        "units": 282,
+        "geographic_pairs": 75,
+        "genera": 59,
+        "blocks": 14,
+        "strict_pairs": 30
+      },
+      "different_strict": 3,
+      "median_strict": 0.0,
+      "m1": {
+        "pairs": 159,
+        "units": 71,
+        "geographic_pairs": 22,
+        "genera": 43,
+        "blocks": 10,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 148
+      },
+      "m2": {
+        "pairs": 88,
+        "units": 42,
+        "geographic_pairs": 11,
+        "genera": 29,
+        "blocks": 6,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 76
+      },
+      "m3": {
+        "pairs": 60,
+        "units": 29,
+        "geographic_pairs": 8,
+        "genera": 23,
+        "blocks": 4,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 56
+      }
+    },
+    "db10_tube_depth_class_positive_only": {
+      "type": "ordinal",
+      "source_species": 4954,
+      "native_species": 2798,
+      "observed_species": 384,
+      "strict": {
+        "pairs": 30,
+        "units": 11,
+        "geographic_pairs": 4,
+        "genera": 6,
+        "blocks": 2,
+        "strict_pairs": 30
+      },
+      "all": {
+        "pairs": 527,
+        "units": 281,
+        "geographic_pairs": 75,
+        "genera": 58,
+        "blocks": 14,
+        "strict_pairs": 30
+      },
+      "different_strict": 3,
+      "median_strict": 0.0
+    },
+    "canary_max_flower_length": {
+      "type": "logmm",
+      "source_species": 892,
+      "native_species": 697,
+      "observed_species": 205,
+      "strict": {
+        "pairs": 446,
+        "units": 106,
+        "geographic_pairs": 10,
+        "genera": 25,
+        "blocks": 1,
+        "strict_pairs": 446
+      },
+      "all": {
+        "pairs": 642,
+        "units": 214,
+        "geographic_pairs": 74,
+        "genera": 33,
+        "blocks": 8,
+        "strict_pairs": 446
+      },
+      "different_strict": 407,
+      "median_strict": 0.35667494393873245,
+      "m1": {
+        "pairs": 103,
+        "units": 44,
+        "geographic_pairs": 27,
+        "genera": 13,
+        "blocks": 6,
+        "strict_pairs": 2,
+        "strict_both": 2,
+        "anchor_pairs": 77,
+        "strict_mean": {
+          "floral_gap": 0.25541281188299525,
+          "guild_excess": -0.21906709507360417,
+          "replacement_excess": 0.2239478882620155,
+          "identity_excess": -0.00488079318841125
+        }
+      },
+      "m2": {
+        "pairs": 54,
+        "units": 28,
+        "geographic_pairs": 22,
+        "genera": 7,
+        "blocks": 5,
+        "strict_pairs": 1,
+        "strict_both": 1,
+        "anchor_pairs": 45,
+        "strict_mean": {
+          "floral_gap": 0.5108256237659905,
+          "guild_excess": -0.0948455233291298,
+          "replacement_excess": 0.1003940731399747,
+          "identity_excess": -0.0055485498108448
+        }
+      },
+      "m3": {
+        "pairs": 40,
+        "units": 24,
+        "geographic_pairs": 19,
+        "genera": 6,
+        "blocks": 5,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 30
+      }
+    },
+    "canary_non_alien_max_flower_length": {
+      "type": "logmm",
+      "source_species": 653,
+      "native_species": 541,
+      "observed_species": 159,
+      "strict": {
+        "pairs": 446,
+        "units": 106,
+        "geographic_pairs": 10,
+        "genera": 25,
+        "blocks": 1,
+        "strict_pairs": 446
+      },
+      "all": {
+        "pairs": 636,
+        "units": 209,
+        "geographic_pairs": 71,
+        "genera": 32,
+        "blocks": 6,
+        "strict_pairs": 446
+      },
+      "different_strict": 407,
+      "median_strict": 0.35667494393873245,
+      "m1": {
+        "pairs": 100,
+        "units": 42,
+        "geographic_pairs": 26,
+        "genera": 12,
+        "blocks": 6,
+        "strict_pairs": 2,
+        "strict_both": 2,
+        "anchor_pairs": 77,
+        "strict_mean": {
+          "floral_gap": 0.25541281188299525,
+          "guild_excess": -0.21906709507360417,
+          "replacement_excess": 0.2239478882620155,
+          "identity_excess": -0.00488079318841125
+        }
+      },
+      "m2": {
+        "pairs": 52,
+        "units": 27,
+        "geographic_pairs": 22,
+        "genera": 7,
+        "blocks": 5,
+        "strict_pairs": 1,
+        "strict_both": 1,
+        "anchor_pairs": 45,
+        "strict_mean": {
+          "floral_gap": 0.5108256237659905,
+          "guild_excess": -0.0948455233291298,
+          "replacement_excess": 0.1003940731399747,
+          "identity_excess": -0.0055485498108448
+        }
+      },
+      "m3": {
+        "pairs": 38,
+        "units": 23,
+        "geographic_pairs": 19,
+        "genera": 6,
+        "blocks": 5,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 30
+      }
+    },
+    "flores_corolla_depth": {
+      "type": "logmm",
+      "source_species": 82,
+      "native_species": 39,
+      "observed_species": 30,
+      "strict": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0
+      },
+      "all": {
+        "pairs": 53,
+        "units": 32,
+        "geographic_pairs": 13,
+        "genera": 6,
+        "blocks": 3,
+        "strict_pairs": 0
+      },
+      "different_strict": 0,
+      "median_strict": null,
+      "m1": {
+        "pairs": 23,
+        "units": 17,
+        "geographic_pairs": 8,
+        "genera": 6,
+        "blocks": 1,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 23
+      },
+      "m2": {
+        "pairs": 20,
+        "units": 14,
+        "geographic_pairs": 7,
+        "genera": 6,
+        "blocks": 1,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 20
+      },
+      "m3": {
+        "pairs": 12,
+        "units": 9,
+        "geographic_pairs": 4,
+        "genera": 5,
+        "blocks": 1,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 12
+      }
+    },
+    "flores_nectar_volume": {
+      "type": "logvalue",
+      "source_species": 16,
+      "native_species": 15,
+      "observed_species": 14,
+      "strict": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0
+      },
+      "all": {
+        "pairs": 3,
+        "units": 2,
+        "geographic_pairs": 1,
+        "genera": 2,
+        "blocks": 1,
+        "strict_pairs": 0
+      },
+      "different_strict": 0,
+      "median_strict": null,
+      "m1": {
+        "pairs": 3,
+        "units": 2,
+        "geographic_pairs": 1,
+        "genera": 2,
+        "blocks": 1,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 3
+      },
+      "m2": {
+        "pairs": 3,
+        "units": 2,
+        "geographic_pairs": 1,
+        "genera": 2,
+        "blocks": 1,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 3
+      },
+      "m3": {
+        "pairs": 3,
+        "units": 2,
+        "geographic_pairs": 1,
+        "genera": 2,
+        "blocks": 1,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 3
+      }
+    },
+    "flores_pollen_mass": {
+      "type": "logvalue",
+      "source_species": 40,
+      "native_species": 31,
+      "observed_species": 22,
+      "strict": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0
+      },
+      "all": {
+        "pairs": 31,
+        "units": 18,
+        "geographic_pairs": 13,
+        "genera": 4,
+        "blocks": 3,
+        "strict_pairs": 0
+      },
+      "different_strict": 0,
+      "median_strict": null,
+      "m1": {
+        "pairs": 9,
+        "units": 6,
+        "geographic_pairs": 3,
+        "genera": 4,
+        "blocks": 1,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 9
+      },
+      "m2": {
+        "pairs": 6,
+        "units": 4,
+        "geographic_pairs": 1,
+        "genera": 4,
+        "blocks": 1,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 6
+      },
+      "m3": {
+        "pairs": 6,
+        "units": 4,
+        "geographic_pairs": 1,
+        "genera": 4,
+        "blocks": 1,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 6
+      }
+    },
+    "flores_sugar_per_flower": {
+      "type": "logvalue",
+      "source_species": 191,
+      "native_species": 164,
+      "observed_species": 130,
+      "strict": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0
+      },
+      "all": {
+        "pairs": 252,
+        "units": 105,
+        "geographic_pairs": 37,
+        "genera": 20,
+        "blocks": 3,
+        "strict_pairs": 0
+      },
+      "different_strict": 0,
+      "median_strict": null,
+      "m1": {
+        "pairs": 107,
+        "units": 43,
+        "geographic_pairs": 9,
+        "genera": 19,
+        "blocks": 1,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 105
+      },
+      "m2": {
+        "pairs": 66,
+        "units": 33,
+        "geographic_pairs": 8,
+        "genera": 16,
+        "blocks": 1,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 62
+      },
+      "m3": {
+        "pairs": 50,
+        "units": 23,
+        "geographic_pairs": 5,
+        "genera": 15,
+        "blocks": 1,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 50
+      }
+    },
+    "hummingbird_effective_corolla": {
+      "type": "logmm",
+      "source_species": 817,
+      "native_species": 113,
+      "observed_species": 61,
+      "strict": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0
+      },
+      "all": {
+        "pairs": 10,
+        "units": 5,
+        "geographic_pairs": 5,
+        "genera": 3,
+        "blocks": 2,
+        "strict_pairs": 0
+      },
+      "different_strict": 0,
+      "median_strict": null,
+      "m1": {
+        "pairs": 10,
+        "units": 5,
+        "geographic_pairs": 5,
+        "genera": 3,
+        "blocks": 2,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 9
+      },
+      "m2": {
+        "pairs": 2,
+        "units": 1,
+        "geographic_pairs": 1,
+        "genera": 1,
+        "blocks": 1,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 0
+      },
+      "m3": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 0
+      }
+    },
+    "own_explicit_flower_diameter": {
+      "type": "logmm",
+      "source_species": 59,
+      "native_species": 36,
+      "observed_species": 6,
+      "strict": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0
+      },
+      "all": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0
+      },
+      "different_strict": 0,
+      "median_strict": null,
+      "m1": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 0
+      },
+      "m2": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 0
+      },
+      "m3": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 0
+      }
+    },
+    "own_explicit_flower_length": {
+      "type": "logmm",
+      "source_species": 42,
+      "native_species": 21,
+      "observed_species": 5,
+      "strict": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0
+      },
+      "all": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0
+      },
+      "different_strict": 0,
+      "median_strict": null,
+      "m1": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 0
+      },
+      "m2": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 0
+      },
+      "m3": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 0
+      }
+    },
+    "own_explicit_tube": {
+      "type": "logmm",
+      "source_species": 92,
+      "native_species": 38,
+      "observed_species": 2,
+      "strict": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0
+      },
+      "all": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0
+      },
+      "different_strict": 0,
+      "median_strict": null,
+      "m1": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 0
+      },
+      "m2": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 0
+      },
+      "m3": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 0
+      }
+    },
+    "literature_tube": {
+      "type": "logmm",
+      "source_species": 1892,
+      "native_species": 617,
+      "observed_species": 303,
+      "strict": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0
+      },
+      "all": {
+        "pairs": 281,
+        "units": 135,
+        "geographic_pairs": 67,
+        "genera": 27,
+        "blocks": 8,
+        "strict_pairs": 0
+      },
+      "different_strict": 0,
+      "median_strict": null,
+      "m1": {
+        "pairs": 124,
+        "units": 54,
+        "geographic_pairs": 25,
+        "genera": 27,
+        "blocks": 8,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 102
+      },
+      "m2": {
+        "pairs": 65,
+        "units": 35,
+        "geographic_pairs": 14,
+        "genera": 20,
+        "blocks": 7,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 52
+      },
+      "m3": {
+        "pairs": 38,
+        "units": 19,
+        "geographic_pairs": 9,
+        "genera": 11,
+        "blocks": 4,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 32
+      }
+    },
+    "nhm_corolla_tube": {
+      "type": "logmm",
+      "source_species": 11201,
+      "native_species": 2472,
+      "observed_species": 366,
+      "strict": {
+        "pairs": 30,
+        "units": 11,
+        "geographic_pairs": 4,
+        "genera": 6,
+        "blocks": 2,
+        "strict_pairs": 30
+      },
+      "all": {
+        "pairs": 475,
+        "units": 238,
+        "geographic_pairs": 60,
+        "genera": 55,
+        "blocks": 11,
+        "strict_pairs": 30
+      },
+      "different_strict": 25,
+      "median_strict": 0.2231435513142097,
+      "m1": {
+        "pairs": 132,
+        "units": 61,
+        "geographic_pairs": 19,
+        "genera": 38,
+        "blocks": 10,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 126
+      },
+      "m2": {
+        "pairs": 74,
+        "units": 36,
+        "geographic_pairs": 10,
+        "genera": 27,
+        "blocks": 6,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 69
+      },
+      "m3": {
+        "pairs": 55,
+        "units": 27,
+        "geographic_pairs": 8,
+        "genera": 21,
+        "blocks": 4,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 52
+      }
+    },
+    "nhm_petal": {
+      "type": "logmm",
+      "source_species": 5789,
+      "native_species": 1460,
+      "observed_species": 151,
+      "strict": {
+        "pairs": 3,
+        "units": 3,
+        "geographic_pairs": 2,
+        "genera": 3,
+        "blocks": 1,
+        "strict_pairs": 3
+      },
+      "all": {
+        "pairs": 221,
+        "units": 72,
+        "geographic_pairs": 33,
+        "genera": 20,
+        "blocks": 10,
+        "strict_pairs": 3
+      },
+      "different_strict": 3,
+      "median_strict": 0.45814536593707755,
+      "m1": {
+        "pairs": 91,
+        "units": 28,
+        "geographic_pairs": 12,
+        "genera": 12,
+        "blocks": 4,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 83
+      },
+      "m2": {
+        "pairs": 42,
+        "units": 14,
+        "geographic_pairs": 8,
+        "genera": 9,
+        "blocks": 4,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 40
+      },
+      "m3": {
+        "pairs": 35,
+        "units": 10,
+        "geographic_pairs": 4,
+        "genera": 8,
+        "blocks": 2,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 32
+      }
+    },
+    "nhm_spur": {
+      "type": "logmm",
+      "source_species": 1098,
+      "native_species": 218,
+      "observed_species": 21,
+      "strict": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0
+      },
+      "all": {
+        "pairs": 10,
+        "units": 3,
+        "geographic_pairs": 2,
+        "genera": 2,
+        "blocks": 2,
+        "strict_pairs": 0
+      },
+      "different_strict": 0,
+      "median_strict": null,
+      "m1": {
+        "pairs": 10,
+        "units": 3,
+        "geographic_pairs": 2,
+        "genera": 2,
+        "blocks": 2,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 8
+      },
+      "m2": {
+        "pairs": 1,
+        "units": 1,
+        "geographic_pairs": 1,
+        "genera": 1,
+        "blocks": 1,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 1
+      },
+      "m3": {
+        "pairs": 0,
+        "units": 0,
+        "geographic_pairs": 0,
+        "genera": 0,
+        "blocks": 0,
+        "strict_pairs": 0,
+        "strict_both": 0,
+        "anchor_pairs": 0
+      }
+    }
+  },
+  "version_diff": {
+    "floral_symmetry": {
+      "db10_species": 77724,
+      "db12_species": 77724,
+      "new_species": 0,
+      "shared_strict": 10621,
+      "new_strict": 0,
+      "changed_strict": 0
+    },
+    "floral_form": {
+      "db10_species": 7488,
+      "db12_species": 7504,
+      "new_species": 16,
+      "shared_strict": 51,
+      "new_strict": 0,
+      "changed_strict": 0
+    },
+    "flower_primary_color": {
+      "db10_species": 27284,
+      "db12_species": 27284,
+      "new_species": 0,
+      "shared_strict": 1014,
+      "new_strict": 0,
+      "changed_strict": 0
+    },
+    "inflorescence_display": {
+      "db10_species": 21578,
+      "db12_species": 21578,
+      "new_species": 0,
+      "shared_strict": 117,
+      "new_strict": 0,
+      "changed_strict": 0
+    },
+    "tube_depth_class": {
+      "db10_species": 4988,
+      "db12_species": 5079,
+      "new_species": 91,
+      "shared_strict": 30,
+      "new_strict": 0,
+      "changed_strict": 0
+    },
+    "flower_size_class": {
+      "db10_species": 7726,
+      "db12_species": 7726,
+      "new_species": 0,
+      "shared_strict": 121,
+      "new_strict": 0,
+      "changed_strict": 0
+    }
+  },
+  "fit_support": {
+    "db12_floral_symmetry/strict/geo": {
+      "pairs": 10574,
+      "units": 457,
+      "geographic_pairs": 48,
+      "genera": 225,
+      "blocks": 14,
+      "strict_pairs": 10574,
+      "informative_nonzero_units": 2,
+      "zero_units": 455
+    },
+    "db12_floral_symmetry/strict/within_genus": {
+      "pairs": 10574,
+      "units": 457,
+      "geographic_pairs": 48,
+      "genera": 225,
+      "blocks": 14,
+      "strict_pairs": 10574,
+      "informative_nonzero_units": 2,
+      "zero_units": 455
+    },
+    "db12_floral_symmetry/strict/continuous_af": {
+      "pairs": 9942,
+      "units": 363,
+      "geographic_pairs": 21,
+      "genera": 199,
+      "blocks": 10,
+      "strict_pairs": 9942,
+      "informative_nonzero_units": 1,
+      "zero_units": 362
+    },
+    "db12_floral_symmetry/strict/categorical_af": {
+      "pairs": 10574,
+      "units": 457,
+      "geographic_pairs": 48,
+      "genera": 225,
+      "blocks": 14,
+      "strict_pairs": 10574,
+      "informative_nonzero_units": 2,
+      "zero_units": 455
+    },
+    "db12_floral_symmetry/m1/anchor/fd": {
+      "pairs": 530,
+      "units": 175,
+      "geographic_pairs": 55,
+      "genera": 87,
+      "blocks": 13,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 4,
+      "zero_units": 171
+    },
+    "db12_floral_symmetry/m1/anchor/continuous_af": {
+      "pairs": 481,
+      "units": 152,
+      "geographic_pairs": 36,
+      "genera": 84,
+      "blocks": 11,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 4,
+      "zero_units": 148
+    },
+    "db12_floral_symmetry/m1/anchor/categorical_af": {
+      "pairs": 530,
+      "units": 175,
+      "geographic_pairs": 55,
+      "genera": 87,
+      "blocks": 13,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 4,
+      "zero_units": 171
+    },
+    "db12_floral_form/m1/anchor/fd": {
+      "pairs": 319,
+      "units": 93,
+      "geographic_pairs": 19,
+      "genera": 51,
+      "blocks": 8,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 9,
+      "zero_units": 84
+    },
+    "db12_floral_form/m1/anchor/continuous_af": {
+      "pairs": 317,
+      "units": 91,
+      "geographic_pairs": 17,
+      "genera": 51,
+      "blocks": 7,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 9,
+      "zero_units": 82
+    },
+    "db12_floral_form/m1/anchor/categorical_af": {
+      "pairs": 319,
+      "units": 93,
+      "geographic_pairs": 19,
+      "genera": 51,
+      "blocks": 8,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 9,
+      "zero_units": 84
+    },
+    "db12_flower_primary_color/strict/geo": {
+      "pairs": 984,
+      "units": 209,
+      "geographic_pairs": 36,
+      "genera": 61,
+      "blocks": 10,
+      "strict_pairs": 984,
+      "informative_nonzero_units": 114,
+      "zero_units": 95
+    },
+    "db12_flower_primary_color/strict/within_genus": {
+      "pairs": 984,
+      "units": 209,
+      "geographic_pairs": 36,
+      "genera": 61,
+      "blocks": 10,
+      "strict_pairs": 984,
+      "informative_nonzero_units": 114,
+      "zero_units": 95
+    },
+    "db12_flower_primary_color/strict/categorical_af": {
+      "pairs": 984,
+      "units": 209,
+      "geographic_pairs": 36,
+      "genera": 61,
+      "blocks": 10,
+      "strict_pairs": 984,
+      "informative_nonzero_units": 114,
+      "zero_units": 95
+    },
+    "db12_flower_primary_color/m1/anchor/fd": {
+      "pairs": 94,
+      "units": 58,
+      "geographic_pairs": 28,
+      "genera": 33,
+      "blocks": 9,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 11,
+      "zero_units": 47
+    },
+    "db12_flower_primary_color/m1/anchor/categorical_af": {
+      "pairs": 94,
+      "units": 58,
+      "geographic_pairs": 28,
+      "genera": 33,
+      "blocks": 9,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 11,
+      "zero_units": 47
+    },
+    "db12_inflorescence_display/m1/anchor/fd": {
+      "pairs": 359,
+      "units": 106,
+      "geographic_pairs": 28,
+      "genera": 61,
+      "blocks": 11,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 41,
+      "zero_units": 65
+    },
+    "db12_inflorescence_display/m1/anchor/continuous_af": {
+      "pairs": 354,
+      "units": 102,
+      "geographic_pairs": 25,
+      "genera": 61,
+      "blocks": 10,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 38,
+      "zero_units": 64
+    },
+    "db12_inflorescence_display/m1/anchor/categorical_af": {
+      "pairs": 359,
+      "units": 106,
+      "geographic_pairs": 28,
+      "genera": 61,
+      "blocks": 11,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 41,
+      "zero_units": 65
+    },
+    "db12_inflorescence_display/m2/anchor/fd": {
+      "pairs": 166,
+      "units": 59,
+      "geographic_pairs": 13,
+      "genera": 42,
+      "blocks": 8,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 21,
+      "zero_units": 38
+    },
+    "db12_inflorescence_display/m2/anchor/continuous_af": {
+      "pairs": 163,
+      "units": 56,
+      "geographic_pairs": 11,
+      "genera": 41,
+      "blocks": 6,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 18,
+      "zero_units": 38
+    },
+    "db12_inflorescence_display/m2/anchor/categorical_af": {
+      "pairs": 166,
+      "units": 59,
+      "geographic_pairs": 13,
+      "genera": 42,
+      "blocks": 8,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 21,
+      "zero_units": 38
+    },
+    "db12_inflorescence_display/m3/anchor/fd": {
+      "pairs": 120,
+      "units": 42,
+      "geographic_pairs": 9,
+      "genera": 34,
+      "blocks": 6,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 15,
+      "zero_units": 27
+    },
+    "db12_tube_depth_class/m1/anchor/fd": {
+      "pairs": 166,
+      "units": 64,
+      "geographic_pairs": 20,
+      "genera": 39,
+      "blocks": 9,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 30,
+      "zero_units": 34
+    },
+    "db12_tube_depth_class/m1/anchor/continuous_af": {
+      "pairs": 166,
+      "units": 64,
+      "geographic_pairs": 20,
+      "genera": 39,
+      "blocks": 9,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 30,
+      "zero_units": 34
+    },
+    "db12_tube_depth_class/m1/anchor/categorical_af": {
+      "pairs": 166,
+      "units": 64,
+      "geographic_pairs": 20,
+      "genera": 39,
+      "blocks": 9,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 30,
+      "zero_units": 34
+    },
+    "db12_flower_size_class/m1/anchor/fd": {
+      "pairs": 115,
+      "units": 53,
+      "geographic_pairs": 26,
+      "genera": 25,
+      "blocks": 7,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 23,
+      "zero_units": 30
+    },
+    "db12_flower_size_class/m1/anchor/categorical_af": {
+      "pairs": 115,
+      "units": 53,
+      "geographic_pairs": 26,
+      "genera": 25,
+      "blocks": 7,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 23,
+      "zero_units": 30
+    },
+    "db12_tube_depth_class_positive_only/m1/anchor/fd": {
+      "pairs": 147,
+      "units": 60,
+      "geographic_pairs": 18,
+      "genera": 37,
+      "blocks": 9,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 30,
+      "zero_units": 30
+    },
+    "db12_tube_depth_class_positive_only/m1/anchor/continuous_af": {
+      "pairs": 147,
+      "units": 60,
+      "geographic_pairs": 18,
+      "genera": 37,
+      "blocks": 9,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 30,
+      "zero_units": 30
+    },
+    "db12_tube_depth_class_positive_only/m1/anchor/categorical_af": {
+      "pairs": 147,
+      "units": 60,
+      "geographic_pairs": 18,
+      "genera": 37,
+      "blocks": 9,
+      "strict_pairs": 0,
+      "informative_nonzero_units": 30,
+      "zero_units": 30
+    }
+  },
+  "measured": {
+    "attempts": 356,
+    "fits": 0
+  },
+  "measured_support": {
+    "direct_bee_tongue_female/db12_floral_symmetry/m2": {
+      "pairs": 104,
+      "units": 36,
+      "geographic_pairs": 10,
+      "genera": 22,
+      "blocks": 2,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/db12_floral_symmetry/m3": {
+      "pairs": 43,
+      "units": 16,
+      "geographic_pairs": 5,
+      "genera": 14,
+      "blocks": 2,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/db12_floral_form/m2": {
+      "pairs": 93,
+      "units": 35,
+      "geographic_pairs": 8,
+      "genera": 19,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/db12_floral_form/m3": {
+      "pairs": 40,
+      "units": 15,
+      "geographic_pairs": 4,
+      "genera": 12,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/db12_flower_primary_color/m2": {
+      "pairs": 10,
+      "units": 6,
+      "geographic_pairs": 1,
+      "genera": 6,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/db12_flower_primary_color/m3": {
+      "pairs": 5,
+      "units": 4,
+      "geographic_pairs": 1,
+      "genera": 4,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/db12_inflorescence_display/m2": {
+      "pairs": 86,
+      "units": 30,
+      "geographic_pairs": 7,
+      "genera": 19,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/db12_inflorescence_display/m3": {
+      "pairs": 27,
+      "units": 11,
+      "geographic_pairs": 2,
+      "genera": 11,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/db12_tube_depth_class/m2": {
+      "pairs": 48,
+      "units": 16,
+      "geographic_pairs": 5,
+      "genera": 10,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/db12_tube_depth_class/m3": {
+      "pairs": 23,
+      "units": 8,
+      "geographic_pairs": 4,
+      "genera": 6,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/db12_flower_size_class/m2": {
+      "pairs": 29,
+      "units": 10,
+      "geographic_pairs": 5,
+      "genera": 6,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/db12_flower_size_class/m3": {
+      "pairs": 14,
+      "units": 8,
+      "geographic_pairs": 4,
+      "genera": 6,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/db12_tube_depth_class_positive_only/m2": {
+      "pairs": 42,
+      "units": 15,
+      "geographic_pairs": 5,
+      "genera": 9,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/db12_tube_depth_class_positive_only/m3": {
+      "pairs": 19,
+      "units": 7,
+      "geographic_pairs": 4,
+      "genera": 5,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/canary_max_flower_length/m2": {
+      "pairs": 5,
+      "units": 4,
+      "geographic_pairs": 2,
+      "genera": 3,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/canary_max_flower_length/m3": {
+      "pairs": 1,
+      "units": 1,
+      "geographic_pairs": 1,
+      "genera": 1,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/canary_non_alien_max_flower_length/m2": {
+      "pairs": 5,
+      "units": 4,
+      "geographic_pairs": 2,
+      "genera": 3,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/canary_non_alien_max_flower_length/m3": {
+      "pairs": 1,
+      "units": 1,
+      "geographic_pairs": 1,
+      "genera": 1,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/flores_corolla_depth/m2": {
+      "pairs": 13,
+      "units": 10,
+      "geographic_pairs": 5,
+      "genera": 5,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/flores_corolla_depth/m3": {
+      "pairs": 8,
+      "units": 6,
+      "geographic_pairs": 3,
+      "genera": 3,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/flores_nectar_volume/m2": {
+      "pairs": 2,
+      "units": 1,
+      "geographic_pairs": 1,
+      "genera": 1,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/flores_nectar_volume/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/flores_pollen_mass/m2": {
+      "pairs": 5,
+      "units": 3,
+      "geographic_pairs": 1,
+      "genera": 3,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/flores_pollen_mass/m3": {
+      "pairs": 3,
+      "units": 2,
+      "geographic_pairs": 1,
+      "genera": 2,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/flores_sugar_per_flower/m2": {
+      "pairs": 40,
+      "units": 22,
+      "geographic_pairs": 8,
+      "genera": 11,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/flores_sugar_per_flower/m3": {
+      "pairs": 21,
+      "units": 10,
+      "geographic_pairs": 4,
+      "genera": 8,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/hummingbird_effective_corolla/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/hummingbird_effective_corolla/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/own_explicit_flower_diameter/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/own_explicit_flower_diameter/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/own_explicit_flower_length/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/own_explicit_flower_length/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/own_explicit_tube/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/own_explicit_tube/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/literature_tube/m2": {
+      "pairs": 26,
+      "units": 10,
+      "geographic_pairs": 5,
+      "genera": 4,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/literature_tube/m3": {
+      "pairs": 15,
+      "units": 5,
+      "geographic_pairs": 3,
+      "genera": 3,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/nhm_corolla_tube/m2": {
+      "pairs": 39,
+      "units": 15,
+      "geographic_pairs": 5,
+      "genera": 9,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/nhm_corolla_tube/m3": {
+      "pairs": 16,
+      "units": 7,
+      "geographic_pairs": 4,
+      "genera": 5,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/nhm_petal/m2": {
+      "pairs": 15,
+      "units": 7,
+      "geographic_pairs": 2,
+      "genera": 6,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/nhm_petal/m3": {
+      "pairs": 9,
+      "units": 3,
+      "geographic_pairs": 1,
+      "genera": 3,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/nhm_spur/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_female/nhm_spur/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/db12_floral_symmetry/m2": {
+      "pairs": 104,
+      "units": 36,
+      "geographic_pairs": 10,
+      "genera": 22,
+      "blocks": 2,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/db12_floral_symmetry/m3": {
+      "pairs": 43,
+      "units": 16,
+      "geographic_pairs": 5,
+      "genera": 14,
+      "blocks": 2,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/db12_floral_form/m2": {
+      "pairs": 93,
+      "units": 35,
+      "geographic_pairs": 8,
+      "genera": 19,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/db12_floral_form/m3": {
+      "pairs": 40,
+      "units": 15,
+      "geographic_pairs": 4,
+      "genera": 12,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/db12_flower_primary_color/m2": {
+      "pairs": 10,
+      "units": 6,
+      "geographic_pairs": 1,
+      "genera": 6,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/db12_flower_primary_color/m3": {
+      "pairs": 5,
+      "units": 4,
+      "geographic_pairs": 1,
+      "genera": 4,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/db12_inflorescence_display/m2": {
+      "pairs": 86,
+      "units": 30,
+      "geographic_pairs": 7,
+      "genera": 19,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/db12_inflorescence_display/m3": {
+      "pairs": 27,
+      "units": 11,
+      "geographic_pairs": 2,
+      "genera": 11,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/db12_tube_depth_class/m2": {
+      "pairs": 48,
+      "units": 16,
+      "geographic_pairs": 5,
+      "genera": 10,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/db12_tube_depth_class/m3": {
+      "pairs": 23,
+      "units": 8,
+      "geographic_pairs": 4,
+      "genera": 6,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/db12_flower_size_class/m2": {
+      "pairs": 29,
+      "units": 10,
+      "geographic_pairs": 5,
+      "genera": 6,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/db12_flower_size_class/m3": {
+      "pairs": 14,
+      "units": 8,
+      "geographic_pairs": 4,
+      "genera": 6,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/db12_tube_depth_class_positive_only/m2": {
+      "pairs": 42,
+      "units": 15,
+      "geographic_pairs": 5,
+      "genera": 9,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/db12_tube_depth_class_positive_only/m3": {
+      "pairs": 19,
+      "units": 7,
+      "geographic_pairs": 4,
+      "genera": 5,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/canary_max_flower_length/m2": {
+      "pairs": 5,
+      "units": 4,
+      "geographic_pairs": 2,
+      "genera": 3,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/canary_max_flower_length/m3": {
+      "pairs": 1,
+      "units": 1,
+      "geographic_pairs": 1,
+      "genera": 1,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/canary_non_alien_max_flower_length/m2": {
+      "pairs": 5,
+      "units": 4,
+      "geographic_pairs": 2,
+      "genera": 3,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/canary_non_alien_max_flower_length/m3": {
+      "pairs": 1,
+      "units": 1,
+      "geographic_pairs": 1,
+      "genera": 1,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/flores_corolla_depth/m2": {
+      "pairs": 13,
+      "units": 10,
+      "geographic_pairs": 5,
+      "genera": 5,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/flores_corolla_depth/m3": {
+      "pairs": 8,
+      "units": 6,
+      "geographic_pairs": 3,
+      "genera": 3,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/flores_nectar_volume/m2": {
+      "pairs": 2,
+      "units": 1,
+      "geographic_pairs": 1,
+      "genera": 1,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/flores_nectar_volume/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/flores_pollen_mass/m2": {
+      "pairs": 5,
+      "units": 3,
+      "geographic_pairs": 1,
+      "genera": 3,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/flores_pollen_mass/m3": {
+      "pairs": 3,
+      "units": 2,
+      "geographic_pairs": 1,
+      "genera": 2,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/flores_sugar_per_flower/m2": {
+      "pairs": 40,
+      "units": 22,
+      "geographic_pairs": 8,
+      "genera": 11,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/flores_sugar_per_flower/m3": {
+      "pairs": 21,
+      "units": 10,
+      "geographic_pairs": 4,
+      "genera": 8,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/hummingbird_effective_corolla/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/hummingbird_effective_corolla/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/own_explicit_flower_diameter/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/own_explicit_flower_diameter/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/own_explicit_flower_length/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/own_explicit_flower_length/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/own_explicit_tube/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/own_explicit_tube/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/literature_tube/m2": {
+      "pairs": 26,
+      "units": 10,
+      "geographic_pairs": 5,
+      "genera": 4,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/literature_tube/m3": {
+      "pairs": 15,
+      "units": 5,
+      "geographic_pairs": 3,
+      "genera": 3,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/nhm_corolla_tube/m2": {
+      "pairs": 39,
+      "units": 15,
+      "geographic_pairs": 5,
+      "genera": 9,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/nhm_corolla_tube/m3": {
+      "pairs": 16,
+      "units": 7,
+      "geographic_pairs": 4,
+      "genera": 5,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/nhm_petal/m2": {
+      "pairs": 15,
+      "units": 7,
+      "geographic_pairs": 2,
+      "genera": 6,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/nhm_petal/m3": {
+      "pairs": 9,
+      "units": 3,
+      "geographic_pairs": 1,
+      "genera": 3,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/nhm_spur/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_bee_tongue_allsex/nhm_spur/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/db12_floral_symmetry/m2": {
+      "pairs": 201,
+      "units": 77,
+      "geographic_pairs": 28,
+      "genera": 36,
+      "blocks": 5,
+      "strict_pairs": 5
+    },
+    "recorded_bee_itd/db12_floral_symmetry/m3": {
+      "pairs": 108,
+      "units": 47,
+      "geographic_pairs": 21,
+      "genera": 24,
+      "blocks": 5,
+      "strict_pairs": 3
+    },
+    "recorded_bee_itd/db12_floral_form/m2": {
+      "pairs": 138,
+      "units": 52,
+      "geographic_pairs": 10,
+      "genera": 29,
+      "blocks": 3,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/db12_floral_form/m3": {
+      "pairs": 75,
+      "units": 27,
+      "geographic_pairs": 5,
+      "genera": 18,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/db12_flower_primary_color/m2": {
+      "pairs": 25,
+      "units": 17,
+      "geographic_pairs": 7,
+      "genera": 12,
+      "blocks": 4,
+      "strict_pairs": 3
+    },
+    "recorded_bee_itd/db12_flower_primary_color/m3": {
+      "pairs": 17,
+      "units": 11,
+      "geographic_pairs": 6,
+      "genera": 8,
+      "blocks": 4,
+      "strict_pairs": 3
+    },
+    "recorded_bee_itd/db12_inflorescence_display/m2": {
+      "pairs": 120,
+      "units": 44,
+      "geographic_pairs": 10,
+      "genera": 27,
+      "blocks": 3,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/db12_inflorescence_display/m3": {
+      "pairs": 66,
+      "units": 25,
+      "geographic_pairs": 5,
+      "genera": 18,
+      "blocks": 2,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/db12_tube_depth_class/m2": {
+      "pairs": 71,
+      "units": 26,
+      "geographic_pairs": 7,
+      "genera": 16,
+      "blocks": 2,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/db12_tube_depth_class/m3": {
+      "pairs": 46,
+      "units": 14,
+      "geographic_pairs": 5,
+      "genera": 10,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/db12_flower_size_class/m2": {
+      "pairs": 46,
+      "units": 19,
+      "geographic_pairs": 7,
+      "genera": 12,
+      "blocks": 2,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/db12_flower_size_class/m3": {
+      "pairs": 29,
+      "units": 10,
+      "geographic_pairs": 5,
+      "genera": 6,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/db12_tube_depth_class_positive_only/m2": {
+      "pairs": 62,
+      "units": 25,
+      "geographic_pairs": 7,
+      "genera": 15,
+      "blocks": 2,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/db12_tube_depth_class_positive_only/m3": {
+      "pairs": 37,
+      "units": 13,
+      "geographic_pairs": 5,
+      "genera": 9,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/canary_max_flower_length/m2": {
+      "pairs": 27,
+      "units": 16,
+      "geographic_pairs": 12,
+      "genera": 6,
+      "blocks": 3,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/canary_max_flower_length/m3": {
+      "pairs": 10,
+      "units": 8,
+      "geographic_pairs": 6,
+      "genera": 5,
+      "blocks": 3,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/canary_non_alien_max_flower_length/m2": {
+      "pairs": 27,
+      "units": 16,
+      "geographic_pairs": 12,
+      "genera": 6,
+      "blocks": 3,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/canary_non_alien_max_flower_length/m3": {
+      "pairs": 10,
+      "units": 8,
+      "geographic_pairs": 6,
+      "genera": 5,
+      "blocks": 3,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/flores_corolla_depth/m2": {
+      "pairs": 16,
+      "units": 11,
+      "geographic_pairs": 5,
+      "genera": 6,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/flores_corolla_depth/m3": {
+      "pairs": 11,
+      "units": 8,
+      "geographic_pairs": 4,
+      "genera": 4,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/flores_nectar_volume/m2": {
+      "pairs": 3,
+      "units": 2,
+      "geographic_pairs": 1,
+      "genera": 2,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/flores_nectar_volume/m3": {
+      "pairs": 2,
+      "units": 1,
+      "geographic_pairs": 1,
+      "genera": 1,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/flores_pollen_mass/m2": {
+      "pairs": 6,
+      "units": 4,
+      "geographic_pairs": 1,
+      "genera": 4,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/flores_pollen_mass/m3": {
+      "pairs": 5,
+      "units": 3,
+      "geographic_pairs": 1,
+      "genera": 3,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/flores_sugar_per_flower/m2": {
+      "pairs": 62,
+      "units": 32,
+      "geographic_pairs": 8,
+      "genera": 15,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/flores_sugar_per_flower/m3": {
+      "pairs": 36,
+      "units": 17,
+      "geographic_pairs": 5,
+      "genera": 10,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/hummingbird_effective_corolla/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/hummingbird_effective_corolla/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/own_explicit_flower_diameter/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/own_explicit_flower_diameter/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/own_explicit_flower_length/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/own_explicit_flower_length/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/own_explicit_tube/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/own_explicit_tube/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/literature_tube/m2": {
+      "pairs": 47,
+      "units": 20,
+      "geographic_pairs": 10,
+      "genera": 8,
+      "blocks": 3,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/literature_tube/m3": {
+      "pairs": 27,
+      "units": 10,
+      "geographic_pairs": 7,
+      "genera": 5,
+      "blocks": 3,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/nhm_corolla_tube/m2": {
+      "pairs": 52,
+      "units": 22,
+      "geographic_pairs": 6,
+      "genera": 15,
+      "blocks": 2,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/nhm_corolla_tube/m3": {
+      "pairs": 34,
+      "units": 13,
+      "geographic_pairs": 5,
+      "genera": 9,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/nhm_petal/m2": {
+      "pairs": 28,
+      "units": 10,
+      "geographic_pairs": 5,
+      "genera": 6,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/nhm_petal/m3": {
+      "pairs": 15,
+      "units": 5,
+      "geographic_pairs": 2,
+      "genera": 4,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/nhm_spur/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "recorded_bee_itd/nhm_spur/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/db12_floral_symmetry/m2": {
+      "pairs": 15,
+      "units": 8,
+      "geographic_pairs": 2,
+      "genera": 7,
+      "blocks": 2,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/db12_floral_symmetry/m3": {
+      "pairs": 5,
+      "units": 2,
+      "geographic_pairs": 1,
+      "genera": 2,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/db12_floral_form/m2": {
+      "pairs": 16,
+      "units": 9,
+      "geographic_pairs": 1,
+      "genera": 9,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/db12_floral_form/m3": {
+      "pairs": 6,
+      "units": 3,
+      "geographic_pairs": 1,
+      "genera": 3,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/db12_flower_primary_color/m2": {
+      "pairs": 4,
+      "units": 3,
+      "geographic_pairs": 1,
+      "genera": 3,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/db12_flower_primary_color/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/db12_inflorescence_display/m2": {
+      "pairs": 11,
+      "units": 6,
+      "geographic_pairs": 1,
+      "genera": 6,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/db12_inflorescence_display/m3": {
+      "pairs": 2,
+      "units": 1,
+      "geographic_pairs": 1,
+      "genera": 1,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/db12_tube_depth_class/m2": {
+      "pairs": 10,
+      "units": 4,
+      "geographic_pairs": 1,
+      "genera": 4,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/db12_tube_depth_class/m3": {
+      "pairs": 5,
+      "units": 2,
+      "geographic_pairs": 1,
+      "genera": 2,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/db12_flower_size_class/m2": {
+      "pairs": 5,
+      "units": 2,
+      "geographic_pairs": 1,
+      "genera": 2,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/db12_flower_size_class/m3": {
+      "pairs": 3,
+      "units": 1,
+      "geographic_pairs": 1,
+      "genera": 1,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/db12_tube_depth_class_positive_only/m2": {
+      "pairs": 6,
+      "units": 3,
+      "geographic_pairs": 1,
+      "genera": 3,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/db12_tube_depth_class_positive_only/m3": {
+      "pairs": 3,
+      "units": 1,
+      "geographic_pairs": 1,
+      "genera": 1,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/canary_max_flower_length/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/canary_max_flower_length/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/canary_non_alien_max_flower_length/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/canary_non_alien_max_flower_length/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/flores_corolla_depth/m2": {
+      "pairs": 3,
+      "units": 2,
+      "geographic_pairs": 1,
+      "genera": 2,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/flores_corolla_depth/m3": {
+      "pairs": 2,
+      "units": 2,
+      "geographic_pairs": 1,
+      "genera": 2,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/flores_nectar_volume/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/flores_nectar_volume/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/flores_pollen_mass/m2": {
+      "pairs": 1,
+      "units": 1,
+      "geographic_pairs": 1,
+      "genera": 1,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/flores_pollen_mass/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/flores_sugar_per_flower/m2": {
+      "pairs": 15,
+      "units": 6,
+      "geographic_pairs": 1,
+      "genera": 6,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/flores_sugar_per_flower/m3": {
+      "pairs": 5,
+      "units": 2,
+      "geographic_pairs": 1,
+      "genera": 2,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/hummingbird_effective_corolla/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/hummingbird_effective_corolla/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/own_explicit_flower_diameter/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/own_explicit_flower_diameter/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/own_explicit_flower_length/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/own_explicit_flower_length/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/own_explicit_tube/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/own_explicit_tube/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/literature_tube/m2": {
+      "pairs": 4,
+      "units": 1,
+      "geographic_pairs": 1,
+      "genera": 1,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/literature_tube/m3": {
+      "pairs": 3,
+      "units": 1,
+      "geographic_pairs": 1,
+      "genera": 1,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/nhm_corolla_tube/m2": {
+      "pairs": 3,
+      "units": 2,
+      "geographic_pairs": 1,
+      "genera": 2,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/nhm_corolla_tube/m3": {
+      "pairs": 1,
+      "units": 1,
+      "geographic_pairs": 1,
+      "genera": 1,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/nhm_petal/m2": {
+      "pairs": 7,
+      "units": 2,
+      "geographic_pairs": 1,
+      "genera": 2,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/nhm_petal/m3": {
+      "pairs": 2,
+      "units": 1,
+      "geographic_pairs": 1,
+      "genera": 1,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/nhm_spur/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hoverfly_proboscis/nhm_spur/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/db12_floral_symmetry/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/db12_floral_symmetry/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/db12_floral_form/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/db12_floral_form/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/db12_flower_primary_color/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/db12_flower_primary_color/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/db12_inflorescence_display/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/db12_inflorescence_display/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/db12_tube_depth_class/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/db12_tube_depth_class/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/db12_flower_size_class/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/db12_flower_size_class/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/db12_tube_depth_class_positive_only/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/db12_tube_depth_class_positive_only/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/canary_max_flower_length/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/canary_max_flower_length/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/canary_non_alien_max_flower_length/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/canary_non_alien_max_flower_length/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/flores_corolla_depth/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/flores_corolla_depth/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/flores_nectar_volume/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/flores_nectar_volume/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/flores_pollen_mass/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/flores_pollen_mass/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/flores_sugar_per_flower/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/flores_sugar_per_flower/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/hummingbird_effective_corolla/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/hummingbird_effective_corolla/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/own_explicit_flower_diameter/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/own_explicit_flower_diameter/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/own_explicit_flower_length/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/own_explicit_flower_length/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/own_explicit_tube/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/own_explicit_tube/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/literature_tube/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/literature_tube/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/nhm_corolla_tube/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/nhm_corolla_tube/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/nhm_petal/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/nhm_petal/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/nhm_spur/m2": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "direct_hawkmoth_tongue/nhm_spur/m3": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "omit/m1/db12_floral_symmetry/block": {
+      "total": 13,
+      "fit": 12,
+      "negative": 1,
+      "positive": 11,
+      "min": -0.0032339370114735093,
+      "max": 0.011283561758966892
+    },
+    "omit/m1/db12_floral_symmetry/genus": {
+      "total": 87,
+      "fit": 87,
+      "negative": 2,
+      "positive": 85,
+      "min": -0.09449525104065044,
+      "max": 0.011813069098705293
+    },
+    "omit/m1/db12_floral_form/block": {
+      "total": 8,
+      "fit": 7,
+      "negative": 2,
+      "positive": 5,
+      "min": -0.1405128220986882,
+      "max": 0.11125781957253893
+    },
+    "omit/m1/db12_floral_form/genus": {
+      "total": 51,
+      "fit": 51,
+      "negative": 3,
+      "positive": 48,
+      "min": -0.1405128220986882,
+      "max": 0.11125781957253893
+    },
+    "omit/m1/db12_flower_primary_color/block": {
+      "total": 9,
+      "fit": 8,
+      "negative": 7,
+      "positive": 1,
+      "min": -0.03741357140944775,
+      "max": 0.04963339065922856
+    },
+    "omit/m1/db12_flower_primary_color/genus": {
+      "total": 33,
+      "fit": 33,
+      "negative": 29,
+      "positive": 4,
+      "min": -0.04346483422882453,
+      "max": 0.04963339065922856
+    },
+    "omit/m1/db12_inflorescence_display/block": {
+      "total": 11,
+      "fit": 10,
+      "negative": 10,
+      "positive": 0,
+      "min": -0.06121736779985751,
+      "max": -0.030523747201131476
+    },
+    "omit/m1/db12_inflorescence_display/genus": {
+      "total": 61,
+      "fit": 61,
+      "negative": 61,
+      "positive": 0,
+      "min": -0.05994662409449626,
+      "max": -0.019823914080359176
+    },
+    "omit/m1/db12_tube_depth_class/block": {
+      "total": 9,
+      "fit": 8,
+      "negative": 1,
+      "positive": 7,
+      "min": -0.0131966866989051,
+      "max": 0.016785045701005363
+    },
+    "omit/m1/db12_tube_depth_class/genus": {
+      "total": 39,
+      "fit": 39,
+      "negative": 2,
+      "positive": 37,
+      "min": -0.0263355284490652,
+      "max": 0.04344117972788955
+    },
+    "omit/m1/db12_flower_size_class/block": {
+      "total": 7,
+      "fit": 6,
+      "negative": 0,
+      "positive": 6,
+      "min": 0.0357625300420364,
+      "max": 0.054006166241798464
+    },
+    "omit/m1/db12_flower_size_class/genus": {
+      "total": 25,
+      "fit": 25,
+      "negative": 0,
+      "positive": 25,
+      "min": 0.005568109280961388,
+      "max": 0.054971124171424884
+    },
+    "omit/m2/db12_floral_symmetry/block": {
+      "total": 11,
+      "fit": 0,
+      "negative": 0,
+      "positive": 0,
+      "min": null,
+      "max": null
+    },
+    "omit/m2/db12_floral_symmetry/genus": {
+      "total": 60,
+      "fit": 0,
+      "negative": 0,
+      "positive": 0,
+      "min": null,
+      "max": null
+    },
+    "omit/m2/db12_floral_form/block": {
+      "total": 4,
+      "fit": 0,
+      "negative": 0,
+      "positive": 0,
+      "min": null,
+      "max": null
+    },
+    "omit/m2/db12_floral_form/genus": {
+      "total": 35,
+      "fit": 0,
+      "negative": 0,
+      "positive": 0,
+      "min": null,
+      "max": null
+    },
+    "omit/m2/db12_flower_primary_color/block": {
+      "total": 6,
+      "fit": 0,
+      "negative": 0,
+      "positive": 0,
+      "min": null,
+      "max": null
+    },
+    "omit/m2/db12_flower_primary_color/genus": {
+      "total": 21,
+      "fit": 0,
+      "negative": 0,
+      "positive": 0,
+      "min": null,
+      "max": null
+    },
+    "omit/m2/db12_inflorescence_display/block": {
+      "total": 8,
+      "fit": 7,
+      "negative": 2,
+      "positive": 5,
+      "min": -0.027609395220601945,
+      "max": 0.04097435533626781
+    },
+    "omit/m2/db12_inflorescence_display/genus": {
+      "total": 42,
+      "fit": 42,
+      "negative": 6,
+      "positive": 36,
+      "min": -0.019217010952539124,
+      "max": 0.03980575933194474
+    },
+    "omit/m2/db12_tube_depth_class/block": {
+      "total": 5,
+      "fit": 0,
+      "negative": 0,
+      "positive": 0,
+      "min": null,
+      "max": null
+    },
+    "omit/m2/db12_tube_depth_class/genus": {
+      "total": 24,
+      "fit": 0,
+      "negative": 0,
+      "positive": 0,
+      "min": null,
+      "max": null
+    },
+    "omit/m2/db12_flower_size_class/block": {
+      "total": 4,
+      "fit": 0,
+      "negative": 0,
+      "positive": 0,
+      "min": null,
+      "max": null
+    },
+    "omit/m2/db12_flower_size_class/genus": {
+      "total": 17,
+      "fit": 0,
+      "negative": 0,
+      "positive": 0,
+      "min": null,
+      "max": null
+    },
+    "omit/m3/db12_floral_form/block": {
+      "total": 2,
+      "fit": 0,
+      "negative": 0,
+      "positive": 0,
+      "min": null,
+      "max": null
+    },
+    "omit/m3/db12_floral_form/genus": {
+      "total": 31,
+      "fit": 0,
+      "negative": 0,
+      "positive": 0,
+      "min": null,
+      "max": null
+    },
+    "omit/m3/db12_flower_primary_color/block": {
+      "total": 4,
+      "fit": 0,
+      "negative": 0,
+      "positive": 0,
+      "min": null,
+      "max": null
+    },
+    "omit/m3/db12_flower_primary_color/genus": {
+      "total": 15,
+      "fit": 0,
+      "negative": 0,
+      "positive": 0,
+      "min": null,
+      "max": null
+    },
+    "omit/m3/db12_inflorescence_display/block": {
+      "total": 6,
+      "fit": 4,
+      "negative": 0,
+      "positive": 4,
+      "min": 0.06310257634407763,
+      "max": 0.09399851648409047
+    },
+    "omit/m3/db12_inflorescence_display/genus": {
+      "total": 34,
+      "fit": 31,
+      "negative": 0,
+      "positive": 31,
+      "min": 0.058085363040543,
+      "max": 0.09399851648409047
+    },
+    "omit/m3/db12_tube_depth_class/block": {
+      "total": 3,
+      "fit": 0,
+      "negative": 0,
+      "positive": 0,
+      "min": null,
+      "max": null
+    },
+    "omit/m3/db12_tube_depth_class/genus": {
+      "total": 21,
+      "fit": 0,
+      "negative": 0,
+      "positive": 0,
+      "min": null,
+      "max": null
+    },
+    "omit/m3/db12_flower_size_class/block": {
+      "total": 4,
+      "fit": 0,
+      "negative": 0,
+      "positive": 0,
+      "min": null,
+      "max": null
+    },
+    "omit/m3/db12_flower_size_class/genus": {
+      "total": 15,
+      "fit": 0,
+      "negative": 0,
+      "positive": 0,
+      "min": null,
+      "max": null
+    }
+  },
+  "color": {
+    "attempts": 24,
+    "fits": 12
+  },
+  "color_support": {
+    "singleton/binary/base": {
+      "pairs": 984,
+      "units": 209,
+      "geographic_pairs": 36,
+      "genera": 61,
+      "blocks": 10,
+      "strict_pairs": 984
+    },
+    "singleton/binary/geo": {
+      "pairs": 984,
+      "units": 209,
+      "geographic_pairs": 36,
+      "genera": 61,
+      "blocks": 10,
+      "strict_pairs": 984
+    },
+    "singleton/binary/geo/omit_block": {
+      "total": 10,
+      "fit": 9,
+      "positive": 9,
+      "negative": 0,
+      "minimum": 0.09518101853782043,
+      "maximum": 0.18748347769972798
+    },
+    "singleton/binary/geo/omit_genus": {
+      "total": 61,
+      "fit": 61,
+      "positive": 61,
+      "negative": 0,
+      "minimum": 0.09274418778629119,
+      "maximum": 0.18670425647791933
+    },
+    "singleton/binary/within_genus": {
+      "pairs": 984,
+      "units": 209,
+      "geographic_pairs": 36,
+      "genera": 61,
+      "blocks": 10,
+      "strict_pairs": 984
+    },
+    "singleton/continuous/base": {
+      "pairs": 201,
+      "units": 35,
+      "geographic_pairs": 8,
+      "genera": 24,
+      "blocks": 6,
+      "strict_pairs": 201
+    },
+    "singleton/continuous/geo": {
+      "pairs": 201,
+      "units": 35,
+      "geographic_pairs": 8,
+      "genera": 24,
+      "blocks": 6,
+      "strict_pairs": 201
+    },
+    "singleton/continuous/geo/omit_block": {
+      "total": 6,
+      "fit": 0,
+      "positive": 0,
+      "negative": 0,
+      "minimum": null,
+      "maximum": null
+    },
+    "singleton/continuous/geo/omit_genus": {
+      "total": 24,
+      "fit": 0,
+      "positive": 0,
+      "negative": 0,
+      "minimum": null,
+      "maximum": null
+    },
+    "singleton/continuous/within_genus": {
+      "pairs": 201,
+      "units": 35,
+      "geographic_pairs": 8,
+      "genera": 24,
+      "blocks": 6,
+      "strict_pairs": 201
+    },
+    "singleton/matched_binary/base": {
+      "pairs": 201,
+      "units": 35,
+      "geographic_pairs": 8,
+      "genera": 24,
+      "blocks": 6,
+      "strict_pairs": 201
+    },
+    "singleton/matched_binary/geo": {
+      "pairs": 201,
+      "units": 35,
+      "geographic_pairs": 8,
+      "genera": 24,
+      "blocks": 6,
+      "strict_pairs": 201
+    },
+    "singleton/matched_binary/geo/omit_block": {
+      "total": 6,
+      "fit": 0,
+      "positive": 0,
+      "negative": 0,
+      "minimum": null,
+      "maximum": null
+    },
+    "singleton/matched_binary/geo/omit_genus": {
+      "total": 24,
+      "fit": 0,
+      "positive": 0,
+      "negative": 0,
+      "minimum": null,
+      "maximum": null
+    },
+    "singleton/matched_binary/within_genus": {
+      "pairs": 201,
+      "units": 35,
+      "geographic_pairs": 8,
+      "genera": 24,
+      "blocks": 6,
+      "strict_pairs": 201
+    },
+    "singleton/matched_continuous/base": {
+      "pairs": 201,
+      "units": 35,
+      "geographic_pairs": 8,
+      "genera": 24,
+      "blocks": 6,
+      "strict_pairs": 201
+    },
+    "singleton/matched_continuous/geo": {
+      "pairs": 201,
+      "units": 35,
+      "geographic_pairs": 8,
+      "genera": 24,
+      "blocks": 6,
+      "strict_pairs": 201
+    },
+    "singleton/matched_continuous/geo/omit_block": {
+      "total": 6,
+      "fit": 0,
+      "positive": 0,
+      "negative": 0,
+      "minimum": null,
+      "maximum": null
+    },
+    "singleton/matched_continuous/geo/omit_genus": {
+      "total": 24,
+      "fit": 0,
+      "positive": 0,
+      "negative": 0,
+      "minimum": null,
+      "maximum": null
+    },
+    "singleton/matched_continuous/within_genus": {
+      "pairs": 201,
+      "units": 35,
+      "geographic_pairs": 8,
+      "genera": 24,
+      "blocks": 6,
+      "strict_pairs": 201
+    },
+    "set_jaccard/binary/base": {
+      "pairs": 1206,
+      "units": 230,
+      "geographic_pairs": 36,
+      "genera": 75,
+      "blocks": 10,
+      "strict_pairs": 1206
+    },
+    "set_jaccard/binary/geo": {
+      "pairs": 1206,
+      "units": 230,
+      "geographic_pairs": 36,
+      "genera": 75,
+      "blocks": 10,
+      "strict_pairs": 1206
+    },
+    "set_jaccard/binary/geo/omit_block": {
+      "total": 10,
+      "fit": 10,
+      "positive": 10,
+      "negative": 0,
+      "minimum": 0.07627789521492703,
+      "maximum": 0.49936861000786625
+    },
+    "set_jaccard/binary/geo/omit_genus": {
+      "total": 75,
+      "fit": 75,
+      "positive": 75,
+      "negative": 0,
+      "minimum": 0.0751483533030934,
+      "maximum": 0.15899041605999065
+    },
+    "set_jaccard/binary/within_genus": {
+      "pairs": 1206,
+      "units": 230,
+      "geographic_pairs": 36,
+      "genera": 75,
+      "blocks": 10,
+      "strict_pairs": 1206
+    },
+    "set_jaccard/continuous/base": {
+      "pairs": 341,
+      "units": 52,
+      "geographic_pairs": 8,
+      "genera": 36,
+      "blocks": 6,
+      "strict_pairs": 341
+    },
+    "set_jaccard/continuous/geo": {
+      "pairs": 341,
+      "units": 52,
+      "geographic_pairs": 8,
+      "genera": 36,
+      "blocks": 6,
+      "strict_pairs": 341
+    },
+    "set_jaccard/continuous/geo/omit_block": {
+      "total": 6,
+      "fit": 0,
+      "positive": 0,
+      "negative": 0,
+      "minimum": null,
+      "maximum": null
+    },
+    "set_jaccard/continuous/geo/omit_genus": {
+      "total": 36,
+      "fit": 0,
+      "positive": 0,
+      "negative": 0,
+      "minimum": null,
+      "maximum": null
+    },
+    "set_jaccard/continuous/within_genus": {
+      "pairs": 341,
+      "units": 52,
+      "geographic_pairs": 8,
+      "genera": 36,
+      "blocks": 6,
+      "strict_pairs": 341
+    },
+    "set_jaccard/matched_binary/base": {
+      "pairs": 341,
+      "units": 52,
+      "geographic_pairs": 8,
+      "genera": 36,
+      "blocks": 6,
+      "strict_pairs": 341
+    },
+    "set_jaccard/matched_binary/geo": {
+      "pairs": 341,
+      "units": 52,
+      "geographic_pairs": 8,
+      "genera": 36,
+      "blocks": 6,
+      "strict_pairs": 341
+    },
+    "set_jaccard/matched_binary/geo/omit_block": {
+      "total": 6,
+      "fit": 0,
+      "positive": 0,
+      "negative": 0,
+      "minimum": null,
+      "maximum": null
+    },
+    "set_jaccard/matched_binary/geo/omit_genus": {
+      "total": 36,
+      "fit": 0,
+      "positive": 0,
+      "negative": 0,
+      "minimum": null,
+      "maximum": null
+    },
+    "set_jaccard/matched_binary/within_genus": {
+      "pairs": 341,
+      "units": 52,
+      "geographic_pairs": 8,
+      "genera": 36,
+      "blocks": 6,
+      "strict_pairs": 341
+    },
+    "set_jaccard/matched_continuous/base": {
+      "pairs": 341,
+      "units": 52,
+      "geographic_pairs": 8,
+      "genera": 36,
+      "blocks": 6,
+      "strict_pairs": 341
+    },
+    "set_jaccard/matched_continuous/geo": {
+      "pairs": 341,
+      "units": 52,
+      "geographic_pairs": 8,
+      "genera": 36,
+      "blocks": 6,
+      "strict_pairs": 341
+    },
+    "set_jaccard/matched_continuous/geo/omit_block": {
+      "total": 6,
+      "fit": 0,
+      "positive": 0,
+      "negative": 0,
+      "minimum": null,
+      "maximum": null
+    },
+    "set_jaccard/matched_continuous/geo/omit_genus": {
+      "total": 36,
+      "fit": 0,
+      "positive": 0,
+      "negative": 0,
+      "minimum": null,
+      "maximum": null
+    },
+    "set_jaccard/matched_continuous/within_genus": {
+      "pairs": 341,
+      "units": 52,
+      "geographic_pairs": 8,
+      "genera": 36,
+      "blocks": 6,
+      "strict_pairs": 341
+    }
+  },
+  "github_replay_fits": 42,
+  "full_fitted": 493
+}
