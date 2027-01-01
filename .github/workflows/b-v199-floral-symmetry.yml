@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install requests pyreadr
+      - run: pip install requests pandas pyreadr
       - run: python analysis/b_own_db_radiation_v199/acquire_symmetry.py
       - uses: actions/upload-artifact@v4
         if: always()
