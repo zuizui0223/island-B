@@ -1,0 +1,58 @@
+{
+  "full_local_fits": {
+    "lineage": 348,
+    "geometry": 198,
+    "direct": 289
+  },
+  "github_selected_fits": {
+    "lineage": 28,
+    "geometry": 58,
+    "direct": 14
+  },
+  "source_run": 53144303092,
+  "source_artifact": 18403407510,
+  "integration": {
+    "base_edges": 20419,
+    "novel_named": 21,
+    "core_edges": 20440,
+    "field_local_rows": 106,
+    "field_classified_rows": 80,
+    "field_named_rows": 29,
+    "new_by_source": {
+      "Canarina canariensis": 3,
+      "Echium simplex": 18
+    },
+    "field_profiles": {
+      "Canarina canariensis": 5,
+      "Echium simplex": 73,
+      "Lotus maculatus": 2
+    },
+    "conflicts": 0,
+    "galapagos_source_records": 21364,
+    "galapagos_parseable_rows": 21337,
+    "galapagos_named_native_ant_occupancy": 4,
+    "lotus_exclusion": {
+      "Control": {
+        "n": 60,
+        "fruit": 0.7666666666666667,
+        "seed": 2.6333333333333333
+      },
+      "Exclusion": {
+        "n": 60,
+        "fruit": 0.016666666666666666,
+        "seed": 0.016666666666666666
+      }
+    },
+    "lotus_fruit_exclusion_over_open": 0.021739130434782608,
+    "lotus_seed_exclusion_over_open": 0.006329113924050633
+  },
+  "direct_support": {
+    "all": 316,
+    "oceanic": 87,
+    "oceanic_strict_cross": 12,
+    "archipelagos": 14,
+    "oceanic_archipelagos": 4
+  },
+  "fixed_macro_pairs": 65648,
+  "sha256": "2fa843bca3fc55e325312bde05e7c834c70f5469ac7887d0074d74e187c098d0"
+}
