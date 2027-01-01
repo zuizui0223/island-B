@@ -26,7 +26,7 @@ def dryad(d,doi):
  r=get('https://datadryad.org/api/v2/datasets/'+quote('doi:'+doi,safe='')).json()
  (d/'metadata.json').write_text(json.dumps(r,indent=2))
  # Public API documented download; do not bypass an authentication/access denial.
- u=r.get('_links',{}).get('download',{}).get('href')
+ u=r.get('_links',{}).get('stash:download',{}).get('href')
  if not u:return dict(doi=doi,files=[],status='no public download link')
  if u.startswith('/'):u='https://datadryad.org'+u
  response=get(u);b=response.content
