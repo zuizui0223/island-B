@@ -1,0 +1,25 @@
+name: B v210 conditional macro and direct visitation replay
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths: ['analysis/b_own_db_radiation_v210/results/**','analysis/b_own_db_radiation_v210/verify210.py','.github/workflows/b-v210-macro-replay.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy scipy
+      - run: python analysis/b_own_db_radiation_v210/verify210.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b-v210-macro-aggregate
+          path: |
+            analysis/b_own_db_radiation_v210/results/
+            analysis/b_own_db_radiation_v210/README.md

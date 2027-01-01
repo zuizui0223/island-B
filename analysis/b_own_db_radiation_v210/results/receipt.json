@@ -1,0 +1,105 @@
+{
+  "full_local_fits": {
+    "macro": 709,
+    "direct": 282
+  },
+  "github_selected_fits": {
+    "macro": 128,
+    "direct": 24
+  },
+  "sha256": "b52e6bc563fe9418cabe0171876149528fff059fc8b9144deac893e4af0cac7e",
+  "source_run": 53141641737,
+  "integration": {
+    "source_rows": 1049,
+    "exact_polygon_claims": 396,
+    "native_claims": 192,
+    "native_unique_links": 107,
+    "new_named_links": 32,
+    "classified_new_links": 31,
+    "new_plant_island_profiles": 29,
+    "endemic_new_plant_island_profiles": 1,
+    "new_islands": 12,
+    "primary_existing_edges": 20387,
+    "conflicts": 0,
+    "fields": {
+      "Nectar / Pollen delivering plant": {
+        "new_links": 2,
+        "native_links": 9
+      },
+      "Nectar Plant": {
+        "new_links": 30,
+        "native_links": 98
+      }
+    },
+    "archipelagos": {
+      "Cape Verde Islands": {
+        "new_links": 1,
+        "plants": 1,
+        "endemic_profiles": 0
+      },
+      "Gal\u00e1pagos Islands": {
+        "new_links": 21,
+        "plants": 15,
+        "endemic_profiles": 1
+      },
+      "Greater Antilles": {
+        "new_links": 4,
+        "plants": 4,
+        "endemic_profiles": 0
+      },
+      "Hawaiian Islands": {
+        "new_links": 1,
+        "plants": 1,
+        "endemic_profiles": 0
+      },
+      "Lesser Antilles": {
+        "new_links": 2,
+        "plants": 2,
+        "endemic_profiles": 0
+      },
+      "nan": {
+        "new_links": 3,
+        "plants": 2,
+        "endemic_profiles": 0
+      }
+    },
+    "field_named_native": 9,
+    "field_named_novel": 9,
+    "field_named_legit_novel": 4
+  },
+  "source_field_download_receipt": {
+    "echium_hierrense.pdf": {
+      "file": "echium_hierrense.pdf",
+      "bytes": 333461,
+      "sha256": "15d1e27245e6eb3ca665c99c77a5c0e5d7221ec2152efdbd0989e57fe0c7d415",
+      "url": "https://lacertilia.de/AF/Bibliografie/BIB_17026.pdf"
+    },
+    "aslan_clermontia.pdf": {
+      "file": "aslan_clermontia.pdf",
+      "bytes": 1199912,
+      "sha256": "0db6fbbb780a3f72da8ba4b136b2e7032842bb2ecbd38d56bee25a8bdc090ac9",
+      "url": "https://bpb-us-e1.wpmucdn.com/sites.ucsc.edu/dist/e/1767/files/2024/07/Aslan-et-al-2013-ConsBio.pdf"
+    },
+    "schiedea.pdf": {
+      "error": "403 Client Error: Forbidden for url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/nph.14254"
+    },
+    "aeonium.html": {
+      "error": "403 Client Error: Forbidden for url: https://www.sciencedirect.com/science/article/pii/S0367253009000322"
+    },
+    "dubautia.html": {
+      "error": "403 Client Error: Forbidden for url: https://www.sciencedirect.com/science/article/pii/S0367253025000131"
+    },
+    "thesis.pdf": {
+      "error": "HTTPSConnectionPool(host='www.tesisenred.net', port=443): Max retries exceeded with url: /bitstream/handle/10803/671456/tjje1de1.pdf?isAllowed=y&sequence=1 (Caused by NameResolutionError(\"HTTPSConnection(host='www.tesisenred.net', port=443): Failed to resolve 'www.tesisenred.net' ([Errno -2] Name or service not known)\"))"
+    },
+    "reunion_review.pdf": {
+      "file": "reunion_review.pdf",
+      "bytes": 8829835,
+      "sha256": "eb32ff83ee40c88cfd50d42f14500cd979392932e265f49862223d39653203bf",
+      "url": "https://reunion-parcnational.fr/sites/reunion/files/2026-07/Actes_GECOBIO_Edition%202025.pdf"
+    },
+    "trefl": {
+      "error": "Expecting value: line 2 column 1 (char 1)"
+    }
+  }
+}
