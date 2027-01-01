@@ -1,0 +1,25 @@
+name: B v213 cross-island visitation and geography replay
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths: ['analysis/b_own_db_radiation_v213/results/**','analysis/b_own_db_radiation_v213/verify213.py','.github/workflows/b-v213-replay.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy scipy
+      - run: python analysis/b_own_db_radiation_v213/verify213.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b-v213-aggregate
+          path: |
+            analysis/b_own_db_radiation_v213/results/
+            analysis/b_own_db_radiation_v213/README.md

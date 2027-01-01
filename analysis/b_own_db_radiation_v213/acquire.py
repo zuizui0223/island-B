@@ -35,27 +35,27 @@ def curated(d):
   with p.open('wb') as w:
    for b in q.iter_content(2**20):w.write(b);h.update(b);sha.update(b)
  assert h.hexdigest()=='a8e280aad62f2f6d99ff00f84ef30cd1'
- cols=pd.read_csv(p,nrows=0).columns.tolist()
+ cols=pd.read_csv(p,nrows=0,encoding='latin1').columns.tolist()
  print('curated columns',cols,flush=True)
  # All georeferenced records, no selection by taxa/endemism/outcome. Preserve
  # taxonomy, coordinates, dates, interaction type, dataset and specimen provenance.
  norm=lambda s:re.sub('[^a-z]','',s.lower())
  lat=[c for c in cols if norm(c) in ['latitude','decimallatitude','lat','interactionlatitude','sourcelatitude','locationlatitude']]
  lon=[c for c in cols if norm(c) in ['longitude','decimallongitude','lon','long','interactionlongitude','sourcelongitude','locationlongitude']]
- if not lat:lat=[c for c in cols if 'latitude' in c.lower()]
- if not lon:lon=[c for c in cols if 'longitude' in c.lower()]
+ if not lat:lat=[c for c in cols if 'latitude' in c.lower() or c=='y']
+ if not lon:lon=[c for c in cols if 'longitude' in c.lower() or c=='x']
  assert lat and lon,(cols,lat,lon)
  # Preserve original all fields for valid location rows but retain a thin,
  # lossless projection for fields unrelated to the biotic claim (metadata/derived
  # taxonomy descriptors can be recovered from pinned original checksum).
  keep=[c for c in cols if re.search('taxon|species|genus|family|order|class|name|lat|lon|interact|relation|source|reference|citation|date|basis|institution|collection|catalog|occurrence|dataset|event|record|country|locality|url|id|link|coordinate|uncertainty|precision|bee|plant',c,re.I)]
- assert set(lat+lon)<=set(keep)
+ keep=cols  # retain all original columns, including x/y
  total=valid=0
  with gzip.open(d/'georeferenced.csv.gz','wt') as w:
-  for x in pd.read_csv(p,chunksize=50000,dtype=str,low_memory=False):
+  for x in pd.read_csv(p,chunksize=50000,dtype=str,low_memory=False,encoding='latin1'):
    total+=len(x);a=pd.to_numeric(x[lat[0]],errors='coerce');b=pd.to_numeric(x[lon[0]],errors='coerce')
    z=x[a.between(-90,90)&b.between(-180,180)&~(a.eq(0)&b.eq(0))];z[keep].to_csv(w,index=False,header=valid==0);valid+=len(z)
- p.unlink();m=dict(rows=total,georeferenced=valid,columns=cols,retained=keep,latitude=lat[0],longitude=lon[0],original_md5=h.hexdigest(),original_sha256=sha.hexdigest(),output_sha256=hashlib.sha256((d/'georeferenced.csv.gz').read_bytes()).hexdigest())
+ m=dict(rows=total,georeferenced=valid,columns=cols,retained=keep,latitude=lat[0],longitude=lon[0],original_md5=h.hexdigest(),original_sha256=sha.hexdigest(),output_sha256=hashlib.sha256((d/'georeferenced.csv.gz').read_bytes()).hexdigest())
  (d/'projection_receipt.json').write_text(json.dumps(m,indent=2));out.append(m);return out
 def pmc(d,doi):
  q=get('https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:'+doi+'&format=json').json()['resultList']['result']
