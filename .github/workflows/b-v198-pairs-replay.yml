@@ -1,0 +1,23 @@
+name: B v198 observed congener pollination partition replay
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths:
+      - analysis/b_own_db_radiation_v198/pairs.py
+      - analysis/b_own_db_radiation_v198/verify.py
+      - analysis/b_own_db_radiation_v198/results/**
+      - .github/workflows/b-v198-pairs-replay.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy scipy
+      - run: python analysis/b_own_db_radiation_v198/verify.py

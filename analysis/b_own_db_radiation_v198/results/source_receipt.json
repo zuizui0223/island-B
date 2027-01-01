@@ -1,0 +1,59 @@
+{
+  "dore": {
+    "files": [
+      {
+        "name": "network interaction data.txt",
+        "bytes": 18507516,
+        "sha256": "2ecc62e8e0faf65ac889f77be7ad4c3f3c21dfd84aa2ef5b13cbc3f71bb734f7"
+      },
+      {
+        "name": "Readme.txt",
+        "bytes": 1089,
+        "sha256": "3837148114b35d9ba10f9e000952676972c239db2494b35a5c7197702a03ec81"
+      }
+    ]
+  },
+  "bsdb": {
+    "files": [
+      {
+        "name": "Column_descriptions_Zell_df_12_29_23.csv",
+        "bytes": 1929,
+        "sha256": "508d539f9e4803b3f7dcf560af8883626572b6c3b4aaacfdc2b97b531c39ed4a"
+      },
+      {
+        "name": "README.md",
+        "bytes": 603,
+        "sha256": "7e396131d3c00d70d92f72b5f1724699fa426902f9fe4df77d8d35ce9ec9721f"
+      },
+      {
+        "name": "Zell_df_12_29_23.csv",
+        "bytes": 1400063,
+        "sha256": "f935c8150b3d719aba5f62f14335c1a185304155403bf50db1e3ef1393fc55f4"
+      },
+      {
+        "name": "zell2024-ms.pdf",
+        "bytes": 1607848,
+        "sha256": "fa681b51c76fdde7600f6becb96d3c1ed92c7b856565f6be1bd87b72f0978a13"
+      },
+      {
+        "name": "zell2024-supp.pdf",
+        "bytes": 315389,
+        "sha256": "01dcb8ba16520c305d06b237de7112fb06ec8a15e938dd853368158ee4d91ff3"
+      }
+    ],
+    "commit": "9e87946d1e3121d39e657b702cf9f92ccc10936e"
+  },
+  "iwdb": {
+    "files": [
+      {
+        "name": "Kaiser_Bunbury_et_al_2017.xlsx",
+        "bytes": 1368158,
+        "sha256": "24ba0b77712906f25e112a88005209f95f0fd87f9dd24fb651bb87ed84016f6c"
+      }
+    ]
+  },
+  "hembry": {
+    "files": [],
+    "download_error": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.1224pr2/download"
+  }
+}
