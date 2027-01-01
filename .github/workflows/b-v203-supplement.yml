@@ -1,0 +1,26 @@
+name: B v203 single supplementary reproductive data
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths:
+      - 'analysis/b_own_db_radiation_v203/acquire_supplement.py'
+      - '.github/workflows/b-v203-supplement.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - run: python analysis/b_own_db_radiation_v203/acquire_supplement.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b-v203-single-supplement
+          path: b_v203_supplement
