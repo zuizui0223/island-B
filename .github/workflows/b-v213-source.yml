@@ -1,0 +1,24 @@
+name: B v213 oceanic measured data acquisition
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths: ['analysis/b_own_db_radiation_v213/acquire.py','.github/workflows/b-v213-source.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pandas
+      - run: python analysis/b_own_db_radiation_v213/acquire.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b-v213-original-source
+          path: b_v213_sources/
