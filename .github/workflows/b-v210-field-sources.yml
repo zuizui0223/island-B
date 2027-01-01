@@ -1,0 +1,39 @@
+name: B v210 targeted oceanic visitation
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths: ['analysis/b_own_db_radiation_v210/acquire*.py','.github/workflows/b-v210-field-sources.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  alternate-observation-fields:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas numpy requests cryptography
+      - run: python analysis/b_own_db_radiation_v210/acquire_inat.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b-v210-alternate-observation-fields
+          path: source-out/
+  original-field-sources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - run: python analysis/b_own_db_radiation_v210/acquire_field.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b-v210-original-field-sources
+          path: b_v210_field/
