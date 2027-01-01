@@ -1,0 +1,21 @@
+name: B v206 historical connectivity and network observation sensitivity replay
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths:
+      - 'analysis/b_own_db_radiation_v206/results/**'
+      - 'analysis/b_own_db_radiation_v206/verify.py'
+      - '.github/workflows/b-v206-replay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy
+      - run: python analysis/b_own_db_radiation_v206/verify.py

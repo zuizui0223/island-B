@@ -1,0 +1,1463 @@
+{
+  "history": {
+    "attempts": 138,
+    "fits": 138,
+    "support": {
+      "moderate/climate": {
+        "connected": {
+          "rows": 867,
+          "islands": 14,
+          "blocks": 9,
+          "genera": 456,
+          "incidences": 5253,
+          "endemic": 513
+        },
+        "disconnected": {
+          "rows": 609,
+          "islands": 27,
+          "blocks": 12,
+          "genera": 278,
+          "incidences": 3000,
+          "endemic": 301
+        },
+        "overlap": [
+          0.6206264323911382,
+          0.7706493579590027
+        ]
+      },
+      "moderate/dated": {
+        "connected": {
+          "rows": 700,
+          "islands": 14,
+          "blocks": 9,
+          "genera": 355,
+          "incidences": 3833,
+          "endemic": 221
+        },
+        "disconnected": {
+          "rows": 467,
+          "islands": 26,
+          "blocks": 12,
+          "genera": 209,
+          "incidences": 2202,
+          "endemic": 171
+        },
+        "overlap": [
+          0.6189202953908837,
+          0.7706493579590027
+        ]
+      },
+      "moderate/full": {
+        "connected": {
+          "rows": 8217,
+          "islands": 15,
+          "blocks": 9,
+          "genera": 3010,
+          "incidences": 20342,
+          "endemic": 1294
+        },
+        "disconnected": {
+          "rows": 10710,
+          "islands": 42,
+          "blocks": 19,
+          "genera": 2550,
+          "incidences": 24184,
+          "endemic": 4180
+        },
+        "overlap": [
+          0.604995004995005,
+          0.7681157000953955
+        ]
+      },
+      "strict/climate": {
+        "connected": {
+          "rows": 781,
+          "islands": 11,
+          "blocks": 9,
+          "genera": 456,
+          "incidences": 4803,
+          "endemic": 513
+        },
+        "disconnected": {
+          "rows": 406,
+          "islands": 15,
+          "blocks": 10,
+          "genera": 204,
+          "incidences": 1987,
+          "endemic": 227
+        },
+        "overlap": [
+          0.6672309672309672,
+          0.7782503315498239
+        ]
+      },
+      "strict/dated": {
+        "connected": {
+          "rows": 622,
+          "islands": 11,
+          "blocks": 9,
+          "genera": 355,
+          "incidences": 3432,
+          "endemic": 221
+        },
+        "disconnected": {
+          "rows": 322,
+          "islands": 15,
+          "blocks": 10,
+          "genera": 165,
+          "incidences": 1498,
+          "endemic": 129
+        },
+        "overlap": [
+          0.6672309672309672,
+          0.7782503315498239
+        ]
+      },
+      "strict/full": {
+        "connected": {
+          "rows": 6931,
+          "islands": 12,
+          "blocks": 9,
+          "genera": 3009,
+          "incidences": 17606,
+          "endemic": 1273
+        },
+        "disconnected": {
+          "rows": 7466,
+          "islands": 25,
+          "blocks": 16,
+          "genera": 2335,
+          "incidences": 17330,
+          "endemic": 3504
+        },
+        "overlap": [
+          0.6179722103665766,
+          0.7757166736862169
+        ]
+      }
+    },
+    "diagnostics": {
+      "moderate/ipw0.5/cap3.0": {
+        "target_islands": 118,
+        "observed_islands": 42,
+        "missing_islands": 76,
+        "ess": 29.501607996926495,
+        "weight_min": 0.3567046002231402,
+        "weight_max": 3.0,
+        "unweighted_mean_abs_smd": 0.307857174546475,
+        "weighted_mean_abs_smd": 0.20083403187392168,
+        "observed_score_range": [
+          0.07522053257078194,
+          0.997834631701339
+        ],
+        "unobserved_score_range": [
+          0.0004608385811516862,
+          0.9425106640617988
+        ]
+      },
+      "moderate/ipw0.5/cap5.0": {
+        "target_islands": 118,
+        "observed_islands": 42,
+        "missing_islands": 76,
+        "ess": 23.403831679324266,
+        "weight_min": 0.3567046002231402,
+        "weight_max": 4.731849020809591,
+        "unweighted_mean_abs_smd": 0.307857174546475,
+        "weighted_mean_abs_smd": 0.18133729724022216,
+        "observed_score_range": [
+          0.07522053257078194,
+          0.997834631701339
+        ],
+        "unobserved_score_range": [
+          0.0004608385811516862,
+          0.9425106640617988
+        ]
+      },
+      "moderate/ipw0.5/cap10.0": {
+        "target_islands": 118,
+        "observed_islands": 42,
+        "missing_islands": 76,
+        "ess": 23.403831679324266,
+        "weight_min": 0.3567046002231402,
+        "weight_max": 4.731849020809591,
+        "unweighted_mean_abs_smd": 0.307857174546475,
+        "weighted_mean_abs_smd": 0.18133729724022216,
+        "observed_score_range": [
+          0.07522053257078194,
+          0.997834631701339
+        ],
+        "unobserved_score_range": [
+          0.0004608385811516862,
+          0.9425106640617988
+        ]
+      },
+      "moderate/ipw2.0/cap3.0": {
+        "target_islands": 118,
+        "observed_islands": 42,
+        "missing_islands": 76,
+        "ess": 31.72089823115975,
+        "weight_min": 0.3580127656611285,
+        "weight_max": 2.785917267853836,
+        "unweighted_mean_abs_smd": 0.307857174546475,
+        "weighted_mean_abs_smd": 0.19567650106117876,
+        "observed_score_range": [
+          0.1277612251795356,
+          0.9941885807690239
+        ],
+        "unobserved_score_range": [
+          0.002627404868864001,
+          0.9099811373409389
+        ]
+      },
+      "moderate/ipw2.0/cap5.0": {
+        "target_islands": 118,
+        "observed_islands": 42,
+        "missing_islands": 76,
+        "ess": 31.72089823115975,
+        "weight_min": 0.3580127656611285,
+        "weight_max": 2.785917267853836,
+        "unweighted_mean_abs_smd": 0.307857174546475,
+        "weighted_mean_abs_smd": 0.19567650106117876,
+        "observed_score_range": [
+          0.1277612251795356,
+          0.9941885807690239
+        ],
+        "unobserved_score_range": [
+          0.002627404868864001,
+          0.9099811373409389
+        ]
+      },
+      "moderate/ipw2.0/cap10.0": {
+        "target_islands": 118,
+        "observed_islands": 42,
+        "missing_islands": 76,
+        "ess": 31.72089823115975,
+        "weight_min": 0.3580127656611285,
+        "weight_max": 2.785917267853836,
+        "unweighted_mean_abs_smd": 0.307857174546475,
+        "weighted_mean_abs_smd": 0.19567650106117876,
+        "observed_score_range": [
+          0.1277612251795356,
+          0.9941885807690239
+        ],
+        "unobserved_score_range": [
+          0.002627404868864001,
+          0.9099811373409389
+        ]
+      },
+      "moderate/ipw10.0/cap3.0": {
+        "target_islands": 118,
+        "observed_islands": 42,
+        "missing_islands": 76,
+        "ess": 36.96930887017388,
+        "weight_min": 0.36680904755823673,
+        "weight_max": 1.5882247935172473,
+        "unweighted_mean_abs_smd": 0.307857174546475,
+        "weighted_mean_abs_smd": 0.20004678879158275,
+        "observed_score_range": [
+          0.22410694307421744,
+          0.9703473939892953
+        ],
+        "unobserved_score_range": [
+          0.03259892506163779,
+          0.8203061387567094
+        ]
+      },
+      "moderate/ipw10.0/cap5.0": {
+        "target_islands": 118,
+        "observed_islands": 42,
+        "missing_islands": 76,
+        "ess": 36.96930887017388,
+        "weight_min": 0.36680904755823673,
+        "weight_max": 1.5882247935172473,
+        "unweighted_mean_abs_smd": 0.307857174546475,
+        "weighted_mean_abs_smd": 0.20004678879158275,
+        "observed_score_range": [
+          0.22410694307421744,
+          0.9703473939892953
+        ],
+        "unobserved_score_range": [
+          0.03259892506163779,
+          0.8203061387567094
+        ]
+      },
+      "moderate/ipw10.0/cap10.0": {
+        "target_islands": 118,
+        "observed_islands": 42,
+        "missing_islands": 76,
+        "ess": 36.96930887017388,
+        "weight_min": 0.36680904755823673,
+        "weight_max": 1.5882247935172473,
+        "unweighted_mean_abs_smd": 0.307857174546475,
+        "weighted_mean_abs_smd": 0.20004678879158275,
+        "observed_score_range": [
+          0.22410694307421744,
+          0.9703473939892953
+        ],
+        "unobserved_score_range": [
+          0.03259892506163779,
+          0.8203061387567094
+        ]
+      },
+      "strict/ipw0.5/cap3.0": {
+        "target_islands": 118,
+        "observed_islands": 27,
+        "missing_islands": 91,
+        "ess": 17.783781103332476,
+        "weight_min": 0.24598317374748893,
+        "weight_max": 3.0,
+        "unweighted_mean_abs_smd": 0.3760323802260748,
+        "weighted_mean_abs_smd": 0.1987899691900859,
+        "observed_score_range": [
+          0.07419770493509555,
+          0.930200045133655
+        ],
+        "unobserved_score_range": [
+          0.0016755219757375042,
+          0.8044453599330179
+        ]
+      },
+      "strict/ipw0.5/cap5.0": {
+        "target_islands": 118,
+        "observed_islands": 27,
+        "missing_islands": 91,
+        "ess": 17.560671361667687,
+        "weight_min": 0.24598317374748893,
+        "weight_max": 3.0838360771696185,
+        "unweighted_mean_abs_smd": 0.3760323802260748,
+        "weighted_mean_abs_smd": 0.19731032633702741,
+        "observed_score_range": [
+          0.07419770493509555,
+          0.930200045133655
+        ],
+        "unobserved_score_range": [
+          0.0016755219757375042,
+          0.8044453599330179
+        ]
+      },
+      "strict/ipw0.5/cap10.0": {
+        "target_islands": 118,
+        "observed_islands": 27,
+        "missing_islands": 91,
+        "ess": 17.560671361667687,
+        "weight_min": 0.24598317374748893,
+        "weight_max": 3.0838360771696185,
+        "unweighted_mean_abs_smd": 0.3760323802260748,
+        "weighted_mean_abs_smd": 0.19731032633702741,
+        "observed_score_range": [
+          0.07419770493509555,
+          0.930200045133655
+        ],
+        "unobserved_score_range": [
+          0.0016755219757375042,
+          0.8044453599330179
+        ]
+      },
+      "strict/ipw2.0/cap3.0": {
+        "target_islands": 118,
+        "observed_islands": 27,
+        "missing_islands": 91,
+        "ess": 20.129200903358207,
+        "weight_min": 0.25417830809380815,
+        "weight_max": 2.1111245905547014,
+        "unweighted_mean_abs_smd": 0.3760323802260748,
+        "weighted_mean_abs_smd": 0.20079779156901773,
+        "observed_score_range": [
+          0.1083846781690477,
+          0.9002088377958161
+        ],
+        "unobserved_score_range": [
+          0.005377511675224715,
+          0.742135732469741
+        ]
+      },
+      "strict/ipw2.0/cap5.0": {
+        "target_islands": 118,
+        "observed_islands": 27,
+        "missing_islands": 91,
+        "ess": 20.129200903358207,
+        "weight_min": 0.25417830809380815,
+        "weight_max": 2.1111245905547014,
+        "unweighted_mean_abs_smd": 0.3760323802260748,
+        "weighted_mean_abs_smd": 0.20079779156901773,
+        "observed_score_range": [
+          0.1083846781690477,
+          0.9002088377958161
+        ],
+        "unobserved_score_range": [
+          0.005377511675224715,
+          0.742135732469741
+        ]
+      },
+      "strict/ipw2.0/cap10.0": {
+        "target_islands": 118,
+        "observed_islands": 27,
+        "missing_islands": 91,
+        "ess": 20.129200903358207,
+        "weight_min": 0.25417830809380815,
+        "weight_max": 2.1111245905547014,
+        "unweighted_mean_abs_smd": 0.3760323802260748,
+        "weighted_mean_abs_smd": 0.20079779156901773,
+        "observed_score_range": [
+          0.1083846781690477,
+          0.9002088377958161
+        ],
+        "unobserved_score_range": [
+          0.005377511675224715,
+          0.742135732469741
+        ]
+      },
+      "strict/ipw10.0/cap3.0": {
+        "target_islands": 118,
+        "observed_islands": 27,
+        "missing_islands": 91,
+        "ess": 22.00431766721051,
+        "weight_min": 0.2818230360985484,
+        "weight_max": 1.8911299937248007,
+        "unweighted_mean_abs_smd": 0.3760323802260748,
+        "weighted_mean_abs_smd": 0.20616786522903097,
+        "observed_score_range": [
+          0.1209930359527316,
+          0.8119050965089382
+        ],
+        "unobserved_score_range": [
+          0.029694790608939564,
+          0.6195392695294807
+        ]
+      },
+      "strict/ipw10.0/cap5.0": {
+        "target_islands": 118,
+        "observed_islands": 27,
+        "missing_islands": 91,
+        "ess": 22.00431766721051,
+        "weight_min": 0.2818230360985484,
+        "weight_max": 1.8911299937248007,
+        "unweighted_mean_abs_smd": 0.3760323802260748,
+        "weighted_mean_abs_smd": 0.20616786522903097,
+        "observed_score_range": [
+          0.1209930359527316,
+          0.8119050965089382
+        ],
+        "unobserved_score_range": [
+          0.029694790608939564,
+          0.6195392695294807
+        ]
+      },
+      "strict/ipw10.0/cap10.0": {
+        "target_islands": 118,
+        "observed_islands": 27,
+        "missing_islands": 91,
+        "ess": 22.00431766721051,
+        "weight_min": 0.2818230360985484,
+        "weight_max": 1.8911299937248007,
+        "unweighted_mean_abs_smd": 0.3760323802260748,
+        "weighted_mean_abs_smd": 0.20616786522903097,
+        "observed_score_range": [
+          0.1209930359527316,
+          0.8119050965089382
+        ],
+        "unobserved_score_range": [
+          0.029694790608939564,
+          0.6195392695294807
+        ]
+      }
+    },
+    "sensitivity": {
+      "moderate/climate/all/full/interaction": {
+        "pool_fd|endemic_log": {
+          "fits": 18,
+          "positive": 1,
+          "negative": 17,
+          "minimum": -0.39466106776178617,
+          "maximum": 0.011575171324399032
+        },
+        "pool_fd|nonendemic_log": {
+          "fits": 18,
+          "positive": 6,
+          "negative": 12,
+          "minimum": -0.15447760712119188,
+          "maximum": 0.09153822831217504
+        },
+        "pool_fd|native_log": {
+          "fits": 18,
+          "positive": 7,
+          "negative": 11,
+          "minimum": -0.13965405050130597,
+          "maximum": 0.12310097978359504
+        },
+        "pool_fd|endemic_odds": {
+          "fits": 18,
+          "positive": 0,
+          "negative": 18,
+          "minimum": -0.3527153020819804,
+          "maximum": -0.003619401142835374
+        },
+        "pool_fd|climate_log": {
+          "fits": 18,
+          "positive": 17,
+          "negative": 1,
+          "minimum": -0.052012646331543094,
+          "maximum": 0.40180699042399837
+        },
+        "pool_fd|endemic_log_minus_nonendemic_log": {
+          "fits": 18,
+          "positive": 2,
+          "negative": 16,
+          "minimum": -0.46149547682585534,
+          "maximum": 0.009086408736763077
+        },
+        "pool_fd|endemic_log_minus_native_log": {
+          "fits": 18,
+          "positive": 0,
+          "negative": 18,
+          "minimum": -0.368688996183409,
+          "maximum": -0.005737147883131829
+        },
+        "pool_fd|endemic_log_minus_endemic_odds": {
+          "fits": 18,
+          "positive": 2,
+          "negative": 16,
+          "minimum": -0.11675035366958356,
+          "maximum": 0.015194572467232012
+        },
+        "pool_fd|endemic_log_minus_climate_log": {
+          "fits": 18,
+          "positive": 0,
+          "negative": 18,
+          "minimum": -0.5471981888084327,
+          "maximum": -0.08052375842393245
+        },
+        "local_backup|endemic_log": {
+          "fits": 18,
+          "positive": 1,
+          "negative": 17,
+          "minimum": -0.2261356171521695,
+          "maximum": 0.0038436278823942185
+        },
+        "local_backup|nonendemic_log": {
+          "fits": 18,
+          "positive": 8,
+          "negative": 10,
+          "minimum": -0.1032137386235875,
+          "maximum": 0.06290457960290527
+        },
+        "local_backup|native_log": {
+          "fits": 18,
+          "positive": 6,
+          "negative": 12,
+          "minimum": -0.0646848032948575,
+          "maximum": 0.11669998944242256
+        },
+        "local_backup|endemic_odds": {
+          "fits": 18,
+          "positive": 1,
+          "negative": 17,
+          "minimum": -0.2038934501601854,
+          "maximum": 0.02837443457634023
+        },
+        "local_backup|climate_log": {
+          "fits": 18,
+          "positive": 16,
+          "negative": 2,
+          "minimum": -0.03817579144336501,
+          "maximum": 0.20801989319868283
+        },
+        "local_backup|endemic_log_minus_nonendemic_log": {
+          "fits": 18,
+          "positive": 1,
+          "negative": 17,
+          "minimum": -0.24641535535446896,
+          "maximum": 0.07583895877288904
+        },
+        "local_backup|endemic_log_minus_native_log": {
+          "fits": 18,
+          "positive": 1,
+          "negative": 17,
+          "minimum": -0.19254681365449494,
+          "maximum": 0.03731002344416016
+        },
+        "local_backup|endemic_log_minus_endemic_odds": {
+          "fits": 18,
+          "positive": 1,
+          "negative": 17,
+          "minimum": -0.05574921442703659,
+          "maximum": 0.02744403857021182
+        },
+        "local_backup|endemic_log_minus_climate_log": {
+          "fits": 18,
+          "positive": 0,
+          "negative": 18,
+          "minimum": -0.29004621609919357,
+          "maximum": -0.037844362707873724
+        },
+        "lgm_disconnected|endemic_log": {
+          "fits": 18,
+          "positive": 18,
+          "negative": 0,
+          "minimum": 0.031452586737945674,
+          "maximum": 0.18244432666969138
+        },
+        "lgm_disconnected|nonendemic_log": {
+          "fits": 18,
+          "positive": 18,
+          "negative": 0,
+          "minimum": 0.008565215134267385,
+          "maximum": 0.1928010039581085
+        },
+        "lgm_disconnected|native_log": {
+          "fits": 18,
+          "positive": 18,
+          "negative": 0,
+          "minimum": 0.0951936536287852,
+          "maximum": 0.2539364099164544
+        },
+        "lgm_disconnected|endemic_odds": {
+          "fits": 18,
+          "positive": 14,
+          "negative": 4,
+          "minimum": -0.045181195747810196,
+          "maximum": 0.11485201484620089
+        },
+        "lgm_disconnected|climate_log": {
+          "fits": 18,
+          "positive": 11,
+          "negative": 7,
+          "minimum": -0.18758316720070686,
+          "maximum": 0.21820569442144014
+        },
+        "lgm_disconnected|endemic_log_minus_nonendemic_log": {
+          "fits": 18,
+          "positive": 11,
+          "negative": 7,
+          "minimum": -0.12958957713133307,
+          "maximum": 0.165907134041862
+        },
+        "lgm_disconnected|endemic_log_minus_native_log": {
+          "fits": 18,
+          "positive": 4,
+          "negative": 14,
+          "minimum": -0.19072498308968153,
+          "maximum": 0.05429859684875852
+        },
+        "lgm_disconnected|endemic_log_minus_endemic_odds": {
+          "fits": 18,
+          "positive": 18,
+          "negative": 0,
+          "minimum": 0.05062855385447125,
+          "maximum": 0.13728698457548066
+        },
+        "lgm_disconnected|endemic_log_minus_climate_log": {
+          "fits": 18,
+          "positive": 14,
+          "negative": 4,
+          "minimum": -0.15499426759466417,
+          "maximum": 0.2521870101100205
+        },
+        "pool_fd:lgm_disconnected|endemic_log": {
+          "fits": 18,
+          "positive": 18,
+          "negative": 0,
+          "minimum": 0.16008353594219657,
+          "maximum": 0.3379088263950835
+        },
+        "pool_fd:lgm_disconnected|nonendemic_log": {
+          "fits": 18,
+          "positive": 18,
+          "negative": 0,
+          "minimum": 0.023992909116527305,
+          "maximum": 0.33373338312424217
+        },
+        "pool_fd:lgm_disconnected|native_log": {
+          "fits": 18,
+          "positive": 18,
+          "negative": 0,
+          "minimum": 0.1892263095074602,
+          "maximum": 0.40689951786969003
+        },
+        "pool_fd:lgm_disconnected|endemic_odds": {
+          "fits": 18,
+          "positive": 18,
+          "negative": 0,
+          "minimum": 0.05560885025382424,
+          "maximum": 0.19649959769840214
+        },
+        "pool_fd:lgm_disconnected|climate_log": {
+          "fits": 18,
+          "positive": 16,
+          "negative": 2,
+          "minimum": -0.038311072865133765,
+          "maximum": 0.3063119746954321
+        },
+        "pool_fd:lgm_disconnected|endemic_log_minus_nonendemic_log": {
+          "fits": 18,
+          "positive": 18,
+          "negative": 0,
+          "minimum": 0.004175443270844764,
+          "maximum": 0.30255232055519105
+        },
+        "pool_fd:lgm_disconnected|endemic_log_minus_native_log": {
+          "fits": 18,
+          "positive": 10,
+          "negative": 8,
+          "minimum": -0.06899069147460794,
+          "maximum": 0.09964686621952894
+        },
+        "pool_fd:lgm_disconnected|endemic_log_minus_endemic_odds": {
+          "fits": 18,
+          "positive": 18,
+          "negative": 0,
+          "minimum": 0.09631324529839846,
+          "maximum": 0.28229997614125474
+        },
+        "pool_fd:lgm_disconnected|endemic_log_minus_climate_log": {
+          "fits": 18,
+          "positive": 18,
+          "negative": 0,
+          "minimum": 0.031596851699649986,
+          "maximum": 0.3647512559865528
+        },
+        "local_backup:lgm_disconnected|endemic_log": {
+          "fits": 18,
+          "positive": 17,
+          "negative": 1,
+          "minimum": -0.006735278098985008,
+          "maximum": 0.1734038066963259
+        },
+        "local_backup:lgm_disconnected|nonendemic_log": {
+          "fits": 18,
+          "positive": 17,
+          "negative": 1,
+          "minimum": -0.03284698873059902,
+          "maximum": 0.1158674690519481
+        },
+        "local_backup:lgm_disconnected|native_log": {
+          "fits": 18,
+          "positive": 16,
+          "negative": 2,
+          "minimum": -0.04514020660003781,
+          "maximum": 0.10042417522426644
+        },
+        "local_backup:lgm_disconnected|endemic_odds": {
+          "fits": 18,
+          "positive": 14,
+          "negative": 4,
+          "minimum": -0.019790564635379666,
+          "maximum": 0.09323180691309661
+        },
+        "local_backup:lgm_disconnected|climate_log": {
+          "fits": 18,
+          "positive": 17,
+          "negative": 1,
+          "minimum": -0.010826062721126205,
+          "maximum": 0.3007412175767893
+        },
+        "local_backup:lgm_disconnected|endemic_log_minus_nonendemic_log": {
+          "fits": 18,
+          "positive": 11,
+          "negative": 7,
+          "minimum": -0.06398491150561034,
+          "maximum": 0.13614544779382406
+        },
+        "local_backup:lgm_disconnected|endemic_log_minus_native_log": {
+          "fits": 18,
+          "positive": 13,
+          "negative": 5,
+          "minimum": -0.035610900474441015,
+          "maximum": 0.1484386656632644
+        },
+        "local_backup:lgm_disconnected|endemic_log_minus_endemic_odds": {
+          "fits": 18,
+          "positive": 18,
+          "negative": 0,
+          "minimum": 0.012467352013730941,
+          "maximum": 0.08017199978322517
+        },
+        "local_backup:lgm_disconnected|endemic_log_minus_climate_log": {
+          "fits": 18,
+          "positive": 2,
+          "negative": 16,
+          "minimum": -0.17466426606611518,
+          "maximum": 0.07501502441711726
+        }
+      },
+      "strict/climate/all/full/interaction": {
+        "pool_fd|endemic_log": {
+          "fits": 16,
+          "positive": 1,
+          "negative": 15,
+          "minimum": -0.2965848014175898,
+          "maximum": 0.014485270649939012
+        },
+        "pool_fd|nonendemic_log": {
+          "fits": 16,
+          "positive": 1,
+          "negative": 15,
+          "minimum": -0.5284519096112432,
+          "maximum": 0.23002508124522644
+        },
+        "pool_fd|native_log": {
+          "fits": 16,
+          "positive": 1,
+          "negative": 15,
+          "minimum": -0.6409913201003338,
+          "maximum": 0.07671879199081859
+        },
+        "pool_fd|endemic_odds": {
+          "fits": 16,
+          "positive": 7,
+          "negative": 9,
+          "minimum": -0.14091265505989348,
+          "maximum": 0.2632996913757071
+        },
+        "pool_fd|climate_log": {
+          "fits": 16,
+          "positive": 16,
+          "negative": 0,
+          "minimum": 0.02949686203845888,
+          "maximum": 1.0044547737926957
+        },
+        "pool_fd|endemic_log_minus_nonendemic_log": {
+          "fits": 16,
+          "positive": 9,
+          "negative": 7,
+          "minimum": -0.2467578038478598,
+          "maximum": 0.461986655803542
+        },
+        "pool_fd|endemic_log_minus_native_log": {
+          "fits": 16,
+          "positive": 12,
+          "negative": 4,
+          "minimum": -0.12051382127961442,
+          "maximum": 0.5435284874796537
+        },
+        "pool_fd|endemic_log_minus_endemic_odds": {
+          "fits": 16,
+          "positive": 1,
+          "negative": 15,
+          "minimum": -0.3297649451834078,
+          "maximum": 0.06526466161946193
+        },
+        "pool_fd|endemic_log_minus_climate_log": {
+          "fits": 16,
+          "positive": 0,
+          "negative": 16,
+          "minimum": -1.0211874963952905,
+          "maximum": -0.015011591388520373
+        },
+        "local_backup|endemic_log": {
+          "fits": 16,
+          "positive": 1,
+          "negative": 15,
+          "minimum": -0.28426491364288675,
+          "maximum": 0.041977803613273815
+        },
+        "local_backup|nonendemic_log": {
+          "fits": 16,
+          "positive": 5,
+          "negative": 11,
+          "minimum": -0.31956691830948347,
+          "maximum": 0.1637365878574401
+        },
+        "local_backup|native_log": {
+          "fits": 16,
+          "positive": 5,
+          "negative": 11,
+          "minimum": -0.30790237953405253,
+          "maximum": 0.11037440344536888
+        },
+        "local_backup|endemic_odds": {
+          "fits": 16,
+          "positive": 4,
+          "negative": 12,
+          "minimum": -0.27331248134642194,
+          "maximum": 0.1430890793623568
+        },
+        "local_backup|climate_log": {
+          "fits": 16,
+          "positive": 11,
+          "negative": 5,
+          "minimum": -0.21665422017177088,
+          "maximum": 0.32082702692217396
+        },
+        "local_backup|endemic_log_minus_nonendemic_log": {
+          "fits": 16,
+          "positive": 3,
+          "negative": 13,
+          "minimum": -0.43238331606055636,
+          "maximum": 0.304543089621104
+        },
+        "local_backup|endemic_log_minus_native_log": {
+          "fits": 16,
+          "positive": 3,
+          "negative": 13,
+          "minimum": -0.3537482853713061,
+          "maximum": 0.23253765289979578
+        },
+        "local_backup|endemic_log_minus_endemic_odds": {
+          "fits": 16,
+          "positive": 2,
+          "negative": 14,
+          "minimum": -0.20615273521379057,
+          "maximum": 0.029541918360595214
+        },
+        "local_backup|endemic_log_minus_climate_log": {
+          "fits": 16,
+          "positive": 2,
+          "negative": 14,
+          "minimum": -0.37303653015571525,
+          "maximum": 0.009537966695992273
+        },
+        "lgm_disconnected|endemic_log": {
+          "fits": 16,
+          "positive": 15,
+          "negative": 1,
+          "minimum": -0.04607527711226741,
+          "maximum": 0.40316696720477685
+        },
+        "lgm_disconnected|nonendemic_log": {
+          "fits": 16,
+          "positive": 15,
+          "negative": 1,
+          "minimum": -0.10638896120863917,
+          "maximum": 0.6157333160691353
+        },
+        "lgm_disconnected|native_log": {
+          "fits": 16,
+          "positive": 16,
+          "negative": 0,
+          "minimum": 0.055719520878810935,
+          "maximum": 0.7102057567608663
+        },
+        "lgm_disconnected|endemic_odds": {
+          "fits": 16,
+          "positive": 7,
+          "negative": 9,
+          "minimum": -0.2309838071786349,
+          "maximum": 0.18033535927382308
+        },
+        "lgm_disconnected|climate_log": {
+          "fits": 16,
+          "positive": 14,
+          "negative": 2,
+          "minimum": -0.23524069908902592,
+          "maximum": 0.30480410151449505
+        },
+        "lgm_disconnected|endemic_log_minus_nonendemic_log": {
+          "fits": 16,
+          "positive": 3,
+          "negative": 13,
+          "minimum": -0.4938499118906326,
+          "maximum": 0.30088565679655666
+        },
+        "lgm_disconnected|endemic_log_minus_native_log": {
+          "fits": 16,
+          "positive": 1,
+          "negative": 15,
+          "minimum": -0.5883223525823683,
+          "maximum": 0.13877717470910383
+        },
+        "lgm_disconnected|endemic_log_minus_endemic_odds": {
+          "fits": 16,
+          "positive": 16,
+          "negative": 0,
+          "minimum": 0.014161336314096079,
+          "maximum": 0.3528672113571301
+        },
+        "lgm_disconnected|endemic_log_minus_climate_log": {
+          "fits": 16,
+          "positive": 5,
+          "negative": 11,
+          "minimum": -0.26304925677029445,
+          "maximum": 0.3252571714033694
+        },
+        "pool_fd:lgm_disconnected|endemic_log": {
+          "fits": 16,
+          "positive": 16,
+          "negative": 0,
+          "minimum": 0.08626566912820176,
+          "maximum": 0.5828011742781267
+        },
+        "pool_fd:lgm_disconnected|nonendemic_log": {
+          "fits": 16,
+          "positive": 8,
+          "negative": 8,
+          "minimum": -0.278112521492442,
+          "maximum": 0.15219745916609154
+        },
+        "pool_fd:lgm_disconnected|native_log": {
+          "fits": 16,
+          "positive": 12,
+          "negative": 4,
+          "minimum": -0.17152731801738133,
+          "maximum": 0.2966406306211602
+        },
+        "pool_fd:lgm_disconnected|endemic_odds": {
+          "fits": 16,
+          "positive": 16,
+          "negative": 0,
+          "minimum": 0.0027514149087114596,
+          "maximum": 0.4644838332045531
+        },
+        "pool_fd:lgm_disconnected|climate_log": {
+          "fits": 16,
+          "positive": 14,
+          "negative": 2,
+          "minimum": -0.24151180010896062,
+          "maximum": 0.7088339215480485
+        },
+        "pool_fd:lgm_disconnected|endemic_log_minus_nonendemic_log": {
+          "fits": 16,
+          "positive": 15,
+          "negative": 1,
+          "minimum": -0.025830506411386716,
+          "maximum": 0.7289594788871554
+        },
+        "pool_fd:lgm_disconnected|endemic_log_minus_native_log": {
+          "fits": 16,
+          "positive": 15,
+          "negative": 1,
+          "minimum": -0.07474700020392168,
+          "maximum": 0.5453309442855271
+        },
+        "pool_fd:lgm_disconnected|endemic_log_minus_endemic_odds": {
+          "fits": 16,
+          "positive": 13,
+          "negative": 3,
+          "minimum": -0.08618051028128476,
+          "maximum": 0.19818739643339425
+        },
+        "pool_fd:lgm_disconnected|endemic_log_minus_climate_log": {
+          "fits": 16,
+          "positive": 13,
+          "negative": 3,
+          "minimum": -0.26088573206054555,
+          "maximum": 0.4664329803928182
+        },
+        "local_backup:lgm_disconnected|endemic_log": {
+          "fits": 16,
+          "positive": 16,
+          "negative": 0,
+          "minimum": 0.08562621094270623,
+          "maximum": 0.3308246258450017
+        },
+        "local_backup:lgm_disconnected|nonendemic_log": {
+          "fits": 16,
+          "positive": 11,
+          "negative": 5,
+          "minimum": -0.10878589133429872,
+          "maximum": 0.17432252103338197
+        },
+        "local_backup:lgm_disconnected|native_log": {
+          "fits": 16,
+          "positive": 16,
+          "negative": 0,
+          "minimum": 0.02589314111935473,
+          "maximum": 0.27004279373292395
+        },
+        "local_backup:lgm_disconnected|endemic_odds": {
+          "fits": 16,
+          "positive": 16,
+          "negative": 0,
+          "minimum": 0.017784459315876116,
+          "maximum": 0.24436900379926765
+        },
+        "local_backup:lgm_disconnected|climate_log": {
+          "fits": 16,
+          "positive": 0,
+          "negative": 16,
+          "minimum": -0.5179819174885611,
+          "maximum": -0.031492217447376
+        },
+        "local_backup:lgm_disconnected|endemic_log_minus_nonendemic_log": {
+          "fits": 16,
+          "positive": 16,
+          "negative": 0,
+          "minimum": 0.016878568506377412,
+          "maximum": 0.4120373316593967
+        },
+        "local_backup:lgm_disconnected|endemic_log_minus_native_log": {
+          "fits": 16,
+          "positive": 14,
+          "negative": 2,
+          "minimum": -0.0403463676548078,
+          "maximum": 0.24581785518915641
+        },
+        "local_backup:lgm_disconnected|endemic_log_minus_endemic_odds": {
+          "fits": 16,
+          "positive": 16,
+          "negative": 0,
+          "minimum": 0.03890273902370622,
+          "maximum": 0.18707564953584374
+        },
+        "local_backup:lgm_disconnected|endemic_log_minus_climate_log": {
+          "fits": 16,
+          "positive": 16,
+          "negative": 0,
+          "minimum": 0.17198091521014014,
+          "maximum": 0.8212333578136528
+        }
+      }
+    }
+  },
+  "source": {
+    "attempts": 120,
+    "fits": 120,
+    "receipt": {
+      "source_edges": 20353,
+      "providers": 47,
+      "largest_provider_edges": [
+        3296,
+        2872,
+        2670
+      ],
+      "splits": {
+        "omit_provider_1": {
+          "edges": 17057,
+          "islands": 125,
+          "study_ids": 3296
+        },
+        "omit_provider_2": {
+          "edges": 17481,
+          "islands": 125,
+          "study_ids": 3246
+        },
+        "omit_provider_3": {
+          "edges": 17683,
+          "islands": 125,
+          "study_ids": 3268
+        },
+        "reference_half_0": {
+          "edges": 10331,
+          "islands": 104,
+          "study_ids": 1670
+        },
+        "reference_half_1": {
+          "edges": 10022,
+          "islands": 103,
+          "study_ids": 1637
+        }
+      }
+    },
+    "support": {
+      "omit_provider_1/moderate/climate": {
+        "rows": 1500,
+        "islands": 42,
+        "blocks": 18,
+        "genera": 589,
+        "fd_correlation": 0.9993620276567099
+      },
+      "omit_provider_1/moderate/dated": {
+        "rows": 1188,
+        "islands": 41,
+        "blocks": 18,
+        "genera": 450,
+        "fd_correlation": 0.9992519684373131
+      },
+      "omit_provider_1/moderate/full": {
+        "rows": 18988,
+        "islands": 56,
+        "blocks": 23,
+        "genera": 3936,
+        "fd_correlation": 0.9538503670811684
+      },
+      "omit_provider_1/strict/climate": {
+        "rows": 1211,
+        "islands": 27,
+        "blocks": 16,
+        "genera": 534,
+        "fd_correlation": 0.9990999389652102
+      },
+      "omit_provider_1/strict/dated": {
+        "rows": 965,
+        "islands": 27,
+        "blocks": 16,
+        "genera": 416,
+        "fd_correlation": 0.9987713381299009
+      },
+      "omit_provider_1/strict/full": {
+        "rows": 14096,
+        "islands": 34,
+        "blocks": 20,
+        "genera": 3765,
+        "fd_correlation": 0.9766556643539375
+      },
+      "omit_provider_2/moderate/climate": {
+        "rows": 1497,
+        "islands": 41,
+        "blocks": 18,
+        "genera": 589,
+        "fd_correlation": 0.9988482082359185
+      },
+      "omit_provider_2/moderate/dated": {
+        "rows": 1187,
+        "islands": 40,
+        "blocks": 18,
+        "genera": 450,
+        "fd_correlation": 0.99858378528802
+      },
+      "omit_provider_2/moderate/full": {
+        "rows": 18891,
+        "islands": 57,
+        "blocks": 23,
+        "genera": 3933,
+        "fd_correlation": 0.9888679096732282
+      },
+      "omit_provider_2/strict/climate": {
+        "rows": 1197,
+        "islands": 24,
+        "blocks": 15,
+        "genera": 530,
+        "fd_correlation": 0.9996294840084182
+      },
+      "omit_provider_2/strict/dated": {
+        "rows": 954,
+        "islands": 24,
+        "blocks": 15,
+        "genera": 412,
+        "fd_correlation": 0.9995185417068987
+      },
+      "omit_provider_2/strict/full": {
+        "rows": 12960,
+        "islands": 35,
+        "blocks": 19,
+        "genera": 3553,
+        "fd_correlation": 0.9988114857160694
+      },
+      "omit_provider_3/moderate/climate": {
+        "rows": 1415,
+        "islands": 40,
+        "blocks": 18,
+        "genera": 589,
+        "fd_correlation": 0.9948614501443324
+      },
+      "omit_provider_3/moderate/dated": {
+        "rows": 1111,
+        "islands": 39,
+        "blocks": 18,
+        "genera": 450,
+        "fd_correlation": 0.9929827898108347
+      },
+      "omit_provider_3/moderate/full": {
+        "rows": 18674,
+        "islands": 56,
+        "blocks": 23,
+        "genera": 3935,
+        "fd_correlation": 0.9939720285444087
+      },
+      "omit_provider_3/strict/climate": {
+        "rows": 1181,
+        "islands": 26,
+        "blocks": 16,
+        "genera": 534,
+        "fd_correlation": 0.999686688808427
+      },
+      "omit_provider_3/strict/dated": {
+        "rows": 938,
+        "islands": 26,
+        "blocks": 16,
+        "genera": 416,
+        "fd_correlation": 0.9994935185427123
+      },
+      "omit_provider_3/strict/full": {
+        "rows": 14527,
+        "islands": 37,
+        "blocks": 20,
+        "genera": 3766,
+        "fd_correlation": 0.9997411463893119
+      },
+      "reference_half_0/moderate/climate": {
+        "rows": 1349,
+        "islands": 33,
+        "blocks": 16,
+        "genera": 566,
+        "fd_correlation": 0.9943299139277735
+      },
+      "reference_half_0/moderate/dated": {
+        "rows": 1069,
+        "islands": 32,
+        "blocks": 16,
+        "genera": 438,
+        "fd_correlation": 0.9934915003034185
+      },
+      "reference_half_0/moderate/full": {
+        "rows": 16901,
+        "islands": 48,
+        "blocks": 21,
+        "genera": 3772,
+        "fd_correlation": 0.9831094286146803
+      },
+      "reference_half_0/strict/climate": {
+        "rows": 897,
+        "islands": 20,
+        "blocks": 13,
+        "genera": 474,
+        "fd_correlation": 0.9965574894910718
+      },
+      "reference_half_0/strict/dated": {
+        "rows": 712,
+        "islands": 20,
+        "blocks": 13,
+        "genera": 369,
+        "fd_correlation": 0.9951711428610029
+      },
+      "reference_half_0/strict/full": {
+        "rows": 10014,
+        "islands": 29,
+        "blocks": 17,
+        "genera": 3057,
+        "fd_correlation": 0.9833205291294266
+      },
+      "reference_half_1/moderate/climate": {
+        "rows": 1083,
+        "islands": 24,
+        "blocks": 13,
+        "genera": 444,
+        "fd_correlation": 0.893226433510165
+      },
+      "reference_half_1/moderate/dated": {
+        "rows": 892,
+        "islands": 24,
+        "blocks": 13,
+        "genera": 372,
+        "fd_correlation": 0.8833514386019048
+      },
+      "reference_half_1/moderate/full": {
+        "rows": 12410,
+        "islands": 32,
+        "blocks": 16,
+        "genera": 3338,
+        "fd_correlation": 0.757017678847301
+      },
+      "reference_half_1/strict/climate": {
+        "rows": 804,
+        "islands": 13,
+        "blocks": 9,
+        "genera": 400,
+        "fd_correlation": 0.92317885270942
+      },
+      "reference_half_1/strict/dated": {
+        "rows": 676,
+        "islands": 13,
+        "blocks": 9,
+        "genera": 337,
+        "fd_correlation": 0.9229718564978076
+      },
+      "reference_half_1/strict/full": {
+        "rows": 7178,
+        "islands": 18,
+        "blocks": 12,
+        "genera": 2162,
+        "fd_correlation": 0.7955367396950902
+      }
+    }
+  },
+  "geology_source": {
+    "doi": "10.5281/zenodo.6325640",
+    "title": "Data and scripts for 'The evolution of insular woodiness'",
+    "files": [
+      {
+        "name": "input.zip",
+        "bytes": 50816713,
+        "sha256": "34d4a027c3463f9afa1f6df9fc5d49178fd2a91882a213485922da641c604781"
+      },
+      {
+        "name": "01_data_preparation_obtain_floras_from_GIFT.R",
+        "bytes": 13081,
+        "sha256": "4ed318a7c02778fa02fbcca602f2eeb8c726658095b887c0f3959ea2bdcf8a3f"
+      },
+      {
+        "name": "05_data_preparation_combine_predictors.R",
+        "bytes": 5065,
+        "sha256": "2c6229e2b485aed1272adf89699f0352a4ec72558c1bf42eed484f7211f04ff6"
+      },
+      {
+        "name": "output.zip",
+        "bytes": 492,
+        "sha256": "b8b8d9ce0991315da6b0cdff3a3616610d65c4640c761879afe4c4f469bdb8ed"
+      }
+    ],
+    "supplement_rows": 83,
+    "class_counts": {
+      "oceanic": 55,
+      "continental": 19,
+      "mixed": 9
+    },
+    "full_GIFT_geology_table_available": false,
+    "geological_origin_fits": 0,
+    "Bach_download": [
+      {
+        "name": "README_Bach_species_richness_and_phylogenetic_structure_of249_global_islands.txt",
+        "error": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/1643062/download"
+      },
+      {
+        "name": "species_richness_and_phylogenetic_structure_of_249_global_islands.csv",
+        "error": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/files/1643061/download"
+      }
+    ],
+    "LGM_source": "Weigelt et al. 2013, previously vetted B crosswalk; LGM -122 m, not geological origin"
+  },
+  "prior_v205": {
+    "native_species": 51881,
+    "native_islands": 425,
+    "native_incidences": 150531,
+    "observed_links": 20353,
+    "observed_islands": 125,
+    "assays": {
+      "expanded_af": {
+        "species": 558,
+        "native_species": 356,
+        "context_islands": 170
+      },
+      "prior_af": {
+        "species": 476,
+        "native_species": 285,
+        "context_islands": 155
+      },
+      "exclusion": {
+        "species": 1101,
+        "native_species": 268,
+        "context_islands": 153
+      },
+      "deficit": {
+        "species": 658,
+        "native_species": 296,
+        "context_islands": 180
+      }
+    },
+    "itd_species": 2671,
+    "itd_network_visitors": 472,
+    "old_new_frozen_rows": 77216,
+    "visitor_m1": {
+      "qualified_plant_island_profiles": 2539,
+      "plant_species": 1682,
+      "islands_with_qualified_plants": 121,
+      "congener_rows": 284,
+      "congener_islands": 41,
+      "congener_matched_species_island_rows": 753,
+      "congener_endemic_rows": 69,
+      "pairs": 847
+    },
+    "visitor_m2": {
+      "qualified_plant_island_profiles": 1579,
+      "plant_species": 1129,
+      "islands_with_qualified_plants": 83,
+      "congener_rows": 175,
+      "congener_islands": 31,
+      "congener_matched_species_island_rows": 459,
+      "congener_endemic_rows": 37,
+      "pairs": 472
+    },
+    "visitor_m3": {
+      "qualified_plant_island_profiles": 1202,
+      "plant_species": 880,
+      "islands_with_qualified_plants": 69,
+      "congener_rows": 136,
+      "congener_islands": 23,
+      "congener_matched_species_island_rows": 353,
+      "congener_endemic_rows": 25,
+      "pairs": 348
+    }
+  },
+  "local_fits": 258,
+  "github_fits": 38
+}
