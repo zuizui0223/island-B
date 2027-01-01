@@ -1,0 +1,21 @@
+name: B v200 continuous functional morphology aggregate replay
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths:
+      - 'analysis/b_own_db_radiation_v200/results/**'
+      - 'analysis/b_own_db_radiation_v200/verify.py'
+      - '.github/workflows/b-v200-functional-replay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy
+      - run: python analysis/b_own_db_radiation_v200/verify.py
