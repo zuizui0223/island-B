@@ -2,7 +2,7 @@ name: B v212 matched direct visitation and assurance replay
 on:
   push:
     branches: [analysis/b-endemic-niche-v192]
-    paths: ['analysis/b_own_db_radiation_v212/results/**','analysis/b_own_db_radiation_v212/verify211.py','.github/workflows/b-v212-replay.yml']
+    paths: ['analysis/b_own_db_radiation_v212/results/**','analysis/b_own_db_radiation_v212/verify212.py','.github/workflows/b-v212-replay.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,7 +16,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install numpy scipy
-      - run: python analysis/b_own_db_radiation_v212/verify211.py
+      - run: python analysis/b_own_db_radiation_v212/verify212.py
       - uses: actions/upload-artifact@v4
         with:
           name: b-v212-aggregate
