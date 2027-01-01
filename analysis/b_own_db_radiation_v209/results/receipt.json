@@ -1,0 +1,19 @@
+{
+  "sha256": "f8323cab005c558a1cb90ddc2e74001a353649fcd768aa58fce8909a36e4f144",
+  "fits": 296,
+  "source_acquisition_run": 53140322259,
+  "source_acquisition": {
+    "multilayer": {
+      "file": "multilayer.zip",
+      "bytes": 28431,
+      "sha256": "02a04f0b912bcfb66111745f1afd5c818698d979bd66309332f6e06f3256cfb3",
+      "url": "https://codeload.github.com/shparejo/Observed-vs-EnhancedNET/legacy.zip/refs/heads/main"
+    },
+    "flower": {
+      "error": "404 Client Error: Not Found for url: https://api.inaturalist.org/v1/observation_fields?q=flower&per_page=50"
+    },
+    "pollinat": {
+      "error": "404 Client Error: Not Found for url: https://api.inaturalist.org/v1/observation_fields?q=pollinat&per_page=50"
+    }
+  }
+}
