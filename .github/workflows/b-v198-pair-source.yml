@@ -1,0 +1,25 @@
+name: B v198 network and breeding source expansion
+on:
+  workflow_dispatch:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths:
+      - 'analysis/b_own_db_radiation_v198/acquire.py'
+      - '.github/workflows/b-v198-pair-source.yml'
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4
+      - run: python analysis/b_own_db_radiation_v198/acquire.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b-v198-pair-sources
+          path: b_v198_sources
