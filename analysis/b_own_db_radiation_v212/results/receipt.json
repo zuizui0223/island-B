@@ -1,0 +1,52 @@
+{
+  "source_run": 53149211076,
+  "source_artifact": 18405536643,
+  "integration": {
+    "original_rows": 1890,
+    "original_taxa": 1752,
+    "endpoint_species": {
+      "af_fruit": 834,
+      "af_seed": 281,
+      "sc_fruit": 1125,
+      "sc_seed": 410
+    },
+    "raz_af_species": 855,
+    "baseline_af_species": 558,
+    "expanded_af_species": 984,
+    "novel_af_species": 426,
+    "native_before": 356,
+    "native_after": 364,
+    "native_new": 8,
+    "network_before": 115,
+    "overlap": 429,
+    "overlap_spearman": 0.992203358035414,
+    "overlap_median_absolute_difference": 4.000000000062981e-09,
+    "native_species_raz": 272,
+    "terceira": {
+      "archive_occurrences": 1139,
+      "events": 137,
+      "explicit_transect_associations": 329,
+      "native_accepted_rows": 114,
+      "local_edges": 87,
+      "classified_local_edges": 78,
+      "native_plant_profiles": 7,
+      "novel_named": 49,
+      "new_core_edges": 20489,
+      "source_habitats": 3
+    }
+  },
+  "full_local_fits": {
+    "matched": 752,
+    "floral": 366,
+    "slopes": 54,
+    "direct_relative": 44
+  },
+  "github_selected_fits": {
+    "matched": 114,
+    "floral": 74,
+    "slopes": 27,
+    "direct_relative": 44
+  },
+  "source_archive_sha256": "df50fabb5a9525a5af36b94997b3580deaea99d5bb6eb51a33067c6c6bd0d0f8",
+  "sha256": "deb266c47bf6ce0770ae6ee81ba5214da7ac20bd84e4129b4a22b470ab7e48d0"
+}

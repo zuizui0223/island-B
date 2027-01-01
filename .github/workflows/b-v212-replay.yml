@@ -1,0 +1,25 @@
+name: B v212 matched direct visitation and assurance replay
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths: ['analysis/b_own_db_radiation_v212/results/**','analysis/b_own_db_radiation_v212/verify211.py','.github/workflows/b-v212-replay.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy scipy
+      - run: python analysis/b_own_db_radiation_v212/verify211.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b-v212-aggregate
+          path: |
+            analysis/b_own_db_radiation_v212/results/
+            analysis/b_own_db_radiation_v212/README.md
