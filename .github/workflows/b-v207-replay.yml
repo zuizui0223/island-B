@@ -1,0 +1,21 @@
+name: B v207 geological origin and nonlinear FD sensitivity replay
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths:
+      - 'analysis/b_own_db_radiation_v207/results/**'
+      - 'analysis/b_own_db_radiation_v207/verify.py'
+      - '.github/workflows/b-v207-replay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy
+      - run: python analysis/b_own_db_radiation_v207/verify.py
