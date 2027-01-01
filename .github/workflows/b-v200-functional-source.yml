@@ -1,0 +1,26 @@
+name: B v200 continuous flower and visitor morphology acquisition
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths:
+      - analysis/b_own_db_radiation_v200/acquire.py
+      - .github/workflows/b-v200-functional-source.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - run: python analysis/b_own_db_radiation_v200/acquire.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b-v200-functional-inputs
+          path: b_v200_sources
