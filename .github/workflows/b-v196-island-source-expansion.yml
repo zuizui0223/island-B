@@ -1,0 +1,26 @@
+name: B v196 published island visitation expansion
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths:
+      - 'analysis/b_own_db_radiation_v196/acquire.py'
+      - '.github/workflows/b-v196-island-source-expansion.yml'
+permissions:
+  contents: read
+jobs:
+  source-acquisition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests openpyxl
+      - run: python analysis/b_own_db_radiation_v196/acquire.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b-v196-published-island-sources
+          path: b_v196_sources
+          retention-days: 14
