@@ -1,0 +1,1606 @@
+{
+  "macro": {
+    "attempts": 338,
+    "fit": 208
+  },
+  "receipt": {
+    "native_species": 51881,
+    "native_islands": 425,
+    "native_incidences": 150531,
+    "observed_links": 20353,
+    "observed_islands": 125,
+    "assays": {
+      "expanded_af": {
+        "species": 558,
+        "native_species": 356,
+        "context_islands": 170
+      },
+      "prior_af": {
+        "species": 476,
+        "native_species": 285,
+        "context_islands": 155
+      },
+      "exclusion": {
+        "species": 1101,
+        "native_species": 268,
+        "context_islands": 153
+      },
+      "deficit": {
+        "species": 658,
+        "native_species": 296,
+        "context_islands": 180
+      }
+    },
+    "itd_species": 2671,
+    "itd_network_visitors": 472,
+    "old_new_frozen_rows": 77216,
+    "visitor_m1": {
+      "qualified_plant_island_profiles": 2539,
+      "plant_species": 1682,
+      "islands_with_qualified_plants": 121,
+      "congener_rows": 284,
+      "congener_islands": 41,
+      "congener_matched_species_island_rows": 753,
+      "congener_endemic_rows": 69,
+      "pairs": 847
+    },
+    "visitor_m2": {
+      "qualified_plant_island_profiles": 1579,
+      "plant_species": 1129,
+      "islands_with_qualified_plants": 83,
+      "congener_rows": 175,
+      "congener_islands": 31,
+      "congener_matched_species_island_rows": 459,
+      "congener_endemic_rows": 37,
+      "pairs": 472
+    },
+    "visitor_m3": {
+      "qualified_plant_island_profiles": 1202,
+      "plant_species": 880,
+      "islands_with_qualified_plants": 69,
+      "congener_rows": 136,
+      "congener_islands": 23,
+      "congener_matched_species_island_rows": 353,
+      "congener_endemic_rows": 25,
+      "pairs": 348
+    }
+  },
+  "panel_support": {
+    "moderate/full": {
+      "rows": 19285,
+      "islands": 58,
+      "genera": 3936,
+      "blocks": 23,
+      "endemic_rows": 5475,
+      "species_rows": 45198
+    },
+    "moderate/climate": {
+      "rows": 1500,
+      "islands": 42,
+      "genera": 589,
+      "blocks": 18,
+      "endemic_rows": 814,
+      "species_rows": 8349
+    },
+    "moderate/dated": {
+      "rows": 1188,
+      "islands": 41,
+      "genera": 450,
+      "blocks": 18,
+      "endemic_rows": 392,
+      "species_rows": 6117
+    },
+    "moderate/color_augmented": {
+      "rows": 672,
+      "islands": 36,
+      "genera": 246,
+      "blocks": 17,
+      "endemic_rows": 111,
+      "species_rows": 3246
+    },
+    "moderate/form_augmented": {
+      "rows": 104,
+      "islands": 15,
+      "genera": 40,
+      "blocks": 8,
+      "endemic_rows": 11,
+      "species_rows": 429
+    },
+    "moderate/symmetry_augmented": {
+      "rows": 297,
+      "islands": 24,
+      "genera": 93,
+      "blocks": 9,
+      "endemic_rows": 1,
+      "species_rows": 1411
+    },
+    "strict/full": {
+      "rows": 14755,
+      "islands": 38,
+      "genera": 3766,
+      "blocks": 20,
+      "endemic_rows": 4778,
+      "species_rows": 35608
+    },
+    "strict/climate": {
+      "rows": 1211,
+      "islands": 27,
+      "genera": 534,
+      "blocks": 16,
+      "endemic_rows": 740,
+      "species_rows": 6886
+    },
+    "strict/dated": {
+      "rows": 965,
+      "islands": 27,
+      "genera": 416,
+      "blocks": 16,
+      "endemic_rows": 350,
+      "species_rows": 5012
+    },
+    "strict/color_augmented": {
+      "rows": 551,
+      "islands": 25,
+      "genera": 232,
+      "blocks": 14,
+      "endemic_rows": 111,
+      "species_rows": 2693
+    },
+    "strict/form_augmented": {
+      "rows": 85,
+      "islands": 11,
+      "genera": 38,
+      "blocks": 7,
+      "endemic_rows": 8,
+      "species_rows": 353
+    },
+    "strict/symmetry_augmented": {
+      "rows": 239,
+      "islands": 17,
+      "genera": 93,
+      "blocks": 8,
+      "endemic_rows": 1,
+      "species_rows": 1150
+    }
+  },
+  "sensitivity": {
+    "moderate/climate/full/joint": {
+      "total_blocks": 18,
+      "coefficients": {
+        "pool_fd|endemic_log": {
+          "fits": 18,
+          "negative": 18,
+          "positive": 0,
+          "minimum": -0.44689283290520987,
+          "maximum": -0.02473296113098684
+        },
+        "pool_fd|native_log": {
+          "fits": 18,
+          "negative": 17,
+          "positive": 1,
+          "minimum": -0.3150071719130728,
+          "maximum": 0.06421941910656845
+        },
+        "pool_fd|nonendemic_log": {
+          "fits": 18,
+          "negative": 11,
+          "positive": 7,
+          "minimum": -0.13738820534837606,
+          "maximum": 0.06560855425227707
+        },
+        "pool_fd|endemic_odds": {
+          "fits": 18,
+          "negative": 18,
+          "positive": 0,
+          "minimum": -0.311682585654622,
+          "maximum": -0.044669312979938806
+        },
+        "pool_fd|climate_log": {
+          "fits": 18,
+          "negative": 0,
+          "positive": 18,
+          "minimum": 0.06477517811815413,
+          "maximum": 0.3643059601698813
+        },
+        "pool_fd|endemic_log_minus_native_log": {
+          "fits": 18,
+          "negative": 17,
+          "positive": 1,
+          "minimum": -0.2659353883610862,
+          "maximum": 0.0021230967608544082
+        },
+        "pool_fd|endemic_log_minus_nonendemic_log": {
+          "fits": 18,
+          "negative": 18,
+          "positive": 0,
+          "minimum": -0.38000721205651766,
+          "maximum": -0.08867692555959092
+        },
+        "pool_fd|endemic_log_minus_endemic_odds": {
+          "fits": 18,
+          "negative": 17,
+          "positive": 1,
+          "minimum": -0.1824137376823915,
+          "maximum": 0.019936351848952767
+        },
+        "pool_fd|endemic_log_minus_climate_log": {
+          "fits": 18,
+          "negative": 18,
+          "positive": 0,
+          "minimum": -0.5787895482934856,
+          "maximum": -0.3639143848805717
+        },
+        "local_backup|endemic_log": {
+          "fits": 18,
+          "negative": 18,
+          "positive": 0,
+          "minimum": -0.18367305374295922,
+          "maximum": -0.014294558569753717
+        },
+        "local_backup|native_log": {
+          "fits": 18,
+          "negative": 13,
+          "positive": 5,
+          "minimum": -0.061695397228690364,
+          "maximum": 0.060099841375368855
+        },
+        "local_backup|nonendemic_log": {
+          "fits": 18,
+          "negative": 4,
+          "positive": 14,
+          "minimum": -0.03310829576459077,
+          "maximum": 0.07528496760115717
+        },
+        "local_backup|endemic_odds": {
+          "fits": 18,
+          "negative": 17,
+          "positive": 1,
+          "minimum": -0.14744172042634948,
+          "maximum": 0.0008736947095057316
+        },
+        "local_backup|climate_log": {
+          "fits": 18,
+          "negative": 0,
+          "positive": 18,
+          "minimum": 0.07526986876793271,
+          "maximum": 0.25482599667078487
+        },
+        "local_backup|endemic_log_minus_native_log": {
+          "fits": 18,
+          "negative": 17,
+          "positive": 1,
+          "minimum": -0.12239267467698153,
+          "maximum": 0.03213054580133734
+        },
+        "local_backup|endemic_log_minus_nonendemic_log": {
+          "fits": 18,
+          "negative": 17,
+          "positive": 1,
+          "minimum": -0.16815992606732202,
+          "maximum": 0.010029532420865147
+        },
+        "local_backup|endemic_log_minus_endemic_odds": {
+          "fits": 18,
+          "negative": 16,
+          "positive": 2,
+          "minimum": -0.03623133331660866,
+          "maximum": 0.026422891497473622
+        },
+        "local_backup|endemic_log_minus_climate_log": {
+          "fits": 18,
+          "negative": 18,
+          "positive": 0,
+          "minimum": -0.3139987687765084,
+          "maximum": -0.20385050887565853
+        },
+        "outer_gap|endemic_log": {
+          "fits": 18,
+          "negative": 0,
+          "positive": 18,
+          "minimum": 0.1914755176940432,
+          "maximum": 0.3332312920704613
+        },
+        "outer_gap|native_log": {
+          "fits": 18,
+          "negative": 2,
+          "positive": 16,
+          "minimum": -0.010114742089008163,
+          "maximum": 0.15567159030053765
+        },
+        "outer_gap|nonendemic_log": {
+          "fits": 18,
+          "negative": 17,
+          "positive": 1,
+          "minimum": -0.10800971575632688,
+          "maximum": 0.03804169012877239
+        },
+        "outer_gap|endemic_odds": {
+          "fits": 18,
+          "negative": 0,
+          "positive": 18,
+          "minimum": 0.15148689440688656,
+          "maximum": 0.2884594313355788
+        },
+        "outer_gap|climate_log": {
+          "fits": 18,
+          "negative": 1,
+          "positive": 17,
+          "minimum": -0.03732557219089744,
+          "maximum": 0.2895130078423786
+        },
+        "outer_gap|endemic_log_minus_native_log": {
+          "fits": 18,
+          "negative": 0,
+          "positive": 18,
+          "minimum": 0.08794033897674629,
+          "maximum": 0.2720517918012227
+        },
+        "outer_gap|endemic_log_minus_nonendemic_log": {
+          "fits": 18,
+          "negative": 0,
+          "positive": 18,
+          "minimum": 0.20557023914850966,
+          "maximum": 0.3650556467225396
+        },
+        "outer_gap|endemic_log_minus_endemic_odds": {
+          "fits": 18,
+          "negative": 0,
+          "positive": 18,
+          "minimum": 0.0222737022322,
+          "maximum": 0.09042277321679032
+        },
+        "outer_gap|endemic_log_minus_climate_log": {
+          "fits": 18,
+          "negative": 1,
+          "positive": 17,
+          "minimum": -0.04749489359304315,
+          "maximum": 0.2945133655305929
+        },
+        "fragment|endemic_log": {
+          "fits": 18,
+          "negative": 18,
+          "positive": 0,
+          "minimum": -0.13132568722375682,
+          "maximum": -0.03232591540621823
+        },
+        "fragment|native_log": {
+          "fits": 18,
+          "negative": 17,
+          "positive": 1,
+          "minimum": -0.18508386832643256,
+          "maximum": 0.01006648795146487
+        },
+        "fragment|nonendemic_log": {
+          "fits": 18,
+          "negative": 12,
+          "positive": 6,
+          "minimum": -0.08666299649922919,
+          "maximum": 0.07890596111439109
+        },
+        "fragment|endemic_odds": {
+          "fits": 18,
+          "negative": 17,
+          "positive": 1,
+          "minimum": -0.06593935152127456,
+          "maximum": 0.013368835462328355
+        },
+        "fragment|climate_log": {
+          "fits": 18,
+          "negative": 12,
+          "positive": 6,
+          "minimum": -0.08144753273468114,
+          "maximum": 0.030771884009988353
+        },
+        "fragment|endemic_log_minus_native_log": {
+          "fits": 18,
+          "negative": 2,
+          "positive": 16,
+          "minimum": -0.0636952715954627,
+          "maximum": 0.12425812125017896
+        },
+        "fragment|endemic_log_minus_nonendemic_log": {
+          "fits": 18,
+          "negative": 17,
+          "positive": 1,
+          "minimum": -0.132534744758387,
+          "maximum": 0.025837249422975713
+        },
+        "fragment|endemic_log_minus_endemic_odds": {
+          "fits": 18,
+          "negative": 17,
+          "positive": 1,
+          "minimum": -0.07419458253858163,
+          "maximum": 0.012310567877277719
+        },
+        "fragment|endemic_log_minus_climate_log": {
+          "fits": 18,
+          "negative": 17,
+          "positive": 1,
+          "minimum": -0.12299285522797124,
+          "maximum": 0.028115015301383703
+        },
+        "climate_heterogeneity|endemic_log": {
+          "fits": 18,
+          "negative": 0,
+          "positive": 18,
+          "minimum": 0.06850213590755172,
+          "maximum": 0.22732567563517014
+        },
+        "climate_heterogeneity|native_log": {
+          "fits": 18,
+          "negative": 2,
+          "positive": 16,
+          "minimum": -0.09389601293947267,
+          "maximum": 0.16122093054666545
+        },
+        "climate_heterogeneity|nonendemic_log": {
+          "fits": 18,
+          "negative": 6,
+          "positive": 12,
+          "minimum": -0.11473261612008712,
+          "maximum": 0.05229404308177185
+        },
+        "climate_heterogeneity|endemic_odds": {
+          "fits": 18,
+          "negative": 0,
+          "positive": 18,
+          "minimum": 0.030882532468269074,
+          "maximum": 0.12230639901802075
+        },
+        "climate_heterogeneity|climate_log": {
+          "fits": 18,
+          "negative": 18,
+          "positive": 0,
+          "minimum": -0.24987538438970164,
+          "maximum": -0.05436717364689274
+        },
+        "climate_heterogeneity|endemic_log_minus_native_log": {
+          "fits": 18,
+          "negative": 2,
+          "positive": 16,
+          "minimum": -0.00340794371270905,
+          "maximum": 0.16239814884702533
+        },
+        "climate_heterogeneity|endemic_log_minus_nonendemic_log": {
+          "fits": 18,
+          "negative": 0,
+          "positive": 18,
+          "minimum": 0.04630606052829754,
+          "maximum": 0.20128969452510007
+        },
+        "climate_heterogeneity|endemic_log_minus_endemic_odds": {
+          "fits": 18,
+          "negative": 1,
+          "positive": 17,
+          "minimum": -0.03051794209520139,
+          "maximum": 0.10679822302298062
+        },
+        "climate_heterogeneity|endemic_log_minus_climate_log": {
+          "fits": 18,
+          "negative": 0,
+          "positive": 18,
+          "minimum": 0.15139526635937206,
+          "maximum": 0.3591824973401867
+        }
+      }
+    },
+    "moderate/climate/expanded_af/full": {
+      "total_blocks": 15,
+      "coefficients": {
+        "pool_fd|endemic_log": {
+          "fits": 15,
+          "negative": 11,
+          "positive": 4,
+          "minimum": -0.2869093141306198,
+          "maximum": 0.2718120811839459
+        },
+        "pool_fd|native_log": {
+          "fits": 15,
+          "negative": 9,
+          "positive": 6,
+          "minimum": -0.5209082419728474,
+          "maximum": 0.25067147456038413
+        },
+        "pool_fd|nonendemic_log": {
+          "fits": 15,
+          "negative": 7,
+          "positive": 8,
+          "minimum": -0.512724280973085,
+          "maximum": 0.1708225510263153
+        },
+        "pool_fd|endemic_odds": {
+          "fits": 15,
+          "negative": 11,
+          "positive": 4,
+          "minimum": -0.24842206376027046,
+          "maximum": 0.1969155841402477
+        },
+        "pool_fd|climate_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.41894188418912276,
+          "maximum": 0.818407278344708
+        },
+        "pool_fd|endemic_log_minus_native_log": {
+          "fits": 15,
+          "negative": 12,
+          "positive": 3,
+          "minimum": -0.27211671322178965,
+          "maximum": 0.24559828043484638
+        },
+        "pool_fd|endemic_log_minus_nonendemic_log": {
+          "fits": 15,
+          "negative": 10,
+          "positive": 5,
+          "minimum": -0.35256871824290165,
+          "maximum": 0.2696025477613493
+        },
+        "pool_fd|endemic_log_minus_endemic_odds": {
+          "fits": 15,
+          "negative": 10,
+          "positive": 5,
+          "minimum": -0.41084632847330227,
+          "maximum": 0.1259367681611184
+        },
+        "pool_fd|endemic_log_minus_climate_log": {
+          "fits": 15,
+          "negative": 15,
+          "positive": 0,
+          "minimum": -1.0068073836720624,
+          "maximum": -0.4379869817717035
+        },
+        "local_backup|endemic_log": {
+          "fits": 15,
+          "negative": 11,
+          "positive": 4,
+          "minimum": -0.13233436891058722,
+          "maximum": 0.04223681001264486
+        },
+        "local_backup|native_log": {
+          "fits": 15,
+          "negative": 8,
+          "positive": 7,
+          "minimum": -0.1982583049268667,
+          "maximum": 0.13696586888043666
+        },
+        "local_backup|nonendemic_log": {
+          "fits": 15,
+          "negative": 9,
+          "positive": 6,
+          "minimum": -0.2611903154116827,
+          "maximum": 0.09447618240583527
+        },
+        "local_backup|endemic_odds": {
+          "fits": 15,
+          "negative": 9,
+          "positive": 6,
+          "minimum": -0.1228878143480776,
+          "maximum": 0.18314475753737858
+        },
+        "local_backup|climate_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.060624167022664995,
+          "maximum": 0.33191415719055173
+        },
+        "local_backup|endemic_log_minus_native_log": {
+          "fits": 15,
+          "negative": 12,
+          "positive": 3,
+          "minimum": -0.15129751794542462,
+          "maximum": 0.2114128247424944
+        },
+        "local_backup|endemic_log_minus_nonendemic_log": {
+          "fits": 15,
+          "negative": 9,
+          "positive": 6,
+          "minimum": -0.16457478904548942,
+          "maximum": 0.274344835227322
+        },
+        "local_backup|endemic_log_minus_endemic_odds": {
+          "fits": 15,
+          "negative": 12,
+          "positive": 3,
+          "minimum": -0.16999023772174804,
+          "maximum": 0.06953566634472397
+        },
+        "local_backup|endemic_log_minus_climate_log": {
+          "fits": 15,
+          "negative": 15,
+          "positive": 0,
+          "minimum": -0.39395523702550195,
+          "maximum": -0.047469647207030397
+        },
+        "expanded_af|endemic_log": {
+          "fits": 15,
+          "negative": 6,
+          "positive": 9,
+          "minimum": -0.22548780343496003,
+          "maximum": 0.16497609450424275
+        },
+        "expanded_af|native_log": {
+          "fits": 15,
+          "negative": 14,
+          "positive": 1,
+          "minimum": -0.7230119471953261,
+          "maximum": 0.04411241070378906
+        },
+        "expanded_af|nonendemic_log": {
+          "fits": 15,
+          "negative": 14,
+          "positive": 1,
+          "minimum": -0.6615911560809332,
+          "maximum": 0.2632189394051073
+        },
+        "expanded_af|endemic_odds": {
+          "fits": 15,
+          "negative": 1,
+          "positive": 14,
+          "minimum": -0.10198495180080275,
+          "maximum": 0.4931351519645796
+        },
+        "expanded_af|climate_log": {
+          "fits": 15,
+          "negative": 1,
+          "positive": 14,
+          "minimum": -0.27963192527788444,
+          "maximum": 0.8546842785267267
+        },
+        "expanded_af|endemic_log_minus_native_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.044830521849879984,
+          "maximum": 0.6834096886996323
+        },
+        "expanded_af|endemic_log_minus_nonendemic_log": {
+          "fits": 15,
+          "negative": 1,
+          "positive": 14,
+          "minimum": -0.17427600685146247,
+          "maximum": 0.7108198888270383
+        },
+        "expanded_af|endemic_log_minus_endemic_odds": {
+          "fits": 15,
+          "negative": 14,
+          "positive": 1,
+          "minimum": -0.4273652210235019,
+          "maximum": 0.19092788435447292
+        },
+        "expanded_af|endemic_log_minus_climate_log": {
+          "fits": 15,
+          "negative": 14,
+          "positive": 1,
+          "minimum": -0.765741345973074,
+          "maximum": 0.20836492367134873
+        },
+        "pool_fd:local_backup|endemic_log": {
+          "fits": 15,
+          "negative": 9,
+          "positive": 6,
+          "minimum": -0.251548182310888,
+          "maximum": 0.12962113850721338
+        },
+        "pool_fd:local_backup|native_log": {
+          "fits": 15,
+          "negative": 15,
+          "positive": 0,
+          "minimum": -0.44442790456191056,
+          "maximum": -0.1340213680218953
+        },
+        "pool_fd:local_backup|nonendemic_log": {
+          "fits": 15,
+          "negative": 15,
+          "positive": 0,
+          "minimum": -0.3172833334245455,
+          "maximum": -0.09160276210254205
+        },
+        "pool_fd:local_backup|endemic_odds": {
+          "fits": 15,
+          "negative": 2,
+          "positive": 13,
+          "minimum": -0.03952759754022523,
+          "maximum": 0.2448987697033265
+        },
+        "pool_fd:local_backup|climate_log": {
+          "fits": 15,
+          "negative": 15,
+          "positive": 0,
+          "minimum": -0.7357254300696798,
+          "maximum": -0.231750906234112
+        },
+        "pool_fd:local_backup|endemic_log_minus_native_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.13336045867675764,
+          "maximum": 0.34719121205751813
+        },
+        "pool_fd:local_backup|endemic_log_minus_nonendemic_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.006209147996125575,
+          "maximum": 0.37827469384044893
+        },
+        "pool_fd:local_backup|endemic_log_minus_endemic_odds": {
+          "fits": 15,
+          "negative": 15,
+          "positive": 0,
+          "minimum": -0.2514847651732343,
+          "maximum": -0.040835421189101974
+        },
+        "pool_fd:local_backup|endemic_log_minus_climate_log": {
+          "fits": 15,
+          "negative": 1,
+          "positive": 14,
+          "minimum": -0.012859241843581226,
+          "maximum": 0.8009361940003139
+        },
+        "pool_fd:expanded_af|endemic_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.2913811323395866,
+          "maximum": 0.5707489753722627
+        },
+        "pool_fd:expanded_af|native_log": {
+          "fits": 15,
+          "negative": 1,
+          "positive": 14,
+          "minimum": -0.09621872007126801,
+          "maximum": 0.19408473021062903
+        },
+        "pool_fd:expanded_af|nonendemic_log": {
+          "fits": 15,
+          "negative": 13,
+          "positive": 2,
+          "minimum": -0.338970147505051,
+          "maximum": 0.09233613745273231
+        },
+        "pool_fd:expanded_af|endemic_odds": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.214590553495692,
+          "maximum": 0.4988567703172824
+        },
+        "pool_fd:expanded_af|climate_log": {
+          "fits": 15,
+          "negative": 14,
+          "positive": 1,
+          "minimum": -0.2693941093642096,
+          "maximum": 0.09725551187460045
+        },
+        "pool_fd:expanded_af|endemic_log_minus_native_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.1716831032961199,
+          "maximum": 0.5091047099856643
+        },
+        "pool_fd:expanded_af|endemic_log_minus_nonendemic_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.27362321052849986,
+          "maximum": 0.747755878621264
+        },
+        "pool_fd:expanded_af|endemic_log_minus_endemic_odds": {
+          "fits": 15,
+          "negative": 1,
+          "positive": 14,
+          "minimum": -0.09007103920106675,
+          "maximum": 0.13793547340002066
+        },
+        "pool_fd:expanded_af|endemic_log_minus_climate_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.19805251966973908,
+          "maximum": 0.7952248045826047
+        },
+        "expanded_af:fragment|endemic_log": {
+          "fits": 15,
+          "negative": 2,
+          "positive": 13,
+          "minimum": -0.0044343119163992965,
+          "maximum": 0.14611380292385362
+        },
+        "expanded_af:fragment|native_log": {
+          "fits": 15,
+          "negative": 7,
+          "positive": 8,
+          "minimum": -0.1653657295377319,
+          "maximum": 0.06383364544532621
+        },
+        "expanded_af:fragment|nonendemic_log": {
+          "fits": 15,
+          "negative": 14,
+          "positive": 1,
+          "minimum": -0.26013472581542957,
+          "maximum": 0.030627863029018956
+        },
+        "expanded_af:fragment|endemic_odds": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.014144251052213262,
+          "maximum": 0.2265112071792502
+        },
+        "expanded_af:fragment|climate_log": {
+          "fits": 15,
+          "negative": 15,
+          "positive": 0,
+          "minimum": -0.282554531423189,
+          "maximum": -0.05287861073672466
+        },
+        "expanded_af:fragment|endemic_log_minus_native_log": {
+          "fits": 15,
+          "negative": 2,
+          "positive": 13,
+          "minimum": -0.00869881364688759,
+          "maximum": 0.2487138408850916
+        },
+        "expanded_af:fragment|endemic_log_minus_nonendemic_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.02455929377264136,
+          "maximum": 0.34348283716279415
+        },
+        "expanded_af:fragment|endemic_log_minus_endemic_odds": {
+          "fits": 15,
+          "negative": 12,
+          "positive": 3,
+          "minimum": -0.14316309583188996,
+          "maximum": 0.02847422183767496
+        },
+        "expanded_af:fragment|endemic_log_minus_climate_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.13897237977109728,
+          "maximum": 0.36590264277055284
+        }
+      }
+    },
+    "strict/climate/full/joint": {
+      "total_blocks": 16,
+      "coefficients": {
+        "pool_fd|endemic_log": {
+          "fits": 16,
+          "negative": 15,
+          "positive": 1,
+          "minimum": -0.3848188680112935,
+          "maximum": 0.16290711526753215
+        },
+        "pool_fd|native_log": {
+          "fits": 16,
+          "negative": 16,
+          "positive": 0,
+          "minimum": -0.46294491850311176,
+          "maximum": -0.02446819295220354
+        },
+        "pool_fd|nonendemic_log": {
+          "fits": 16,
+          "negative": 13,
+          "positive": 3,
+          "minimum": -0.27468257546759145,
+          "maximum": 0.11858230928229342
+        },
+        "pool_fd|endemic_odds": {
+          "fits": 16,
+          "negative": 15,
+          "positive": 1,
+          "minimum": -0.31418258879465166,
+          "maximum": 0.15894282327602513
+        },
+        "pool_fd|climate_log": {
+          "fits": 16,
+          "negative": 6,
+          "positive": 10,
+          "minimum": -0.2639546015428479,
+          "maximum": 0.22283701301309694
+        },
+        "pool_fd|endemic_log_minus_native_log": {
+          "fits": 16,
+          "negative": 10,
+          "positive": 6,
+          "minimum": -0.2891327271034808,
+          "maximum": 0.1873753082197379
+        },
+        "pool_fd|endemic_log_minus_nonendemic_log": {
+          "fits": 16,
+          "negative": 15,
+          "positive": 1,
+          "minimum": -0.5034011772935996,
+          "maximum": 0.25865718810564664
+        },
+        "pool_fd|endemic_log_minus_endemic_odds": {
+          "fits": 16,
+          "negative": 15,
+          "positive": 1,
+          "minimum": -0.24947900110347768,
+          "maximum": 0.003964291991507661
+        },
+        "pool_fd|endemic_log_minus_climate_log": {
+          "fits": 16,
+          "negative": 16,
+          "positive": 0,
+          "minimum": -0.45643258191999836,
+          "maximum": -0.051516187813112624
+        },
+        "local_backup|endemic_log": {
+          "fits": 16,
+          "negative": 2,
+          "positive": 14,
+          "minimum": -0.06586336803360536,
+          "maximum": 0.18058434986777608
+        },
+        "local_backup|native_log": {
+          "fits": 16,
+          "negative": 2,
+          "positive": 14,
+          "minimum": -0.08814748087543332,
+          "maximum": 0.22112455421188296
+        },
+        "local_backup|nonendemic_log": {
+          "fits": 16,
+          "negative": 11,
+          "positive": 5,
+          "minimum": -0.1835615455867737,
+          "maximum": 0.0906223513907598
+        },
+        "local_backup|endemic_odds": {
+          "fits": 16,
+          "negative": 3,
+          "positive": 13,
+          "minimum": -0.07452947009546888,
+          "maximum": 0.16885941344692348
+        },
+        "local_backup|climate_log": {
+          "fits": 16,
+          "negative": 7,
+          "positive": 9,
+          "minimum": -0.3156429941334171,
+          "maximum": 0.10690657347798002
+        },
+        "local_backup|endemic_log_minus_native_log": {
+          "fits": 16,
+          "negative": 5,
+          "positive": 11,
+          "minimum": -0.09930954227529101,
+          "maximum": 0.2127364000299115
+        },
+        "local_backup|endemic_log_minus_nonendemic_log": {
+          "fits": 16,
+          "negative": 3,
+          "positive": 13,
+          "minimum": -0.09916996476845756,
+          "maximum": 0.30815046474125174
+        },
+        "local_backup|endemic_log_minus_endemic_odds": {
+          "fits": 16,
+          "negative": 3,
+          "positive": 13,
+          "minimum": -0.044270494292441016,
+          "maximum": 0.11046370864477971
+        },
+        "local_backup|endemic_log_minus_climate_log": {
+          "fits": 16,
+          "negative": 1,
+          "positive": 15,
+          "minimum": -0.14440817417048957,
+          "maximum": 0.2538627771561417
+        },
+        "outer_gap|endemic_log": {
+          "fits": 16,
+          "negative": 0,
+          "positive": 16,
+          "minimum": 0.12510466550965174,
+          "maximum": 0.47612903442345667
+        },
+        "outer_gap|native_log": {
+          "fits": 16,
+          "negative": 1,
+          "positive": 15,
+          "minimum": -0.022175140740672627,
+          "maximum": 0.3299053601855283
+        },
+        "outer_gap|nonendemic_log": {
+          "fits": 16,
+          "negative": 11,
+          "positive": 5,
+          "minimum": -0.09093109010076168,
+          "maximum": 0.15565560413121318
+        },
+        "outer_gap|endemic_odds": {
+          "fits": 16,
+          "negative": 0,
+          "positive": 16,
+          "minimum": 0.07867895237188911,
+          "maximum": 0.3487155428084978
+        },
+        "outer_gap|climate_log": {
+          "fits": 16,
+          "negative": 10,
+          "positive": 6,
+          "minimum": -0.10392840442796059,
+          "maximum": 0.040465634701758284
+        },
+        "outer_gap|endemic_log_minus_native_log": {
+          "fits": 16,
+          "negative": 0,
+          "positive": 16,
+          "minimum": 0.06884534587580426,
+          "maximum": 0.3192164816087225
+        },
+        "outer_gap|endemic_log_minus_nonendemic_log": {
+          "fits": 16,
+          "negative": 0,
+          "positive": 16,
+          "minimum": 0.11759406393454679,
+          "maximum": 0.4330113811179561
+        },
+        "outer_gap|endemic_log_minus_endemic_odds": {
+          "fits": 16,
+          "negative": 0,
+          "positive": 16,
+          "minimum": 0.012321792351598887,
+          "maximum": 0.2304028568961632
+        },
+        "outer_gap|endemic_log_minus_climate_log": {
+          "fits": 16,
+          "negative": 0,
+          "positive": 16,
+          "minimum": 0.16289649145248797,
+          "maximum": 0.46799150177980886
+        },
+        "fragment|endemic_log": {
+          "fits": 16,
+          "negative": 5,
+          "positive": 11,
+          "minimum": -0.08525306891520554,
+          "maximum": 0.21237378164396342
+        },
+        "fragment|native_log": {
+          "fits": 16,
+          "negative": 3,
+          "positive": 13,
+          "minimum": -0.19668178710123896,
+          "maximum": 0.1650718751550223
+        },
+        "fragment|nonendemic_log": {
+          "fits": 16,
+          "negative": 3,
+          "positive": 13,
+          "minimum": -0.22413510302030237,
+          "maximum": 0.06269883930837217
+        },
+        "fragment|endemic_odds": {
+          "fits": 16,
+          "negative": 5,
+          "positive": 11,
+          "minimum": -0.09474485026813216,
+          "maximum": 0.18100692401219437
+        },
+        "fragment|climate_log": {
+          "fits": 16,
+          "negative": 11,
+          "positive": 5,
+          "minimum": -0.16496689682384813,
+          "maximum": 0.12855090079426762
+        },
+        "fragment|endemic_log_minus_native_log": {
+          "fits": 16,
+          "negative": 7,
+          "positive": 9,
+          "minimum": -0.0976478450824784,
+          "maximum": 0.29433351790753604
+        },
+        "fragment|endemic_log_minus_nonendemic_log": {
+          "fits": 16,
+          "negative": 6,
+          "positive": 10,
+          "minimum": -0.14784543109123338,
+          "maximum": 0.3217868338266018
+        },
+        "fragment|endemic_log_minus_endemic_odds": {
+          "fits": 16,
+          "negative": 5,
+          "positive": 11,
+          "minimum": -0.0833551932058921,
+          "maximum": 0.0981129646124298
+        },
+        "fragment|endemic_log_minus_climate_log": {
+          "fits": 16,
+          "negative": 3,
+          "positive": 13,
+          "minimum": -0.19629374498576846,
+          "maximum": 0.26261862763014865
+        },
+        "climate_heterogeneity|endemic_log": {
+          "fits": 16,
+          "negative": 4,
+          "positive": 12,
+          "minimum": -0.12582453253121006,
+          "maximum": 0.34487326556020276
+        },
+        "climate_heterogeneity|native_log": {
+          "fits": 16,
+          "negative": 15,
+          "positive": 1,
+          "minimum": -0.33191968614386763,
+          "maximum": 0.0186224917146815
+        },
+        "climate_heterogeneity|nonendemic_log": {
+          "fits": 16,
+          "negative": 15,
+          "positive": 1,
+          "minimum": -0.22952519727831594,
+          "maximum": 0.0008779786030625016
+        },
+        "climate_heterogeneity|endemic_odds": {
+          "fits": 16,
+          "negative": 2,
+          "positive": 14,
+          "minimum": -0.0068916811632114714,
+          "maximum": 0.28103789173437743
+        },
+        "climate_heterogeneity|climate_log": {
+          "fits": 16,
+          "negative": 16,
+          "positive": 0,
+          "minimum": -0.4839184583130302,
+          "maximum": -0.08143067140613762
+        },
+        "climate_heterogeneity|endemic_log_minus_native_log": {
+          "fits": 16,
+          "negative": 0,
+          "positive": 16,
+          "minimum": 0.050034399240910916,
+          "maximum": 0.35544381486611265
+        },
+        "climate_heterogeneity|endemic_log_minus_nonendemic_log": {
+          "fits": 16,
+          "negative": 0,
+          "positive": 16,
+          "minimum": 0.00820819024914992,
+          "maximum": 0.4682434923912542
+        },
+        "climate_heterogeneity|endemic_log_minus_endemic_odds": {
+          "fits": 16,
+          "negative": 13,
+          "positive": 3,
+          "minimum": -0.13681078558827303,
+          "maximum": 0.06383537382582817
+        },
+        "climate_heterogeneity|endemic_log_minus_climate_log": {
+          "fits": 16,
+          "negative": 0,
+          "positive": 16,
+          "minimum": 0.20750159918275535,
+          "maximum": 0.5452469051162283
+        }
+      }
+    },
+    "strict/climate/expanded_af/full": {
+      "total_blocks": 15,
+      "coefficients": {
+        "pool_fd|endemic_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.1571008239392039,
+          "maximum": 2.107851707487439
+        },
+        "pool_fd|native_log": {
+          "fits": 15,
+          "negative": 1,
+          "positive": 14,
+          "minimum": -0.9790315087044189,
+          "maximum": 2.68298715327711
+        },
+        "pool_fd|nonendemic_log": {
+          "fits": 15,
+          "negative": 9,
+          "positive": 6,
+          "minimum": -1.442904970757983,
+          "maximum": 2.224430623247145
+        },
+        "pool_fd|endemic_odds": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.21784301673316028,
+          "maximum": 1.1532832862080098
+        },
+        "pool_fd|climate_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.004806481471989677,
+          "maximum": 1.9848736105432883
+        },
+        "pool_fd|endemic_log_minus_native_log": {
+          "fits": 15,
+          "negative": 2,
+          "positive": 13,
+          "minimum": -0.5751354457899991,
+          "maximum": 1.1361323326436397
+        },
+        "pool_fd|endemic_log_minus_nonendemic_log": {
+          "fits": 15,
+          "negative": 1,
+          "positive": 14,
+          "minimum": -0.11657891575975098,
+          "maximum": 1.6326579680035582
+        },
+        "pool_fd|endemic_log_minus_endemic_odds": {
+          "fits": 15,
+          "negative": 4,
+          "positive": 11,
+          "minimum": -0.8098582444188668,
+          "maximum": 1.7970338302837268
+        },
+        "pool_fd|endemic_log_minus_climate_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.10587756537096737,
+          "maximum": 0.915846858095887
+        },
+        "local_backup|endemic_log": {
+          "fits": 15,
+          "negative": 1,
+          "positive": 14,
+          "minimum": -0.10169000271136987,
+          "maximum": 0.5915469378491827
+        },
+        "local_backup|native_log": {
+          "fits": 15,
+          "negative": 5,
+          "positive": 10,
+          "minimum": -0.3462726634864869,
+          "maximum": 0.7946332124994671
+        },
+        "local_backup|nonendemic_log": {
+          "fits": 15,
+          "negative": 8,
+          "positive": 7,
+          "minimum": -0.5791823686951153,
+          "maximum": 0.6030316523449779
+        },
+        "local_backup|endemic_odds": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.009810236448571475,
+          "maximum": 0.4828495798017208
+        },
+        "local_backup|climate_log": {
+          "fits": 15,
+          "negative": 1,
+          "positive": 14,
+          "minimum": -0.009025439156857523,
+          "maximum": 0.5290322464004922
+        },
+        "local_backup|endemic_log_minus_native_log": {
+          "fits": 15,
+          "negative": 3,
+          "positive": 12,
+          "minimum": -0.20308627465034906,
+          "maximum": 0.5077355885174182
+        },
+        "local_backup|endemic_log_minus_nonendemic_log": {
+          "fits": 15,
+          "negative": 2,
+          "positive": 13,
+          "minimum": -0.011484714495803048,
+          "maximum": 0.747528997489314
+        },
+        "local_backup|endemic_log_minus_endemic_odds": {
+          "fits": 15,
+          "negative": 6,
+          "positive": 9,
+          "minimum": -0.29165291797839393,
+          "maximum": 0.5012845350881827
+        },
+        "local_backup|endemic_log_minus_climate_log": {
+          "fits": 15,
+          "negative": 6,
+          "positive": 9,
+          "minimum": -0.24019850103072926,
+          "maximum": 0.16087750062548878
+        },
+        "expanded_af|endemic_log": {
+          "fits": 15,
+          "negative": 14,
+          "positive": 1,
+          "minimum": -0.9746713778490201,
+          "maximum": 0.04064247401475326
+        },
+        "expanded_af|native_log": {
+          "fits": 15,
+          "negative": 15,
+          "positive": 0,
+          "minimum": -1.4014045689579464,
+          "maximum": -0.069223038247035
+        },
+        "expanded_af|nonendemic_log": {
+          "fits": 15,
+          "negative": 13,
+          "positive": 2,
+          "minimum": -0.971158212778747,
+          "maximum": 0.18763573769798064
+        },
+        "expanded_af|endemic_odds": {
+          "fits": 15,
+          "negative": 11,
+          "positive": 4,
+          "minimum": -0.26720510444836637,
+          "maximum": 0.2546517590202792
+        },
+        "expanded_af|climate_log": {
+          "fits": 15,
+          "negative": 1,
+          "positive": 14,
+          "minimum": -0.17678669112202916,
+          "maximum": 1.0183068647928546
+        },
+        "expanded_af|endemic_log_minus_native_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.10986551226176806,
+          "maximum": 0.6521845640632813
+        },
+        "expanded_af|endemic_log_minus_nonendemic_log": {
+          "fits": 15,
+          "negative": 6,
+          "positive": 9,
+          "minimum": -0.2816982467005123,
+          "maximum": 0.4902588921265347
+        },
+        "expanded_af|endemic_log_minus_endemic_odds": {
+          "fits": 15,
+          "negative": 14,
+          "positive": 1,
+          "minimum": -0.8068463567626123,
+          "maximum": 0.11329401452980385
+        },
+        "expanded_af|endemic_log_minus_climate_log": {
+          "fits": 15,
+          "negative": 15,
+          "positive": 0,
+          "minimum": -1.4136068497833918,
+          "maximum": -0.6818047463669563
+        },
+        "pool_fd:local_backup|endemic_log": {
+          "fits": 15,
+          "negative": 15,
+          "positive": 0,
+          "minimum": -0.7728722461589838,
+          "maximum": -0.11212718134869315
+        },
+        "pool_fd:local_backup|native_log": {
+          "fits": 15,
+          "negative": 14,
+          "positive": 1,
+          "minimum": -1.0134308623214598,
+          "maximum": 0.24435180827362898
+        },
+        "pool_fd:local_backup|nonendemic_log": {
+          "fits": 15,
+          "negative": 11,
+          "positive": 4,
+          "minimum": -0.7925506586376039,
+          "maximum": 0.6695590833725757
+        },
+        "pool_fd:local_backup|endemic_odds": {
+          "fits": 15,
+          "negative": 14,
+          "positive": 1,
+          "minimum": -0.7159464208969271,
+          "maximum": 0.0071080267809562414
+        },
+        "pool_fd:local_backup|climate_log": {
+          "fits": 15,
+          "negative": 7,
+          "positive": 8,
+          "minimum": -0.8319354905372117,
+          "maximum": 0.18234679475240395
+        },
+        "pool_fd:local_backup|endemic_log_minus_native_log": {
+          "fits": 15,
+          "negative": 4,
+          "positive": 11,
+          "minimum": -0.6705197785854032,
+          "maximum": 0.243560318012217
+        },
+        "pool_fd:local_backup|endemic_log_minus_nonendemic_log": {
+          "fits": 15,
+          "negative": 13,
+          "positive": 2,
+          "minimum": -1.0957270536845842,
+          "maximum": 0.14581413826336137
+        },
+        "pool_fd:local_backup|endemic_log_minus_endemic_odds": {
+          "fits": 15,
+          "negative": 12,
+          "positive": 3,
+          "minimum": -0.6409884250940648,
+          "maximum": 0.28977845058509116
+        },
+        "pool_fd:local_backup|endemic_log_minus_climate_log": {
+          "fits": 15,
+          "negative": 14,
+          "positive": 1,
+          "minimum": -0.681211102282341,
+          "maximum": 0.059063244378247504
+        },
+        "pool_fd:expanded_af|endemic_log": {
+          "fits": 15,
+          "negative": 1,
+          "positive": 14,
+          "minimum": -0.12098416707498565,
+          "maximum": 0.5154913456412089
+        },
+        "pool_fd:expanded_af|native_log": {
+          "fits": 15,
+          "negative": 4,
+          "positive": 11,
+          "minimum": -0.6533129344455078,
+          "maximum": 0.22863154116684664
+        },
+        "pool_fd:expanded_af|nonendemic_log": {
+          "fits": 15,
+          "negative": 7,
+          "positive": 8,
+          "minimum": -0.6563295354339282,
+          "maximum": 0.15963186759789297
+        },
+        "pool_fd:expanded_af|endemic_odds": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.110650837782572,
+          "maximum": 0.49900319981648195
+        },
+        "pool_fd:expanded_af|climate_log": {
+          "fits": 15,
+          "negative": 14,
+          "positive": 1,
+          "minimum": -0.6530126412115222,
+          "maximum": 0.32376053967874924
+        },
+        "pool_fd:expanded_af|endemic_log_minus_native_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.11302202350285631,
+          "maximum": 0.5981544357888079
+        },
+        "pool_fd:expanded_af|endemic_log_minus_nonendemic_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.12435744983786706,
+          "maximum": 0.781765124050771
+        },
+        "pool_fd:expanded_af|endemic_log_minus_endemic_odds": {
+          "fits": 15,
+          "negative": 4,
+          "positive": 11,
+          "minimum": -0.41221283528761327,
+          "maximum": 0.1935510754426018
+        },
+        "pool_fd:expanded_af|endemic_log_minus_climate_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.19173080596247516,
+          "maximum": 0.685169657520091
+        },
+        "expanded_af:fragment|endemic_log": {
+          "fits": 15,
+          "negative": 1,
+          "positive": 14,
+          "minimum": -0.056869091483565636,
+          "maximum": 0.3032751839229048
+        },
+        "expanded_af:fragment|native_log": {
+          "fits": 15,
+          "negative": 7,
+          "positive": 8,
+          "minimum": -0.3049559906111905,
+          "maximum": 0.2097414697772964
+        },
+        "expanded_af:fragment|nonendemic_log": {
+          "fits": 15,
+          "negative": 11,
+          "positive": 4,
+          "minimum": -0.41740504786113436,
+          "maximum": 0.08268193204976751
+        },
+        "expanded_af:fragment|endemic_odds": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.04853959279182861,
+          "maximum": 0.2874774701938504
+        },
+        "expanded_af:fragment|climate_log": {
+          "fits": 15,
+          "negative": 15,
+          "positive": 0,
+          "minimum": -0.3397729220717308,
+          "maximum": -0.00046958178423791436
+        },
+        "expanded_af:fragment|endemic_log_minus_native_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.0059389922717454245,
+          "maximum": 0.3377834273311676
+        },
+        "expanded_af:fragment|endemic_log_minus_nonendemic_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.04381228970440685,
+          "maximum": 0.4502324845811204
+        },
+        "expanded_af:fragment|endemic_log_minus_endemic_odds": {
+          "fits": 15,
+          "negative": 10,
+          "positive": 5,
+          "minimum": -0.2320144076940112,
+          "maximum": 0.11925502850084083
+        },
+        "expanded_af:fragment|endemic_log_minus_climate_log": {
+          "fits": 15,
+          "negative": 0,
+          "positive": 15,
+          "minimum": 0.15734348241567753,
+          "maximum": 0.4314380832818001
+        }
+      }
+    }
+  },
+  "geo": {
+    "attempts": 144,
+    "fit": 144
+  },
+  "conditional": {
+    "attempts": 16,
+    "fit": 14
+  },
+  "conditional_support": {
+    "moderate": {
+      "af_median": 0.40745038052233984,
+      "FD_common_support": [
+        0.5755087719298245,
+        0.7913943355119826
+      ],
+      "full_rows": 1127,
+      "trim_rows": 823,
+      "trim_islands": 23
+    },
+    "strict": {
+      "af_median": 0.4316174419785733,
+      "FD_common_support": [
+        0.5552226720647774,
+        0.7788220551378446
+      ],
+      "full_rows": 877,
+      "trim_rows": 689,
+      "trim_islands": 18
+    }
+  },
+  "github_fits": 18,
+  "local_fits": 366
+}
