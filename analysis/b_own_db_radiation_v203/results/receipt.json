@@ -1,0 +1,1601 @@
+{
+  "assurance": {
+    "attempts": 1932,
+    "fits": 1161
+  },
+  "coverage": {
+    "original_auto": {
+      "source_species": 3674,
+      "native_species": 2385,
+      "network_species": 408,
+      "native_context_islands": 353,
+      "observed_context_islands": 52
+    },
+    "original_sc": {
+      "source_species": 6671,
+      "native_species": 3904,
+      "network_species": 624,
+      "native_context_islands": 381,
+      "observed_context_islands": 53
+    },
+    "candidate_auto": {
+      "source_species": 3820,
+      "native_species": 2469,
+      "network_species": 430,
+      "native_context_islands": 358,
+      "observed_context_islands": 54
+    },
+    "candidate_sc": {
+      "source_species": 7104,
+      "native_species": 4170,
+      "network_species": 673,
+      "native_context_islands": 384,
+      "observed_context_islands": 54
+    },
+    "autofertility": {
+      "source_species": 476,
+      "native_species": 285,
+      "network_species": 61,
+      "native_context_islands": 155,
+      "observed_context_islands": 16
+    },
+    "exclusion_open": {
+      "source_species": 1101,
+      "native_species": 268,
+      "network_species": 63,
+      "native_context_islands": 153,
+      "observed_context_islands": 14
+    },
+    "pollen_deficit": {
+      "source_species": 658,
+      "native_species": 296,
+      "network_species": 91,
+      "native_context_islands": 180,
+      "observed_context_islands": 19
+    },
+    "db2_bag_cross": {
+      "source_species": 100,
+      "native_species": 77,
+      "network_species": 39,
+      "native_context_islands": 32,
+      "observed_context_islands": 5
+    },
+    "combined_bag_cross": {
+      "source_species": 558,
+      "native_species": 356,
+      "network_species": 97,
+      "native_context_islands": 170,
+      "observed_context_islands": 20
+    }
+  },
+  "pair_support": {
+    "m1/original_auto/focal": {
+      "pairs": 73,
+      "units": 38,
+      "geographic_pairs": 18,
+      "genera": 24,
+      "blocks": 11,
+      "strict_pairs": 0
+    },
+    "m1/original_auto/native": {
+      "pairs": 993,
+      "units": 378,
+      "geographic_pairs": 94,
+      "genera": 148,
+      "blocks": 15,
+      "strict_pairs": 36
+    },
+    "m1/original_auto/observed": {
+      "pairs": 883,
+      "units": 331,
+      "geographic_pairs": 69,
+      "genera": 144,
+      "blocks": 14,
+      "strict_pairs": 20
+    },
+    "m1/original_sc/focal": {
+      "pairs": 266,
+      "units": 100,
+      "geographic_pairs": 38,
+      "genera": 47,
+      "blocks": 8,
+      "strict_pairs": 1
+    },
+    "m1/original_sc/native": {
+      "pairs": 993,
+      "units": 378,
+      "geographic_pairs": 94,
+      "genera": 148,
+      "blocks": 15,
+      "strict_pairs": 36
+    },
+    "m1/original_sc/observed": {
+      "pairs": 918,
+      "units": 348,
+      "geographic_pairs": 75,
+      "genera": 146,
+      "blocks": 15,
+      "strict_pairs": 21
+    },
+    "m1/candidate_auto/focal": {
+      "pairs": 83,
+      "units": 44,
+      "geographic_pairs": 18,
+      "genera": 27,
+      "blocks": 11,
+      "strict_pairs": 0
+    },
+    "m1/candidate_auto/native": {
+      "pairs": 993,
+      "units": 378,
+      "geographic_pairs": 94,
+      "genera": 148,
+      "blocks": 15,
+      "strict_pairs": 36
+    },
+    "m1/candidate_auto/observed": {
+      "pairs": 892,
+      "units": 338,
+      "geographic_pairs": 72,
+      "genera": 145,
+      "blocks": 14,
+      "strict_pairs": 20
+    },
+    "m1/candidate_sc/focal": {
+      "pairs": 293,
+      "units": 106,
+      "geographic_pairs": 39,
+      "genera": 52,
+      "blocks": 9,
+      "strict_pairs": 1
+    },
+    "m1/candidate_sc/native": {
+      "pairs": 993,
+      "units": 378,
+      "geographic_pairs": 94,
+      "genera": 148,
+      "blocks": 15,
+      "strict_pairs": 36
+    },
+    "m1/candidate_sc/observed": {
+      "pairs": 920,
+      "units": 350,
+      "geographic_pairs": 75,
+      "genera": 146,
+      "blocks": 15,
+      "strict_pairs": 21
+    },
+    "m1/autofertility/focal": {
+      "pairs": 5,
+      "units": 4,
+      "geographic_pairs": 4,
+      "genera": 3,
+      "blocks": 3,
+      "strict_pairs": 0
+    },
+    "m1/autofertility/native": {
+      "pairs": 780,
+      "units": 287,
+      "geographic_pairs": 45,
+      "genera": 136,
+      "blocks": 12,
+      "strict_pairs": 3
+    },
+    "m1/autofertility/observed": {
+      "pairs": 272,
+      "units": 72,
+      "geographic_pairs": 9,
+      "genera": 68,
+      "blocks": 6,
+      "strict_pairs": 1
+    },
+    "m1/exclusion_open/focal": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "m1/exclusion_open/native": {
+      "pairs": 781,
+      "units": 292,
+      "geographic_pairs": 49,
+      "genera": 136,
+      "blocks": 12,
+      "strict_pairs": 3
+    },
+    "m1/exclusion_open/observed": {
+      "pairs": 275,
+      "units": 72,
+      "geographic_pairs": 6,
+      "genera": 68,
+      "blocks": 5,
+      "strict_pairs": 1
+    },
+    "m1/pollen_deficit/focal": {
+      "pairs": 3,
+      "units": 2,
+      "geographic_pairs": 2,
+      "genera": 2,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "m1/pollen_deficit/native": {
+      "pairs": 820,
+      "units": 315,
+      "geographic_pairs": 59,
+      "genera": 136,
+      "blocks": 10,
+      "strict_pairs": 2
+    },
+    "m1/pollen_deficit/observed": {
+      "pairs": 583,
+      "units": 182,
+      "geographic_pairs": 14,
+      "genera": 113,
+      "blocks": 6,
+      "strict_pairs": 0
+    },
+    "m1/db2_bag_cross/focal": {
+      "pairs": 11,
+      "units": 6,
+      "geographic_pairs": 3,
+      "genera": 4,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "m1/db2_bag_cross/native": {
+      "pairs": 494,
+      "units": 139,
+      "geographic_pairs": 12,
+      "genera": 81,
+      "blocks": 4,
+      "strict_pairs": 0
+    },
+    "m1/db2_bag_cross/observed": {
+      "pairs": 396,
+      "units": 103,
+      "geographic_pairs": 9,
+      "genera": 58,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "m1/combined_bag_cross/focal": {
+      "pairs": 16,
+      "units": 10,
+      "geographic_pairs": 6,
+      "genera": 7,
+      "blocks": 3,
+      "strict_pairs": 0
+    },
+    "m1/combined_bag_cross/native": {
+      "pairs": 786,
+      "units": 290,
+      "geographic_pairs": 46,
+      "genera": 137,
+      "blocks": 13,
+      "strict_pairs": 3
+    },
+    "m1/combined_bag_cross/observed": {
+      "pairs": 428,
+      "units": 123,
+      "geographic_pairs": 18,
+      "genera": 72,
+      "blocks": 7,
+      "strict_pairs": 1
+    },
+    "m2/original_auto/focal": {
+      "pairs": 28,
+      "units": 16,
+      "geographic_pairs": 7,
+      "genera": 12,
+      "blocks": 5,
+      "strict_pairs": 0
+    },
+    "m2/original_auto/native": {
+      "pairs": 464,
+      "units": 198,
+      "geographic_pairs": 70,
+      "genera": 95,
+      "blocks": 14,
+      "strict_pairs": 19
+    },
+    "m2/original_auto/observed": {
+      "pairs": 415,
+      "units": 172,
+      "geographic_pairs": 50,
+      "genera": 91,
+      "blocks": 12,
+      "strict_pairs": 12
+    },
+    "m2/original_sc/focal": {
+      "pairs": 135,
+      "units": 55,
+      "geographic_pairs": 23,
+      "genera": 30,
+      "blocks": 6,
+      "strict_pairs": 1
+    },
+    "m2/original_sc/native": {
+      "pairs": 464,
+      "units": 198,
+      "geographic_pairs": 70,
+      "genera": 95,
+      "blocks": 14,
+      "strict_pairs": 19
+    },
+    "m2/original_sc/observed": {
+      "pairs": 432,
+      "units": 183,
+      "geographic_pairs": 56,
+      "genera": 94,
+      "blocks": 14,
+      "strict_pairs": 12
+    },
+    "m2/candidate_auto/focal": {
+      "pairs": 33,
+      "units": 20,
+      "geographic_pairs": 8,
+      "genera": 15,
+      "blocks": 6,
+      "strict_pairs": 0
+    },
+    "m2/candidate_auto/native": {
+      "pairs": 464,
+      "units": 198,
+      "geographic_pairs": 70,
+      "genera": 95,
+      "blocks": 14,
+      "strict_pairs": 19
+    },
+    "m2/candidate_auto/observed": {
+      "pairs": 418,
+      "units": 174,
+      "geographic_pairs": 52,
+      "genera": 92,
+      "blocks": 13,
+      "strict_pairs": 12
+    },
+    "m2/candidate_sc/focal": {
+      "pairs": 142,
+      "units": 59,
+      "geographic_pairs": 23,
+      "genera": 34,
+      "blocks": 6,
+      "strict_pairs": 1
+    },
+    "m2/candidate_sc/native": {
+      "pairs": 464,
+      "units": 198,
+      "geographic_pairs": 70,
+      "genera": 95,
+      "blocks": 14,
+      "strict_pairs": 19
+    },
+    "m2/candidate_sc/observed": {
+      "pairs": 432,
+      "units": 183,
+      "geographic_pairs": 56,
+      "genera": 94,
+      "blocks": 14,
+      "strict_pairs": 12
+    },
+    "m2/autofertility/focal": {
+      "pairs": 3,
+      "units": 2,
+      "geographic_pairs": 2,
+      "genera": 2,
+      "blocks": 2,
+      "strict_pairs": 0
+    },
+    "m2/autofertility/native": {
+      "pairs": 353,
+      "units": 146,
+      "geographic_pairs": 33,
+      "genera": 86,
+      "blocks": 11,
+      "strict_pairs": 1
+    },
+    "m2/autofertility/observed": {
+      "pairs": 153,
+      "units": 46,
+      "geographic_pairs": 5,
+      "genera": 46,
+      "blocks": 4,
+      "strict_pairs": 1
+    },
+    "m2/exclusion_open/focal": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "m2/exclusion_open/native": {
+      "pairs": 348,
+      "units": 145,
+      "geographic_pairs": 34,
+      "genera": 86,
+      "blocks": 11,
+      "strict_pairs": 1
+    },
+    "m2/exclusion_open/observed": {
+      "pairs": 159,
+      "units": 47,
+      "geographic_pairs": 4,
+      "genera": 45,
+      "blocks": 4,
+      "strict_pairs": 1
+    },
+    "m2/pollen_deficit/focal": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "m2/pollen_deficit/native": {
+      "pairs": 377,
+      "units": 160,
+      "geographic_pairs": 43,
+      "genera": 88,
+      "blocks": 10,
+      "strict_pairs": 0
+    },
+    "m2/pollen_deficit/observed": {
+      "pairs": 312,
+      "units": 114,
+      "geographic_pairs": 13,
+      "genera": 79,
+      "blocks": 6,
+      "strict_pairs": 0
+    },
+    "m2/db2_bag_cross/focal": {
+      "pairs": 8,
+      "units": 4,
+      "geographic_pairs": 1,
+      "genera": 4,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "m2/db2_bag_cross/native": {
+      "pairs": 252,
+      "units": 90,
+      "geographic_pairs": 11,
+      "genera": 59,
+      "blocks": 3,
+      "strict_pairs": 0
+    },
+    "m2/db2_bag_cross/observed": {
+      "pairs": 208,
+      "units": 71,
+      "geographic_pairs": 9,
+      "genera": 45,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "m2/combined_bag_cross/focal": {
+      "pairs": 11,
+      "units": 6,
+      "geographic_pairs": 2,
+      "genera": 6,
+      "blocks": 2,
+      "strict_pairs": 0
+    },
+    "m2/combined_bag_cross/native": {
+      "pairs": 355,
+      "units": 147,
+      "geographic_pairs": 34,
+      "genera": 86,
+      "blocks": 12,
+      "strict_pairs": 1
+    },
+    "m2/combined_bag_cross/observed": {
+      "pairs": 215,
+      "units": 76,
+      "geographic_pairs": 14,
+      "genera": 49,
+      "blocks": 5,
+      "strict_pairs": 1
+    },
+    "m3/original_auto/focal": {
+      "pairs": 24,
+      "units": 13,
+      "geographic_pairs": 6,
+      "genera": 10,
+      "blocks": 4,
+      "strict_pairs": 0
+    },
+    "m3/original_auto/native": {
+      "pairs": 319,
+      "units": 135,
+      "geographic_pairs": 48,
+      "genera": 73,
+      "blocks": 12,
+      "strict_pairs": 9
+    },
+    "m3/original_auto/observed": {
+      "pairs": 299,
+      "units": 120,
+      "geographic_pairs": 36,
+      "genera": 71,
+      "blocks": 11,
+      "strict_pairs": 8
+    },
+    "m3/original_sc/focal": {
+      "pairs": 107,
+      "units": 46,
+      "geographic_pairs": 20,
+      "genera": 27,
+      "blocks": 6,
+      "strict_pairs": 1
+    },
+    "m3/original_sc/native": {
+      "pairs": 319,
+      "units": 135,
+      "geographic_pairs": 48,
+      "genera": 73,
+      "blocks": 12,
+      "strict_pairs": 9
+    },
+    "m3/original_sc/observed": {
+      "pairs": 306,
+      "units": 125,
+      "geographic_pairs": 38,
+      "genera": 72,
+      "blocks": 12,
+      "strict_pairs": 8
+    },
+    "m3/candidate_auto/focal": {
+      "pairs": 27,
+      "units": 15,
+      "geographic_pairs": 7,
+      "genera": 11,
+      "blocks": 5,
+      "strict_pairs": 0
+    },
+    "m3/candidate_auto/native": {
+      "pairs": 319,
+      "units": 135,
+      "geographic_pairs": 48,
+      "genera": 73,
+      "blocks": 12,
+      "strict_pairs": 9
+    },
+    "m3/candidate_auto/observed": {
+      "pairs": 299,
+      "units": 120,
+      "geographic_pairs": 36,
+      "genera": 71,
+      "blocks": 11,
+      "strict_pairs": 8
+    },
+    "m3/candidate_sc/focal": {
+      "pairs": 112,
+      "units": 48,
+      "geographic_pairs": 20,
+      "genera": 29,
+      "blocks": 6,
+      "strict_pairs": 1
+    },
+    "m3/candidate_sc/native": {
+      "pairs": 319,
+      "units": 135,
+      "geographic_pairs": 48,
+      "genera": 73,
+      "blocks": 12,
+      "strict_pairs": 9
+    },
+    "m3/candidate_sc/observed": {
+      "pairs": 306,
+      "units": 125,
+      "geographic_pairs": 38,
+      "genera": 72,
+      "blocks": 12,
+      "strict_pairs": 8
+    },
+    "m3/autofertility/focal": {
+      "pairs": 3,
+      "units": 2,
+      "geographic_pairs": 2,
+      "genera": 2,
+      "blocks": 2,
+      "strict_pairs": 0
+    },
+    "m3/autofertility/native": {
+      "pairs": 249,
+      "units": 100,
+      "geographic_pairs": 22,
+      "genera": 67,
+      "blocks": 8,
+      "strict_pairs": 0
+    },
+    "m3/autofertility/observed": {
+      "pairs": 114,
+      "units": 35,
+      "geographic_pairs": 3,
+      "genera": 35,
+      "blocks": 3,
+      "strict_pairs": 0
+    },
+    "m3/exclusion_open/focal": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "m3/exclusion_open/native": {
+      "pairs": 246,
+      "units": 98,
+      "geographic_pairs": 21,
+      "genera": 67,
+      "blocks": 8,
+      "strict_pairs": 0
+    },
+    "m3/exclusion_open/observed": {
+      "pairs": 119,
+      "units": 35,
+      "geographic_pairs": 3,
+      "genera": 34,
+      "blocks": 3,
+      "strict_pairs": 0
+    },
+    "m3/pollen_deficit/focal": {
+      "pairs": 0,
+      "units": 0,
+      "geographic_pairs": 0,
+      "genera": 0,
+      "blocks": 0,
+      "strict_pairs": 0
+    },
+    "m3/pollen_deficit/native": {
+      "pairs": 268,
+      "units": 110,
+      "geographic_pairs": 29,
+      "genera": 70,
+      "blocks": 9,
+      "strict_pairs": 0
+    },
+    "m3/pollen_deficit/observed": {
+      "pairs": 228,
+      "units": 84,
+      "geographic_pairs": 12,
+      "genera": 64,
+      "blocks": 6,
+      "strict_pairs": 0
+    },
+    "m3/db2_bag_cross/focal": {
+      "pairs": 8,
+      "units": 4,
+      "geographic_pairs": 1,
+      "genera": 4,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "m3/db2_bag_cross/native": {
+      "pairs": 172,
+      "units": 61,
+      "geographic_pairs": 6,
+      "genera": 47,
+      "blocks": 2,
+      "strict_pairs": 0
+    },
+    "m3/db2_bag_cross/observed": {
+      "pairs": 141,
+      "units": 47,
+      "geographic_pairs": 5,
+      "genera": 36,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "m3/combined_bag_cross/focal": {
+      "pairs": 11,
+      "units": 6,
+      "geographic_pairs": 2,
+      "genera": 6,
+      "blocks": 2,
+      "strict_pairs": 0
+    },
+    "m3/combined_bag_cross/native": {
+      "pairs": 249,
+      "units": 100,
+      "geographic_pairs": 22,
+      "genera": 67,
+      "blocks": 8,
+      "strict_pairs": 0
+    },
+    "m3/combined_bag_cross/observed": {
+      "pairs": 143,
+      "units": 49,
+      "geographic_pairs": 7,
+      "genera": 38,
+      "blocks": 3,
+      "strict_pairs": 0
+    }
+  },
+  "strata": {
+    "m1/original_auto/0.0": {
+      "pairs": 15,
+      "units": 11,
+      "geographic_pairs": 8,
+      "genera": 9,
+      "blocks": 7,
+      "strict_pairs": 0,
+      "guild_excess": -0.40206216620801183,
+      "replacement_excess": 0.26983003645642795,
+      "identity_excess": 0.132232129751584
+    },
+    "m1/original_auto/0.5": {
+      "pairs": 23,
+      "units": 18,
+      "geographic_pairs": 10,
+      "genera": 13,
+      "blocks": 6,
+      "strict_pairs": 0,
+      "guild_excess": -0.10937426748037918,
+      "replacement_excess": 0.09304482342834927,
+      "identity_excess": 0.016329444052029955
+    },
+    "m1/original_auto/1.0": {
+      "pairs": 35,
+      "units": 16,
+      "geographic_pairs": 8,
+      "genera": 10,
+      "blocks": 4,
+      "strict_pairs": 0,
+      "guild_excess": -0.23500933034940902,
+      "replacement_excess": 0.2017753763852485,
+      "identity_excess": 0.03323395396416051
+    },
+    "m1/candidate_auto/0.0": {
+      "pairs": 15,
+      "units": 11,
+      "geographic_pairs": 8,
+      "genera": 9,
+      "blocks": 7,
+      "strict_pairs": 0,
+      "guild_excess": -0.40206216620801183,
+      "replacement_excess": 0.26983003645642795,
+      "identity_excess": 0.132232129751584
+    },
+    "m1/candidate_auto/0.5": {
+      "pairs": 31,
+      "units": 23,
+      "geographic_pairs": 11,
+      "genera": 16,
+      "blocks": 6,
+      "strict_pairs": 0,
+      "guild_excess": -0.2003550967060862,
+      "replacement_excess": 0.17121756604133143,
+      "identity_excess": 0.02913753066475474
+    },
+    "m1/candidate_auto/1.0": {
+      "pairs": 37,
+      "units": 17,
+      "geographic_pairs": 9,
+      "genera": 10,
+      "blocks": 4,
+      "strict_pairs": 0,
+      "guild_excess": -0.18319146880536824,
+      "replacement_excess": 0.15385299256959728,
+      "identity_excess": 0.029338476235771002
+    },
+    "m1/original_sc/0.0": {
+      "pairs": 17,
+      "units": 8,
+      "geographic_pairs": 3,
+      "genera": 8,
+      "blocks": 2,
+      "strict_pairs": 0,
+      "guild_excess": -0.28661147205563076,
+      "replacement_excess": 0.20123484820237256,
+      "identity_excess": 0.08537662385325823
+    },
+    "m1/original_sc/0.5": {
+      "pairs": 67,
+      "units": 36,
+      "geographic_pairs": 22,
+      "genera": 15,
+      "blocks": 7,
+      "strict_pairs": 0,
+      "guild_excess": -0.03789335201523281,
+      "replacement_excess": 0.02527278039409574,
+      "identity_excess": 0.012620571621137094
+    },
+    "m1/original_sc/1.0": {
+      "pairs": 182,
+      "units": 70,
+      "geographic_pairs": 29,
+      "genera": 37,
+      "blocks": 8,
+      "strict_pairs": 1,
+      "guild_excess": -0.10065781614449015,
+      "replacement_excess": 0.09125111342966433,
+      "identity_excess": 0.00940670271482587
+    },
+    "m1/candidate_sc/0.0": {
+      "pairs": 19,
+      "units": 9,
+      "geographic_pairs": 3,
+      "genera": 9,
+      "blocks": 2,
+      "strict_pairs": 0,
+      "guild_excess": -0.2881111196478147,
+      "replacement_excess": 0.20311347229791918,
+      "identity_excess": 0.08499764734989557
+    },
+    "m1/candidate_sc/0.5": {
+      "pairs": 77,
+      "units": 39,
+      "geographic_pairs": 23,
+      "genera": 18,
+      "blocks": 8,
+      "strict_pairs": 0,
+      "guild_excess": -0.030768974844114092,
+      "replacement_excess": 0.01895291235446871,
+      "identity_excess": 0.011816062489645396
+    },
+    "m1/candidate_sc/1.0": {
+      "pairs": 197,
+      "units": 74,
+      "geographic_pairs": 29,
+      "genera": 40,
+      "blocks": 8,
+      "strict_pairs": 1,
+      "guild_excess": -0.08098299687505349,
+      "replacement_excess": 0.07186240317037226,
+      "identity_excess": 0.009120593704681254
+    },
+    "m2/original_auto/0.0": {
+      "pairs": 7,
+      "units": 6,
+      "geographic_pairs": 4,
+      "genera": 5,
+      "blocks": 4,
+      "strict_pairs": 0,
+      "guild_excess": -0.1930299468721606,
+      "replacement_excess": 0.1992798244769001,
+      "identity_excess": -0.006249877604739467
+    },
+    "m2/original_auto/0.5": {
+      "pairs": 6,
+      "units": 5,
+      "geographic_pairs": 3,
+      "genera": 4,
+      "blocks": 3,
+      "strict_pairs": 0,
+      "guild_excess": -0.13823907222809365,
+      "replacement_excess": 0.10271987394480982,
+      "identity_excess": 0.03551919828328387
+    },
+    "m2/original_auto/1.0": {
+      "pairs": 15,
+      "units": 7,
+      "geographic_pairs": 3,
+      "genera": 5,
+      "blocks": 1,
+      "strict_pairs": 0,
+      "guild_excess": -0.5636407272391927,
+      "replacement_excess": 0.4746976994097462,
+      "identity_excess": 0.08894302782944646
+    },
+    "m2/candidate_auto/0.0": {
+      "pairs": 7,
+      "units": 6,
+      "geographic_pairs": 4,
+      "genera": 5,
+      "blocks": 4,
+      "strict_pairs": 0,
+      "guild_excess": -0.1930299468721606,
+      "replacement_excess": 0.1992798244769001,
+      "identity_excess": -0.006249877604739467
+    },
+    "m2/candidate_auto/0.5": {
+      "pairs": 10,
+      "units": 8,
+      "geographic_pairs": 3,
+      "genera": 7,
+      "blocks": 3,
+      "strict_pairs": 0,
+      "guild_excess": -0.17698470144368492,
+      "replacement_excess": 0.13526392475928928,
+      "identity_excess": 0.04172077668439564
+    },
+    "m2/candidate_auto/1.0": {
+      "pairs": 16,
+      "units": 8,
+      "geographic_pairs": 4,
+      "genera": 5,
+      "blocks": 2,
+      "strict_pairs": 0,
+      "guild_excess": -0.36489268954265497,
+      "replacement_excess": 0.2986417550684064,
+      "identity_excess": 0.06625093447424857
+    },
+    "m2/original_sc/0.0": {
+      "pairs": 14,
+      "units": 6,
+      "geographic_pairs": 2,
+      "genera": 6,
+      "blocks": 2,
+      "strict_pairs": 0,
+      "guild_excess": -0.11724048334229194,
+      "replacement_excess": 0.11263413111339518,
+      "identity_excess": 0.004606352228896722
+    },
+    "m2/original_sc/0.5": {
+      "pairs": 34,
+      "units": 23,
+      "geographic_pairs": 16,
+      "genera": 9,
+      "blocks": 5,
+      "strict_pairs": 0,
+      "guild_excess": 0.014646927808176693,
+      "replacement_excess": -0.027057688298593174,
+      "identity_excess": 0.012410760490416473
+    },
+    "m2/original_sc/1.0": {
+      "pairs": 87,
+      "units": 34,
+      "geographic_pairs": 13,
+      "genera": 22,
+      "blocks": 5,
+      "strict_pairs": 1,
+      "guild_excess": -0.13719257327175652,
+      "replacement_excess": 0.11105426415109101,
+      "identity_excess": 0.02613830912066549
+    },
+    "m2/candidate_sc/0.0": {
+      "pairs": 15,
+      "units": 7,
+      "geographic_pairs": 2,
+      "genera": 7,
+      "blocks": 2,
+      "strict_pairs": 0,
+      "guild_excess": -0.12323399656777692,
+      "replacement_excess": 0.11934903641158533,
+      "identity_excess": 0.0038849601561915664
+    },
+    "m2/candidate_sc/0.5": {
+      "pairs": 38,
+      "units": 25,
+      "geographic_pairs": 16,
+      "genera": 11,
+      "blocks": 5,
+      "strict_pairs": 0,
+      "guild_excess": 0.017459865843033665,
+      "replacement_excess": -0.029614364049920475,
+      "identity_excess": 0.012154498206886804
+    },
+    "m2/candidate_sc/1.0": {
+      "pairs": 89,
+      "units": 36,
+      "geographic_pairs": 13,
+      "genera": 24,
+      "blocks": 5,
+      "strict_pairs": 1,
+      "guild_excess": -0.1357196530955361,
+      "replacement_excess": 0.10933119168328495,
+      "identity_excess": 0.026388461412251134
+    },
+    "m3/original_auto/0.0": {
+      "pairs": 4,
+      "units": 3,
+      "geographic_pairs": 3,
+      "genera": 3,
+      "blocks": 3,
+      "strict_pairs": 0,
+      "guild_excess": 0.020531325849055,
+      "replacement_excess": -0.018260527489559402,
+      "identity_excess": -0.0022707983594956334
+    },
+    "m3/original_auto/0.5": {
+      "pairs": 5,
+      "units": 5,
+      "geographic_pairs": 3,
+      "genera": 4,
+      "blocks": 3,
+      "strict_pairs": 0,
+      "guild_excess": -0.13742207876404136,
+      "replacement_excess": 0.10394536414088824,
+      "identity_excess": 0.03347671462315316
+    },
+    "m3/original_auto/1.0": {
+      "pairs": 15,
+      "units": 7,
+      "geographic_pairs": 3,
+      "genera": 5,
+      "blocks": 1,
+      "strict_pairs": 0,
+      "guild_excess": -0.5636407272391927,
+      "replacement_excess": 0.4746976994097462,
+      "identity_excess": 0.08894302782944646
+    },
+    "m3/candidate_auto/0.0": {
+      "pairs": 4,
+      "units": 3,
+      "geographic_pairs": 3,
+      "genera": 3,
+      "blocks": 3,
+      "strict_pairs": 0,
+      "guild_excess": 0.020531325849055,
+      "replacement_excess": -0.018260527489559402,
+      "identity_excess": -0.0022707983594956334
+    },
+    "m3/candidate_auto/0.5": {
+      "pairs": 7,
+      "units": 6,
+      "geographic_pairs": 3,
+      "genera": 5,
+      "blocks": 3,
+      "strict_pairs": 0,
+      "guild_excess": -0.13506907684673594,
+      "replacement_excess": 0.1037460231058523,
+      "identity_excess": 0.03132305374088368
+    },
+    "m3/candidate_auto/1.0": {
+      "pairs": 16,
+      "units": 8,
+      "geographic_pairs": 4,
+      "genera": 5,
+      "blocks": 2,
+      "strict_pairs": 0,
+      "guild_excess": -0.36489268954265497,
+      "replacement_excess": 0.2986417550684064,
+      "identity_excess": 0.06625093447424857
+    },
+    "m3/original_sc/0.0": {
+      "pairs": 12,
+      "units": 4,
+      "geographic_pairs": 2,
+      "genera": 4,
+      "blocks": 2,
+      "strict_pairs": 0,
+      "guild_excess": -0.06540400686319804,
+      "replacement_excess": 0.06311998338725096,
+      "identity_excess": 0.0022840234759470583
+    },
+    "m3/original_sc/0.5": {
+      "pairs": 31,
+      "units": 22,
+      "geographic_pairs": 15,
+      "genera": 9,
+      "blocks": 5,
+      "strict_pairs": 0,
+      "guild_excess": 0.022349972126342526,
+      "replacement_excess": -0.02939503832522757,
+      "identity_excess": 0.0070450661988850395
+    },
+    "m3/original_sc/1.0": {
+      "pairs": 64,
+      "units": 27,
+      "geographic_pairs": 10,
+      "genera": 20,
+      "blocks": 5,
+      "strict_pairs": 1,
+      "guild_excess": -0.10276387716636796,
+      "replacement_excess": 0.07892599362032526,
+      "identity_excess": 0.023837883546042677
+    },
+    "m3/candidate_sc/0.0": {
+      "pairs": 13,
+      "units": 5,
+      "geographic_pairs": 2,
+      "genera": 5,
+      "blocks": 2,
+      "strict_pairs": 0,
+      "guild_excess": -0.087353395821199,
+      "replacement_excess": 0.08557087826607222,
+      "identity_excess": 0.0017825175551267414
+    },
+    "m3/candidate_sc/0.5": {
+      "pairs": 35,
+      "units": 24,
+      "geographic_pairs": 15,
+      "genera": 11,
+      "blocks": 5,
+      "strict_pairs": 0,
+      "guild_excess": 0.02535043936352329,
+      "replacement_excess": -0.03212215912664336,
+      "identity_excess": 0.00677171976312006
+    },
+    "m3/candidate_sc/1.0": {
+      "pairs": 64,
+      "units": 27,
+      "geographic_pairs": 10,
+      "genera": 20,
+      "blocks": 5,
+      "strict_pairs": 1,
+      "guild_excess": -0.10276387716636796,
+      "replacement_excess": 0.07892599362032526,
+      "identity_excess": 0.023837883546042677
+    }
+  },
+  "anchor": {
+    "attempts": 324,
+    "fits": 126
+  },
+  "directional_support": {
+    "m1/all": {
+      "pairs": 781,
+      "units": 238,
+      "geographic_pairs": 77,
+      "genera": 96,
+      "blocks": 14,
+      "strict_pairs": 0
+    },
+    "m1/original_auto": {
+      "pairs": 275,
+      "units": 92,
+      "geographic_pairs": 54,
+      "genera": 37,
+      "blocks": 11,
+      "strict_pairs": 0
+    },
+    "m1/original_sc": {
+      "pairs": 426,
+      "units": 124,
+      "geographic_pairs": 47,
+      "genera": 58,
+      "blocks": 12,
+      "strict_pairs": 0
+    },
+    "m1/candidate_auto": {
+      "pairs": 301,
+      "units": 105,
+      "geographic_pairs": 58,
+      "genera": 43,
+      "blocks": 12,
+      "strict_pairs": 0
+    },
+    "m1/candidate_sc": {
+      "pairs": 441,
+      "units": 128,
+      "geographic_pairs": 47,
+      "genera": 61,
+      "blocks": 12,
+      "strict_pairs": 0
+    },
+    "m1/autofertility": {
+      "pairs": 74,
+      "units": 26,
+      "geographic_pairs": 21,
+      "genera": 9,
+      "blocks": 6,
+      "strict_pairs": 0
+    },
+    "m1/exclusion_open": {
+      "pairs": 43,
+      "units": 20,
+      "geographic_pairs": 15,
+      "genera": 8,
+      "blocks": 3,
+      "strict_pairs": 0
+    },
+    "m1/pollen_deficit": {
+      "pairs": 103,
+      "units": 41,
+      "geographic_pairs": 26,
+      "genera": 19,
+      "blocks": 7,
+      "strict_pairs": 0
+    },
+    "m1/db2_bag_cross": {
+      "pairs": 107,
+      "units": 22,
+      "geographic_pairs": 9,
+      "genera": 10,
+      "blocks": 2,
+      "strict_pairs": 0
+    },
+    "m1/combined_bag_cross": {
+      "pairs": 181,
+      "units": 48,
+      "geographic_pairs": 29,
+      "genera": 19,
+      "blocks": 6,
+      "strict_pairs": 0
+    },
+    "m2/all": {
+      "pairs": 371,
+      "units": 137,
+      "geographic_pairs": 55,
+      "genera": 67,
+      "blocks": 12,
+      "strict_pairs": 0
+    },
+    "m2/original_auto": {
+      "pairs": 134,
+      "units": 54,
+      "geographic_pairs": 32,
+      "genera": 28,
+      "blocks": 9,
+      "strict_pairs": 0
+    },
+    "m2/original_sc": {
+      "pairs": 219,
+      "units": 74,
+      "geographic_pairs": 30,
+      "genera": 41,
+      "blocks": 9,
+      "strict_pairs": 0
+    },
+    "m2/candidate_auto": {
+      "pairs": 145,
+      "units": 59,
+      "geographic_pairs": 34,
+      "genera": 31,
+      "blocks": 10,
+      "strict_pairs": 0
+    },
+    "m2/candidate_sc": {
+      "pairs": 225,
+      "units": 76,
+      "geographic_pairs": 30,
+      "genera": 43,
+      "blocks": 9,
+      "strict_pairs": 0
+    },
+    "m2/autofertility": {
+      "pairs": 32,
+      "units": 13,
+      "geographic_pairs": 11,
+      "genera": 6,
+      "blocks": 6,
+      "strict_pairs": 0
+    },
+    "m2/exclusion_open": {
+      "pairs": 31,
+      "units": 17,
+      "geographic_pairs": 14,
+      "genera": 6,
+      "blocks": 3,
+      "strict_pairs": 0
+    },
+    "m2/pollen_deficit": {
+      "pairs": 64,
+      "units": 34,
+      "geographic_pairs": 23,
+      "genera": 14,
+      "blocks": 5,
+      "strict_pairs": 0
+    },
+    "m2/db2_bag_cross": {
+      "pairs": 57,
+      "units": 12,
+      "geographic_pairs": 4,
+      "genera": 9,
+      "blocks": 2,
+      "strict_pairs": 0
+    },
+    "m2/combined_bag_cross": {
+      "pairs": 89,
+      "units": 25,
+      "geographic_pairs": 14,
+      "genera": 15,
+      "blocks": 6,
+      "strict_pairs": 0
+    },
+    "m3/all": {
+      "pairs": 245,
+      "units": 93,
+      "geographic_pairs": 38,
+      "genera": 53,
+      "blocks": 12,
+      "strict_pairs": 0
+    },
+    "m3/original_auto": {
+      "pairs": 97,
+      "units": 37,
+      "geographic_pairs": 21,
+      "genera": 23,
+      "blocks": 9,
+      "strict_pairs": 0
+    },
+    "m3/original_sc": {
+      "pairs": 159,
+      "units": 54,
+      "geographic_pairs": 23,
+      "genera": 34,
+      "blocks": 8,
+      "strict_pairs": 0
+    },
+    "m3/candidate_auto": {
+      "pairs": 105,
+      "units": 41,
+      "geographic_pairs": 23,
+      "genera": 25,
+      "blocks": 10,
+      "strict_pairs": 0
+    },
+    "m3/candidate_sc": {
+      "pairs": 165,
+      "units": 56,
+      "geographic_pairs": 23,
+      "genera": 36,
+      "blocks": 8,
+      "strict_pairs": 0
+    },
+    "m3/autofertility": {
+      "pairs": 22,
+      "units": 10,
+      "geographic_pairs": 8,
+      "genera": 6,
+      "blocks": 6,
+      "strict_pairs": 0
+    },
+    "m3/exclusion_open": {
+      "pairs": 25,
+      "units": 14,
+      "geographic_pairs": 12,
+      "genera": 6,
+      "blocks": 3,
+      "strict_pairs": 0
+    },
+    "m3/pollen_deficit": {
+      "pairs": 46,
+      "units": 25,
+      "geographic_pairs": 17,
+      "genera": 13,
+      "blocks": 4,
+      "strict_pairs": 0
+    },
+    "m3/db2_bag_cross": {
+      "pairs": 46,
+      "units": 10,
+      "geographic_pairs": 3,
+      "genera": 8,
+      "blocks": 1,
+      "strict_pairs": 0
+    },
+    "m3/combined_bag_cross": {
+      "pairs": 68,
+      "units": 20,
+      "geographic_pairs": 10,
+      "genera": 14,
+      "blocks": 6,
+      "strict_pairs": 0
+    }
+  },
+  "common": {
+    "attempts": 972,
+    "fits": 576
+  },
+  "overlap": {
+    "candidate_auto__autofertility": {
+      "shared_species": 365,
+      "shared_network_species": 43,
+      "correlation": 0.8189816255981371
+    },
+    "candidate_sc__autofertility": {
+      "shared_species": 358,
+      "shared_network_species": 48,
+      "correlation": 0.5319242658657695
+    },
+    "autofertility__pollen_deficit": {
+      "shared_species": 85,
+      "shared_network_species": 16,
+      "correlation": -0.11798219284723302
+    },
+    "exclusion_open__pollen_deficit": {
+      "shared_species": 151,
+      "shared_network_species": 19,
+      "correlation": -0.2347991863694785
+    },
+    "candidate_auto__combined_bag_cross": {
+      "shared_species": 410,
+      "shared_network_species": 63,
+      "correlation": 0.8078269943206665
+    },
+    "combined_bag_cross__pollen_deficit": {
+      "shared_species": 98,
+      "shared_network_species": 23,
+      "correlation": -0.1511471005469511
+    }
+  },
+  "robust": {
+    "attempts": 456,
+    "fits": 384
+  },
+  "regional_sensitivity": {
+    "candidate_auto__autofertility/m2/candidate_auto/FD": {
+      "units": 101,
+      "blocks": 9,
+      "full": -0.041799369975882246,
+      "leave_block_n": 8,
+      "leave_block_negative": 8,
+      "leave_block_range": [
+        -0.05303059045276837,
+        -0.0027901832592067757
+      ]
+    },
+    "candidate_auto__autofertility/m2/candidate_auto/terrain": {
+      "units": 101,
+      "blocks": 9,
+      "full": -0.06998486815758163,
+      "leave_block_n": 8,
+      "leave_block_negative": 8,
+      "leave_block_range": [
+        -0.10189061112139884,
+        -0.004921731775660786
+      ]
+    },
+    "candidate_auto__autofertility/m2/autofertility/FD": {
+      "units": 101,
+      "blocks": 9,
+      "full": -0.06387069625733238,
+      "leave_block_n": 8,
+      "leave_block_negative": 8,
+      "leave_block_range": [
+        -0.08045387003283977,
+        -0.025551590849231854
+      ]
+    },
+    "candidate_auto__autofertility/m2/autofertility/terrain": {
+      "units": 101,
+      "blocks": 9,
+      "full": -0.05982437619678896,
+      "leave_block_n": 8,
+      "leave_block_negative": 8,
+      "leave_block_range": [
+        -0.09258765971219207,
+        -0.03529316623195799
+      ]
+    },
+    "candidate_auto__autofertility/m3/candidate_auto/FD": {
+      "units": 70,
+      "blocks": 8,
+      "full": -0.06388576122360763,
+      "leave_block_n": 7,
+      "leave_block_negative": 7,
+      "leave_block_range": [
+        -0.08291844588338138,
+        -0.0458952667891224
+      ]
+    },
+    "candidate_auto__autofertility/m3/candidate_auto/terrain": {
+      "units": 70,
+      "blocks": 8,
+      "full": -0.11165770541022783,
+      "leave_block_n": 5,
+      "leave_block_negative": 5,
+      "leave_block_range": [
+        -0.15351562734232824,
+        -0.08643922132426231
+      ]
+    },
+    "candidate_auto__autofertility/m3/autofertility/FD": {
+      "units": 70,
+      "blocks": 8,
+      "full": -0.035563550841846515,
+      "leave_block_n": 7,
+      "leave_block_negative": 7,
+      "leave_block_range": [
+        -0.04030005190285867,
+        -0.015208587255141657
+      ]
+    },
+    "candidate_auto__autofertility/m3/autofertility/terrain": {
+      "units": 70,
+      "blocks": 8,
+      "full": -0.04031400298816069,
+      "leave_block_n": 5,
+      "leave_block_negative": 5,
+      "leave_block_range": [
+        -0.03443430184134417,
+        -0.02066985589854299
+      ]
+    },
+    "candidate_auto__combined_bag_cross/m2/candidate_auto/FD": {
+      "units": 101,
+      "blocks": 9,
+      "full": -0.06937196920666662,
+      "leave_block_n": 8,
+      "leave_block_negative": 8,
+      "leave_block_range": [
+        -0.08505215512140357,
+        -0.016207453173941032
+      ]
+    },
+    "candidate_auto__combined_bag_cross/m2/candidate_auto/terrain": {
+      "units": 101,
+      "blocks": 9,
+      "full": -0.056884392654527396,
+      "leave_block_n": 8,
+      "leave_block_negative": 8,
+      "leave_block_range": [
+        -0.06852776324771014,
+        -0.05000312744889974
+      ]
+    },
+    "candidate_auto__combined_bag_cross/m2/combined_bag_cross/FD": {
+      "units": 101,
+      "blocks": 9,
+      "full": -0.07390532421217685,
+      "leave_block_n": 8,
+      "leave_block_negative": 8,
+      "leave_block_range": [
+        -0.09830133295664037,
+        -0.02490871214200673
+      ]
+    },
+    "candidate_auto__combined_bag_cross/m2/combined_bag_cross/terrain": {
+      "units": 101,
+      "blocks": 9,
+      "full": -0.06283168016695997,
+      "leave_block_n": 8,
+      "leave_block_negative": 8,
+      "leave_block_range": [
+        -0.09466425000331435,
+        -0.05508588438285949
+      ]
+    },
+    "candidate_auto__combined_bag_cross/m3/candidate_auto/FD": {
+      "units": 70,
+      "blocks": 8,
+      "full": -0.042334386563350715,
+      "leave_block_n": 7,
+      "leave_block_negative": 7,
+      "leave_block_range": [
+        -0.05257466087699725,
+        -0.019822949516247017
+      ]
+    },
+    "candidate_auto__combined_bag_cross/m3/candidate_auto/terrain": {
+      "units": 70,
+      "blocks": 8,
+      "full": -0.048041487507312124,
+      "leave_block_n": 5,
+      "leave_block_negative": 5,
+      "leave_block_range": [
+        -0.04761653817582912,
+        -0.031771047649825856
+      ]
+    },
+    "candidate_auto__combined_bag_cross/m3/combined_bag_cross/FD": {
+      "units": 70,
+      "blocks": 8,
+      "full": -0.046668648233941734,
+      "leave_block_n": 7,
+      "leave_block_negative": 7,
+      "leave_block_range": [
+        -0.05474244591867153,
+        -0.0193384253844204
+      ]
+    },
+    "candidate_auto__combined_bag_cross/m3/combined_bag_cross/terrain": {
+      "units": 70,
+      "blocks": 8,
+      "full": -0.04443369105927421,
+      "leave_block_n": 5,
+      "leave_block_negative": 5,
+      "leave_block_range": [
+        -0.04679268425158321,
+        -0.03757775614982592
+      ]
+    }
+  },
+  "experiment": {
+    "rows": 110,
+    "species": 100,
+    "sources": {
+      "10.1007/s00606-010-0332-z_Table1": 17,
+      "10.1016/j.scienta.2017.04.027_Table1": 6,
+      "10.1093/aobpla/plab038_Table4": 4,
+      "10.1111/1365-2745.12457_Table3": 26,
+      "10.1111/plb.13049_Table2": 44,
+      "10.1111/plb.70311_Table1": 5
+    },
+    "overlap_old": 18,
+    "new_to_old": 82,
+    "expanded_species": 558,
+    "ratio": "bagged autonomous output / manual-outcross output, bounded 0\u20131. Mixed fruit/seed endpoints retained source-specifically; assays projected to native roster, not necessarily local or outcross efficacy. Old value retained on overlap; no Pohnpei naturalized/invasive taxa or known agamospermy example."
+  },
+  "github_replay_fits": 143,
+  "full_fitted": 2247
+}

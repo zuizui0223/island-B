@@ -1,0 +1,26 @@
+{
+  "razanajatovo2016": {
+    "files": [
+      {
+        "name": "article.xml",
+        "bytes": 142196,
+        "sha256": "c5c860a7ee4c8595efb26a5647676f2e45dbd0d000fcf8a7d21d12fb53da2293"
+      }
+    ],
+    "error": "Response ended prematurely"
+  },
+  "galapagos2012": {
+    "files": [],
+    "error": "500 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3489146/fullTextXML"
+  },
+  "razanajatovo2018": {
+    "files": [
+      {
+        "name": "metadata.json",
+        "bytes": 6232,
+        "sha256": "ef9623c9c7f7997ad5e55cc1d297b18f5aae79c666f8c2abbe04620f49b97e2e"
+      }
+    ],
+    "error": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.89pd54f/download"
+  }
+}

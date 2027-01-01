@@ -1,0 +1,14 @@
+{
+  "pmc": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/5095580/bin/ncomms13313-s2.xlsx",
+    "error": "not workbook: text/html; charset=utf-8, 1816 bytes"
+  },
+  "nature": {
+    "url": "https://static-content.springer-cdn.net/esm/art%3A10.1038%2Fncomms13313/MediaObjects/41467_2016_BFncomms13313_MOESM2_ESM.xlsx",
+    "error": "HTTPSConnectionPool(host='static-content.springer-cdn.net', port=443): Max retries exceeded with url: /esm/art%3A10.1038%2Fncomms13313/MediaObjects/41467_2016_BFncomms13313_MOESM2_ESM.xlsx (Caused by "
+  },
+  "nature_legacy": {
+    "url": "https://www.nature.com/articles/ncomms13313/extref/ncomms13313-s2.xlsx",
+    "error": "not workbook: text/html; charset=utf-8, 456244 bytes"
+  }
+}
