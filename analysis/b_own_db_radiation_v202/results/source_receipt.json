@@ -1,0 +1,61 @@
+{
+  "base_edges": 20342,
+  "base_islands": 125,
+  "raw_rows": 2745,
+  "raw_counts": 5703,
+  "island_point_matches": {
+    "A_Chichijima": true,
+    "B_Hahajima": true,
+    "C_Anijima": false,
+    "D_Ototojima": true
+  },
+  "taxonomic_guild_conflict_rows": 0,
+  "positive_rows": 2720,
+  "positive_counts": 5703,
+  "named_plant_visitor_rows": 2313,
+  "native_edges": 25,
+  "native_plants": 10,
+  "native_islands": 1,
+  "novel_edges": 11,
+  "new_islands": 125,
+  "primary_edges": 20353,
+  "classifiable_novel_edges": 11,
+  "island_public_counts": {
+    "A_Chichijima": {
+      "named_plant_visitor_pairs": 75,
+      "raw_visits": 2024,
+      "raw_plants": 30,
+      "raw_partners": 38
+    },
+    "B_Hahajima": {
+      "named_plant_visitor_pairs": 83,
+      "raw_visits": 1235,
+      "raw_plants": 31,
+      "raw_partners": 66
+    },
+    "C_Anijima": {
+      "named_plant_visitor_pairs": 88,
+      "raw_visits": 1302,
+      "raw_plants": 16,
+      "raw_partners": 53
+    },
+    "D_Ototojima": {
+      "named_plant_visitor_pairs": 72,
+      "raw_visits": 1142,
+      "raw_plants": 13,
+      "raw_partners": 47
+    }
+  },
+  "hawaii_2019": {
+    "raw_rows": 4499,
+    "positive_focal_probe_rows": 1735,
+    "positive_named_classified_rows": 660,
+    "named_classified_pairs": 26,
+    "native_pairs": 11,
+    "native_plants": 4,
+    "new_pairs": 11,
+    "guild_conflict_rows": 0,
+    "positive_named_classified_probes": 4944
+  },
+  "ogasawara_novel_edges": 0
+}

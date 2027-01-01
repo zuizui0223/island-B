@@ -1,0 +1,45 @@
+{
+  "cases": {
+    "Calanthe_hattorii": {
+      "native_range": [
+        "Chichijima",
+        "Anijima"
+      ],
+      "observed_islands": [
+        "C_Anijima"
+      ],
+      "visits_by_group": {
+        "Formicidae": 16
+      },
+      "source_partner_labels": [
+        "Campanotus_ogasawarensis",
+        "Technomyrmex_brunneus"
+      ]
+    },
+    "Calanthe_hoshii": {
+      "native_range": [
+        "Hahajima"
+      ],
+      "observed_islands": [
+        "B_Hahajima"
+      ],
+      "visits_by_group": {
+        "Diptera": 5,
+        "Formicidae": 25
+      },
+      "source_partner_labels": [
+        "Aedes_sp1",
+        "Campanotus_ogasawarensis",
+        "Cardiocondyla_obscurior",
+        "Dolichopodidae_sp1",
+        "Muscidae_sp3",
+        "Nylanderia_amia"
+      ]
+    }
+  },
+  "shared_raw_visitor_labels": [
+    "Campanotus_ogasawarensis"
+  ],
+  "source": "10.5281/zenodo.19221853; Japanese Ministry of Environment species accounts (native ranges)",
+  "status": "disjoint native ranges, not two single-island endemics; source-local observations only, not pollination efficacy"
+}

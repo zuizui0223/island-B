@@ -1,0 +1,148 @@
+{
+  "hawaii_2019": {
+    "doi": "10.5061/dryad.tm575v4",
+    "title": "Data from: Non-native insects dominate daytime pollination in a high-elevation Hawaiian dryland ecosystem",
+    "files": [
+      {
+        "name": "Pollination visitation obs for dryad.xlsx",
+        "bytes": 579979,
+        "sha256": "2b0ff40226b2a6d511a111ead8a00660532de3d799aed217e4dc30f00c2b3c27"
+      },
+      {
+        "name": "README_for_Pollination visitation obs for dryad.docx",
+        "bytes": 59196,
+        "sha256": "8a664206390b498618adc23d460d81d77022e70550c5c74e66bf87eeafe9b6cd"
+      }
+    ]
+  },
+  "network_resilience": {
+    "doi": "10.5061/dryad.mm5pv44",
+    "title": "Data from: Implications of non-native species for mutualistic network resistance and resilience",
+    "files": [
+      {
+        "name": "DRYAD networks novel mutualisms.xlsx",
+        "bytes": 3350177,
+        "sha256": "c94693c87f172973c9ac212b9a7041a276f59734f6d3df80c534d301317cf029"
+      }
+    ]
+  },
+  "balearic_2026": {
+    "doi": "10.5281/zenodo.24088611",
+    "title": "Code and database for \"Habitat loss and reproductive success of a Mediterranean annual herb: from pollination to seedling recruitment\"",
+    "files": [
+      {
+        "name": "Centaurium_Nat_fitness.R",
+        "bytes": 31922,
+        "sha256": "2579a88305ddcee802c8058f0982fa61110f22102e1b2e5de13331235e29a91f"
+      },
+      {
+        "name": "Data_Centaurium.xlsx",
+        "bytes": 1100035,
+        "sha256": "f59e268114fd03c7b9ac6d6c6302302b36c9c0c4cbbd70e2879c2f3148a6dc9a"
+      },
+      {
+        "name": "Centaurium_Nat_Biometrics.R",
+        "bytes": 11849,
+        "sha256": "9edd414c27466a063a7d923773ea6475563132f6040f9478c7a1dbe2337569d7"
+      },
+      {
+        "name": "Centaurium_Germ_InSitu.R",
+        "bytes": 18312,
+        "sha256": "60cce5c0ad69b0ec90f7b206a31e39083e18d7650ca93779f04b78536e9772fd"
+      },
+      {
+        "name": "Centaurium_Continuos_Landscape.R",
+        "bytes": 28325,
+        "sha256": "2bb335a30b9263fc24e15347c5465fdc0ae1670efea3cae556735523f1371150"
+      },
+      {
+        "name": "Centaurium_polis_RDA.R",
+        "bytes": 9052,
+        "sha256": "938adf5988a9e79553c889125862ad39ad20a7e3c68d7a02143f07638f26096d"
+      },
+      {
+        "name": "Centaurium_Coflowering.R",
+        "bytes": 12169,
+        "sha256": "b55ea35331bd0136b3f72a2b4361bdfdc9b208f6b8cfa1d40089db97cbe6b68e"
+      },
+      {
+        "name": "Centaurium_Germ_InVitro.R",
+        "bytes": 2816,
+        "sha256": "669b56599595b40b17c59003c460cd6ec99f2c5872ce5167fc6e28bc185075d2"
+      },
+      {
+        "name": "Centaurium_pollinators.R",
+        "bytes": 7323,
+        "sha256": "8acfd6322ab58fcf4109ba8e28e352b0135dd1882aa30afd68bcc19082487e9b"
+      },
+      {
+        "name": "README_data.txt",
+        "bytes": 16048,
+        "sha256": "717c55c4b61738188c0395c21f2153cf1ebfd5a551b9bb6fdbd3e73aa9050e0e"
+      },
+      {
+        "name": "Centaurium_Treat_fitness.R",
+        "bytes": 17586,
+        "sha256": "4291b7a12bd818ba6ec08324f6dd1e13e652e2a0fe222b974a9a5f79208f843f"
+      },
+      {
+        "name": "README_scripts.txt",
+        "bytes": 3942,
+        "sha256": "d9efefad680eb96de534c1ae479f158f8f07264290df1fa22343ac8376a3e520"
+      }
+    ]
+  },
+  "ogasawara_2024": {
+    "url": "https://tokyo-metro-u.repo.nii.ac.jp/record/2000627/files/20002-047-003.pdf",
+    "files": [
+      {
+        "name": "article.pdf",
+        "bytes": 3932824,
+        "sha256": "d8d208077f688e4324c2e63bf83c14a94335645b395e56cb68a625743eb0a752"
+      }
+    ]
+  },
+  "ogasawara": {
+    "doi": "10.5281/zenodo.19221853",
+    "title": "Dataset on island pollinator networks, a study on co-invasions",
+    "files": [
+      {
+        "name": "Data_Quitianetal2026_B.xlsx",
+        "bytes": 129502,
+        "sha256": "4e0c4a293e2a522e67bc1f87f567249d45b42000b78eaef9d355e8658b1987a6"
+      }
+    ]
+  },
+  "cariveau": {
+    "doi": "10.1371/journal.pone.0151482.s003",
+    "files": [
+      {
+        "name": "source.xlsx",
+        "bytes": 25682,
+        "sha256": "ca24345d29e7a903aab31d2c2fdc6978ce01dca56c72e08036b5248422ed913e"
+      }
+    ]
+  },
+  "melin": {
+    "doi": "10.1371/journal.pone.0217839.s005",
+    "files": [
+      {
+        "name": "source.xlsx",
+        "bytes": 11121,
+        "sha256": "62343453ce0b1359f8b830e348d82269bb663dae1081a827a9801489d330485f"
+      }
+    ]
+  },
+  "aride": {
+    "files": [],
+    "error": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.44j0zpcww/download"
+  },
+  "san_clemente": {
+    "files": [],
+    "error": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.k3j9kd5pf/download"
+  },
+  "china": {
+    "files": [],
+    "error": "401 Client Error: Unauthorized for url: https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.t76hdr8bj/download"
+  }
+}

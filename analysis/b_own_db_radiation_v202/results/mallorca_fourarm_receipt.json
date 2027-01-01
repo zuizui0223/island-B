@@ -1,0 +1,44 @@
+{
+  "species": "Centaurium bianoris",
+  "range": "Mallorca, Eivissa and N Algeria, not single-island endemic",
+  "valid_fruitset_rows": 1838,
+  "valid_treatment_counts": {
+    "Control": 1408,
+    "Pollen": 152,
+    "Tul": 143,
+    "Muselina": 135
+  },
+  "matched_fourarm_patches": 107,
+  "site_years": 12,
+  "sites": 6,
+  "site_year_equal_means": {
+    "Control": 0.917168314280373,
+    "Pollen": 0.9937289562289563,
+    "Tul": 0.8137535612535612,
+    "Muselina": 0.8493803418803418,
+    "auto_diff": -0.0677879724000311,
+    "exclusion_diff": -0.10341475302681173,
+    "supplement_diff": 0.07656064194858325
+  },
+  "site_cluster_bootstrap_site_equal_CI": {
+    "auto_diff": [
+      -0.11782861734252587,
+      -0.016726645988444585
+    ],
+    "exclusion_diff": [
+      -0.1471700249376994,
+      -0.06503915886100022
+    ],
+    "supplement_diff": [
+      0.04552940454111717,
+      0.12041074385408577
+    ]
+  },
+  "autonomous_relative_to_open": 0.9260899320827292,
+  "exclusion_relative_to_open": 0.8872456108473907,
+  "visitor_rows": 434,
+  "positive_visitor_rows": 145,
+  "named_visitor_species": 0,
+  "visitor_source_labels": 18,
+  "not_macro_panel": true
+}

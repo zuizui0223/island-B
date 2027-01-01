@@ -1,0 +1,48 @@
+{
+  "ogasawara": {
+    "doi": "10.5281/zenodo.19221853",
+    "title": "Dataset on island pollinator networks, a study on co-invasions",
+    "files": [
+      {
+        "name": "Data_Quitianetal2026_B.xlsx",
+        "bytes": 129502,
+        "sha256": "4e0c4a293e2a522e67bc1f87f567249d45b42000b78eaef9d355e8658b1987a6"
+      }
+    ]
+  },
+  "cariveau": {
+    "doi": "10.1371/journal.pone.0151482.s003",
+    "files": [
+      {
+        "name": "source.xlsx",
+        "bytes": 25682,
+        "sha256": "ca24345d29e7a903aab31d2c2fdc6978ce01dca56c72e08036b5248422ed913e"
+      }
+    ]
+  },
+  "melin": {
+    "doi": "10.1371/journal.pone.0217839.s005",
+    "files": [
+      {
+        "name": "source.xlsx",
+        "bytes": 11121,
+        "sha256": "62343453ce0b1359f8b830e348d82269bb663dae1081a827a9801489d330485f"
+      }
+    ]
+  },
+  "aride": {
+    "doi": "10.5061/dryad.44j0zpcww",
+    "files": [],
+    "status": "no public download link"
+  },
+  "san_clemente": {
+    "doi": "10.5061/dryad.k3j9kd5pf",
+    "files": [],
+    "status": "no public download link"
+  },
+  "china": {
+    "doi": "10.5061/dryad.t76hdr8bj",
+    "files": [],
+    "status": "no public download link"
+  }
+}
