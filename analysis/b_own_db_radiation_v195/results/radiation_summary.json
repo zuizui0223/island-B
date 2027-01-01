@@ -1,0 +1,158 @@
+{
+  "published": {
+    "rows": 234,
+    "radiations": 34,
+    "islands": 36,
+    "archipelagos": 4
+  },
+  "count_valid": {
+    "rows": 234,
+    "radiations": 34,
+    "islands": 36,
+    "archipelagos": 4
+  },
+  "geography": {
+    "source_named_islands": 36,
+    "matched": 30
+  },
+  "validated_join": {
+    "rows": 225,
+    "radiations": 34,
+    "islands": 30,
+    "archipelagos": 4
+  },
+  "native_overlap": {
+    "rows": 199,
+    "radiations": 33,
+    "islands": 21,
+    "archipelagos": 4
+  },
+  "direct_at_least_one": {
+    "rows": 30,
+    "radiations": 12,
+    "islands": 11,
+    "archipelagos": 3
+  },
+  "direct_at_least_two": {
+    "rows": 13,
+    "radiations": 7,
+    "islands": 6,
+    "archipelagos": 2
+  },
+  "direct_at_least_three": {
+    "rows": 6,
+    "radiations": 6,
+    "islands": 2,
+    "archipelagos": 2
+  },
+  "pool_ge_8": {
+    "rows": 98,
+    "radiations": 33,
+    "islands": 10,
+    "archipelagos": 3
+  },
+  "by_archipelago": {
+    "Canary_Islands": {
+      "joined": {
+        "rows": 75,
+        "radiations": 11,
+        "islands": 7,
+        "archipelagos": 1
+      },
+      "native": {
+        "rows": 71,
+        "radiations": 11,
+        "islands": 7,
+        "archipelagos": 1
+      },
+      "profiles2": {
+        "rows": 11,
+        "radiations": 6,
+        "islands": 4,
+        "archipelagos": 1
+      }
+    },
+    "Fiji": {
+      "joined": {
+        "rows": 7,
+        "radiations": 1,
+        "islands": 7,
+        "archipelagos": 1
+      },
+      "native": {
+        "rows": 1,
+        "radiations": 1,
+        "islands": 1,
+        "archipelagos": 1
+      },
+      "profiles2": {
+        "rows": 0,
+        "radiations": 0,
+        "islands": 0,
+        "archipelagos": 0
+      }
+    },
+    "Gal\u00e1pagos": {
+      "joined": {
+        "rows": 9,
+        "radiations": 1,
+        "islands": 9,
+        "archipelagos": 1
+      },
+      "native": {
+        "rows": 6,
+        "radiations": 1,
+        "islands": 6,
+        "archipelagos": 1
+      },
+      "profiles2": {
+        "rows": 2,
+        "radiations": 1,
+        "islands": 2,
+        "archipelagos": 1
+      }
+    },
+    "Hawaii": {
+      "joined": {
+        "rows": 134,
+        "radiations": 21,
+        "islands": 7,
+        "archipelagos": 1
+      },
+      "native": {
+        "rows": 121,
+        "radiations": 20,
+        "islands": 7,
+        "archipelagos": 1
+      },
+      "profiles2": {
+        "rows": 0,
+        "radiations": 0,
+        "islands": 0,
+        "archipelagos": 0
+      }
+    }
+  },
+  "paired_descriptive": [
+    {
+      "min_profiles": 2,
+      "rows": 13,
+      "radiations": 7,
+      "islands": 6,
+      "archipelagos": 2,
+      "rho_SpIsland": -0.004190205694983273,
+      "rho_SIE": -0.1332431079773289,
+      "rho_hellinger": -0.6302743551120135
+    },
+    {
+      "min_profiles": 3,
+      "rows": 6,
+      "radiations": 6,
+      "islands": 2,
+      "archipelagos": 2,
+      "rho_SpIsland": 0.3380617018914066,
+      "rho_SIE": 0.42874646285627205,
+      "rho_hellinger": -0.6761234037828132
+    }
+  ]
+}
