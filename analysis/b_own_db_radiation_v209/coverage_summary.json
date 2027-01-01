@@ -1,0 +1,169 @@
+{
+  "distinct": {
+    "Aleutian Islands": {
+      "climate_pairs": 3,
+      "context_pairs": 0,
+      "both_profiles": 0,
+      "one_profile_missing": 0,
+      "two_profiles_missing": 0,
+      "one_missing_context_any": 0,
+      "no_context": 3
+    },
+    "Azores": {
+      "climate_pairs": 1814,
+      "context_pairs": 729,
+      "both_profiles": 1,
+      "one_profile_missing": 13,
+      "two_profiles_missing": 715,
+      "one_missing_context_any": 22,
+      "no_context": 1085
+    },
+    "California Channel Islands": {
+      "climate_pairs": 246,
+      "context_pairs": 0,
+      "both_profiles": 0,
+      "one_profile_missing": 0,
+      "two_profiles_missing": 0,
+      "one_missing_context_any": 2,
+      "no_context": 246
+    },
+    "Canary Islands": {
+      "climate_pairs": 2621,
+      "context_pairs": 2621,
+      "both_profiles": 60,
+      "one_profile_missing": 455,
+      "two_profiles_missing": 2106,
+      "one_missing_context_any": 455,
+      "no_context": 0
+    },
+    "Gal\u00e1pagos Islands": {
+      "climate_pairs": 10,
+      "context_pairs": 7,
+      "both_profiles": 0,
+      "one_profile_missing": 0,
+      "two_profiles_missing": 7,
+      "one_missing_context_any": 1,
+      "no_context": 3
+    },
+    "Greater Antilles": {
+      "climate_pairs": 4,
+      "context_pairs": 0,
+      "both_profiles": 0,
+      "one_profile_missing": 0,
+      "two_profiles_missing": 0,
+      "one_missing_context_any": 0,
+      "no_context": 4
+    },
+    "Hawaiian Islands": {
+      "climate_pairs": 96,
+      "context_pairs": 6,
+      "both_profiles": 0,
+      "one_profile_missing": 0,
+      "two_profiles_missing": 6,
+      "one_missing_context_any": 0,
+      "no_context": 90
+    },
+    "Izu Archipelago": {
+      "climate_pairs": 1,
+      "context_pairs": 0,
+      "both_profiles": 0,
+      "one_profile_missing": 0,
+      "two_profiles_missing": 0,
+      "one_missing_context_any": 0,
+      "no_context": 1
+    },
+    "Kuril'skiye": {
+      "climate_pairs": 3,
+      "context_pairs": 0,
+      "both_profiles": 0,
+      "one_profile_missing": 0,
+      "two_profiles_missing": 0,
+      "one_missing_context_any": 0,
+      "no_context": 3
+    },
+    "Lesser Antilles": {
+      "climate_pairs": 2833,
+      "context_pairs": 165,
+      "both_profiles": 3,
+      "one_profile_missing": 16,
+      "two_profiles_missing": 146,
+      "one_missing_context_any": 168,
+      "no_context": 2668
+    },
+    "Madeira Archipelago": {
+      "climate_pairs": 157,
+      "context_pairs": 0,
+      "both_profiles": 0,
+      "one_profile_missing": 0,
+      "two_profiles_missing": 0,
+      "one_missing_context_any": 6,
+      "no_context": 157
+    },
+    "Mariana Islands": {
+      "climate_pairs": 4,
+      "context_pairs": 0,
+      "both_profiles": 0,
+      "one_profile_missing": 0,
+      "two_profiles_missing": 0,
+      "one_missing_context_any": 0,
+      "no_context": 4
+    },
+    "Mascarene Islands": {
+      "climate_pairs": 32,
+      "context_pairs": 0,
+      "both_profiles": 0,
+      "one_profile_missing": 0,
+      "two_profiles_missing": 0,
+      "one_missing_context_any": 3,
+      "no_context": 32
+    }
+  },
+  "strict": {
+    "California Channel Islands": {
+      "climate_pairs": 2,
+      "context_pairs": 0,
+      "both_profiles": 0,
+      "one_profile_missing": 0,
+      "two_profiles_missing": 0,
+      "one_missing_context_any": 0,
+      "no_context": 2
+    },
+    "Canary Islands": {
+      "climate_pairs": 597,
+      "context_pairs": 597,
+      "both_profiles": 12,
+      "one_profile_missing": 103,
+      "two_profiles_missing": 482,
+      "one_missing_context_any": 103,
+      "no_context": 0
+    },
+    "Hawaiian Islands": {
+      "climate_pairs": 45,
+      "context_pairs": 1,
+      "both_profiles": 0,
+      "one_profile_missing": 0,
+      "two_profiles_missing": 1,
+      "one_missing_context_any": 0,
+      "no_context": 44
+    },
+    "Mascarene Islands": {
+      "climate_pairs": 5,
+      "context_pairs": 0,
+      "both_profiles": 0,
+      "one_profile_missing": 0,
+      "two_profiles_missing": 0,
+      "one_missing_context_any": 3,
+      "no_context": 5
+    }
+  },
+  "target_summary": {
+    "distinct": {
+      "unique_species_island_targets": 189,
+      "max_pairs_unlocked_by_one_profile": 10
+    },
+    "strict": {
+      "unique_species_island_targets": 54,
+      "max_pairs_unlocked_by_one_profile": 6
+    }
+  }
+}
