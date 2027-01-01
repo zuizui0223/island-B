@@ -1,0 +1,150 @@
+{
+  "hawkmoths_S2": {
+    "doi": "10.6084/m9.figshare.31343848.v1",
+    "title": "Table S2 from The evolution of proboscis length and feeding behavior in hawkmoths (Lepidoptera: Sphingidae)",
+    "files": [
+      {
+        "name": "rsos251697_si_002.xlsx",
+        "error": "'downloadUrl'"
+      }
+    ]
+  },
+  "hawkmoths_S3": {
+    "doi": "10.6084/m9.figshare.31343857.v1",
+    "title": "Table S3 from The evolution of proboscis length and feeding behavior in hawkmoths (Lepidoptera: Sphingidae)",
+    "files": [
+      {
+        "name": "rsos251697_si_003.xlsx",
+        "error": "'downloadUrl'"
+      }
+    ]
+  },
+  "moths": {
+    "doi": "10.5061/dryad.gxd2547xh",
+    "files": [],
+    "status": "no unique exact open mirror"
+  },
+  "brood_pollination": {
+    "doi": "10.5061/dryad.1224pr2",
+    "title": "Data from: Does biological intimacy shape ecological network structure? A test using a brood pollination mutualism on continental and oceanic islands",
+    "files": [
+      {
+        "name": "Hembry_et_al_Iriomote_quantitative.xlsx",
+        "bytes": 9377,
+        "sha256": "cc7ae9726ebdef494ebc712db73e9b22870a28c84a1dc89b5ff403dced339475"
+      },
+      {
+        "name": "SocietyIslandsEpicephala_sequencedata.txt",
+        "bytes": 171693,
+        "sha256": "8e389afe0ddd2baa45d5db0695726c6236d64a287359a9c5628724b1cd32bde6"
+      },
+      {
+        "name": "Hembry_networks_metadata.docx",
+        "bytes": 161501,
+        "sha256": "39f7bd3226d456d3209279cf0f58fcae3e6748b09087693d0a464a7e23bc83da"
+      },
+      {
+        "name": "Hembry_et_al_Amami_quantitative.xlsx",
+        "bytes": 9392,
+        "sha256": "34d616ad2e931df8d2debd7d33f6a19c4b2529081e201e5566bca2ad649622e4"
+      },
+      {
+        "name": "Hembry_et_al_Tahiti_quantitative.xlsx",
+        "bytes": 9370,
+        "sha256": "38f964e3447bc38686b9ed4ddd4123f89279c47417f4484a703af05c2c66a809"
+      },
+      {
+        "name": "Hembry_et_al_specimen_locality_data.docx",
+        "bytes": 27413,
+        "sha256": "203be47c6b9b05abac10d1a7c45df1ee30ea576dd4df4fae1e75d049bfdfcf03"
+      },
+      {
+        "name": "Hembry_et_al_Epicephala_tree.txt.con",
+        "bytes": 5347,
+        "sha256": "b6041521ac19d269057414f6c1f43143278809da3c56327d4913accb3bfd857d"
+      },
+      {
+        "name": "Hembry_et_al_Okinawa_quantitative.xlsx",
+        "bytes": 9394,
+        "sha256": "feae4e47bd7f1e6c0e61e482b02b84ddc96704f131e410871eeafeba75ca418a"
+      },
+      {
+        "name": "Hembry_et_al_Moorea_quantitative.xlsx",
+        "bytes": 9405,
+        "sha256": "9eed8dafaf278eb1e1481a7fa55fbfcdeb4e12467bdaaecc56ad4e66ce29ab4b"
+      },
+      {
+        "name": "Hembry_et_al_Huahine_quantitative.xlsx",
+        "bytes": 9339,
+        "sha256": "a907c03156dd8c4f4cae67376d60724cdac9717526b8e3888a08dc55c961fb6a"
+      },
+      {
+        "name": "Hembry_et_al_Ishigaki_quantitative.xlsx",
+        "bytes": 9380,
+        "sha256": "8f52085a197ef610e525a2b02b868009ab0332b599cb56821b25818068c75011"
+      }
+    ]
+  },
+  "china_islands": {
+    "doi": "10.5061/dryad.t76hdr8bj",
+    "files": [],
+    "status": "no unique exact open mirror"
+  },
+  "san_clemente": {
+    "doi": "10.5061/dryad.k3j9kd5pf",
+    "files": [],
+    "status": "no unique exact open mirror"
+  },
+  "tropical_island": {
+    "doi": "10.5061/dryad.44j0zpcww",
+    "files": [],
+    "status": "no unique exact open mirror"
+  },
+  "bee_flies": {
+    "doi": "10.5061/dryad.qbzkh18sq",
+    "files": [],
+    "status": "no unique exact open mirror"
+  },
+  "new_eu_traits": {
+    "doi": "10.5281/zenodo.18032357",
+    "title": "Dataset for EuPollTrait - Trait Data for 3,000 European Wild Bee and Hoverfly Species",
+    "files": [
+      {
+        "name": "pollinator_traits_bees_hoverflies_repository.zip",
+        "bytes": 3863918,
+        "sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782"
+      }
+    ]
+  },
+  "zurich": {
+    "title": "Comprehensive dataset of pollinator diversity and visitation rates with individual-based traits and pollination success across four urban garden plant species",
+    "files": [
+      {
+        "name": "RejiChacko_etal_2025_EnviDat.zip",
+        "bytes": 4995435,
+        "sha256": "b1ea0dc54d0c6e33bfacb44d7285377ec3e113807cc945fc2dfbfcc3e534bcc9"
+      }
+    ]
+  },
+  "nz_museum": {
+    "doi": "10.5281/zenodo.11694302",
+    "title": "Canterbury Museum (CMNZ) collection insect specimen-plant flower interactions",
+    "files": [
+      {
+        "name": "README.md",
+        "bytes": 1024,
+        "sha256": "98582df2b437e7655011514c9b25d627dcc5942cb1aff0983b129476b87184a0"
+      },
+      {
+        "name": "CMNZ insect plant pollinator interaction_V6 (For summary stats).xlsx",
+        "bytes": 4640659,
+        "sha256": "69e76a1318b6390a0b0dd90e757f6694f83cf8a157129876749155c359fb27dc"
+      },
+      {
+        "name": "CMNZ_Insect_flower_interaction_dataset v0.2.tsv",
+        "bytes": 520304,
+        "sha256": "13c9f6563290d6ae290a8a60cecc63f422a3e5cc8e6c2f1446a7ca25f024b2bb"
+      }
+    ]
+  }
+}

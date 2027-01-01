@@ -1,0 +1,105 @@
+{
+  "base_primary": 19965,
+  "sources": {
+    "Galapagos2013": {
+      "native_edges": 325,
+      "novel_edges": 317,
+      "islands": 5,
+      "plants": 27,
+      "classified_edges": 309
+    },
+    "Flores2002": {
+      "native_edges": 6,
+      "novel_edges": 6,
+      "islands": 1,
+      "plants": 2,
+      "classified_edges": 6
+    },
+    "Hummingbird2021": {
+      "native_edges": 54,
+      "novel_edges": 54,
+      "islands": 6,
+      "plants": 34,
+      "classified_edges": 54
+    },
+    "Brood_named_sensitivity": {
+      "native_edges": 16,
+      "novel_edges": 16,
+      "islands": 4,
+      "plants": 5,
+      "classified_edges": 16
+    },
+    "NZMuseum_sensitivity": {
+      "native_edges": 0,
+      "novel_edges": 0,
+      "islands": 0,
+      "plants": 0,
+      "classified_edges": 0
+    },
+    "Terceira_sensitivity": {
+      "native_edges": 107,
+      "novel_edges": 105,
+      "islands": 1,
+      "plants": 11,
+      "classified_edges": 105
+    }
+  },
+  "galapagos_crosswalk": [
+    {
+      "network": 412,
+      "geoname_id": 3657927,
+      "plants": 18,
+      "animals": 60,
+      "source_links": 125,
+      "compiled_rows": 125,
+      "island_in_polygons": true
+    },
+    {
+      "network": 413,
+      "geoname_id": 3653096,
+      "plants": 21,
+      "animals": 76,
+      "source_links": 133,
+      "compiled_rows": 134,
+      "island_in_polygons": true
+    },
+    {
+      "network": 414,
+      "geoname_id": 3651510,
+      "plants": 24,
+      "animals": 69,
+      "source_links": 168,
+      "compiled_rows": 167,
+      "island_in_polygons": true
+    },
+    {
+      "network": 415,
+      "geoname_id": 3651445,
+      "plants": 23,
+      "animals": 76,
+      "source_links": 215,
+      "compiled_rows": 215,
+      "island_in_polygons": true
+    },
+    {
+      "network": 416,
+      "geoname_id": 3651946,
+      "plants": 21,
+      "animals": 93,
+      "source_links": 234,
+      "compiled_rows": 234,
+      "island_in_polygons": true
+    }
+  ],
+  "brood_raw": {
+    "islands": 7,
+    "positive_cells": 31,
+    "individuals": 155,
+    "owner_matched_cells": 26,
+    "owner_matched_plant_islands": 22,
+    "clade_only_cells": 15
+  },
+  "primary_edges": 20342,
+  "primary_islands": 125,
+  "all_edges": 20463
+}
