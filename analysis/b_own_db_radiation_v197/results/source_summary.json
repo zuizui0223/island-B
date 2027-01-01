@@ -1,0 +1,73 @@
+{
+  "autofertility": {
+    "records": 476,
+    "species": 476,
+    "zero": 169,
+    "one": 44,
+    "native_species": 285,
+    "native_islands": 337,
+    "native_incidences": 2405,
+    "context_islands": 211
+  },
+  "exclusion_open": {
+    "raw_records": 1528,
+    "qualified_native_records": 1437,
+    "species": 1101,
+    "studies": 589,
+    "source_dataset": {
+      "glopl": 692,
+      "konstanz": 549,
+      "stellenbosch": 196
+    },
+    "local": {
+      "valid_coordinates": 1437,
+      "island_positive_records": 196,
+      "native_exact_local_records": 95,
+      "native_exact_local_species": 69,
+      "native_exact_local_islands": 22,
+      "native_exact_local_species_islands": 70,
+      "islands_3species_2genera": 5
+    },
+    "species_overlap_supplement": 151,
+    "native_species": 268,
+    "native_islands": 310,
+    "native_incidences": 2159,
+    "context_islands": 202
+  },
+  "pollen_deficit": {
+    "raw_records": 2969,
+    "qualified_supplement_records": 1994,
+    "species": 658,
+    "studies": 459,
+    "site_nativeness": "not specified in GloPL; native island roster matched separately",
+    "local": {
+      "valid_coordinates": 1994,
+      "island_positive_records": 376,
+      "native_exact_local_records": 169,
+      "native_exact_local_species": 88,
+      "native_exact_local_islands": 12,
+      "native_exact_local_species_islands": 90,
+      "islands_3species_2genera": 7
+    },
+    "native_species": 296,
+    "native_islands": 342,
+    "native_incidences": 2967,
+    "context_islands": 229
+  },
+  "exclusion_common": {
+    "species": 151,
+    "source": "same species as deficit_common",
+    "native_species": 49,
+    "native_islands": 189,
+    "native_incidences": 562,
+    "context_islands": 80
+  },
+  "deficit_common": {
+    "species": 151,
+    "source": "same species as exclusion_common",
+    "native_species": 49,
+    "native_islands": 189,
+    "native_incidences": 562,
+    "context_islands": 80
+  }
+}

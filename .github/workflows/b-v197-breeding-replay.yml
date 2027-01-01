@@ -1,0 +1,31 @@
+name: B v197 reproductive assurance and geographic diversification
+on:
+  workflow_dispatch:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths:
+      - 'analysis/b_own_db_radiation_v197/verify.py'
+      - 'analysis/b_own_db_radiation_v197/public_source_verify.py'
+      - 'analysis/b_own_db_radiation_v197/results/**'
+      - '.github/workflows/b-v197-breeding-replay.yml'
+permissions:
+  contents: read
+jobs:
+  aggregate-replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy scipy
+      - run: python analysis/b_own_db_radiation_v197/verify.py
+  public-input-reproduction:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy pandas requests
+      - run: python analysis/b_own_db_radiation_v197/public_source_verify.py
