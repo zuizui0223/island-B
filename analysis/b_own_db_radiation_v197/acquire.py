@@ -13,7 +13,7 @@ def job(k):
   if k=='rodger':
    v=json.loads(get('https://api.figshare.com/v2/articles/14607882'));(d/'metadata.json').write_text(json.dumps(v,indent=2))
    for f in v['files']:
-    if f['size']<50_000_000:r['files'].append(save(d,f['name'],get(f['downloadUrl']),f.get('computed_md5')))
+    if f['size']<50_000_000:r['files'].append(save(d,f['name'],get(f.get('downloadUrl') or f['download_url']),f.get('computed_md5')))
   elif k=='glopl':
    # Author's own code repository (public) and version recorded from API.
    repo='idiv-biodiversity/pollen-limitation-data-descriptor';v=json.loads(get('https://api.github.com/repos/'+repo+'/commits/HEAD'));sha=v['sha'];r['commit']=sha
@@ -26,7 +26,7 @@ def job(k):
   else:
    v=json.loads(get('https://api.figshare.com/v2/articles/27123633'));(d/'metadata.json').write_text(json.dumps(v,indent=2))
    for f in v['files']:
-    if f['size']<40_000_000:r['files'].append(save(d,f['name'],get(f['downloadUrl']),f.get('computed_md5')))
+    if f['size']<40_000_000:r['files'].append(save(d,f['name'],get(f.get('downloadUrl') or f['download_url']),f.get('computed_md5')))
  except Exception as e:r['error']=str(e)[:250]
  print(k,[(f['name'],f['bytes']) for f in r['files']],r.get('error'),flush=True);return k,r
 with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:r=dict(ex.map(job,['rodger','glopl','threatened']))
