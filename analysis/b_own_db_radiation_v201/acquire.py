@@ -24,7 +24,7 @@ def figshare(d,id):
  v=get('https://api.figshare.com/v2/articles/'+str(id)).json();(d/'metadata.json').write_text(json.dumps(v,indent=2));a=[]
  for f in v['files']:
   if f['size']>50_000_000:continue
-  try:a.append(save(d,f['name'],get(f['downloadUrl']).content,f['size'],f.get('supplied_md5') or f.get('computed_md5')))
+  try:a.append(save(d,f['name'],get((f.get('download_url') or f['downloadUrl'])).content,f['size'],f.get('supplied_md5') or f.get('computed_md5')))
   except Exception as e:a.append(dict(name=f['name'],error=str(e)[:180]))
  return dict(doi=v.get('doi'),title=v.get('title'),files=a)
 def envidat(d,id):
