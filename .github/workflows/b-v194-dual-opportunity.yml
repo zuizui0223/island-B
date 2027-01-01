@@ -1,0 +1,35 @@
+name: B v194 dual biotic opportunity and independent sources
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths:
+      - 'analysis/b_own_db_radiation_v194/**'
+      - '.github/workflows/b-v194-dual-opportunity.yml'
+permissions:
+  contents: read
+jobs:
+  aggregate-replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy scipy
+      - run: python analysis/b_own_db_radiation_v194/verify.py
+  independent-source-acquisition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests openpyxl
+      - run: python analysis/b_own_db_radiation_v194/acquire.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b-v194-independent-sources
+          path: b_v194_public_sources/
+          retention-days: 14
