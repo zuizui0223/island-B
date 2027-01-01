@@ -31,7 +31,10 @@ def dryad(d,doi):
  if u.startswith('/'):u='https://datadryad.org'+u
  response=get(u);b=response.content
  return dict(doi=doi,files=[save(d,'source.zip',b)])
-S={'ogasawara':(zenodo,19221853),'cariveau':(plos,'10.1371/journal.pone.0151482.s003'),'melin':(plos,'10.1371/journal.pone.0217839.s005'),'aride':(dryad,'10.5061/dryad.44j0zpcww'),'san_clemente':(dryad,'10.5061/dryad.k3j9kd5pf'),'china':(dryad,'10.5061/dryad.t76hdr8bj')}
+def pdf(d,url):
+ b=get(url).content;assert b[:4]==b'%PDF'
+ return dict(url=url,files=[save(d,'article.pdf',b)])
+S={'hawaii_2019':(zenodo,4949246),'network_resilience':(zenodo,5008853),'balearic_2026':(zenodo,24088611),'ogasawara_2024':(pdf,'https://tokyo-metro-u.repo.nii.ac.jp/record/2000627/files/20002-047-003.pdf'),'ogasawara' :(zenodo,19221853),'cariveau':(plos,'10.1371/journal.pone.0151482.s003'),'melin':(plos,'10.1371/journal.pone.0217839.s005'),'aride':(dryad,'10.5061/dryad.44j0zpcww'),'san_clemente':(dryad,'10.5061/dryad.k3j9kd5pf'),'china':(dryad,'10.5061/dryad.t76hdr8bj')}
 def job(kv):
  k,(fn,x)=kv;d=P/k;d.mkdir(exist_ok=True)
  try:r=fn(d,x)
