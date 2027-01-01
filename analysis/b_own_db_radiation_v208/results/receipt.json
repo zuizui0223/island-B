@@ -1,0 +1,1730 @@
+{
+  "climate": {
+    "archive_receipt": {
+      "source_universe": 103,
+      "exact_archives": 103,
+      "verified_original_rows": 120388699,
+      "unique_GBIF_records": 43422124,
+      "unique_species_island_cells": 21716129
+    },
+    "centroids_500": 170170,
+    "centroids_1000": 203634,
+    "native_union": 41418,
+    "native_500": 37201,
+    "native_islands": 291
+  },
+  "source": {
+    "base_edges": 20353,
+    "base_islands": 125,
+    "sources": {
+      "Caribbean2015": {
+        "raw_named_rows": 34,
+        "native_edges": 30,
+        "novel_edges": 30,
+        "native_plants": 19,
+        "native_islands": 5,
+        "mode": "primary"
+      },
+      "Oahu2016": {
+        "raw_named_rows": 64,
+        "native_edges": 54,
+        "novel_edges": 4,
+        "native_plants": 13,
+        "native_islands": 1,
+        "mode": "primary"
+      },
+      "PortoSanto2018": {
+        "raw_named_rows": 12,
+        "native_edges": 8,
+        "novel_edges": 7,
+        "native_plants": 5,
+        "native_islands": 1,
+        "mode": "bee_only"
+      }
+    },
+    "primary_edges": 20387,
+    "primary_islands": 126,
+    "bee_only_edges": 7
+  },
+  "base_carrier": {
+    "pairs": 62379,
+    "units": 5739,
+    "island_pairs": 428,
+    "islands": 159,
+    "genera": 959,
+    "archipelagos": 33,
+    "strict": 21686,
+    "disjoint": 22907,
+    "mean_guild": 0.44449113221845116,
+    "mean_identity": 0.9463980771132053,
+    "mean_climate": 0.6015022417227734
+  },
+  "strict_carrier": {
+    "pairs": 21686,
+    "units": 882,
+    "island_pairs": 94,
+    "islands": 62,
+    "genera": 332,
+    "archipelagos": 15,
+    "strict": 21686,
+    "disjoint": 21686,
+    "mean_guild": 0.4198146851518513,
+    "mean_identity": 0.9847688089450799,
+    "mean_climate": 0.4826277805185871
+  },
+  "same_species_carrier": {
+    "pairs": 13584,
+    "units": 10607,
+    "island_pairs": 530,
+    "islands": 170,
+    "genera": 1597,
+    "archipelagos": 32,
+    "strict": 0,
+    "disjoint": 0,
+    "mean_guild": 0.4124489506985778,
+    "mean_identity": 0.8865493016715896,
+    "mean_climate": 0.44856598593405284
+  },
+  "key_support": {
+    "all/congeners/m2": {
+      "all": {
+        "pairs": 170,
+        "units": 82,
+        "island_pairs": 34,
+        "islands": 29,
+        "genera": 45,
+        "archipelagos": 9,
+        "strict": 13,
+        "disjoint": 29,
+        "mean_guild": 0.3303669458890616,
+        "mean_identity": 0.9309363392324221,
+        "mean_climate": 0.5359560642570649
+      },
+      "climate": {
+        "pairs": 148,
+        "units": 72,
+        "island_pairs": 31,
+        "islands": 26,
+        "genera": 38,
+        "archipelagos": 8,
+        "strict": 12,
+        "disjoint": 26,
+        "mean_guild": 0.3252423288436993,
+        "mean_identity": 0.9322668221499065,
+        "mean_climate": 0.5359560642570649
+      },
+      "both": {
+        "pairs": 148,
+        "units": 72,
+        "island_pairs": 31,
+        "islands": 26,
+        "genera": 38,
+        "archipelagos": 8,
+        "strict": 12,
+        "disjoint": 26,
+        "mean_guild": 0.3252423288436993,
+        "mean_identity": 0.9322668221499065,
+        "mean_climate": 0.5359560642570649
+      },
+      "both_color": {
+        "pairs": 38,
+        "units": 25,
+        "island_pairs": 10,
+        "islands": 13,
+        "genera": 22,
+        "archipelagos": 5,
+        "strict": 7,
+        "disjoint": 17,
+        "mean_guild": 0.3410961031077763,
+        "mean_identity": 0.9485704268533048,
+        "mean_climate": 0.7355146285740175
+      },
+      "both_symmetry": {
+        "pairs": 91,
+        "units": 48,
+        "island_pairs": 20,
+        "islands": 24,
+        "genera": 31,
+        "archipelagos": 8,
+        "strict": 8,
+        "disjoint": 16,
+        "mean_guild": 0.337689775478308,
+        "mean_identity": 0.9160811747103285,
+        "mean_climate": 0.6504809586457136
+      },
+      "both_form": {
+        "pairs": 28,
+        "units": 18,
+        "island_pairs": 9,
+        "islands": 12,
+        "genera": 11,
+        "archipelagos": 5,
+        "strict": 0,
+        "disjoint": 0,
+        "mean_guild": 0.3351061121098594,
+        "mean_identity": 0.8801589774665848,
+        "mean_climate": 0.25168467554053303
+      }
+    },
+    "oceanic/congeners/m2": {
+      "all": {
+        "pairs": 69,
+        "units": 33,
+        "island_pairs": 23,
+        "islands": 15,
+        "genera": 13,
+        "archipelagos": 4,
+        "strict": 13,
+        "disjoint": 23,
+        "mean_guild": 0.290666672348311,
+        "mean_identity": 0.9378918540486821,
+        "mean_climate": 0.37547436944566726
+      },
+      "climate": {
+        "pairs": 64,
+        "units": 29,
+        "island_pairs": 20,
+        "islands": 12,
+        "genera": 11,
+        "archipelagos": 3,
+        "strict": 12,
+        "disjoint": 21,
+        "mean_guild": 0.27468130865855833,
+        "mean_identity": 0.9349927801462354,
+        "mean_climate": 0.37547436944566714
+      },
+      "both": {
+        "pairs": 64,
+        "units": 29,
+        "island_pairs": 20,
+        "islands": 12,
+        "genera": 11,
+        "archipelagos": 3,
+        "strict": 12,
+        "disjoint": 21,
+        "mean_guild": 0.27468130865855833,
+        "mean_identity": 0.9349927801462354,
+        "mean_climate": 0.37547436944566714
+      },
+      "both_color": {
+        "pairs": 14,
+        "units": 9,
+        "island_pairs": 7,
+        "islands": 7,
+        "genera": 7,
+        "archipelagos": 2,
+        "strict": 7,
+        "disjoint": 13,
+        "mean_guild": 0.23838493264790414,
+        "mean_identity": 0.9391136830710675,
+        "mean_climate": 0.5393749921211565
+      },
+      "both_symmetry": {
+        "pairs": 33,
+        "units": 12,
+        "island_pairs": 10,
+        "islands": 10,
+        "genera": 7,
+        "archipelagos": 3,
+        "strict": 8,
+        "disjoint": 15,
+        "mean_guild": 0.29099967389879905,
+        "mean_identity": 0.9266828477380026,
+        "mean_climate": 0.49639893935343077
+      },
+      "both_form": {
+        "pairs": 2,
+        "units": 2,
+        "island_pairs": 2,
+        "islands": 4,
+        "genera": 2,
+        "archipelagos": 2,
+        "strict": 0,
+        "disjoint": 0,
+        "mean_guild": 0.3556624327025935,
+        "mean_identity": 1.0,
+        "mean_climate": 0.25424151232932396
+      }
+    },
+    "oceanic/strict/m1": {
+      "all": {
+        "pairs": 26,
+        "units": 10,
+        "island_pairs": 7,
+        "islands": 7,
+        "genera": 6,
+        "archipelagos": 2,
+        "strict": 26,
+        "disjoint": 26,
+        "mean_guild": 0.47925553465861326,
+        "mean_identity": 0.9753957682958985,
+        "mean_climate": 0.4241714667265852
+      },
+      "climate": {
+        "pairs": 24,
+        "units": 9,
+        "island_pairs": 6,
+        "islands": 5,
+        "genera": 5,
+        "archipelagos": 1,
+        "strict": 24,
+        "disjoint": 24,
+        "mean_guild": 0.435860162546831,
+        "mean_identity": 0.97334541565389,
+        "mean_climate": 0.42417146672658523
+      },
+      "both": {
+        "pairs": 24,
+        "units": 9,
+        "island_pairs": 6,
+        "islands": 5,
+        "genera": 5,
+        "archipelagos": 1,
+        "strict": 24,
+        "disjoint": 24,
+        "mean_guild": 0.435860162546831,
+        "mean_identity": 0.97334541565389,
+        "mean_climate": 0.42417146672658523
+      },
+      "both_color": {
+        "pairs": 14,
+        "units": 6,
+        "island_pairs": 5,
+        "islands": 5,
+        "genera": 4,
+        "archipelagos": 1,
+        "strict": 14,
+        "disjoint": 14,
+        "mean_guild": 0.37691211362642296,
+        "mean_identity": 0.9774975214549059,
+        "mean_climate": 0.5731469457209794
+      },
+      "both_symmetry": {
+        "pairs": 18,
+        "units": 7,
+        "island_pairs": 5,
+        "islands": 4,
+        "genera": 3,
+        "archipelagos": 1,
+        "strict": 18,
+        "disjoint": 18,
+        "mean_guild": 0.4415496036695805,
+        "mean_identity": 0.9845945083014048,
+        "mean_climate": 0.4706766181448935
+      },
+      "both_form": {
+        "pairs": 0,
+        "units": 0,
+        "island_pairs": 0,
+        "islands": 0,
+        "genera": 0,
+        "archipelagos": 0,
+        "strict": 0,
+        "disjoint": 0
+      }
+    },
+    "oceanic/strict/m2": {
+      "all": {
+        "pairs": 13,
+        "units": 7,
+        "island_pairs": 6,
+        "islands": 7,
+        "genera": 5,
+        "archipelagos": 2,
+        "strict": 13,
+        "disjoint": 13,
+        "mean_guild": 0.3843059851906578,
+        "mean_identity": 0.9507915365917968,
+        "mean_climate": 0.48790815724682607
+      },
+      "climate": {
+        "pairs": 12,
+        "units": 6,
+        "island_pairs": 5,
+        "islands": 5,
+        "genera": 4,
+        "archipelagos": 1,
+        "strict": 12,
+        "disjoint": 12,
+        "mean_guild": 0.33299815062321264,
+        "mean_identity": 0.9466908313077799,
+        "mean_climate": 0.48790815724682607
+      },
+      "both": {
+        "pairs": 12,
+        "units": 6,
+        "island_pairs": 5,
+        "islands": 5,
+        "genera": 4,
+        "archipelagos": 1,
+        "strict": 12,
+        "disjoint": 12,
+        "mean_guild": 0.33299815062321264,
+        "mean_identity": 0.9466908313077799,
+        "mean_climate": 0.48790815724682607
+      },
+      "both_color": {
+        "pairs": 7,
+        "units": 5,
+        "island_pairs": 4,
+        "islands": 4,
+        "genera": 3,
+        "archipelagos": 1,
+        "strict": 7,
+        "disjoint": 7,
+        "mean_guild": 0.2772599256365234,
+        "mean_identity": 0.9549950429098119,
+        "mean_climate": 0.6548085862829731
+      },
+      "both_symmetry": {
+        "pairs": 8,
+        "units": 4,
+        "island_pairs": 4,
+        "islands": 4,
+        "genera": 2,
+        "archipelagos": 1,
+        "strict": 8,
+        "disjoint": 8,
+        "mean_guild": 0.3843723102428991,
+        "mean_identity": 0.9653376436781609,
+        "mean_climate": 0.5877055965464464
+      },
+      "both_form": {
+        "pairs": 0,
+        "units": 0,
+        "island_pairs": 0,
+        "islands": 0,
+        "genera": 0,
+        "archipelagos": 0,
+        "strict": 0,
+        "disjoint": 0
+      }
+    },
+    "oceanic/congeners/m1": {
+      "all": {
+        "pairs": 156,
+        "units": 61,
+        "island_pairs": 31,
+        "islands": 19,
+        "genera": 25,
+        "archipelagos": 4,
+        "strict": 26,
+        "disjoint": 53,
+        "mean_guild": 0.4427911483722816,
+        "mean_identity": 0.9636724488551754,
+        "mean_climate": 0.3531260572788313
+      },
+      "climate": {
+        "pairs": 127,
+        "units": 43,
+        "island_pairs": 22,
+        "islands": 12,
+        "genera": 16,
+        "archipelagos": 3,
+        "strict": 24,
+        "disjoint": 49,
+        "mean_guild": 0.4128677640061308,
+        "mean_identity": 0.9618732442630502,
+        "mean_climate": 0.35312605727883134
+      },
+      "both": {
+        "pairs": 127,
+        "units": 43,
+        "island_pairs": 22,
+        "islands": 12,
+        "genera": 16,
+        "archipelagos": 3,
+        "strict": 24,
+        "disjoint": 49,
+        "mean_guild": 0.4128677640061308,
+        "mean_identity": 0.9618732442630502,
+        "mean_climate": 0.35312605727883134
+      },
+      "both_color": {
+        "pairs": 35,
+        "units": 17,
+        "island_pairs": 9,
+        "islands": 8,
+        "genera": 9,
+        "archipelagos": 2,
+        "strict": 14,
+        "disjoint": 28,
+        "mean_guild": 0.40960496662837326,
+        "mean_identity": 0.9727883303712842,
+        "mean_climate": 0.4093209332428037
+      },
+      "both_symmetry": {
+        "pairs": 77,
+        "units": 24,
+        "island_pairs": 16,
+        "islands": 12,
+        "genera": 10,
+        "archipelagos": 3,
+        "strict": 18,
+        "disjoint": 32,
+        "mean_guild": 0.4299680373077121,
+        "mean_identity": 0.9638164585543821,
+        "mean_climate": 0.3986888204682858
+      },
+      "both_form": {
+        "pairs": 2,
+        "units": 2,
+        "island_pairs": 2,
+        "islands": 4,
+        "genera": 2,
+        "archipelagos": 2,
+        "strict": 0,
+        "disjoint": 0,
+        "mean_guild": 0.3556624327025935,
+        "mean_identity": 1.0,
+        "mean_climate": 0.25424151232932396
+      }
+    }
+  },
+  "complete_support": {
+    "all/congeners/climate_all": {
+      "pairs": 31026,
+      "units": 2559,
+      "island_pairs": 51,
+      "islands": 34,
+      "genera": 663,
+      "archipelagos": 10,
+      "strict": 681,
+      "disjoint": 1518
+    },
+    "oceanic/congeners/climate_all": {
+      "pairs": 3528,
+      "units": 744,
+      "island_pairs": 36,
+      "islands": 19,
+      "genera": 119,
+      "archipelagos": 5,
+      "strict": 598,
+      "disjoint": 909
+    },
+    "oceanic/strict/climate_all": {
+      "pairs": 598,
+      "units": 129,
+      "island_pairs": 19,
+      "islands": 9,
+      "genera": 26,
+      "archipelagos": 2,
+      "strict": 598,
+      "disjoint": 598
+    },
+    "oceanic/congeners/db12_floral_symmetry/base": {
+      "pairs": 2351,
+      "units": 553,
+      "island_pairs": 36,
+      "islands": 19,
+      "genera": 92,
+      "archipelagos": 5,
+      "strict": 238,
+      "disjoint": 367
+    },
+    "all/congeners/db12_floral_symmetry/base": {
+      "pairs": 26071,
+      "units": 2222,
+      "island_pairs": 51,
+      "islands": 34,
+      "genera": 596,
+      "archipelagos": 10,
+      "strict": 296,
+      "disjoint": 783
+    },
+    "all/congeners/m2/joint": {
+      "pairs": 148,
+      "units": 72,
+      "island_pairs": 31,
+      "islands": 26,
+      "genera": 38,
+      "archipelagos": 8,
+      "strict": 12,
+      "disjoint": 26
+    },
+    "oceanic/congeners/m2/joint": {
+      "pairs": 64,
+      "units": 29,
+      "island_pairs": 20,
+      "islands": 12,
+      "genera": 11,
+      "archipelagos": 3,
+      "strict": 12,
+      "disjoint": 21
+    }
+  },
+  "replacement": {
+    "all/all/m1": {
+      "pairs": 395,
+      "units": 156,
+      "island_pairs": 50,
+      "genera": 82,
+      "archipelagos": 9,
+      "no_shared_taxon": 265,
+      "identical_guild_composition": 51,
+      "no_shared_taxon_identical_guild": 38,
+      "guild_cross": 0.6247050693314208,
+      "replacement": 0.3282090389705199,
+      "identity_equal": 0.04708589169805931,
+      "guild": 0.45604863918449434,
+      "identity": 0.9421760784687103,
+      "within_function_fraction_of_replacement": 0.34442667614122835,
+      "db12_flower_primary_color": {
+        "pairs": 74,
+        "different": 32,
+        "genera": 30,
+        "archipelagos": 6
+      },
+      "db12_floral_symmetry": {
+        "pairs": 189,
+        "different": 4,
+        "genera": 50,
+        "archipelagos": 8
+      },
+      "db12_floral_form": {
+        "pairs": 56,
+        "different": 5,
+        "genera": 19,
+        "archipelagos": 6
+      }
+    },
+    "all/all/m2": {
+      "pairs": 170,
+      "units": 82,
+      "island_pairs": 34,
+      "genera": 45,
+      "archipelagos": 9,
+      "no_shared_taxon": 76,
+      "identical_guild_composition": 8,
+      "no_shared_taxon_identical_guild": 3,
+      "guild_cross": 0.6395020953112637,
+      "replacement": 0.3355527959517264,
+      "identity_equal": 0.02494510873700984,
+      "guild": 0.3095272361823886,
+      "identity": 0.9429573291583625,
+      "within_function_fraction_of_replacement": 0.3441373393010565,
+      "db12_flower_primary_color": {
+        "pairs": 38,
+        "different": 13,
+        "genera": 22,
+        "archipelagos": 5
+      },
+      "db12_floral_symmetry": {
+        "pairs": 91,
+        "different": 1,
+        "genera": 31,
+        "archipelagos": 8
+      },
+      "db12_floral_form": {
+        "pairs": 28,
+        "different": 3,
+        "genera": 11,
+        "archipelagos": 5
+      }
+    },
+    "all/all/m3": {
+      "pairs": 109,
+      "units": 54,
+      "island_pairs": 22,
+      "genera": 33,
+      "archipelagos": 7,
+      "no_shared_taxon": 42,
+      "identical_guild_composition": 2,
+      "no_shared_taxon_identical_guild": 0,
+      "guild_cross": 0.6989476277720708,
+      "replacement": 0.2812572836545092,
+      "identity_equal": 0.019795088573420133,
+      "guild": 0.2881920944439931,
+      "identity": 0.9318885682529001,
+      "within_function_fraction_of_replacement": 0.286937231568418,
+      "db12_flower_primary_color": {
+        "pairs": 27,
+        "different": 8,
+        "genera": 17,
+        "archipelagos": 4
+      },
+      "db12_floral_symmetry": {
+        "pairs": 54,
+        "different": 1,
+        "genera": 24,
+        "archipelagos": 7
+      },
+      "db12_floral_form": {
+        "pairs": 13,
+        "different": 3,
+        "genera": 8,
+        "archipelagos": 4
+      }
+    },
+    "all/strict/m1": {
+      "pairs": 42,
+      "units": 15,
+      "island_pairs": 11,
+      "genera": 8,
+      "archipelagos": 3,
+      "no_shared_taxon": 36,
+      "identical_guild_composition": 8,
+      "no_shared_taxon_identical_guild": 8,
+      "guild_cross": 0.6779150432900433,
+      "replacement": 0.3203594877344877,
+      "identity_equal": 0.0017254689754689747,
+      "guild": 0.49579548699616754,
+      "identity": 0.9949791186416548,
+      "within_function_fraction_of_replacement": 0.32091321352824875,
+      "db12_flower_primary_color": {
+        "pairs": 14,
+        "different": 9,
+        "genera": 4,
+        "archipelagos": 1
+      },
+      "db12_floral_symmetry": {
+        "pairs": 18,
+        "different": 0,
+        "genera": 3,
+        "archipelagos": 1
+      },
+      "db12_floral_form": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      }
+    },
+    "all/strict/m2": {
+      "pairs": 13,
+      "units": 7,
+      "island_pairs": 6,
+      "genera": 5,
+      "archipelagos": 2,
+      "no_shared_taxon": 7,
+      "identical_guild_composition": 0,
+      "no_shared_taxon_identical_guild": 0,
+      "guild_cross": 0.7686750992063492,
+      "replacement": 0.22259771825396824,
+      "identity_equal": 0.008727182539682535,
+      "guild": 0.43182294199732657,
+      "identity": 0.9764853901971664,
+      "within_function_fraction_of_replacement": 0.2245574723054274,
+      "db12_flower_primary_color": {
+        "pairs": 7,
+        "different": 4,
+        "genera": 3,
+        "archipelagos": 1
+      },
+      "db12_floral_symmetry": {
+        "pairs": 8,
+        "different": 0,
+        "genera": 2,
+        "archipelagos": 1
+      },
+      "db12_floral_form": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      }
+    },
+    "all/strict/m3": {
+      "pairs": 5,
+      "units": 3,
+      "island_pairs": 3,
+      "genera": 3,
+      "archipelagos": 1,
+      "no_shared_taxon": 2,
+      "identical_guild_composition": 0,
+      "no_shared_taxon_identical_guild": 0,
+      "guild_cross": 0.7513703703703705,
+      "replacement": 0.2393492063492063,
+      "identity_equal": 0.00928042328042328,
+      "guild": 0.3697388396197085,
+      "identity": 0.9595565281967363,
+      "within_function_fraction_of_replacement": 0.2415912756480779,
+      "db12_flower_primary_color": {
+        "pairs": 2,
+        "different": 1,
+        "genera": 2,
+        "archipelagos": 1
+      },
+      "db12_floral_symmetry": {
+        "pairs": 3,
+        "different": 0,
+        "genera": 2,
+        "archipelagos": 1
+      },
+      "db12_floral_form": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      }
+    },
+    "all/same_species/m1": {
+      "pairs": 373,
+      "units": 362,
+      "island_pairs": 109,
+      "genera": 146,
+      "archipelagos": 13,
+      "no_shared_taxon": 196,
+      "identical_guild_composition": 51,
+      "no_shared_taxon_identical_guild": 24,
+      "guild_cross": 0.5859907943245163,
+      "replacement": 0.3318597391163958,
+      "identity_equal": 0.08214946655908784,
+      "guild": 0.4210849078676006,
+      "identity": 0.8923552857339219,
+      "within_function_fraction_of_replacement": 0.36156185242088734,
+      "db12_flower_primary_color": {
+        "pairs": 130,
+        "different": 0,
+        "genera": 62,
+        "archipelagos": 12
+      },
+      "db12_floral_symmetry": {
+        "pairs": 246,
+        "different": 0,
+        "genera": 113,
+        "archipelagos": 13
+      },
+      "db12_floral_form": {
+        "pairs": 120,
+        "different": 0,
+        "genera": 50,
+        "archipelagos": 10
+      }
+    },
+    "all/same_species/m2": {
+      "pairs": 178,
+      "units": 173,
+      "island_pairs": 57,
+      "genera": 78,
+      "archipelagos": 11,
+      "no_shared_taxon": 50,
+      "identical_guild_composition": 10,
+      "no_shared_taxon_identical_guild": 3,
+      "guild_cross": 0.5975100780140157,
+      "replacement": 0.3544234119882204,
+      "identity_equal": 0.048066509997763934,
+      "guild": 0.2641535397694109,
+      "identity": 0.8816030881725937,
+      "within_function_fraction_of_replacement": 0.37231951151060766,
+      "db12_flower_primary_color": {
+        "pairs": 68,
+        "different": 0,
+        "genera": 30,
+        "archipelagos": 10
+      },
+      "db12_floral_symmetry": {
+        "pairs": 110,
+        "different": 0,
+        "genera": 56,
+        "archipelagos": 11
+      },
+      "db12_floral_form": {
+        "pairs": 59,
+        "different": 0,
+        "genera": 26,
+        "archipelagos": 8
+      }
+    },
+    "all/same_species/m3": {
+      "pairs": 116,
+      "units": 114,
+      "island_pairs": 36,
+      "genera": 59,
+      "archipelagos": 10,
+      "no_shared_taxon": 19,
+      "identical_guild_composition": 3,
+      "no_shared_taxon_identical_guild": 0,
+      "guild_cross": 0.6670216302496335,
+      "replacement": 0.3019222801023844,
+      "identity_equal": 0.031056089647981986,
+      "guild": 0.23424853768130405,
+      "identity": 0.8689995315387106,
+      "within_function_fraction_of_replacement": 0.31159933704799886,
+      "db12_flower_primary_color": {
+        "pairs": 43,
+        "different": 0,
+        "genera": 18,
+        "archipelagos": 7
+      },
+      "db12_floral_symmetry": {
+        "pairs": 69,
+        "different": 0,
+        "genera": 42,
+        "archipelagos": 10
+      },
+      "db12_floral_form": {
+        "pairs": 31,
+        "different": 0,
+        "genera": 19,
+        "archipelagos": 7
+      }
+    },
+    "all/disjoint/m1": {
+      "pairs": 96,
+      "units": 26,
+      "island_pairs": 15,
+      "genera": 15,
+      "archipelagos": 5,
+      "no_shared_taxon": 77,
+      "identical_guild_composition": 16,
+      "no_shared_taxon_identical_guild": 16,
+      "guild_cross": 0.6338557485886434,
+      "replacement": 0.3597958944077365,
+      "identity_equal": 0.006348357003620158,
+      "guild": 0.44835587662645965,
+      "identity": 0.9864083344457432,
+      "within_function_fraction_of_replacement": 0.3620946001988821,
+      "db12_flower_primary_color": {
+        "pairs": 33,
+        "different": 17,
+        "genera": 8,
+        "archipelagos": 2
+      },
+      "db12_floral_symmetry": {
+        "pairs": 36,
+        "different": 0,
+        "genera": 7,
+        "archipelagos": 2
+      },
+      "db12_floral_form": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      }
+    },
+    "all/disjoint/m2": {
+      "pairs": 29,
+      "units": 12,
+      "island_pairs": 9,
+      "genera": 10,
+      "archipelagos": 4,
+      "no_shared_taxon": 12,
+      "identical_guild_composition": 1,
+      "no_shared_taxon_identical_guild": 1,
+      "guild_cross": 0.7114968835177168,
+      "replacement": 0.25712943923360587,
+      "identity_equal": 0.031373677248677234,
+      "guild": 0.36693375852912435,
+      "identity": 0.9356685071019213,
+      "within_function_fraction_of_replacement": 0.26545782743467644,
+      "db12_flower_primary_color": {
+        "pairs": 17,
+        "different": 8,
+        "genera": 7,
+        "archipelagos": 2
+      },
+      "db12_floral_symmetry": {
+        "pairs": 16,
+        "different": 0,
+        "genera": 5,
+        "archipelagos": 2
+      },
+      "db12_floral_form": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      }
+    },
+    "all/disjoint/m3": {
+      "pairs": 15,
+      "units": 6,
+      "island_pairs": 4,
+      "genera": 6,
+      "archipelagos": 2,
+      "no_shared_taxon": 5,
+      "identical_guild_composition": 0,
+      "no_shared_taxon_identical_guild": 0,
+      "guild_cross": 0.7125239898989899,
+      "replacement": 0.26706331168831166,
+      "identity_equal": 0.02041269841269839,
+      "guild": 0.3318591200764265,
+      "identity": 0.9210639879441187,
+      "within_function_fraction_of_replacement": 0.27262839285030355,
+      "db12_flower_primary_color": {
+        "pairs": 9,
+        "different": 3,
+        "genera": 5,
+        "archipelagos": 2
+      },
+      "db12_floral_symmetry": {
+        "pairs": 8,
+        "different": 0,
+        "genera": 4,
+        "archipelagos": 1
+      },
+      "db12_floral_form": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      }
+    },
+    "oceanic/all/m1": {
+      "pairs": 156,
+      "units": 61,
+      "island_pairs": 31,
+      "genera": 25,
+      "archipelagos": 4,
+      "no_shared_taxon": 110,
+      "identical_guild_composition": 13,
+      "no_shared_taxon_identical_guild": 12,
+      "guild_cross": 0.6137321091827856,
+      "replacement": 0.36797732230207514,
+      "identity_equal": 0.018290568515139067,
+      "guild": 0.39311397752612287,
+      "identity": 0.9706997348560905,
+      "within_function_fraction_of_replacement": 0.37483323527359813,
+      "db12_flower_primary_color": {
+        "pairs": 35,
+        "different": 20,
+        "genera": 9,
+        "archipelagos": 2
+      },
+      "db12_floral_symmetry": {
+        "pairs": 77,
+        "different": 0,
+        "genera": 10,
+        "archipelagos": 3
+      },
+      "db12_floral_form": {
+        "pairs": 2,
+        "different": 0,
+        "genera": 2,
+        "archipelagos": 2
+      }
+    },
+    "oceanic/all/m2": {
+      "pairs": 69,
+      "units": 33,
+      "island_pairs": 23,
+      "genera": 13,
+      "archipelagos": 4,
+      "no_shared_taxon": 33,
+      "identical_guild_composition": 2,
+      "no_shared_taxon_identical_guild": 2,
+      "guild_cross": 0.6864028110047847,
+      "replacement": 0.3005050622686492,
+      "identity_equal": 0.013092126726566072,
+      "guild": 0.32037412305119,
+      "identity": 0.9616875606656212,
+      "within_function_fraction_of_replacement": 0.3044915036212209,
+      "db12_flower_primary_color": {
+        "pairs": 14,
+        "different": 8,
+        "genera": 7,
+        "archipelagos": 2
+      },
+      "db12_floral_symmetry": {
+        "pairs": 33,
+        "different": 0,
+        "genera": 7,
+        "archipelagos": 3
+      },
+      "db12_floral_form": {
+        "pairs": 2,
+        "different": 0,
+        "genera": 2,
+        "archipelagos": 2
+      }
+    },
+    "oceanic/all/m3": {
+      "pairs": 40,
+      "units": 23,
+      "island_pairs": 16,
+      "genera": 8,
+      "archipelagos": 2,
+      "no_shared_taxon": 16,
+      "identical_guild_composition": 0,
+      "no_shared_taxon_identical_guild": 0,
+      "guild_cross": 0.7236186690685047,
+      "replacement": 0.2665716714450267,
+      "identity_equal": 0.009809659486468678,
+      "guild": 0.2742168512629063,
+      "identity": 0.9556536454131838,
+      "within_function_fraction_of_replacement": 0.2692125549384552,
+      "db12_flower_primary_color": {
+        "pairs": 5,
+        "different": 3,
+        "genera": 4,
+        "archipelagos": 1
+      },
+      "db12_floral_symmetry": {
+        "pairs": 15,
+        "different": 0,
+        "genera": 5,
+        "archipelagos": 2
+      },
+      "db12_floral_form": {
+        "pairs": 1,
+        "different": 0,
+        "genera": 1,
+        "archipelagos": 1
+      }
+    },
+    "oceanic/strict/m1": {
+      "pairs": 26,
+      "units": 10,
+      "island_pairs": 7,
+      "genera": 6,
+      "archipelagos": 2,
+      "no_shared_taxon": 20,
+      "identical_guild_composition": 0,
+      "no_shared_taxon_identical_guild": 0,
+      "guild_cross": 0.7200569727891156,
+      "replacement": 0.27723157596371883,
+      "identity_equal": 0.0027114512471655317,
+      "guild": 0.4585246678018999,
+      "identity": 0.9921100435797433,
+      "within_function_fraction_of_replacement": 0.27798531960525624,
+      "db12_flower_primary_color": {
+        "pairs": 14,
+        "different": 9,
+        "genera": 4,
+        "archipelagos": 1
+      },
+      "db12_floral_symmetry": {
+        "pairs": 18,
+        "different": 0,
+        "genera": 3,
+        "archipelagos": 1
+      },
+      "db12_floral_form": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      }
+    },
+    "oceanic/strict/m2": {
+      "pairs": 13,
+      "units": 7,
+      "island_pairs": 6,
+      "genera": 5,
+      "archipelagos": 2,
+      "no_shared_taxon": 7,
+      "identical_guild_composition": 0,
+      "no_shared_taxon_identical_guild": 0,
+      "guild_cross": 0.7686750992063492,
+      "replacement": 0.22259771825396824,
+      "identity_equal": 0.008727182539682535,
+      "guild": 0.43182294199732657,
+      "identity": 0.9764853901971664,
+      "within_function_fraction_of_replacement": 0.2245574723054274,
+      "db12_flower_primary_color": {
+        "pairs": 7,
+        "different": 4,
+        "genera": 3,
+        "archipelagos": 1
+      },
+      "db12_floral_symmetry": {
+        "pairs": 8,
+        "different": 0,
+        "genera": 2,
+        "archipelagos": 1
+      },
+      "db12_floral_form": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      }
+    },
+    "oceanic/strict/m3": {
+      "pairs": 5,
+      "units": 3,
+      "island_pairs": 3,
+      "genera": 3,
+      "archipelagos": 1,
+      "no_shared_taxon": 2,
+      "identical_guild_composition": 0,
+      "no_shared_taxon_identical_guild": 0,
+      "guild_cross": 0.7513703703703705,
+      "replacement": 0.2393492063492063,
+      "identity_equal": 0.00928042328042328,
+      "guild": 0.3697388396197085,
+      "identity": 0.9595565281967363,
+      "within_function_fraction_of_replacement": 0.2415912756480779,
+      "db12_flower_primary_color": {
+        "pairs": 2,
+        "different": 1,
+        "genera": 2,
+        "archipelagos": 1
+      },
+      "db12_floral_symmetry": {
+        "pairs": 3,
+        "different": 0,
+        "genera": 2,
+        "archipelagos": 1
+      },
+      "db12_floral_form": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      }
+    },
+    "oceanic/same_species/m1": {
+      "pairs": 220,
+      "units": 215,
+      "island_pairs": 85,
+      "genera": 59,
+      "archipelagos": 7,
+      "no_shared_taxon": 114,
+      "identical_guild_composition": 27,
+      "no_shared_taxon_identical_guild": 15,
+      "guild_cross": 0.5880418777298483,
+      "replacement": 0.34444575880628664,
+      "identity_equal": 0.06751236346386505,
+      "guild": 0.4067654271694804,
+      "identity": 0.9055363153459883,
+      "within_function_fraction_of_replacement": 0.3693837272586069,
+      "db12_flower_primary_color": {
+        "pairs": 81,
+        "different": 0,
+        "genera": 27,
+        "archipelagos": 7
+      },
+      "db12_floral_symmetry": {
+        "pairs": 124,
+        "different": 0,
+        "genera": 44,
+        "archipelagos": 7
+      },
+      "db12_floral_form": {
+        "pairs": 49,
+        "different": 0,
+        "genera": 12,
+        "archipelagos": 5
+      }
+    },
+    "oceanic/same_species/m2": {
+      "pairs": 101,
+      "units": 98,
+      "island_pairs": 42,
+      "genera": 31,
+      "archipelagos": 6,
+      "no_shared_taxon": 22,
+      "identical_guild_composition": 6,
+      "no_shared_taxon_identical_guild": 1,
+      "guild_cross": 0.6182164005534865,
+      "replacement": 0.33113461978868575,
+      "identity_equal": 0.050648979657827733,
+      "guild": 0.24545268850632596,
+      "identity": 0.8754585942973174,
+      "within_function_fraction_of_replacement": 0.3488010363851884,
+      "db12_flower_primary_color": {
+        "pairs": 44,
+        "different": 0,
+        "genera": 11,
+        "archipelagos": 5
+      },
+      "db12_floral_symmetry": {
+        "pairs": 55,
+        "different": 0,
+        "genera": 21,
+        "archipelagos": 6
+      },
+      "db12_floral_form": {
+        "pairs": 24,
+        "different": 0,
+        "genera": 7,
+        "archipelagos": 3
+      }
+    },
+    "oceanic/same_species/m3": {
+      "pairs": 75,
+      "units": 74,
+      "island_pairs": 28,
+      "genera": 23,
+      "archipelagos": 5,
+      "no_shared_taxon": 10,
+      "identical_guild_composition": 2,
+      "no_shared_taxon_identical_guild": 0,
+      "guild_cross": 0.708942885608751,
+      "replacement": 0.2642195363706822,
+      "identity_equal": 0.02683757802056692,
+      "guild": 0.2479158902498495,
+      "identity": 0.891084563831882,
+      "within_function_fraction_of_replacement": 0.27150610258178076,
+      "db12_flower_primary_color": {
+        "pairs": 32,
+        "different": 0,
+        "genera": 7,
+        "archipelagos": 3
+      },
+      "db12_floral_symmetry": {
+        "pairs": 41,
+        "different": 0,
+        "genera": 16,
+        "archipelagos": 5
+      },
+      "db12_floral_form": {
+        "pairs": 14,
+        "different": 0,
+        "genera": 5,
+        "archipelagos": 3
+      }
+    },
+    "oceanic/disjoint/m1": {
+      "pairs": 53,
+      "units": 19,
+      "island_pairs": 9,
+      "genera": 11,
+      "archipelagos": 2,
+      "no_shared_taxon": 38,
+      "identical_guild_composition": 2,
+      "no_shared_taxon_identical_guild": 2,
+      "guild_cross": 0.7123387055601968,
+      "replacement": 0.28184613153253507,
+      "identity_equal": 0.005815162907268166,
+      "guild": 0.47906391531901904,
+      "identity": 0.9871355838645984,
+      "within_function_fraction_of_replacement": 0.2834946993928515,
+      "db12_flower_primary_color": {
+        "pairs": 28,
+        "different": 17,
+        "genera": 7,
+        "archipelagos": 1
+      },
+      "db12_floral_symmetry": {
+        "pairs": 32,
+        "different": 0,
+        "genera": 5,
+        "archipelagos": 1
+      },
+      "db12_floral_form": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      }
+    },
+    "oceanic/disjoint/m2": {
+      "pairs": 23,
+      "units": 10,
+      "island_pairs": 7,
+      "genera": 8,
+      "archipelagos": 2,
+      "no_shared_taxon": 10,
+      "identical_guild_composition": 1,
+      "no_shared_taxon_identical_guild": 1,
+      "guild_cross": 0.7278553004535147,
+      "replacement": 0.2583150510204081,
+      "identity_equal": 0.013829648526077086,
+      "guild": 0.4050269221480769,
+      "identity": 0.9612931826004295,
+      "within_function_fraction_of_replacement": 0.2619375553466319,
+      "db12_flower_primary_color": {
+        "pairs": 13,
+        "different": 8,
+        "genera": 6,
+        "archipelagos": 1
+      },
+      "db12_floral_symmetry": {
+        "pairs": 15,
+        "different": 0,
+        "genera": 4,
+        "archipelagos": 1
+      },
+      "db12_floral_form": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      }
+    },
+    "oceanic/disjoint/m3": {
+      "pairs": 11,
+      "units": 5,
+      "island_pairs": 3,
+      "genera": 5,
+      "archipelagos": 1,
+      "no_shared_taxon": 3,
+      "identical_guild_composition": 0,
+      "no_shared_taxon_identical_guild": 0,
+      "guild_cross": 0.680537037037037,
+      "replacement": 0.298542328042328,
+      "identity_equal": 0.020920634920634895,
+      "guild": 0.29154084964221205,
+      "identity": 0.9140972220207297,
+      "within_function_fraction_of_replacement": 0.304921478983604,
+      "db12_flower_primary_color": {
+        "pairs": 5,
+        "different": 3,
+        "genera": 4,
+        "archipelagos": 1
+      },
+      "db12_floral_symmetry": {
+        "pairs": 8,
+        "different": 0,
+        "genera": 4,
+        "archipelagos": 1
+      },
+      "db12_floral_form": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      }
+    },
+    "continental/all/m1": {
+      "pairs": 238,
+      "units": 94,
+      "island_pairs": 18,
+      "genera": 62,
+      "archipelagos": 5,
+      "no_shared_taxon": 154,
+      "identical_guild_composition": 37,
+      "no_shared_taxon_identical_guild": 25,
+      "guild_cross": 0.6783087823280377,
+      "replacement": 0.22239749762009275,
+      "identity_equal": 0.0992937200518697,
+      "guild": 0.5897721475508283,
+      "identity": 0.8898395634942621,
+      "within_function_fraction_of_replacement": 0.24691456312806007,
+      "db12_flower_primary_color": {
+        "pairs": 39,
+        "different": 12,
+        "genera": 23,
+        "archipelagos": 4
+      },
+      "db12_floral_symmetry": {
+        "pairs": 112,
+        "different": 4,
+        "genera": 44,
+        "archipelagos": 5
+      },
+      "db12_floral_form": {
+        "pairs": 54,
+        "different": 5,
+        "genera": 17,
+        "archipelagos": 4
+      }
+    },
+    "continental/all/m2": {
+      "pairs": 101,
+      "units": 49,
+      "island_pairs": 11,
+      "genera": 36,
+      "archipelagos": 5,
+      "no_shared_taxon": 43,
+      "identical_guild_composition": 6,
+      "no_shared_taxon_identical_guild": 1,
+      "guild_cross": 0.5414369624975381,
+      "replacement": 0.40883442092543326,
+      "identity_equal": 0.04972861657702862,
+      "guild": 0.2868473818203493,
+      "identity": 0.9037941178250044,
+      "within_function_fraction_of_replacement": 0.4302291198676017,
+      "db12_flower_primary_color": {
+        "pairs": 24,
+        "different": 5,
+        "genera": 16,
+        "archipelagos": 3
+      },
+      "db12_floral_symmetry": {
+        "pairs": 58,
+        "different": 1,
+        "genera": 26,
+        "archipelagos": 5
+      },
+      "db12_floral_form": {
+        "pairs": 26,
+        "different": 3,
+        "genera": 9,
+        "archipelagos": 3
+      }
+    },
+    "continental/all/m3": {
+      "pairs": 69,
+      "units": 31,
+      "island_pairs": 6,
+      "genera": 28,
+      "archipelagos": 5,
+      "no_shared_taxon": 26,
+      "identical_guild_composition": 2,
+      "no_shared_taxon_identical_guild": 0,
+      "guild_cross": 0.6331581843149137,
+      "replacement": 0.3204189162131291,
+      "identity_equal": 0.04642289947195735,
+      "guild": 0.32545940959355774,
+      "identity": 0.8685150291588088,
+      "within_function_fraction_of_replacement": 0.33601783855306233,
+      "db12_flower_primary_color": {
+        "pairs": 22,
+        "different": 5,
+        "genera": 14,
+        "archipelagos": 3
+      },
+      "db12_floral_symmetry": {
+        "pairs": 39,
+        "different": 1,
+        "genera": 21,
+        "archipelagos": 5
+      },
+      "db12_floral_form": {
+        "pairs": 12,
+        "different": 3,
+        "genera": 7,
+        "archipelagos": 3
+      }
+    },
+    "continental/strict/m1": {
+      "pairs": 16,
+      "units": 5,
+      "island_pairs": 4,
+      "genera": 2,
+      "archipelagos": 1,
+      "no_shared_taxon": 16,
+      "identical_guild_composition": 8,
+      "no_shared_taxon_identical_guild": 8,
+      "guild_cross": 0.6041666666666667,
+      "replacement": 0.39583333333333337,
+      "identity_equal": 0.0,
+      "guild": 0.561019420586136,
+      "identity": 1.0,
+      "within_function_fraction_of_replacement": 0.39583333333333337,
+      "db12_flower_primary_color": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      },
+      "db12_floral_symmetry": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      },
+      "db12_floral_form": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      }
+    },
+    "continental/same_species/m1": {
+      "pairs": 146,
+      "units": 140,
+      "island_pairs": 17,
+      "genera": 97,
+      "archipelagos": 6,
+      "no_shared_taxon": 77,
+      "identical_guild_composition": 23,
+      "no_shared_taxon_identical_guild": 9,
+      "guild_cross": 0.5199668808432456,
+      "replacement": 0.3526365920678106,
+      "identity_equal": 0.12739652708894397,
+      "guild": 0.3941835777999488,
+      "identity": 0.8462969665586803,
+      "within_function_fraction_of_replacement": 0.40412008777754965,
+      "db12_flower_primary_color": {
+        "pairs": 47,
+        "different": 0,
+        "genera": 39,
+        "archipelagos": 5
+      },
+      "db12_floral_symmetry": {
+        "pairs": 117,
+        "different": 0,
+        "genera": 76,
+        "archipelagos": 6
+      },
+      "db12_floral_form": {
+        "pairs": 69,
+        "different": 0,
+        "genera": 40,
+        "archipelagos": 5
+      }
+    },
+    "continental/same_species/m2": {
+      "pairs": 76,
+      "units": 74,
+      "island_pairs": 14,
+      "genera": 52,
+      "archipelagos": 5,
+      "no_shared_taxon": 28,
+      "identical_guild_composition": 4,
+      "no_shared_taxon_identical_guild": 2,
+      "guild_cross": 0.5387846873966041,
+      "replacement": 0.4210343180145545,
+      "identity_equal": 0.040180994588841355,
+      "guild": 0.3156113744886194,
+      "identity": 0.8980731540185433,
+      "within_function_fraction_of_replacement": 0.43866011783564923,
+      "db12_flower_primary_color": {
+        "pairs": 23,
+        "different": 0,
+        "genera": 19,
+        "archipelagos": 4
+      },
+      "db12_floral_symmetry": {
+        "pairs": 54,
+        "different": 0,
+        "genera": 37,
+        "archipelagos": 5
+      },
+      "db12_floral_form": {
+        "pairs": 34,
+        "different": 0,
+        "genera": 20,
+        "archipelagos": 4
+      }
+    },
+    "continental/same_species/m3": {
+      "pairs": 41,
+      "units": 40,
+      "island_pairs": 8,
+      "genera": 37,
+      "archipelagos": 5,
+      "no_shared_taxon": 9,
+      "identical_guild_composition": 1,
+      "no_shared_taxon_identical_guild": 0,
+      "guild_cross": 0.5202972364927226,
+      "replacement": 0.4338818831633428,
+      "identity_equal": 0.04582088034393473,
+      "guild": 0.18641280369139465,
+      "identity": 0.7917019185126107,
+      "within_function_fraction_of_replacement": 0.45471743640726064,
+      "db12_flower_primary_color": {
+        "pairs": 11,
+        "different": 0,
+        "genera": 11,
+        "archipelagos": 4
+      },
+      "db12_floral_symmetry": {
+        "pairs": 28,
+        "different": 0,
+        "genera": 27,
+        "archipelagos": 5
+      },
+      "db12_floral_form": {
+        "pairs": 17,
+        "different": 0,
+        "genera": 15,
+        "archipelagos": 4
+      }
+    },
+    "continental/disjoint/m1": {
+      "pairs": 42,
+      "units": 6,
+      "island_pairs": 5,
+      "genera": 3,
+      "archipelagos": 2,
+      "no_shared_taxon": 38,
+      "identical_guild_composition": 13,
+      "no_shared_taxon_identical_guild": 13,
+      "guild_cross": 0.6193575757575758,
+      "replacement": 0.3720646464646464,
+      "identity_equal": 0.008577777777777773,
+      "guild": 0.48275258230514473,
+      "identity": 0.9823809523809522,
+      "within_function_fraction_of_replacement": 0.375283747050457,
+      "db12_flower_primary_color": {
+        "pairs": 5,
+        "different": 0,
+        "genera": 1,
+        "archipelagos": 1
+      },
+      "db12_floral_symmetry": {
+        "pairs": 4,
+        "different": 0,
+        "genera": 2,
+        "archipelagos": 1
+      },
+      "db12_floral_form": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      }
+    },
+    "continental/disjoint/m2": {
+      "pairs": 6,
+      "units": 2,
+      "island_pairs": 2,
+      "genera": 2,
+      "archipelagos": 2,
+      "no_shared_taxon": 2,
+      "identical_guild_composition": 0,
+      "no_shared_taxon_identical_guild": 0,
+      "guild_cross": 0.6542424242424243,
+      "replacement": 0.25297979797979797,
+      "identity_equal": 0.09277777777777774,
+      "guild": 0.23360768586279043,
+      "identity": 0.8459821428571428,
+      "within_function_fraction_of_replacement": 0.278850971441296,
+      "db12_flower_primary_color": {
+        "pairs": 4,
+        "different": 0,
+        "genera": 1,
+        "archipelagos": 1
+      },
+      "db12_floral_symmetry": {
+        "pairs": 1,
+        "different": 0,
+        "genera": 1,
+        "archipelagos": 1
+      },
+      "db12_floral_form": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      }
+    },
+    "continental/disjoint/m3": {
+      "pairs": 4,
+      "units": 1,
+      "island_pairs": 1,
+      "genera": 1,
+      "archipelagos": 1,
+      "no_shared_taxon": 2,
+      "identical_guild_composition": 0,
+      "no_shared_taxon_identical_guild": 0,
+      "guild_cross": 0.8084848484848485,
+      "replacement": 0.1726262626262626,
+      "identity_equal": 0.018888888888888875,
+      "guild": 0.45281393137906967,
+      "identity": 0.9419642857142857,
+      "within_function_fraction_of_replacement": 0.1759497580562133,
+      "db12_flower_primary_color": {
+        "pairs": 4,
+        "different": 0,
+        "genera": 1,
+        "archipelagos": 1
+      },
+      "db12_floral_symmetry": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      },
+      "db12_floral_form": {
+        "pairs": 0,
+        "different": 0,
+        "genera": 0,
+        "archipelagos": 0
+      }
+    }
+  },
+  "local_fits": 226,
+  "local_attempts": 1158,
+  "github_fits": 85,
+  "coverage_rule": "polygon climate coverage >=0.60 for both islands; same rows on every outcome",
+  "carrier_total": {
+    "pairs": 75963,
+    "different_species": 62379,
+    "units": 12372,
+    "island_pairs": 560,
+    "islands": 178,
+    "genera": 1769,
+    "archipelagos": 33,
+    "strict": 21686,
+    "oceanic_pairs": 17349,
+    "strict_molecular_with_climate_m2": 0
+  }
+}
