@@ -4,7 +4,8 @@ P=pathlib.Path('b_v201_keasar');P.mkdir(exist_ok=True)
 url='https://data.mendeley.com/public-api/datasets/3jv3h7c3bh/snapshot/1'
 r=requests.get(url,timeout=(10,60));r.raise_for_status();d=r.json()
 (P/'metadata.json').write_text(json.dumps(d,indent=2));a=[]
-for f in d.get('files',[]):
+files=requests.get('https://data.mendeley.com/public-api/datasets/3jv3h7c3bh/files',params={'folder_id':'root','version':1},timeout=(15,60));files.raise_for_status();filelist=files.json();(P/'files_metadata.json').write_text(json.dumps(filelist,indent=2))
+for f in (filelist if isinstance(filelist,list) else filelist.get('files',[])):
  name=f.get('filename') or f.get('name');c=f.get('content_details',{});u=c.get('download_url') or f.get('download_url')
  if not name or not u:continue
  try:
