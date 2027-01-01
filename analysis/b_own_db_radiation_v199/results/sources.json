@@ -1,0 +1,67 @@
+{
+  "old_edges": 17097,
+  "sources": {
+    "Parra2022": {
+      "native_edges": 1730,
+      "novel_edges": 183,
+      "plants": 193,
+      "islands": 8,
+      "classified_edges": 1651
+    },
+    "CanaryOriginal": {
+      "native_edges": 356,
+      "novel_edges": 15,
+      "plants": 19,
+      "islands": 5,
+      "classified_edges": 343
+    },
+    "AmamiHIF": {
+      "native_edges": 372,
+      "novel_edges": 0,
+      "plants": 50,
+      "islands": 1,
+      "classified_edges": 317
+    },
+    "DoPI": {
+      "native_edges": 4959,
+      "novel_edges": 2670,
+      "plants": 325,
+      "islands": 5,
+      "classified_edges": 4799
+    },
+    "CuratedGloBI_bees": {
+      "native_edges": 4668,
+      "novel_edges": 347,
+      "plants": 960,
+      "islands": 90,
+      "classified_edges": 4668
+    }
+  },
+  "island_anchor_mapped": [
+    "amami",
+    "borneo",
+    "chiloe",
+    "fuerteventura",
+    "gomera",
+    "grancanaria",
+    "hierro",
+    "lesvos",
+    "mahe",
+    "mauritius",
+    "miyake",
+    "oahu",
+    "tenerife"
+  ],
+  "thebault_raw": 87385,
+  "thebault_local_networks": 435,
+  "thebault_selected": 24,
+  "dopi_raw": 101538,
+  "dopi_qualified": 39636,
+  "bees_raw": 981982,
+  "bees_flower": 424888,
+  "bee_qualified": 131874,
+  "primary_edges": 19965,
+  "primary_islands": 123,
+  "bee_union_edges": 20312,
+  "bee_union_islands": 124
+}
