@@ -1,0 +1,97 @@
+{
+  "raw_rows": 2745,
+  "positive_raw_records": 2720,
+  "raw_observed_visits": 5703,
+  "positive_records": 2720,
+  "total_observed_visits": 5703,
+  "raw_by_island": {
+    "A_Chichijima": {
+      "size": 791,
+      "sum": 2024
+    },
+    "B_Hahajima": {
+      "size": 761,
+      "sum": 1235
+    },
+    "C_Anijima": {
+      "size": 724,
+      "sum": 1302
+    },
+    "D_Ototojima": {
+      "size": 444,
+      "sum": 1142
+    }
+  },
+  "positive_source_islands": 4,
+  "source_named_plant_species": 54,
+  "source_named_visitor_species": 55,
+  "named_source_pairs": 318,
+  "native_species": 10,
+  "native_islands": 1,
+  "native_links": 25,
+  "new_links": 0,
+  "new_endemic_species_with_links": 0,
+  "new_endemic_links": 0,
+  "source_by_island": {
+    "A_Chichijima": {
+      "positive_rows": 791,
+      "source_species": 28,
+      "native_species": 10,
+      "native_links": 25,
+      "new_links": 0
+    },
+    "B_Hahajima": {
+      "positive_rows": 761,
+      "source_species": 26,
+      "native_species": 0,
+      "native_links": 0,
+      "new_links": 0
+    },
+    "C_Anijima": {
+      "positive_rows": 724,
+      "source_species": 16,
+      "native_species": 0,
+      "native_links": 0,
+      "new_links": 0
+    },
+    "D_Ototojima": {
+      "positive_rows": 444,
+      "source_species": 13,
+      "native_species": 0,
+      "native_links": 0,
+      "new_links": 0
+    }
+  },
+  "hawaii_pollen": {
+    "species": 6,
+    "observed_plant_guild_cells": 34,
+    "captured": 386,
+    "pollen_positive": 259,
+    "guild_counts": {
+      "honeybees": {
+        "captured": 75,
+        "pollen": 72
+      },
+      "lepidoptera": {
+        "captured": 68,
+        "pollen": 26
+      },
+      "other_flies": {
+        "captured": 55,
+        "pollen": 25
+      },
+      "other_wasps": {
+        "captured": 74,
+        "pollen": 39
+      },
+      "solitary_bees": {
+        "captured": 52,
+        "pollen": 43
+      },
+      "syrphids": {
+        "captured": 62,
+        "pollen": 54
+      }
+    }
+  }
+}

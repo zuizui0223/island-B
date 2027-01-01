@@ -1,0 +1,191 @@
+{
+  "Ogasawara2026": {
+    "kind": "zenodo",
+    "source": "19221853",
+    "files": [
+      {
+        "file": "Data_Quitianetal2026_B.xlsx",
+        "bytes": 129502,
+        "sha256": "4e0c4a293e2a522e67bc1f87f567249d45b42000b78eaef9d355e8658b1987a6",
+        "members": [
+          {
+            "name": "[Content_Types].xml",
+            "bytes": 1284
+          },
+          {
+            "name": "_rels/.rels",
+            "bytes": 588
+          },
+          {
+            "name": "xl/workbook.xml",
+            "bytes": 2009
+          },
+          {
+            "name": "xl/_rels/workbook.xml.rels",
+            "bytes": 698
+          },
+          {
+            "name": "xl/worksheets/sheet1.xml",
+            "bytes": 1111955
+          },
+          {
+            "name": "xl/theme/theme1.xml",
+            "bytes": 8392
+          },
+          {
+            "name": "xl/styles.xml",
+            "bytes": 3254
+          },
+          {
+            "name": "xl/sharedStrings.xml",
+            "bytes": 7811
+          },
+          {
+            "name": "xl/worksheets/_rels/sheet1.xml.rels",
+            "bytes": 322
+          },
+          {
+            "name": "xl/printerSettings/printerSettings1.bin",
+            "bytes": 8632
+          },
+          {
+            "name": "docProps/core.xml",
+            "bytes": 621
+          },
+          {
+            "name": "docProps/app.xml",
+            "bytes": 803
+          }
+        ]
+      }
+    ],
+    "title": "Dataset on island pollinator networks, a study on co-invasions",
+    "doi": "10.5281/zenodo.19221853",
+    "status": "acquired"
+  },
+  "Galapagos2012_review": {
+    "kind": "epmc",
+    "source": "PMC3489146",
+    "files": [
+      {
+        "file": "fullTextXML.xml",
+        "error": "500 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3489146/fullTextXML"
+      },
+      {
+        "file": "supplementaryFiles.zip",
+        "error": "not zip"
+      }
+    ],
+    "status": "metadata_only_or_failed"
+  },
+  "Galapagos2013": {
+    "kind": "epmc",
+    "source": "PMC3619457",
+    "files": [
+      {
+        "file": "fullTextXML.xml",
+        "error": "500 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3619457/fullTextXML"
+      },
+      {
+        "file": "supplementaryFiles.zip",
+        "error": "not zip"
+      }
+    ],
+    "status": "metadata_only_or_failed"
+  },
+  "Galapagos2015_bird": {
+    "kind": "epmc",
+    "source": "10.1038/ncomms7376",
+    "files": [],
+    "status": "failed",
+    "error": "no unique PMC ID"
+  },
+  "Galapagos2015_spatiotemporal": {
+    "kind": "epmc",
+    "source": "PMC4522039",
+    "files": [
+      {
+        "file": "fullTextXML.xml",
+        "error": "not XML"
+      },
+      {
+        "file": "supplementaryFiles.zip",
+        "error": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=50)"
+      }
+    ],
+    "status": "metadata_only_or_failed"
+  },
+  "Hawaii2022_pollen": {
+    "kind": "pdf",
+    "source": "https://research.fs.usda.gov/download/treesearch/65277.pdf",
+    "files": [
+      {
+        "file": "article.pdf",
+        "bytes": 1374045,
+        "sha256": "88af82a2df7aaab03fdca69f9557e9fdb75f8269de1d24472281e0f08964ac59"
+      }
+    ],
+    "status": "acquired"
+  },
+  "Hawaii2026_lobelioids": {
+    "kind": "epmc",
+    "source": "PMC13446026",
+    "files": [
+      {
+        "file": "fullTextXML.xml",
+        "error": "not XML"
+      },
+      {
+        "file": "supplementaryFiles.zip",
+        "error": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=50)"
+      }
+    ],
+    "status": "metadata_only_or_failed"
+  },
+  "Hawaii2026_case": {
+    "kind": "dryad_metadata",
+    "source": "10.5061/dryad.sj3tx96kr",
+    "files": [],
+    "title": "Data from: Bird extinctions shift bill-flower trait matching in Hawaiian lobelioids",
+    "access": "download requires authentication on landing page; metadata only",
+    "status": "metadata_only_or_failed"
+  },
+  "Hawaii2019_aslan": {
+    "kind": "dryad_metadata",
+    "source": "10.5061/dryad.tm575v4",
+    "files": [],
+    "title": "Data from: Non-native insects dominate daytime pollination in a high-elevation Hawaiian dryland ecosystem",
+    "access": "download requires authentication on landing page; metadata only",
+    "status": "metadata_only_or_failed"
+  },
+  "Hawaii2022_liang": {
+    "kind": "zenodo",
+    "source": "5387372",
+    "files": [
+      {
+        "file": "SHELOB.R",
+        "bytes": 15897,
+        "sha256": "0639e26456ac8d91fa286327039674bae36acd151dd75ad10497de07f044fcd9"
+      }
+    ],
+    "title": "Invasive predators affect community-wide pollinator visitation",
+    "doi": "10.5281/zenodo.5387372",
+    "status": "acquired"
+  },
+  "Sardinia2026": {
+    "kind": "epmc",
+    "source": "PMC13053173",
+    "files": [
+      {
+        "file": "fullTextXML.xml",
+        "bytes": 252551,
+        "sha256": "22bcb14417cae4a95c11316429efdfef907fe6ad78f45f129a7efe0f0452f902"
+      },
+      {
+        "file": "supplementaryFiles.zip",
+        "error": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=50)"
+      }
+    ],
+    "status": "acquired"
+  }
+}

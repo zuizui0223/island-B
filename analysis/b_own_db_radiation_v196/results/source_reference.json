@@ -1,0 +1,38 @@
+{
+  "1": {
+    "species_island_profiles": 82,
+    "same_species_pairs": 40,
+    "different_congener_pairs": 12,
+    "matched_pair_genus_units": 5,
+    "matched_island_pairs": 4,
+    "matched_genera": 2,
+    "mean_excess": {
+      "jaccard": 0.2330952380952381,
+      "hellinger": 0.2563436308979469
+    }
+  },
+  "2": {
+    "species_island_profiles": 58,
+    "same_species_pairs": 27,
+    "different_congener_pairs": 5,
+    "matched_pair_genus_units": 0,
+    "matched_island_pairs": 0,
+    "matched_genera": 0,
+    "mean_excess": {
+      "jaccard": null,
+      "hellinger": null
+    }
+  },
+  "3": {
+    "species_island_profiles": 47,
+    "same_species_pairs": 22,
+    "different_congener_pairs": 3,
+    "matched_pair_genus_units": 0,
+    "matched_island_pairs": 0,
+    "matched_genera": 0,
+    "mean_excess": {
+      "jaccard": null,
+      "hellinger": null
+    }
+  }
+}
