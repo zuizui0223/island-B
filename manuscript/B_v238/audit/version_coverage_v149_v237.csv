@@ -1,0 +1,90 @@
+version,allocation,reviewed_scientific_point,source_summaries,source_status
+149,"R1, S2/S9",Mainland isolation and climate/guild contrast; raw versus excess climate.,github_v149.md,checkpoint summary reviewed
+150,S9,Same-species climate versus reproductive-trait comparison; holdout difference.,github_v150.md,checkpoint summary reviewed
+151,S1,Original GloBI scan and exact positivity/metadata rules; sourcing only.,github_v151.md,checkpoint summary reviewed
+152,S1/S4,EuPPollNet and Web of Life observed plants share more visitors than uniform documented null; limited matched support.,github_v152.md,checkpoint summary reviewed
+153,S2,External isolation endemic-minus-climate +0.287; source coverage.,github_v153.md,checkpoint summary reviewed
+154,S2/S9,Availability-relative climate and alternative diversity metrics; source and weighting sensitivity.,github_v154.md,checkpoint summary reviewed
+155,"R1, S2/S9",Endemic vs total native response; historical connection not independent.,github_v155.md,checkpoint summary reviewed
+156,S1/S9,Other interaction types and fixed context coverage; no family-wide positive joint result.,github_v156.md,checkpoint summary reviewed
+157,S2,Absolute/relative climatic opportunity and held-block comparison.,github_v157.md,checkpoint summary reviewed
+158,S9,Climate versus reproductive functional traits including sexual system and pollen vector.,github_v158.md,checkpoint summary reviewed
+159,S2/S9,Actual GBIF climate opportunity; projected interaction and functional axes. Includes v159.1 methods in v159.,github_v159.md,checkpoint summary reviewed
+160,"R1, S2/S9",BM and fixed OU versus sampled splitting; no identified selective optimum. Includes v160.1 extension as cited archived synthesis.,github_v160.md,checkpoint summary reviewed
+161,S3/S9,Globally documented potential FD relates to endemic count; not realized local networks.,github_v161.md,checkpoint summary reviewed
+162,S9,"Local heterogeneity×FD relative climate BM, potential portfolio moderation with limited transport.",github_v162.md,checkpoint summary reviewed
+163,S5/S9,Natural adequacy and assay-specific climate/branching contrasts.,github_v163.md,checkpoint summary reviewed
+164,S5/S9,Projected negative AF × fragmentation dated contrast; metric dependence.,github_v164.md,checkpoint summary reviewed
+165,S5/S9,"Expanded local assays and networks; v164 retained, no independently supported local joint fit.",github_v165.md,checkpoint summary reviewed
+166,S2/S9,Joint heterogeneity BM/OU vs splitting; projected FD composition.,github_v166.md,checkpoint summary reviewed
+167,S2/S9,Age-adjusted climate disparity and BM/OU; age modulation only BM.,github_v167.md,checkpoint summary reviewed
+168,S5/S9,"Negative AF × fragmentation native–relative-climate, not raw or all dated axes.",github_v168.md,checkpoint summary reviewed
+169,S2/S9,Climate opportunity and fruit-assurance × mainland isolation relative counts.,github_v169.md,checkpoint summary reviewed
+170,S9,"Extant occupancy clusters and surplus, conditional climatic difference.",github_v170.md,checkpoint summary reviewed
+171,S9 + corrected tests CSV,Recovered original verified archive; endpoint entry/local-tip/climate contrast; scale and support sensitivity.,github_v171.md; v171_v172_corrected_tests.csv,original aggregate archive SHA-256 checked
+172,"R1, S9 + corrected tests CSV","Recovered multi-area archive: island count and local movement, fragmentation associated with relative branching/gain, AF conditional.",github_v172.md; v171_v172_corrected_tests.csv,original aggregate archive SHA-256 checked
+173,S5/S9,"Fruit-set AF × fragmentation relative regional splitting versus local-source gain, not causal mechanism.",github_v173.md,checkpoint summary reviewed
+174,S5/S9,Overlap branching and movement; geographic overlap of modern ranges.,github_v174.md,checkpoint summary reviewed
+175,S9,Disjoint-sister differences in climate and environmental centering.,github_v175.md,checkpoint summary reviewed
+176,S5/S9,Color–guild association with AF moderation; geographic vs guild response.,github_v176.md,checkpoint summary reviewed
+177,S5/S9,Genetic selfing differs from experimental AF; projected context.,github_v177.md,checkpoint summary reviewed
+178,S5/S9,Common-species overlap limits replication of v177.,github_v178.md,checkpoint summary reviewed
+179,S4/S9,Observed sister range overlap relative to fixed-size null; projected beta and geographic disparity.,github_v179.md,checkpoint summary reviewed
+180,"R3/R4, S4/S9",Observed local within breadth lower than projected same plants; same-species visitor turnover.,github_v180.md,checkpoint summary reviewed
+181,S5/S9 provenance,"Conditional among-island functional beta × AF nominal, not family-adjusted.",github_v181.md,checkpoint summary reviewed
+182,S9,"Expanded exact matching; local vs projected breadth, limited sister support.",github_v182.md,checkpoint summary reviewed
+183,S9,Published network summary H2 and d-prime both negatively associated with guild FD (descriptive).,github_v183.md,checkpoint summary reviewed
+184,"R3, Fig3a, S3",Key dual-role result: realized within-plant breadth expands more than among-plant partition; direct α−β and congeneric difference.,github_v184.md,checkpoint summary reviewed
+185,"R3, Fig3b, S3",Redistribution of alternative partners within and across guilds; degree-conditioned excess.,github_v185.md,checkpoint summary reviewed
+186,"R3, Fig3c, S9","Actual per-visit effectiveness calibration; weighting matters, hypothetical no-compensation deletion.",github_v186.md,checkpoint summary reviewed
+187,"R2, S3/S9",Observed vs projected concentration; endemic minus climate.,github_v187.md,checkpoint summary reviewed
+188,S3/S9,High coverage concentration signal and broader coverage attenuation.,github_v188.md,checkpoint summary reviewed
+189,"R2, S3/S9",Concentration × nearest gap and dated contrasts; precision varies.,github_v189.md,checkpoint summary reviewed
+190,"R2, S9","Recovered high-coverage updated simplicity × nearest-island gap +0.137, wider null; not direct causal speciation.",github_v190.md,checkpoint summary reviewed
+191,"R2, Fig2a, S3",High-coverage concentration endemic–climate contrast; same-species comparison.,github_v191.md,checkpoint summary reviewed
+192,S1/S4,Taxonomic/island crosswalk expansion; observed strict endemic congener bridge limited.,github_v192.md,checkpoint summary reviewed
+193,S9,"Nonfocal FD on congener-minus-conspecific excess, full geography attenuation.",github_v193.md,checkpoint summary reviewed
+194,"R2/R4, Fig2b, S3",Observed richness and climate opposite slopes; projected backup contrast; shared partners and color.,github_v194.md,checkpoint summary reviewed
+195,"R2, S3",Direct bee ITD FD vs narrow size backup.,github_v195.md,checkpoint summary reviewed
+196,S3/S5,"FD × backup climate, common-support contrast; Ogasawara source.",github_v196.md,checkpoint summary reviewed
+197,"R5, S5",AF×fragmentation and separate direct reproductive assay measures.,github_v197.md,checkpoint summary reviewed
+198,S9,FD×backup within observed anchor; evidence categories distinct.,github_v198.md,checkpoint summary reviewed
+199,S9,"Expanded exact source, nominal positive coarse-guild FD×backup, provider/degree-sensitive.",github_v199.md,checkpoint summary reviewed
+200,S9,"Morphology scale exploration; later v201 identified predicted tongue measurements, no promotion as direct trait evidence.",github_v200.md,checkpoint summary reviewed
+201,"R4, Fig4a, S4/S9",Cross-island recipient pool excess within-guild replacement and adjusted measured ITD.,island-B_v201_dual_functional_replacement_checkpoint_20270101.md,checkpoint summary reviewed
+202,"R4, Fig4a/b, S9","Fully crossed two species×two islands; v201 cohort identical, no double counting; local fertility experiment.",island-B_v202_crossed_opportunity_reproductive_checkpoint_20270101.md,checkpoint summary reviewed
+203,S5/S9,"AF×FD on guild divergence, distinct deficit contrast.",island-B_v203_reproductive_assurance_common_carrier_checkpoint_20270101.md,checkpoint summary reviewed
+204,S5/S9,Conditional floral color result; baseline sign changes.,island-B_v204_floral_pollination_divergence_checkpoint_20270101.md,checkpoint summary reviewed
+205,"R2/R5, Fig5a, S3/S5",Updated direct FD and AF × fragmentation contrasts.,island-B_v205_matched_macro_assurance_checkpoint_20270101.md,checkpoint summary reviewed
+206,"R2, S3/S9",Observation-adjusted result and source deletions; historical moderation coverage.,island-B_v206_history_observation_checkpoint_20270101.md,checkpoint summary reviewed
+207,"R2, S3",Oceanic endemic vs nonendemic comparison; origin and common-support sensitivity.,island-B_v207_geological_origin_checkpoint_20270101.md,checkpoint summary reviewed
+208,S3/S9,"Guild vs island-centered climate effect, not identical to species accumulation.",island-B_v208_same_archipelago_pair_climate_checkpoint_20270101.md,checkpoint summary reviewed
+209,S9,"Recovered from active branch: expanded source-local IDs, guarded between-guild vs climate contrast, scale interaction uncertain.",github_v209.md,original GitHub README recovered
+210,S5/S9,Trait-specific AF×FD color–symmetry and tube–climate responses.,island-B_v210_targeted_visitation_macro_checkpoint_20270101.md,checkpoint summary reviewed
+211,"R1, Fig1, S2","Same 22 oceanic islands fragmentation, heterogeneity, external/nearest isolation.",island-B_v211_matched_oceanic_geometry_checkpoint_20270101.md,checkpoint summary reviewed
+212,"R1, S2/S5","Matched direct guild and climate response, conditional AF.",island-B_v212_three_response_pollination_assurance_checkpoint_20270101.md,checkpoint summary reviewed
+213,S2,Cross-island geography and climate versus measured guild.,island-B_v213_cross_island_visitation_checkpoint_20270102.md,checkpoint summary reviewed
+214,S3,Same within and between carrier contrasts; wider support weaker.,island-B_v214_scale_specific_interaction_simplification_checkpoint_20270102.md,checkpoint summary reviewed
+215,S4/S5/S9,"Preservation across six oceanic archipelagos; bird/insect, size and terrain hypothesis coverage not proven.",island-B_v215_bird_insect_mobility_GIFT_20270102.md; island-B_v215_pollination_niche_conservation_checkpoint_20270102.md,checkpoint summary reviewed
+216,"R2, Fig2c/d, S4/S5",Global flora matched geo–guild/flower responses; separate flight and efficiency source.,island-B_v216_global_flora_pollination_trait_checkpoint_20270102.md; island-B_v216_realised_movement_effectiveness_checkpoint_20270102.md,checkpoint summary reviewed
+217,S5,"Direct genetic and pollen connectivity case-study measurements, no pooled global effect.",island-B_v217_genetic_pollen_connectivity_checkpoint_20270102.md,checkpoint summary reviewed
+218,S4/S5/S9,"Pair functional opportunity and null reference, geography-anchored triplets, direct movement.",island-B_v218_function_turnover_genetic_connectivity_checkpoint_20270102.md; island-B_v218_realized_pollen_genetic_connectivity_checkpoint_20270102.md,checkpoint summary reviewed
+219,S5,"Terrain×measured mobility exploratory, seed-only contrast opposite; no general mechanism.",island-B_v219_global_terrain_pollen_connectivity_checkpoint_20270102.md,checkpoint summary reviewed
+220,"R4, S4",Plant and guild turnover vs independent pools; within archipelago; oceanic plant–flower relation.,island-B_v220_macro_assemblage_turnover_checkpoint_20270102.md,checkpoint summary reviewed
+221,"R1, S2/S5/S9",Dated oceanic contrasts and empirical contribution data; all-origin dated guild/geo.,island-B_v221_empirical_pollinator_contribution_terrain_checkpoint_20270102.md; island-B_v221_dated_phylogeny_BM_OU_checkpoint_20270102.md,checkpoint summary reviewed
+222,"R2, S4",Dated within-island geographic–guild contrast.,island-B_v222_observed_pollination_endemic_pairs_checkpoint_20270102.md,checkpoint summary reviewed
+223,S5/S9,Bird/insect three predictions; direct AF coverage gate.,island-B_v223_bird_insect_three_predictions_checkpoint_20270102.md,checkpoint summary reviewed
+224,"R4, S4/S5",Degree-fixed guild similarity and shared identities; separate terrain/assurance scale sensitivities.,island-B_v224_pollinator_opportunity_and_shared_partners_checkpoint_20270102.md; island-B_v224_terrain_scale_reproductive_assurance_checkpoint_20270102.md,checkpoint summary reviewed
+225,"R4, Fig4e, S4/S5",Flower difference and observed shared identities; separate bird analysis.,island-B_v225_global_bird_within_archipelago_checkpoint_20270102.md; island-B_v225_floral_divergence_quantitative_partner_sharing_checkpoint_20270102.md,checkpoint summary reviewed
+226,"R4, S4/S5","Same-guild replacement, backup excess; individual measured trait; bird/insect representation.",island-B_v226_functional_redundancy_measured_trait_checkpoint_20270102.md; island-B_v226_sunbird_honeyeater_assembly_stages_checkpoint_20270102.md,checkpoint summary reviewed
+227,"R5, Fig5b, S5",AF×backup×scale and dated climate opposite; nested endemism data extension.,island-B_v227_reproductive_assurance_functional_backup_checkpoint_20270102.md; island-B_v227_nested_endemism_expanded_carrier_checkpoint_20270102.md,checkpoint summary reviewed
+228,"R1/R2/R4, Fig4d/S1, S4","Within- and between-island opportunity residual, brood-pollination fine specialization; endemic allocation limited. Includes v228.1.",island-B_v228_paired_niche_brood_pollination_checkpoint_20270102.md; island-B_v228_endemic_allocation_genus_context_checkpoint_20270102.md,checkpoint summary reviewed
+229,S5,"Exact local fertility and per-visit evidence, no global strict-stage test.",island-B_v229_direct_endemic_reproductive_measurements_checkpoint_20270102.md,checkpoint summary reviewed
+230,"R4, Fig4c, S4/S5",Direct morphology hierarchical disparity; realized mating vs assurance separate.,island-B_v230_measured_pollinator_traits_geographic_niche_checkpoint_20270102.md; island-B_v230_reproductive_assurance_realized_mating_checkpoint_20270102.md,checkpoint summary reviewed
+231,S5/S9,Non-Hawaii AF × measured flight × terrain strict endemics absent; exploratory broad result.,island-B_v231_non_hawaii_assurance_mobility_terrain_checkpoint_20270102.md,checkpoint summary reviewed
+232,Audit history,Synthesis; no new fit.,B_consolidation_v232_20270102.md (prior internal synthesis),editorial synthesis
+233,Audit history,Positive-evidence ledger retained.,v233_evidence_audit_JA.md,editorial synthesis
+234,Audit history,Integrated narrative package; no new fit.,v235_integration_receipt.md (v234 narrative provenance),editorial synthesis
+235,Base manuscript,Restored direct contrasts and figure verification; no new fit.,v235_integration_receipt.md; v235_figure_data.csv,editorial synthesis
+236,"R5, Fig5c, S8",Expanded flora matched AF×backup flower vs endemic and opposite climate association; corrected v236.1 outside-sister gate.,github_v236.md,checkpoint & owner-side aggregate replay reviewed
+237,"R5, Fig5d, S8",Matched climate vs guild direct contrast; exact local dependence test insufficient.,github_v237.md,checkpoint & owner-side aggregate replay reviewed

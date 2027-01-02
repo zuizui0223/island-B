@@ -1,0 +1,69 @@
+figure,panel,version,label,estimate,lower,upper,kind,note,genus_lower,genus_upper
+1,A,v211,Strict endemic count,0.217,0.122,0.312,standardized slope,22 oceanic islands; 388 genus-island groups; 8 archipelagos,,
+1,A,v211,Climate disparity,-0.037,-0.135,0.061,standardized slope,same species,,
+1,A,v211,Endemic - climate,0.254,0.119,0.389,paired slope contrast,same species,,
+1,B,v211,Strict endemic count,0.360,0.207,0.514,standardized slope,22 oceanic islands,,
+1,B,v211,Climate disparity,0.849,0.728,0.970,standardized slope,same species,,
+1,B,v211,Endemic - climate,-0.489,-0.600,-0.377,paired slope contrast,same species,,
+1,C,v211,Strict endemic richness,-0.22677825222760364,-0.3877129041242713,-0.065843600330936,standardized slope,388 units; 22 islands; 8 archipelagos; oceanic/log_strict/climate_res/frag250,-0.3246647505311159,-0.1288917539240914
+1,C,v211,Climate separation,-0.03110835102313877,-0.11007648093820402,0.04785977889192647,standardized slope,388 units; 22 islands; 8 archipelagos; oceanic/log_strict/climate_res/frag250,-0.068167012690911,0.005950310644633448
+1,C,v211,Endemic minus climate,-0.19566990120446492,-0.3176996614441275,-0.07364014096480237,paired slope contrast,388 units; 22 islands; 8 archipelagos; oceanic/log_strict/climate_res/frag250,-0.3015563458614804,-0.08978345654744947
+1,D,v211,Strict endemic richness,0.14850019944368056,-0.021733901874443656,0.31873430076180476,standardized slope,388 units; 22 islands; 8 archipelagos; oceanic/log_strict/climate_res/frag250,0.04621639876890862,0.2507840001184525
+1,D,v211,Climate separation,0.08469121608419986,-0.008566829552935418,0.17794926172133513,standardized slope,388 units; 22 islands; 8 archipelagos; oceanic/log_strict/climate_res/frag250,-0.024971882135187473,0.19435431430358718
+1,D,v211,Endemic minus climate,0.06380898335948065,-0.11279942810672342,0.24041739482568472,paired slope contrast,388 units; 22 islands; 8 archipelagos; oceanic/log_strict/climate_res/frag250,-0.03858392571506036,0.16620189243402167
+2,A,v191,Endemic count,0.237,0.088,0.386,standardized slope,29 islands; 987 genus-island groups; strict,,
+2,A,v191,Climate disparity,-0.046,-0.174,0.081,standardized slope,same matched species,,
+2,A,v191,Endemic - climate,0.283,0.144,0.422,paired slope contrast,same matched species,,
+2,B,v194,Strict endemic count,-0.184,-0.339,-0.03,standardized slope,24 high-coverage islands; same 859 genus-island groups; observed FD,,
+2,B,v194,Climate disparity,0.303,0.09,0.516,standardized slope,24 high-coverage islands; same 859 genus-island groups; observed FD,,
+2,B,v194,Endemic − climate,-0.487,-0.758,-0.217,standardized slope,24 high-coverage islands; same 859 genus-island groups; observed FD,,
+2,C,v216,Both strictly endemic,-0.21024566906746284,-0.5442040197811115,0.12371268164618593,standardized slope,150 units; 29 islands; 17 archipelagos; expanded/m2/all/within/strict_geo/color_symmetry/full,-0.5949927177735289,0.17450137963860324
+2,C,v216,Visitor guild separation,0.3972896462662022,0.08386125372804787,0.7107180388043566,standardized slope,150 units; 29 islands; 17 archipelagos; expanded/m2/all/within/strict_geo/color_symmetry/full,0.15210521213962805,0.6424740803927764
+2,C,v216,Flower color / symmetry,-0.05836132825134572,-0.41727590546507615,0.3005532489623847,standardized slope,150 units; 29 islands; 17 archipelagos; expanded/m2/all/within/strict_geo/color_symmetry/full,-0.3652074683836963,0.24848481188100485
+2,C,v216,Geographic minus guild,-0.6075353153336652,-0.969842944448432,-0.2452276862188984,paired slope contrast,150 units; 29 islands; 17 archipelagos; expanded/m2/all/within/strict_geo/color_symmetry/full,-1.0643245985742495,-0.15074603209308096
+2,D,v216,Range disjunction,-0.4500499187173202,-1.0389440048879686,0.13884416745332812,standardized slope,127 units; 34 islands; 9 archipelagos; expanded/m2/all/between/disjoint_geo/color_symmetry/full,-1.061653982415781,0.16155414498114057
+2,D,v216,Visitor guild separation,0.5015178108702064,0.21818707286856387,0.784848548871849,standardized slope,127 units; 34 islands; 9 archipelagos; expanded/m2/all/between/disjoint_geo/color_symmetry/full,0.14678594972359227,0.8562496720168206
+2,D,v216,Flower color / symmetry,0.171867641955594,-0.16738544467044403,0.511120728581632,standardized slope,127 units; 34 islands; 9 archipelagos; expanded/m2/all/between/disjoint_geo/color_symmetry/full,-0.2777868219332832,0.6215221058444712
+2,D,v216,Geographic minus guild,-0.9515677295875249,-1.3402745019438287,-0.5628609572312211,paired slope contrast,127 units; 34 islands; 9 archipelagos; expanded/m2/all/between/disjoint_geo/color_symmetry/full,-1.7075424615678567,-0.19559299760719306
+3,A,v184,Within-plant breadth (α),0.792,0.715,0.869,standardized slope,130 island-study units; 33 islands / 18 blocks; separate standardized contrasts,,
+3,A,v184,Between-plant partition (β),0.218,0.039,0.397,standardized slope,130 island-study units; 33 islands / 18 blocks; separate standardized contrasts,,
+3,A,v184,Excess β,0.308,0.134,0.481,standardized slope,130 island-study units; 33 islands / 18 blocks; separate standardized contrasts,,
+3,A,v184,Direct α − β,0.514,0.403,0.626,standardized slope,130 island-study units; 33 islands / 18 blocks; separate standardized contrasts,,
+3,A,v184,Congeners: α − β,0.725,0.434,1.016,standardized slope,130 island-study units; 33 islands / 18 blocks; separate standardized contrasts,,
+3,B,v185,Same-guild backup,-0.632,-0.784,-0.481,standardized slope,33 islands; 18 geographic blocks; raw structural metrics,,
+3,B,v185,Worst-guild retention,0.797,0.736,0.859,standardized slope,raw structural metrics,,
+3,B,v185,Half-identity guild retention,-0.755,-0.872,-0.637,standardized slope,raw structural metrics,,
+3,B,v185,Backup excess,0.31,0.118,0.502,standardized slope,33 islands; degree-conditioned estimates,,
+3,B,v185,Guild retention excess,-0.5,-0.644,-0.356,standardized slope,33 islands; degree-conditioned estimates,,
+3,C,v186,Equal categories,0.2345,,,retained fraction,93 globally reported profiles / 81 plants / 48 study units; hypothetical each-weight dominant guild removed,,
+3,C,v186,Visit frequency,0.1443,,,retained fraction,93 globally reported profiles / 81 plants / 48 study units; hypothetical each-weight dominant guild removed,,
+3,C,v186,Frequency × effectiveness,0.097,,,retained fraction,93 globally reported profiles / 81 plants / 48 study units; hypothetical each-weight dominant guild removed,,
+4,A,v202,Between-guild turnover,-0.0822,-0.1091,-0.0552,raw excess,"319 broad congener incidences /135 units/12 blocks, m3; v201 identical carrier",,
+4,A,v202,Within-guild replacement,0.0716,0.0478,0.0954,raw excess,"319 broad congener incidences /135 units/12 blocks, m3; v201 identical carrier",,
+4,B,v202,"Different plants, same island",0.6149,,,raw proportion,"56 configurations /43 units/20 island pairs/7 blocks, m1",,
+4,B,v202,"Same plant, different islands",0.6838,,,raw proportion,"56 configurations /43 units/20 island pairs/7 blocks, m1",,
+4,B,v202,"Different plants, different islands",0.689,,,raw proportion,"56 configurations /43 units/20 island pairs/7 blocks, m1",,
+4,C,v230,Broad guild turnover,0.03633490167730512,-0.028348239283015608,0.10101804263762584,standardized slope,105 units; 25 islands; 8 archipelagos; pooled/body_wing/all/near20/between/degree2/endemic,-0.07729997096506049,0.14996977431967073
+4,C,v230,Within-guild trait disparity,-0.1657235794598527,-0.28529090748413954,-0.046156251435565857,standardized slope,105 units; 25 islands; 8 archipelagos; pooled/body_wing/all/near20/between/degree2/endemic,-0.33549367776937283,0.0040465188496674465
+4,C,v230,Trait disparity above null,-0.24977458082920465,-0.3684794507556943,-0.13106971090271496,standardized slope,105 units; 25 islands; 8 archipelagos; pooled/body_wing/all/near20/between/degree2/endemic,-0.5937598139124297,0.09421065225402045
+4,C,v230,Guild minus trait disparity,0.20205848113715774,0.039107037707311,0.3650099245670045,paired slope contrast,105 units; 25 islands; 8 archipelagos; pooled/body_wing/all/near20/between/degree2/endemic,0.02839085525850238,0.3757261070158131
+4,D,v228.1,Observed MI,0.462,,,mutual information,Society Islands; three islands 11 host-island profiles,,
+4,D,v228.1,Fixed-marginal null mean,0.060,,,mutual information,9999 Monte Carlo random tables,,
+4,E,v225,Within island,0.8636363636,,,raw proportion,57 of 66 different color/symmetry pair incidences,,
+4,E,v225,Between islands,0.6666666667,,,raw proportion,40 of 60 different color/symmetry pair incidences,,
+5,A,v205,Moderate coverage,0.167,0.038,0.296,paired interaction contrast,31 islands; 1127 units,,
+5,A,v205,Strict coverage,0.274,0.163,0.386,paired interaction contrast,24 islands; 877 units,,
+5,A,v205,Moderate common FD support,0.326,0.208,0.444,paired interaction contrast,23 islands 781 units; reduced,,
+5,A,v205,Strict common FD support,0.507,0.116,0.897,paired interaction contrast,18 islands 654 units; reduced,,
+5,B,v227,Common archipelagos,0.359,0.065,0.654,standardized interaction,107 units; 21 islands; 8 archipelagos,,
+5,B,v227,Common archipelago x genus,0.370,0.194,0.547,standardized interaction,77 units; 19 islands; 7 archipelagos,,
+5,B,v227,Seed endpoint only,0.343,0.164,0.521,standardized interaction,source sensitivity,,
+5,C,v236,"All origins, archipelago–genus",0.134,0.089,0.179,paired interaction contrast,"AF × backup, endemic minus flower; all-origin 3386 groups/18 blocks; oceanic 421/13 islands/5 blocks",0.051,0.217
+5,C,v236,"Oceanic, island–genus full",0.359,0.206,0.511,paired interaction contrast,"AF × backup, endemic minus flower; all-origin 3386 groups/18 blocks; oceanic 421/13 islands/5 blocks",-0.038,0.756
+5,C,v236,"Oceanic, island–genus reduced",0.207,0.075,0.34,paired interaction contrast,"AF × backup, endemic minus flower; all-origin 3386 groups/18 blocks; oceanic 421/13 islands/5 blocks",0.024,0.391
+5,D,v237,Climate disparity,0.832,0.294,1.37,paired interaction contrast,"AF × backup, joint all-origin 77 island-genus groups/18 islands/12 blocks",,
+5,D,v237,Guild disparity,-0.67,-1.235,-0.105,paired interaction contrast,"AF × backup, joint all-origin 77 island-genus groups/18 islands/12 blocks",,
+5,D,v237,Climate − guild,1.502,0.588,2.417,paired interaction contrast,"AF × backup, joint all-origin 77 island-genus groups/18 islands/12 blocks",0.892,2.113
+5,D,v237,Within archipelago: contrast,0.568,0.254,0.881,paired interaction contrast,"AF × backup, joint all-origin 77 island-genus groups/18 islands/12 blocks",0.094,1.042
+6,A,v228,Within island,0.32,0.05,0.59,paired slope contrast,34 units; six archipelagos; climate minus guild,,
+6,A,v228,Between islands,0.53,0.46,0.59,paired slope contrast,58 units; four archipelagos; within same archipelago comparison,,

@@ -1,0 +1,20 @@
+{
+  "verified_stage_panels": 192,
+  "verified_fitted_models": 45,
+  "total_model_attempts": 127,
+  "native": {
+    "islands": 440,
+    "species": 52438,
+    "incidences": 159138,
+    "strict_incidences": 17534,
+    "geo_islands": 317,
+    "assay_species": {
+      "fruit": 978,
+      "seed": 368,
+      "mode": 3585,
+      "capacity": 3989
+    },
+    "niche_rows": 17253
+  },
+  "scope": "Aggregate stage inventory and model replay; not owner raw-data rerun."
+}

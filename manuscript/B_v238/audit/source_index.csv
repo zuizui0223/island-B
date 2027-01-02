@@ -1,0 +1,165 @@
+source_group,source_filename,sha256,run_job_identifier,first_nonempty_line
+readmes,additional_v86.md,60d7e677166fc2d170e39ae4b7846e4a61843d2684a929d57c4b3703a8c20a9f,,"# v86 result (run 51953611171, successful)"
+readmes,additional_v94.md,e99f304fe2fd6e1a41ac51f77cb5cadfb68a8952bbfb55bed94be6c011b086bc,,# Island-B: synthesis of the supported and exploratory Fabaceae results (2026-12-26)
+readmes,analysis_b-atlantic-behavior-v77.md,da06e8b70cc2d8ca040f3139efa0df8c98b9b9e11385f246f52ada63bc850f98,,# v77 — legitimate behavior and relative partner-size audit
+readmes,analysis_b-atlantic-coverage-v76.md,1b6b0032b3273d4e882950981195fa51e84fbeb7092a5599b39e1e7181afdeef,,# v76 — direct Atlantic network overlap
+readmes,analysis_b-atlantic-network-v75.md,a6702556a43acb9ecf7a983d07d37708ef1551a08ca4a733563152bfa533a9dd,,# Direct source Atlantic Forest network intake
+readmes,analysis_b-bbtd-behavior-v79.md,64f9d04c5e1e14b094c81684cce94e1f49b87b24846d15df98eeec1219eb0667,,# v79 — author BBTD source and fixed v77 local comparator
+readmes,analysis_b-connectivity-v53.md,dc29404d9f6709c2d0df81c9b5728b25d743669eb0c21658c9e2e7f8c330135c,,# v53 outcome-blind depth audit
+readmes,analysis_b-connectivity-v54.md,11992ef497e18a4d2ce7a7d77acf3eb2a0a50b1400615a1d7ff6872f586f2d22,,# v54 constrained coverage matching
+readmes,analysis_b-connectivity-v55.md,0be25558f8bb4c91e04764101f31d8d4f7c24be270ebd4375fa8ad59e24ac486,,# v55 standalone northern island–donor floral connectivity
+readmes,analysis_b-connectivity-v56.md,e2733bdff56b779387d1831222e53fa6d91fd813c69f5c80a51357e38c5d91fa,,# v56 local isolate attribution (exploratory)
+readmes,analysis_b-connectivity-v57.md,7f9a0587f05a1b33c1b3d09651fba205b51abc9303fecc4cab36d5e4770ab6e1,,# v57 matched Fabaceae deletion
+readmes,analysis_b-coverage-v48.md,593e265d6c12ff3a6ad0f07cd5d12019335a0d1c741d73ce37c203089c334efe,,# v48: does the tropical excess survive better documentation?
+readmes,analysis_b-expanded-dated-wood-v121.md,4621f7eec55d3c1fea408207348bd23ce66c268fcc0df7cfa9785a2e19a74a49,,# B v121: expanded dated molecular woodiness origin
+readmes,analysis_b-fd-exposure-replacement-v100.md,c319f63f6376af7f8cd10684baab01746be8deaef3b5e6cac311a3282da1a7a9,,"# v100: exposure × functional substitutability, all-family and Fabaceae-specific island response"
+readmes,analysis_b-functional-redundancy-v35.md,e07b87e9bb04fd117b9cd6cc71089099d0226e67e5bd92c6f520f60a795567cb,,# B v35: external visitation validation (exploratory)
+readmes,analysis_b-genus-structure-v47.md,1a9b41a240ab8449caa11980847883515fc1cf9fbfdd48aa17dd4035540215f0,,"# v47 result: candidate genus identity, not solely count architecture"
+readmes,analysis_b-global-network-coverage-v82.md,bcd729b3c0d11d405f30219c6015877b297e1f4ca59ffbe3fef3ec0d6674e543,,# v82 — direct public networks on fixed island roster
+readmes,analysis_b-island-network-intake-v80.md,a86180789a8ef49412451486f67d003a2eab9336224afcb928742cf76dc66520,,# v80 direct island network source acquisition
+readmes,analysis_b-legume-isolation-v58.md,c59e04efadb044548a29889fe74e3e7bb6ebbae98cf9bf09917579a1d7e11cdd,,# v58: legumes and bilateral flowers along island isolation (exploratory)
+readmes,analysis_b-legume-kili-crosswalk-v76.md,a2bbf9eb1c7e6d1c97b1338b0f1cb603ba554f40f0652dd8c31cf9021761a448,,# v76 KiLi crosswalk
+readmes,analysis_b-legume-supply-mismatch-v95.md,8e543217032f01ff5b8f02591f385929ea716e7c2f636b1086298eeded10cac4,,# v95: actual island bee species-list supply × external visitor morphology
+readmes,analysis_b-legume-supply-mismatch-v96.md,723b8e0df9719b9c7b7190171ad6dcada348e7c49ab11f0c31b1e6f32d21a264,,# v96 — source and checklist reconciliation expansion
+readmes,analysis_b-legume-tropical-fd-v74.md,93634cb83d91c4de43ac4e225503d0b6e53c2d2d4ee3059b5c28c5940b55f2b6,,# v74: independent East African tropical mainland network intake
+readmes,analysis_b-legume-tropical-fd-v75.md,6fdbe87630d22ff047fed17e6254f103c9ef40d455262cdebc6b557d14b36dab,,# v75: alternate public source search and identification ceiling
+readmes,analysis_b-legume-tropical-local-v99.md,2c73963ad67485ccab1bd7142abea7972856b3a506aee9300bc78fdb6f11acbb,,# v99: tropical plant–bee network replacement
+readmes,analysis_b-legume-tropical-networks-v98.md,1eb2d1cbad51acc146602096d0e4472c741cc9ce58f07b520d90ae98a4b266b3,,"upstream v97 completed: 17 new size species and 23 new paired species; tropical strict 64 islands, zero met size/joint coverage gates. Northern sensitivity 50 matched islands with relaxed geometry/names, no supported Fab"
+readmes,analysis_b-legume-tropical-traits-v97.md,ac1e0a330b13af21b8e10345460d05db2e032f9120a03b298373ab6cbfcd4813,,# v97: measured tropical bee morphology
+readmes,analysis_b-mahe-flora-v42.md,a6ea3971a2924f713e35e5b20b71c1baaff8b4da5a693e27cdb573bdad2c90df,,"# B v42 — Mahe flora, concurrent floral resources, and visitation rate"
+readmes,analysis_b-mahe-fruit-set-v45.md,df19e8c008fbf6e79c9a89fe95821aa12974e06fafd41aa7b9e3d1c337d5cca5,,# B v45 | Do functional neighbourhoods predict reproductive performance?
+readmes,analysis_b-mahe-visitor-activity-v44.md,2cf56bbdd7c95541a192f58c4fe15581264caf137fd15ff367e43b71b6730d08,,"# B v44 | Shared floral resources, visitor activity and focal visitation"
+readmes,analysis_b-mahe-visitor-overlap-v43.md,ff4d0e8302fc4db58f2e006bd0c479cfe2b67cbb6a4eaf10a32f661d0af8a056,,# B v43 | Mahe functional neighbourhoods from observed visitors
+readmes,analysis_b-pollinator-removal-v36.md,48895ff6dff8f2e9b0be57b4cfcf614021f3f920c16c6a094d6ed861fd256d6e,,# B v36: observed-network virtual loss (exploratory)
+readmes,analysis_b-public-network-intake-v81.md,60874e7b3467c546616793d457b9c650a4f7df7e6f8810539a7662daa9c1ca12,,# v81 — public source fallback
+readmes,analysis_b-temperate-network-intake-v83.md,81875ae041f781c334046474d857f74a5358e6783e597eeef9f3bfd748663342,,# v83 independent source expansion for temperate FD bridge
+readmes,analysis_b-tropical-gate-v52.md,95e65f18fa6035a902f0aacfcad75df34cb4e9091a3758ed6c239007a20509dc,,# v52 Step 1: northern random-depth falsification
+readmes,analysis_b-tropical-h4-v49.md,0ff8cdb877f115f738228272001df122ecbb0cb191b9c8187ac352dad9eda209,,# v49 tropical H4a: mainland genus prevalence is insufficient (exploratory)
+readmes,analysis_b-tropical-h4-v50.md,dc7906615000a0a5e03b00dc50d088c53d94db08c232881c9c6ad6cdf8a7be23,,"# v50 H4b/c: dispersal, growth form and woodiness (exploratory)"
+readmes,analysis_b-tropical-h4-v51.md,c4e64c4627c234ef092e482d9557d115a5d01acec161d4658f466bb3ef795b71,,# v51 H4d: reproductive biology (exploratory)
+readmes,analysis_b-tropical-trait-intake-v78.md,b0180a37b5e7a15e5df534bad62f66dce47a702d82d69437551670dd5bf7cdd0,,# v78 Source intake
+readmes,analysis_b3-bali-v30.md,4d9355a7ae3e89cec67dc0f41d21ae6ce07b23abcff541cae4ccdec3dd0cc416,,# B3 v30 | Dependence of the Bali contrast on mainland coverage
+readmes,analysis_b3-flora-v28.md,d6b8b641aa4549ab612deab40451fd86e3697925b57696dd263cdf78b9afa8c3,,# B3 v28 | Native floral records and prediction across regions
+readmes,analysis_b3-nonhawaii-v29.md,5772931c9121755c52b1205e6987fde5b446a438412a234e595774f9ad02a2f0,,# B3 v29 | Searching for native wins outside Hawaii
+readmes,analysis_b3-predict-v33.md,a18614ce6ad6ab98f97c4f20bd74ad6d59861b43e48d630b2d0c778840238564,,# Prediction from potential floral neighbours
+readmes,analysis_b3-rebuild-v32.md,8287931534f5d89a43c40b3f6fe072abd050df6ddef3d99c0450042b8ab343a1,,# B3 v32 | Rebuilding the tropical floral neighbourhood graph
+readmes,analysis_b3-regional-distance-v34.md,143e4fa0500063cbc1a50b4f26716fb71f73a45411bbb1293b01f7a190ad0320,,# Regional candidate distances
+readmes,github_v149.md,b203dd515729b396a1953b3fad1f3a9ea7f8a33534ce578d05fca5d2704922e3,,# B v149: species accumulation and ecological differentiation need not follow the same conditions
+readmes,github_v150.md,cc990d26dfb44bf401c9136584a4de48c8b007457d9f45afd0a748f0d9208122,,"# B v150 — Which island conditions independently predict species accumulation, climate differentiation and reproductive functional differentiation?"
+readmes,github_v151.md,2ae5cac8a10000a7d37cf992b2ddd91391468c4f07f3e9d0d169b1b05115accf,,"# B v151 — Direct documentary interaction composition, not a plant-side proxy"
+readmes,github_v152.md,0db8e3346ebe2dc765106b3e7fb6b4ea139c0b45f9db4e91d91606d69c082de0,,# B v152 — directly recorded visitor niche differentiation among native congeners
+readmes,github_v153.md,eb58e422c60ab2510a8bf24b6a0e1a1f6632001ba2e576805ae5d4283ab8bd03,,"# B v153 — integrated actual interaction documentation, geography and same-species niche comparison"
+readmes,github_v154.md,20edd6f9588136947e298f65546f0656d5674c3aca67f43566c098bc7936d602,,# v154 — island-weighted and sampling-standardized comparison
+readmes,github_v155.md,575ef1553ca6931b7fe2a0a0d80bfa4943a7e61ae10b58463a89870dca28657b,,# v155 — historical isolation and relation-specific documented biotic links
+readmes,github_v156.md,9d14df3a2141593884c1be8491e080103dafe89a4710c6b9daf64aa12dfc4249,,# v156 — full positive interaction source recovery and common-support geography
+readmes,github_v157.md,81fe984650389c0e961c9a4f7cfbe596c7507c40940ece21c2caecb64f5af90f,,# v157 — complete original GBIF replay and common-species drivers
+readmes,github_v158.md,284e89b47a246ee100ca61abab89a8bb2ef9ebb14fec6c55e150e1eee5da42fe,,# v158 — recovered source-native reproductive axes and frozen endemic priorities
+readmes,github_v159.md,15b56b18736d01e7de4e1b89fcace1e37ba48ba3db439c1881b55e44df9a517e,,# v159 — all-source species partner evidence and full-island climate opportunity
+readmes,github_v160.md,2fa282a64090e9936acd8468363f11c4f62578f381981024fd371116605364a6,,# v160 — dated phylogeny and differential rate correlates
+readmes,github_v161.md,fad574b7610ec8a466c2dea40fb5f054fae1d747db4166376f24992a1767a0e4,,# v161: realized interaction structure and evolutionary-rate contrasts
+readmes,github_v162.md,9241ec31f230c2bc4fe5fa3536c5d94502e9bd00c64f5f557a2b945c7a802ddf,,# B v162 — does pollination opportunity moderate ecological differentiation?
+readmes,github_v163.md,56ccbab61037996b5c44097961cdb32cb2fdb3dc832a9b87cf4f84ed9c1f3f1c,,# v163 — reproductive assurance vs pollination-niche partition
+readmes,github_v164.md,ded4c219202ede6e70abc43ef4a147d35a28e320a957ebea8588a30c53f42cd5,,# v164: reproductive assurance × island isolation and terrain
+readmes,github_v165.md,18f18c3770dd740e0457a2f021ab63306ed9bcee50871092e709cce8f52b456b,,# v165 — original local reproductive experiments and observed visitor portfolios
+readmes,github_v166.md,3db8af21fec9ad62238e1cd6686bf5b0fc50bdd2ea7da742c9c7f3e9b924b217,,# v166 — global owner-DB decoupling analysis
+readmes,github_v167.md,dc5528dafb3dcfecf7b22ef8511e6555bb755d6aa9b6d1ca9754447c38b93390,,"# v167 — evolutionary depth, decoupling, and external relative climate"
+readmes,github_v168.md,d98381cc71679e5ae712a0ce35059d682d68b330bab3463ea0c104202b54b6b2,,# v168 — Context-dependent reproductive assurance and diversity/dispersion contrasts
+readmes,github_v169.md,5781775ec4fcc3929181f7d2c31380fa4859a88d5fbd369310434989516509d3,,# v169 — Terrain fragmentation versus climatic opportunity
+readmes,github_v170.md,05352406c7f0880a1ad61a284b5489cd694ab89dcf6d491471ceb98c45c0aa63,,# v170 — Occupancy clade partitions and comparative niche dispersion
+readmes,github_v171.md,24a32669743d2c98dfa6557eebd2c862969d92b325adf5710b13d183018f5fd4,,# v171 Regional ancestral state reconstruction
+readmes,github_v172.md,da1b8f9b2ee3830a4621e20fe78ba0e843f8b20b2b631264cbab1550f27f8ac4,,# v172 Multi-area ancestral distributions and matched niche evolutionary contrasts
+readmes,github_v173.md,1dba415cf4c27204110611cd1d8741f7049626021ec71e25ef47b6cd68568aab,,# v173: Does pollination context moderate the effect of terrain fragmentation on range expansion and branching?
+readmes,github_v174.md,baf013c751ad384a8ce3f4c571159ec7a49f25baa039d082a41c6e2fafb099a5,,# v174: Where do island lineages split? Overlapping and disjoint daughter endpoints
+readmes,github_v175.md,253fb70057ed61da7f004e6969d7d219e63791c6de430865cfdf08e66a765475,,"# v175: fixed observed sister distributions, climatic opportunity and functional disparity"
+readmes,github_v176.md,5ed5d6947a135299bebf45f3cbdf163cd453832ec9b101cc7d7d4365573c73ac,,# v176 — Island flora: when geographic and floral/pollination differentiation decouple
+readmes,github_v177.md,39600c4deba4688b8423ac1fbbe8aab2b041862e845ba7a9e05d705a35c53e91,,# v177 — Autonomous reproductive capacity is not realized selfing
+readmes,github_v178.md,4af1ffa4fe37e5f5325199318662a5e0977d2c8a0e7247fd9352861a2ce0887f,,# v178 — Same-species test of experimental reproductive assurance and realized genetic selfing
+readmes,github_v179.md,e5ebaafb3c94db49947c7700fa396251e5162c732b5d08bddbc2c0f2f3b4dfd5,,# B v179 — Range-size-conditioned segregation and island alpha/beta visitor-guild diversity
+readmes,github_v180.md,00b713d4358c7180ed25b861f21e34f5ab46b8cb3539a61073fc89ac241bb2e5,,# B v180 — Realized local pollinator guild filtering and within-species turnover
+readmes,github_v181.md,e4688ed4f13369d4b026058292d36aa787ec5f0d296242811e97a41d6c1b2aba,,"# B v181 — Partner identity turnover, functional turnover and reproductive assurance"
+readmes,github_v182.md,606f76f1c8ab7b9b1438a67a5de1441d12bba82d32df1c61d1f40d4fd51d9fcd,,# B v182: observed-network recovery and additional source-coded autofertility
+readmes,github_v183.md,a14e4779ef54aa1cc1080526ef06c6c8e8c59649f9a9b1b7206906a7a45e6ac9,,"# v183 — Direct observed specialization, separate from link turnover"
+readmes,github_v184.md,a6ce3e99f79068f86372622dd4b342ca4e6e0ba858b394045b8458c8a1d61d6b,,# v184 — Realized functional breadth versus partitioning
+readmes,github_v185.md,52da5594c8b280a1a58dde0f9cc25cd0e1a873f5bf064ac36680682a49d81620,,# v185 — Different forms of visitor portfolio insurance
+readmes,github_v186.md,f97096b4a3c624cad0f73fb9e2db6f3cbc23494e78ddb11395e5b57c9a809e2a,,# v186 — distinguish detected visitors from measured pollination contributions
+readmes,github_v187.md,6437e04eba9210a6c60f6541b8b3ef84292eb87708a039c364b5d56dc256cd57,,# v187 — global macroecology of documented visitor concentration and diversification/disparity
+readmes,github_v188.md,28b5319650378d3817cc388166da6594121c3a0e09fe06aafe71d5fb6784a8bd,,# v188 — Global native-flora macro analysis: actual local interaction support
+readmes,github_v189.md,da7c12b9f13024f96c5a6e8d0bd03010910574cdf70e5dc79054161033df709b,,"# v189 — Observed island visitor pools, isolation and reproductive assurance"
+readmes,github_v190.md,3e850e14484d5deb6c17d8fd82a9055332c2f982cc8ee549d5df1c6609c6ed50,,# v190 — Integrate the full September 2026 GloBI release and compare matched biological outcomes
+readmes,github_v191.md,2e2c6c49ca8b62429add820161b5011eb67e9cd30ac7d1dfbffc84db51156539,,# v191 — geographic-turnover reference for observed pollinator-guild differentiation
+readmes,github_v192.md,ebe4fdc4ebf661a76ba6739ece46ef8c52638bf9251a1052d021674eb89e2d26,,# B v192 — geographic divergence of distinct-island endemic congeners
+readmes,github_v193.md,1b0574cd391d9638a1f68f0339bd8ba6adcc2bd6d489da6887e9c517f27db62d,,# B v193 — historical visitation acquisition and geography-matched functional divergence
+readmes,github_v194.md,22495145e2f4b429d9e42ead8fc7397b1655672e28079ecf64e576ecb18de7c6,,# v194 — dual roles of biotic opportunity
+readmes,github_v195.md,c08f6712f9ec0a1da1c4597b36666576b8f64b7dcbddcdd9c20da3c717d01676,,# B v195 — observed continuous bee traits and independent radiation membership
+readmes,github_v196.md,d303ae8ffd5ae6861ad0dc920b393c6e0c26249a1c051923b58f82e7f601e1eb,,# v196 — Functional opportunity and partner redundancy
+readmes,github_v197.md,905528ab7aa86aac4595c33f0c17e1f58ece01c2cd3e7118a2a3c27619c92350,,# v197 — Internal reproductive assurance versus external functional backup
+readmes,github_v198.md,06f97ffd65e529cedea25e42fcf8f0040a29f9e1d431022dacd35e214099f9a4,,"# v198: functional opportunity, backup and autonomous reproduction across island congeners"
+readmes,github_v199.md,8b639d3e022194d901d1dfb37e305c66f6142e73c3a982cca436412ccb48318d,,# v199: observed interaction expansion and floral divergence on fixed endemic congeners
+readmes,github_v200.md,8bcfa75f83d7b8743997561f1a308c8ac0a5d74820e602067631cf64f1246e1f,,# B v200 — continuous flower and visitor morphology
+readmes,island-B_v201_dual_functional_replacement_checkpoint_20270101.md,b91e35bf879e3de5eb66e4b321ba36437bdfaabde06ad338d851ea382ab10fa6,,"# Article B v201 — visitor replacement, functional opportunity and direct morphology"
+readmes,island-B_v202_crossed_opportunity_reproductive_checkpoint_20270101.md,b5eaba731dc482395e2fac1e8eaf3909c0f70401abe311a3f00db1b6dfa37b59,,# Article B v202 — crossed opportunity and reproductive assurance
+readmes,island-B_v203_reproductive_assurance_common_carrier_checkpoint_20270101.md,ef3d65c10e0303522bc9085f9be4b63c792446ae4c7ad2ee5457c6dce6d6f3ce,,# Article B v203 — reproductive assurance gates functional divergence
+readmes,island-B_v204_floral_pollination_divergence_checkpoint_20270101.md,fc7c5749a31460cc1b1aac05aff31ac44f6735df584cd0faac1ae785d68e1748,,# B v204 — floral divergence and realized visitor-niche divergence
+readmes,island-B_v205_matched_macro_assurance_checkpoint_20270101.md,1070823625407791d911a86031042b055ab4a474b86e583efd47b2200b7943d7,,# B v205 — distinct ecological and endemic accumulation responses
+readmes,island-B_v206_history_observation_checkpoint_20270101.md,27e58b71b652c41dddd08504fa05d1fb63f16a6356caacdac3df550763a3c1ff,,# B v206 — historical connectivity and observation selection
+readmes,island-B_v207_geological_origin_checkpoint_20270101.md,a586ae394d61723b22e50a94d5fa1af5916b06f99745ba7ae9bed952ef98e041,,"# B v207 — geological origin, source disagreement and nonlinear FD"
+readmes,island-B_v208_same_archipelago_pair_climate_checkpoint_20270101.md,84640d62c92cebfab47cce4bf0a58b084516b94a6ca470afdd9fd4b595e92114,,"# B v208 — actual inter-island pair climatic, floral and visitor divergence"
+readmes,island-B_v210_targeted_visitation_macro_checkpoint_20270101.md,4a02587499e5559e1b193ae7b059df4af775968b17787366d561fbd9228e4d8b,,# B v210: oceanic field expansion and conditional multidimensional macro divergence
+readmes,island-B_v211_matched_oceanic_geometry_checkpoint_20270101.md,da428798cbb6d62b4a01ff75ae265cb5ed779ebdd8e391b437c22cc7331ce853,,# B v211: topographic separation versus niche spread on the same measured native species set
+readmes,island-B_v212_three_response_pollination_assurance_checkpoint_20270101.md,2b57d113d670cc537179e1d7247334304ff842f57c8b903810bfdd72bf0a488e,,# Article B v212 — three drivers on an identical measured species set; conditional pollination opportunity
+readmes,island-B_v213_cross_island_visitation_checkpoint_20270102.md,012af00fd600ad5d4f6907bf84808d50f26e70344369228f1741881be061b54f,,# Article B v213: measured visitation across islands
+readmes,island-B_v214_scale_specific_interaction_simplification_checkpoint_20270102.md,bb3ed422ff6bbd294b8708de72aae61861588261274c696a81f674bdc38e2347,,# v214 – Geographic scales of interaction-associated diversification
+readmes,island-B_v215_bird_insect_mobility_GIFT_20270102.md,7a01fece60e81c73fb0ff2e3719360c8db03458c5539f3fea03385df9caf23c2,,# Island-B v215 — Bird/insect mobility: independent GIFT support audit (2027-01-02 JST)
+readmes,island-B_v215_pollination_niche_conservation_checkpoint_20270102.md,dcc064f8001c9cb7f8ff33f2bdc3c84774aefa3bc109be2268d4fc23511b6cf2,,# B v215 — realized pollination-niche divergence and local functional opportunity
+readmes,island-B_v216_global_flora_pollination_trait_checkpoint_20270102.md,f704dcc2dd9150d2c855cb3c81f6e5d9b4f5933939d63acf47c44111bb949d38,,# v216 — geographic endpoints versus observed floral visitation differentiated by scale
+readmes,island-B_v216_realised_movement_effectiveness_checkpoint_20270102.md,8895743da187e211b117bf6c9ccf19fffc55ea7a45e528d78f0847e65e41e677,,"# Island-B v216: exact island locality, measured movement and pollen effectiveness"
+readmes,island-B_v217_genetic_pollen_connectivity_checkpoint_20270102.md,0e9ea5a4987ae1982665a9599ea3a8062f0fcc454aacce774ca74438b6de54dd,,# Article B v217 — actual pollen connectivity and genetic differentiation
+readmes,island-B_v218_function_turnover_genetic_connectivity_checkpoint_20270102.md,7456827184171540b30bb34c57ef401a66b171f351bade5ef71cb302066296d6,,# B v218 — Geographic differentiation versus functional turnover
+readmes,island-B_v218_realized_pollen_genetic_connectivity_checkpoint_20270102.md,e04afdf39cb0dfec1a59b9bd9d078293ec4f761d0085e0fd22fdc8a97e830980,,# island-B v218 – realized pollen connectivity / geographic differentiation
+readmes,island-B_v219_global_terrain_pollen_connectivity_checkpoint_20270102.md,37805347af71b7747b1e8f1834be752e72eaf015df488ebbd6bb75c97bd9d345,,# Island-B v219: global terrain fragmentation × pollen/seed mobility
+readmes,island-B_v220_macro_assemblage_turnover_checkpoint_20270102.md,05617e82a4d5f933ad39fa7c9d7b3d9e9318ea51753a5dd9946a0f7d7899f07e,,"# B v220 — Macroscale turnover of native plant species, floral traits and observed flower visitors"
+readmes,island-B_v221_dated_phylogeny_BM_OU_checkpoint_20270102.md,43e7d8ffb0eba041ecf07fc26645719ecc6e48f1adf0b126c5827b3a6639ecb4,,"# v221 — Dated phylogeny, geography and differential niche evolution"
+readmes,island-B_v221_empirical_pollinator_contribution_terrain_checkpoint_20270102.md,326a6439938880f7fda300173b55448a9c3aa06e56abd9e2519ee3e396e42609,,"# Island-B v221 — Empirical reproductive contribution, autonomous reproduction and fragmentation"
+readmes,island-B_v222_observed_pollination_endemic_pairs_checkpoint_20270102.md,d2d7e9de9c41ec0e15a456b4e7cc1e4927c631b23fd24b0ae3f3e9ac3f7e8902,,"# B v222: direct flower visitation, endemic sister pairs, geology sensitivity"
+readmes,island-B_v223_bird_insect_three_predictions_checkpoint_20270102.md,10207735f00f956e25a731651aafcb35055566370e8d42d465beefebb55f89a0,,# Island-B v223: bird–insect endemism and scale-dependent terrain effects
+readmes,island-B_v224_pollinator_opportunity_and_shared_partners_checkpoint_20270102.md,c6437d73ff8bd2fc436c86102efd142fa781ff4296b3c3b5a4e52c4ef93994c4,,# B v224 — opportunity-filtered visitation and shared partner conservation
+readmes,island-B_v224_terrain_scale_reproductive_assurance_checkpoint_20270102.md,4fcc1b5dd15af36b36d491cdc2131e292ee6bf40cb9dde0f146783d6e9a60c88,,# Island-B v224 — terrain-band decomposition and reproductive assurance
+readmes,island-B_v225_floral_divergence_quantitative_partner_sharing_checkpoint_20270102.md,57a63ac36a7de06c7620dffca9e9cc7f74c672667eb32ff0a26e321e392e3e4f,,"# B v225 — floral disparity, partner sharing, and quantitative interaction weights"
+readmes,island-B_v225_global_bird_within_archipelago_checkpoint_20270102.md,5d8600351b1e890a3ec054d4a046a7c0bc45a7f35efac67dcec6d6789aaf5627,,# Island-B v225: expanded bird–plant empirical sources and within-archipelago macroecology
+readmes,island-B_v226_functional_redundancy_measured_trait_checkpoint_20270102.md,4bb5575aaefeb8f188abff91e0d71f2307367e012fe39d33feff93db42cfa339,,# B v226 — functional replacement and observed visitor backup
+readmes,island-B_v226_sunbird_honeyeater_assembly_stages_checkpoint_20270102.md,291502a65ad6d9a9154d0f16a011e3257279e44e6a978a1cd0204c844903b9ff,,# Island B v226 — regional pool representation and endemic conversion
+readmes,island-B_v227_nested_endemism_expanded_carrier_checkpoint_20270102.md,a127717c31962f61a13680b06777935dc2abbcda9ae5b5a58fe310b4ee2f28b3,,# Island B v227 — geographic carrier expansion and nested endemic distribution
+readmes,island-B_v227_reproductive_assurance_functional_backup_checkpoint_20270102.md,2c9d72c495b1dc546e9a63e915676fcb5f018e9cd8ab24c8a9e735bd218ff0d5,,"# B v227 — autonomous fertility and ecological backup, across spatial scales"
+readmes,island-B_v228_endemic_allocation_genus_context_checkpoint_20270102.md,d321a83dde240a1859b11f0e652ec9b24d8dca60905af34dbbc77ea5d3ab670c,,"# Island B v228 — positive endemic allocation, contact records, and genus contextual macroanalysis"
+readmes,island-B_v228_paired_niche_brood_pollination_checkpoint_20270102.md,1fa9b7bf1241d7d1bb86f14f61b828d685dcccf1739cb9312a53bcd86e0a24e4,,# v228 — Same-pair separation of climatic vs visitation-guild evolution
+readmes,island-B_v229_direct_endemic_reproductive_measurements_checkpoint_20270102.md,0b2288bdc936c588c0c9c556394e26ae07e24e4faa0d16db6e059dec29cc4319,,# island-B v229 — direct endemic reproductive measurements (2027-01-02)
+readmes,island-B_v230_measured_pollinator_traits_geographic_niche_checkpoint_20270102.md,377e75f8be5b81d7d8554ec80c66eb5471a834ac35b71f254f20791ae461d4fe,,# B v230 — measured within-guild niche disparity and geographic endemic allocation
+readmes,island-B_v230_reproductive_assurance_realized_mating_checkpoint_20270102.md,60c502930366c7f96497df50b30b75928bb860ba5d14750cf2a95eb45b5c6d48,,"# island-B v230 | reproductive assurance, realized mating and pollen limitation"
+readmes,island-B_v231_non_hawaii_assurance_mobility_terrain_checkpoint_20270102.md,f1648f2c25da9d7096d64f6b89b5bde92fc0f86e222380dbedc47aaa6905d405,,# Island B v231 — non-Hawaiian reproductive assurance × mobility × topography
+oldlogs,analysis_b-all-unit-wood-source-matching-v134.txt,1defaf131ce9aea20effd9098c6e35d116920a68c7c9e5d58a1b068cc69a0603,52240154018 161547534133,52240154018 161547534133
+oldlogs,analysis_b-dore-crosswalk-v85.txt,7e48d05a72ab5eb08f7d5c6522ac4b42b66eb7a8dac6626bc2bb7843570f38e8,51953255608 160629667673,51953255608 160629667673
+oldlogs,analysis_b-exact-floral-turnover-v125.txt,28457ad67278bead7869017ac0e2bd192a2711358553e1fc5e6c4d3ba7410821,52213464602 161462544557,52213464602 161462544557
+oldlogs,analysis_b-expanded-floral-reassembly-v123.txt,8d9d2ad70aed15fec451d5108ca634209bb827bb178061352e7d74d29b78c530,52211617758 161456635273,52211617758 161456635273
+oldlogs,analysis_b-fabaceae-control-v86.txt,01e978bd2aed03c5ed839a886eedf34eead157f507c9e1c08bcb4e9e075ef6ab,51953611171 160630752776,51953611171 160630752776
+oldlogs,analysis_b-fixed-lineage-wood-stages-v137.txt,66f19594a53dc02ec87655e1f24a92628d46a40fd9494510af4fa379b140d29c,52242426686 161554746572,52242426686 161554746572
+oldlogs,analysis_b-floral-guild-projection-v144.txt,63bed008a877296dd4f50e71c25d962babb3fb75f4c90dbcc4be59fa49d12558,52434183126 162200971005,52434183126 162200971005
+oldlogs,analysis_b-floral-label-robustness-v127.txt,ede9a877e78e45e1891e604a94598229c44e963494897e4a9d502bb09e4bc5a2,52218031588 161477141054,52218031588 161477141054
+oldlogs,analysis_b-floral-partner-projection-v143.txt,d3f649e5f5af701df6c82d7e40503b17c7b4e0b00f96378c20178fdf012b58b0,52427812614 162179561016,52427812614 162179561016
+oldlogs,analysis_b-floral-richness-partition-v142.txt,d7316f9d0aecc48f55ce8db35dcab39af59df37f9447002aa6e32a43254e4f2c,52425197226 162170850978,52425197226 162170850978
+oldlogs,analysis_b-functional-filter-wood-projection-v138.txt,14d7b5a67c65726b29eba74f9af2769149a1f25311049e13b73c62d4dfaf6990,52254941825 161594704859,52254941825 161594704859
+oldlogs,analysis_b-functional-reorganization-v101.txt,25c2bac490554dc4a07ef1ff734806b0de1cdbbe30d977a651c30e1db18603b7,52073082061 161012155259,52073082061 161012155259
+oldlogs,analysis_b-functional-reorganization-v102.txt,a83b1b053e755c2e1fff907bcbcd23885059ca7d24591dad517d4c810e5b6f70,52075347864 161019368236,52075347864 161019368236
+oldlogs,analysis_b-global-wood-origin-audit-v133.txt,9c6df1b11630da6ac83d2523a94afd6278770b95c5cc61bb62daf1332c2d73f5,52238147999 161541185099,52238147999 161541185099
+oldlogs,analysis_b-legume-bnf-v89.txt,82650039ba68d49b270cdb459025e75eb3785ab770b0a9bf1a55ddc4f689a8f8,51958920122 160647472134,51958920122 160647472134
+oldlogs,analysis_b-legume-grin-v90.txt,2388307f9395b9143a6b862fe3551771fd2b504f1e3ba91d49b32f2a52e276fa,51959019402 160647790804,51959019402 160647790804
+oldlogs,analysis_b-legume-rhizobia-v88.txt,3041ff925567238bd9d9ba2090ca75b2b7fbf4ae6b2c68db28931b7e9b39b7aa,51958632957 160646568802,51958632957 160646568802
+oldlogs,analysis_b-lineage-stage-prediction-v126.txt,20bd4edf8b4ae193ee1e50625037b583e0ab50752c1cea28b88790c5035d3d42,52217044632 161473986888,52217044632 161473986888
+oldlogs,analysis_b-macro-stage-wood-lineages-v136.txt,e73c746a123c87c31575efe8f8db6e3161b4562a2dc29499072e25f2b38381e5,52241765472 161552638490,52241765472 161552638490
+oldlogs,analysis_b-macro-wood-reassembly-v135.txt,1cb56431066a204553efd54b81e86258c44a53c12085984dccefe590fdc5276e,52241249461 161551009881,52241249461 161551009881
+oldlogs,analysis_b-stage-filter-components-v129.txt,ca2c5fa9fa7904830a7116ec482097a7b6dc7e766823486b24ed6da877ec42cb,52223629830 161495079151,52223629830 161495079151
+oldlogs,analysis_b-stage-floral-family-v124.txt,4ea32c28b9aae5455f49fc7ba7d3ae931f1303ef9046883678db6223cad9d5cc,52212773085 161460297919,52212773085 161460297919
+oldlogs,analysis_b-stage-floral-reassembly-v122.txt,bdb3b49195188b96420ddda00fd9f787713f416df277c1cab674442fb780b257,52207740247 161444080056,52207740247 161444080056
+oldlogs,analysis_b-whole-flora-stage-filters-v128.txt,602e528cbc9297554dcfb5f18251b96a89d536dc08835597f281bdfcdab8c3df,52221293955 161487591031,52221293955 161487591031
+oldlogs,analysis_b-wood-geographic-context-v141.txt,970e3c99483a72438a16cafcd92f733402a620799e46796acd3baf8054c90460,52424459476 162168351985,52424459476 162168351985
+oldlogs,analysis_b-wood-richness-partition-v140.txt,12cfd965d8b7a1b224878df614205106dece8d6ec3e28281b1b84da06f32104a,52260207936 161611940688,52260207936 161611940688
+oldlogs,analysis_b-wood-source-pool-robustness-v139.txt,16af5775097e00404b8e229c86f77cdce44daed908b6a73f2999fdbbb815b30c,52255659186 161597011912,52255659186 161597011912
