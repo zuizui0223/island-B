@@ -1,17 +1,18 @@
-# Island-B — geography and shared interactions shape island plant diversity
+# Island-B — Island plant endemism coexists with shared pollination niches
 
-**One paper, one repository.** Article B v238 is the current author-review candidate for Nature Ecology & Evolution (Article). Article A v09 remains separate in island.
+**One paper, one repository.** Article B v239 is the current author-review candidate for Nature Ecology & Evolution (Article). Article A v09 remains separate in island.
 
-## Current manuscript — v238 (2 January 2027)
+## Current manuscript — v239 (2 January 2027)
 
-The central question is how geographically subdivided island floras accumulate endemic diversity while sharing ecological interactions, and how partner diversity simultaneously expands individual plant niches and permits niche partitioning. Geographic subdivision, climatic opportunity, the dual roles of observed interaction diversity, functional sharing within and among islands, and reproductive assurance form five linked results.
+One story: oceanic islands accumulate geographically distinct endemic plants while sharing pollination niches. The five comparisons trace geographic subdivision and climatic differentiation, interaction concentration, functional sharing across islands, the two roles of partner diversity, and reproductive assurance. The narrative and literature positioning are revised from v238; numerical evidence and sample definitions are unchanged.
 
-- [Complete v238 package](manuscript/B_v238/README.md)
-- [Article (PDF)](manuscript/B_v238/documents/B_v238_Manuscript.pdf) · [five figures](manuscript/B_v238/documents/B_v238_Figures.pdf) · [Supporting Information](manuscript/B_v238/documents/B_v238_Supporting_Information.pdf) · [cover letter](manuscript/B_v238/documents/B_v238_Cover_Letter.pdf)
-- [Evidence audit (Japanese)](manuscript/B_v238/audit/v238_evidence_audit_JA.md) · [version allocation, v149–237](manuscript/B_v238/audit/version_coverage_v149_v237.csv)
-- [Source-based verification script](manuscript/B_v238/source/verify_package.py)
+- [Complete v239 package](manuscript/B_v239/README.md)
+- [Article (PDF)](manuscript/B_v239/documents/B_v239_Manuscript.pdf) · [five figures](manuscript/B_v239/documents/B_v239_Figures.pdf) · [Supporting Information](manuscript/B_v239/documents/B_v239_Supporting_Information.pdf) · [cover letter](manuscript/B_v239/documents/B_v239_Cover_Letter.pdf)
+- [Literature positioning (DOI-linked)](manuscript/B_v239/audit/literature_positioning_v239.md) · [v238-to-v239 evidence map](manuscript/B_v239/audit/v239_edit_map.md)
+- [v238 preserved](manuscript/B_v238/README.md) · [Evidence audit (Japanese)](manuscript/B_v238/audit/v238_evidence_audit_JA.md) · [version allocations, v149–237](manuscript/B_v238/audit/version_coverage_v149_v237.csv)
+- [Source-based verification script](manuscript/B_v239/source/verify_package.py)
 
-The 425-island core and 440-island extension are distinct inventories; matched model supports are provided in the manuscript and SI. v238 is a synthesis of archived analyses, not a raw-data refit. Experimental capacity, recorded visitation and modeled structural alternatives are kept distinct. Earlier manuscripts and analysis branches remain available. No journal submission was performed.
+The 425-island core and 440-island extension are distinct inventories; matched model supports are provided in the manuscript and SI. Observed visitor associations, structural alternatives and experimental reproductive capacity are distinct. No new biological model was fitted, and no journal submission was performed.
 
 ---
 
