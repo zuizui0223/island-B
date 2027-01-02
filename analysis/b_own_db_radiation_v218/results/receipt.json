@@ -1,0 +1,485 @@
+{
+  "receipt": {
+    "matched_fits": 24,
+    "conditional_fits": 20,
+    "source": {
+      "attempted": 54,
+      "xml_success": 44,
+      "table_count": 147,
+      "pdf_success": false,
+      "artifact_id": 18439985985,
+      "run": 53234053268,
+      "archive_sha256": "8034bd591f2c05d4864898862a52aada5ec92a064a83cc38533a6b9537708410"
+    },
+    "v216_carrier": {
+      "named_links": 20793,
+      "profiles": 2914,
+      "exact_carrier_pairs": 2804,
+      "hellinger_reconstruction_max_error": 1.1102230246251565e-16
+    },
+    "conditioned_pairs": 2788
+  },
+  "genetics": {
+    "hopea_new_pairs": 45,
+    "hopea_pairmean": 0.09754780000000002,
+    "hawaiian_acacia_between_pairs": 6,
+    "hawaiian_acacia_mean": 0.11,
+    "andaman_unjoined_pairs": 21,
+    "andaman_distance_fst_rank": 0.10803802842568866,
+    "zingiber_selfing_phi_st": 0.917,
+    "zingiber_outcrossing_phi_st": 0.653,
+    "v217_genetic_units": 12,
+    "v218_genetic_units": 18,
+    "v217_species": 11,
+    "v218_species": 16,
+    "v217_islands": 8,
+    "v218_islands": 11,
+    "new_study_units": 7,
+    "coffea_explicit_cluster_pairs": 21,
+    "coffea_cluster_mean": 0.14761904761904762,
+    "coffea_reported_source_population_mean": 0.168,
+    "coffea_source_population_n": 32,
+    "pair_mean_units": 10,
+    "pollen_joint_units": 3,
+    "pollen_joint_species": [
+      "Glionnetia sericea",
+      "Phalaenopsis pulcherrima",
+      "Vateriopsis seychellarum"
+    ],
+    "vateriopsis": {
+      "pollen_lt_50m_fraction": 0.9,
+      "apparent_between_population_events": 3,
+      "assigned_juveniles": 216,
+      "apparent_between_fraction": 0.013888888888888888,
+      "assignment_caveat": "authors could not exclude erroneous paternity; exclude rare long-distance assignments as demonstrated flows",
+      "selfing": 0.53,
+      "adult_natural_fst": 0.2,
+      "juvenile_natural_fst": 0.38
+    },
+    "santalum": {
+      "within_nuku_hiva": 0.22,
+      "within_tahiti": 0.02,
+      "within_marquesas_among_islands": 0.23,
+      "within_society_among_islands": 0.34,
+      "within_austral_among_islands": 0.66
+    },
+    "frag250_pairmean_rank": 0.4724282017376836,
+    "frag250_island_rank": 0.523809523809524,
+    "frag500_pairmean_rank": 0.21745842891752112,
+    "frag500_island_rank": 0.43915503282683993
+  },
+  "sources": [
+    {
+      "pmc": "PMC10465267",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10465267/fullTextXML",
+      "ok": true,
+      "bytes": 162485,
+      "sha256": "e50cfd45f66647b8be5937c8e35b5adf96dcd7134088bfa7d1a10c144f432b4c",
+      "tables": 3
+    },
+    {
+      "pmc": "PMC11408178",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11408178/fullTextXML",
+      "ok": true,
+      "bytes": 149453,
+      "sha256": "65ffcdb152ab70463b8c81992f59181a7224d1365effc1270ce369a738dc8af8",
+      "tables": 2
+    },
+    {
+      "pmc": "PMC11435307",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11435307/fullTextXML",
+      "ok": true,
+      "bytes": 146151,
+      "sha256": "d984341ebc2b11709f3039c1de3ef76d36b6ea9d038b89e9a730e81c0a6f5594",
+      "tables": 2
+    },
+    {
+      "pmc": "PMC11655387",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11655387/fullTextXML",
+      "ok": false,
+      "error": "500 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11655387/fullTextXML"
+    },
+    {
+      "pmc": "PMC11951558",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11951558/fullTextXML",
+      "ok": true,
+      "bytes": 126792,
+      "sha256": "7d856e644dcbc649e2abff6ff4dd5ced7d9ebdf5cc50c8232d13939eccf366bd",
+      "tables": 5
+    },
+    {
+      "pmc": "PMC11991105",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11991105/fullTextXML",
+      "ok": true,
+      "bytes": 179058,
+      "sha256": "530e1777af2a8c15f839e8fa2ecac6fb32f4fd5fdce184f79bdaf636c52d04a2",
+      "tables": 5
+    },
+    {
+      "pmc": "PMC12015432",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12015432/fullTextXML",
+      "ok": true,
+      "bytes": 140584,
+      "sha256": "ac5f7f30f07a241026cdefff9ef6941e35d8c8767764ad8684077fce079a9729",
+      "tables": 4
+    },
+    {
+      "pmc": "PMC12066984",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12066984/fullTextXML",
+      "ok": true,
+      "bytes": 153708,
+      "sha256": "8e03077f5b98ba540842e9c301ae8d2aa91c77a179abb77fd59f62f126790dce",
+      "tables": 4
+    },
+    {
+      "pmc": "PMC12171645",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12171645/fullTextXML",
+      "ok": true,
+      "bytes": 230926,
+      "sha256": "287c68ea4f445b606e932950be62502531a5e1a9c22c66dbcded390c3b77a82d",
+      "tables": 3
+    },
+    {
+      "pmc": "PMC12237934",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12237934/fullTextXML",
+      "ok": true,
+      "bytes": 155027,
+      "sha256": "8cebed42121f7ed43ef9d48d4757bb1abd6693b310406e1665a92292469395c1",
+      "tables": 1
+    },
+    {
+      "pmc": "PMC12339571",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12339571/fullTextXML",
+      "ok": true,
+      "bytes": 158245,
+      "sha256": "3a95fe8daba63bb0841766da93f90525e980094b87ea15ccac34c4c96856b0d4",
+      "tables": 2
+    },
+    {
+      "pmc": "PMC12614096",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12614096/fullTextXML",
+      "ok": true,
+      "bytes": 150583,
+      "sha256": "71ba47f45aa45fa5fc834cb52fa035e229b6094ff4aa7ebe882c1715ec385cf8",
+      "tables": 2
+    },
+    {
+      "pmc": "PMC13394810",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13394810/fullTextXML",
+      "ok": true,
+      "bytes": 153102,
+      "sha256": "4d0014a82a17c33b2a20a25c742b62008928619486960c51ac305889ba1692dc",
+      "tables": 4
+    },
+    {
+      "pmc": "PMC13409147",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13409147/fullTextXML",
+      "ok": true,
+      "bytes": 177784,
+      "sha256": "da13f3050bc74e81fa899ec35bc8c35e1820c956692dbce35296e335570f149a",
+      "tables": 2
+    },
+    {
+      "pmc": "PMC13584646",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13584646/fullTextXML",
+      "ok": true,
+      "bytes": 129817,
+      "sha256": "369c49ee0bac6920bd6f36481b5af0b8d6bb7e8d5fd17511427518131d7e7920",
+      "tables": 4
+    },
+    {
+      "pmc": "PMC13643486",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13643486/fullTextXML",
+      "ok": true,
+      "bytes": 147283,
+      "sha256": "05b310d9208fdd539bac65e2f4028c5dd86ea0a8154d87a0dda717d395a844f9",
+      "tables": 2
+    },
+    {
+      "pmc": "PMC1635411",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1635411/fullTextXML",
+      "ok": true,
+      "bytes": 92958,
+      "sha256": "9031af3e9086607bbd3eb91b627c0b592fd2a808872fad13d02b60c168a255b3",
+      "tables": 4
+    },
+    {
+      "pmc": "PMC3292246",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3292246/fullTextXML",
+      "ok": false,
+      "error": "500 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3292246/fullTextXML"
+    },
+    {
+      "pmc": "PMC3480369",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3480369/fullTextXML",
+      "ok": false,
+      "error": "500 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3480369/fullTextXML"
+    },
+    {
+      "pmc": "PMC3633782",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3633782/fullTextXML",
+      "ok": true,
+      "bytes": 131548,
+      "sha256": "be38d8d0d792b2af5134dd116558033b8b80d896b8006d80110f1df21e4131be",
+      "tables": 4
+    },
+    {
+      "pmc": "PMC3686192",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3686192/fullTextXML",
+      "ok": true,
+      "bytes": 118457,
+      "sha256": "63300bb308f59b87fd04fd684b57123eae99d5ec3c54127b45f0997a8ec677a6",
+      "tables": 4
+    },
+    {
+      "pmc": "PMC4124485",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4124485/fullTextXML",
+      "ok": true,
+      "bytes": 132611,
+      "sha256": "7e772d72318c2f27d15f5289f0e1c617c5c589d3257be838ae6ef755ed284f89",
+      "tables": 5
+    },
+    {
+      "pmc": "PMC4459035",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4459035/fullTextXML",
+      "ok": false,
+      "error": "500 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4459035/fullTextXML"
+    },
+    {
+      "pmc": "PMC4667834",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4667834/fullTextXML",
+      "ok": true,
+      "bytes": 181337,
+      "sha256": "ce93259b2ecfc27f334a544dbf919c091656e84bdaccb7fe76c157329e96df90",
+      "tables": 2
+    },
+    {
+      "pmc": "PMC4930978",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4930978/fullTextXML",
+      "ok": false,
+      "error": "500 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4930978/fullTextXML"
+    },
+    {
+      "pmc": "PMC5055660",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5055660/fullTextXML",
+      "ok": false,
+      "error": "500 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5055660/fullTextXML"
+    },
+    {
+      "pmc": "PMC5354281",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5354281/fullTextXML",
+      "ok": true,
+      "bytes": 186926,
+      "sha256": "14c46841e4539c6e20f89453f8bacf11bbbe485d8dd1ddaddb8881e88e9d982c",
+      "tables": 4
+    },
+    {
+      "pmc": "PMC5391696",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5391696/fullTextXML",
+      "ok": true,
+      "bytes": 254952,
+      "sha256": "18c9c65aeae7e489e44433eb7c26ec7e2bb4c0b3530b204c6ffa41e4b28db631",
+      "tables": 3
+    },
+    {
+      "pmc": "PMC5496553",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5496553/fullTextXML",
+      "ok": true,
+      "bytes": 217183,
+      "sha256": "026aaf0086eaee8803116656c665a321426c7081165ceaf303749255ff57c0e3",
+      "tables": 4
+    },
+    {
+      "pmc": "PMC5568322",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5568322/fullTextXML",
+      "ok": false,
+      "error": "500 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5568322/fullTextXML"
+    },
+    {
+      "pmc": "PMC5775490",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5775490/fullTextXML",
+      "ok": true,
+      "bytes": 129439,
+      "sha256": "c724a136cc5d6601374026c8b85e666fbdf9930bcf97d952d6cf812b1eec75e0",
+      "tables": 2
+    },
+    {
+      "pmc": "PMC5855881",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5855881/fullTextXML",
+      "ok": true,
+      "bytes": 176795,
+      "sha256": "8f85ff19e7bae6744ac0e2eceed5e352b2b36fa98e25612efd6788496ae1bb9b",
+      "tables": 5
+    },
+    {
+      "pmc": "PMC5980529",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5980529/fullTextXML",
+      "ok": true,
+      "bytes": 218979,
+      "sha256": "fd75ea763e6888a88f607a8f3d04a0d04ded67305f1e114dd8567d9d39e2f7a8",
+      "tables": 5
+    },
+    {
+      "pmc": "PMC6415804",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6415804/fullTextXML",
+      "ok": true,
+      "bytes": 170347,
+      "sha256": "d58563a82c80ee5ff5f00b7620933675d4ca4e1778bddd362e16688e81690078",
+      "tables": 3
+    },
+    {
+      "pmc": "PMC6509374",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6509374/fullTextXML",
+      "ok": false,
+      "error": "500 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6509374/fullTextXML"
+    },
+    {
+      "pmc": "PMC6599451",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6599451/fullTextXML",
+      "ok": true,
+      "bytes": 189588,
+      "sha256": "2b3c751b371d165a06fc958aa85df50644c231e5b138a7c901fd769b61ab0f5c",
+      "tables": 4
+    },
+    {
+      "pmc": "PMC6671560",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6671560/fullTextXML",
+      "ok": false,
+      "error": "500 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6671560/fullTextXML"
+    },
+    {
+      "pmc": "PMC6752786",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6752786/fullTextXML",
+      "ok": true,
+      "bytes": 194399,
+      "sha256": "380582ac5b33d8639400e36bdfb0022fc4323934375e2c6480d8d33c37c7df57",
+      "tables": 4
+    },
+    {
+      "pmc": "PMC6781115",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6781115/fullTextXML",
+      "ok": true,
+      "bytes": 145151,
+      "sha256": "413560e843d4777e9793adf85573ce481385f87e0f8fc029355d14e8c9c0f2b1",
+      "tables": 1
+    },
+    {
+      "pmc": "PMC6884562",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6884562/fullTextXML",
+      "ok": true,
+      "bytes": 134929,
+      "sha256": "c9896ecd9ee0f4ce74c8fbdc2e6176c4576aec88ac970ad51ae9febeb66629ca",
+      "tables": 3
+    },
+    {
+      "pmc": "PMC6935862",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6935862/fullTextXML",
+      "ok": true,
+      "bytes": 196932,
+      "sha256": "c63c5f6c2337a00b2bd8f8bafaa298b98a9fee34d31335948ae2e6557bc540e1",
+      "tables": 4
+    },
+    {
+      "pmc": "PMC6937714",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6937714/fullTextXML",
+      "ok": true,
+      "bytes": 186953,
+      "sha256": "a0e58f2098c2bb7a65daaaa176ed9dca7654868a0f0c08e6caba746c3cfc9615",
+      "tables": 6
+    },
+    {
+      "pmc": "PMC6996508",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6996508/fullTextXML",
+      "ok": true,
+      "bytes": 247017,
+      "sha256": "cb3c00d97331d61f6f36af1dede8404a5ce6e39fa3e2238da6389ad22045dec7",
+      "tables": 4
+    },
+    {
+      "pmc": "PMC7038655",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7038655/fullTextXML",
+      "ok": true,
+      "bytes": 232929,
+      "sha256": "a60347631ffe1bfb919b79ff0a8c273fb3ed05633225f2cebc331239d51719c8",
+      "tables": 0
+    },
+    {
+      "pmc": "PMC7521733",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7521733/fullTextXML",
+      "ok": true,
+      "bytes": 190117,
+      "sha256": "065ba4323483eec9dd9779072ba8ef1eb8c13d59d23963cfd7ccb17f490e640b",
+      "tables": 6
+    },
+    {
+      "pmc": "PMC7703895",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7703895/fullTextXML",
+      "ok": true,
+      "bytes": 142017,
+      "sha256": "599f0efa057ebc7e93d4b3f9c02bfc0502dfa24ca9d9362bde5ec2e34780c99c",
+      "tables": 4
+    },
+    {
+      "pmc": "PMC7872548",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7872548/fullTextXML",
+      "ok": true,
+      "bytes": 28374,
+      "sha256": "7d6c1eb1306f2fc7650bc84ffbdd2ca8d13d793c5e6a6bf02cbffa07a4ce9500",
+      "tables": 0
+    },
+    {
+      "pmc": "PMC7981232",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7981232/fullTextXML",
+      "ok": true,
+      "bytes": 277822,
+      "sha256": "16951a3bc0a221511e7bb2e596efd4f3d28a5962b1e7889d34d1168ef93354da",
+      "tables": 3
+    },
+    {
+      "pmc": "PMC8031399",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8031399/fullTextXML",
+      "ok": true,
+      "bytes": 169559,
+      "sha256": "0a48d5a016b05ff1396982bc0cd865993793680376c70e8fdbb9888e00c5004f",
+      "tables": 4
+    },
+    {
+      "pmc": "PMC8251970",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8251970/fullTextXML",
+      "ok": true,
+      "bytes": 198670,
+      "sha256": "eaa645758fa4cbc21ee5afad674c4ba05376a52cbaab66f1b918497367a12cf8",
+      "tables": 4
+    },
+    {
+      "pmc": "PMC8445234",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8445234/fullTextXML",
+      "ok": true,
+      "bytes": 241943,
+      "sha256": "0f1d9240f9c1db9d3619b353f9b05be127912feebec88a07aaf2162b4dba75d4",
+      "tables": 4
+    },
+    {
+      "pmc": "PMC8996557",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8996557/fullTextXML",
+      "ok": true,
+      "bytes": 147452,
+      "sha256": "8d134aefd6b4468b9d1919aaa061013bab457e28ab475e2d2b363b6d118ff21c",
+      "tables": 1
+    },
+    {
+      "pmc": "PMC9674470",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9674470/fullTextXML",
+      "ok": true,
+      "bytes": 203435,
+      "sha256": "6305d54b315cf70d52c2b39ea6dbb581aa05088014728eb927cec4cdf36d1fcb",
+      "tables": 5
+    },
+    {
+      "pmc": "Vateriopsis",
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='labs.icb.ufmg.br', port=443): Max retries exceeded with url: /lbem/aulas/pg/pdf/aula%2018_08_2014.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='labs.icb.ufmg.br',"
+    }
+  ],
+  "replay_sha256": "b291e2089ebb2e51fb2fcc60b521b4fdde7386f9a46f08863e7cb24396f72c98"
+}
