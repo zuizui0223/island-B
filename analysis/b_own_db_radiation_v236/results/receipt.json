@@ -37,10 +37,20 @@
         "capacity": 3989
       },
       "niche_rows": 17253
+    },
+    "sister_repair": {
+      "GBOTB": {
+        "excluded_resident_other_genus_sister_candidates": 464,
+        "matched_niche_rows_metadata_only": 7
+      },
+      "GBMB": {
+        "excluded_resident_other_genus_sister_candidates": 464,
+        "matched_niche_rows_metadata_only": 7
+      }
     }
   },
   "fits": 176,
   "attempts": 376,
   "stage_panels": 112,
-  "replay_sha256": "f7073c776d4a2bbf61a75db6ecf7d63a87a036b251b206eecc6a1cbcf612e904"
+  "replay_sha256": "a0c535b64870e2f9e5cf92441f94e5955d2efec4f6e9d3299024401292a45b1a"
 }

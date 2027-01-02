@@ -91,14 +91,14 @@ def main():
  from collections import defaultdict
  n0=n[['island_id','species','genus','status_known','strict','reg','ori','island_block']]
  for sc in ['island','arch']:
-  groups=defaultdict(dict);meta={};locations=defaultdict(set)
+  groups=defaultdict(dict);meta={};locations=defaultdict(set);resident=defaultdict(set)
   for x in n0.itertuples(index=False):
    u=x.island_id if sc=='island' else x.reg
    if pd.isna(u):continue
    k=(u,x.genus);z=groups[k];k0,s0=z.get(x.species,(True,False))
    z[x.species]=(k0 and x.status_known,s0 or x.strict)
    meta[u]=(x.ori if pd.notna(x.ori) else 'unknown',x.island_block)
-   locations[k].add(x.island_id)
+   locations[k].add(x.island_id);resident[u].add(x.species)
   for version in ['genus','GBOTB','GBMB']:
    t=None
    if version!='genus':
@@ -121,14 +121,14 @@ def main():
        sib=other[0] if other[1]==node else other[1]
        if t.children[sib]==0:
         name=t.lab[sib].replace('_',' ') if t.lab[sib] else ''
-        if name not in z and name in native_species:
+        if name not in resident[u] and name in native_species:
          for k,m in traits.items():kind['sister_'+k]=categorical([m.get(name,np.nan)])[0]
      records.append(kind);total+=len(ss);sub+=1
      if len(ss)>=2 and any((i,) in pools.tables for i in locations[(u,gen)]):
       members.setdefault((sc,u,gen),[]).append((kind,ss))
    rec[sc+'/'+version]={'units':sub,'species_unit_incidences':total}
    print(sc,version,sub,total,flush=True)
-  del groups,locations
+  del groups,locations,resident
  pd.DataFrame(records).to_csv(O/'lineages.csv.gz',index=False)
  rec['native']={'islands':int(n.island_id.nunique()),'species':int(n.species.nunique()),'incidences':len(n),'strict_incidences':int(n.strict.sum()),'geo_islands':int(n[n.reg.notna()].island_id.nunique()),'assay_species':{k:len(m) for k,m in traits.items()}}
  (O/'build_receipt.json').write_text(json.dumps(rec,indent=2));print('stage saved',flush=True)
