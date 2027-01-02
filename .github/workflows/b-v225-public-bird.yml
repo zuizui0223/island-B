@@ -27,7 +27,7 @@ jobs:
               for f in j.get('files',[]):
                 fn=f.get('key',f.get('name')); size=f.get('size',0)
                 if size>40000000: continue
-                href=f['links']['self'] if kind=='zenodo' else f['downloadUrl']
+                href=f['links']['self'] if kind=='zenodo' else f['download_url']
                 try:
                   a=req(href); dest=P/(name+'__'+fn.replace('/','_'));dest.write_bytes(a)
                   receipt['files'].append({'name':dest.name,'bytes':len(a),'sha256':hashlib.sha256(a).hexdigest()})
@@ -35,7 +35,7 @@ jobs:
             except Exception as e: receipt['error']=str(e)
             print(receipt,flush=True)
             return receipt
-          work=[('vollstadt','zenodo',15276347),('nz','figshare',29832476),('urban','figshare',25393636)]
+          work=[('nz','figshare',29832476),('urban','figshare',25393636)]
           with cf.ThreadPoolExecutor(max_workers=3) as pool: result=list(pool.map(lambda a:grab(*a),work))
           (P/'receipt.json').write_text(json.dumps(result,indent=2))
           PY
