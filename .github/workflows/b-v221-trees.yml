@@ -1,0 +1,23 @@
+name: B v221 public dated molecular phylogeny acquisition
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths: ['analysis/b_own_db_radiation_v221/acquire221.py','.github/workflows/b-v221-trees.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquisition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python analysis/b_own_db_radiation_v221/acquire221.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b-v221-public-dated-trees
+          path: v221_trees/
