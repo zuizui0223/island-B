@@ -23,7 +23,7 @@ def dryad(d,doi):
  for token in [quote('doi:'+doi,safe=''), 'doi:'+quote(doi,safe=''), 'doi:'+doi, quote('doi:'+doi,safe=':')]:
   try:
    r=get('https://datadryad.org/api/v2/datasets/'+token);q=r.json()
-   h=q['_links']['latestVersion']['href'];f=get(urljoin(r.url,h.rstrip('/')+'/files'));out=[save(d,'metadata.json',r),save(d,'files.json',f)]
+   h=q['_links']['stash:version']['href'];f=get(urljoin(r.url,h.rstrip('/')+'/files'));out=[save(d,'metadata.json',r),save(d,'files.json',f)]
    for z in f.json()['_embedded']['stash:files']:
     if z.get('size',0)>50_000_000:continue
     link=z['_links']['stash:download']['href'];out.append(save(d,pathlib.Path(z['path']).name,get(urljoin(f.url,link))))
@@ -40,6 +40,8 @@ def pmc(d,pmcid):
    try:out.append(save(d,k.replace('/','_'),get('https://pmc-oa-opendata.s3.amazonaws.com/'+k)))
    except Exception:pass
  assert len(out)>1;return out
+def epmc(d,pmcid):
+ r=get('https://www.ebi.ac.uk/europepmc/webservices/rest/'+pmcid+'/fullTextXML');assert '<article' in r.text[:2000];return [save(d,'fulltext.xml',r)]
 def direct(d,urls):
  out=[]
  for name,url in urls:
@@ -56,7 +58,11 @@ S={'ogasawara2026':lambda d:zen(d,19221853),
    'galapagos2012':lambda d:pmc(d,'PMC3489146'),
    'ogasawara2006':lambda d:pmc(d,'PMC2803473'),
    'amami2026_woL':lambda d:zen(d,21938231),
-   'tropical2026':lambda d:direct(d,[('data_share.html','https://figshare.com/s/0b1bf854281c21f25a17')]),
+   'tropical2026':lambda d:direct(d,[('data_share.html','https://figshare.com/s/0b1bf854281c21f25a17'),('source.zip','https://figshare.com/ndownloader/files/63043747')]),
+   'abe2006xml':lambda d:epmc(d,'PMC2803473'),
+   'galapagos2012xml':lambda d:epmc(d,'PMC3489146'),
+   'hawaii2019zen':lambda d:zen(d,4949246),
+   'galapagos_ants':lambda d:direct(d,[('source.zip','https://codeload.github.com/aemieles/Neglected-floral-visitors-in-the-Galapagos-islands/zip/refs/heads/main')]),
    }
 def one(item):
  k,f=item;d=P/k;d.mkdir(exist_ok=True)
