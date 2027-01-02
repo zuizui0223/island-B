@@ -1,0 +1,24 @@
+name: B v226 empirical pollinator trait sources
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths: ['analysis/b_own_db_radiation_v226/acquire226.py','.github/workflows/b-v226-source.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - run: python analysis/b_own_db_radiation_v226/acquire226.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b-v226-traits
+          path: b_v226_traits/
