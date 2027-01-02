@@ -1,0 +1,23 @@
+name: B v220 assemblage turnover and functional opportunity
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths: ['analysis/b_own_db_radiation_v220/results/**','analysis/b_own_db_radiation_v220/verify220.py','.github/workflows/b-v220-replay.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy scipy
+      - run: python analysis/b_own_db_radiation_v220/verify220.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b-v220-verified
+          path: b_v220_verified.json
