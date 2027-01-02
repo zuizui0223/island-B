@@ -1,0 +1,467 @@
+{
+  "receipt": {
+    "named_edges": 20695,
+    "named_profiles": 2909,
+    "direct_carrier": {
+      "pairs": 1148,
+      "units": 558,
+      "island_pairs": 94,
+      "islands": 48,
+      "genera": 229,
+      "blocks": 21,
+      "strict_pairs": 93
+    },
+    "eligible_profiles": 1748,
+    "fits": 239,
+    "attempts": 816
+  },
+  "integration": {
+    "teide": {
+      "candidate_positive": 3133,
+      "native_positive_named_rows": 1243,
+      "native_profiles": 8,
+      "classified_named_edges": 147,
+      "new_named_edges": 0,
+      "islands": 1,
+      "scope": "whole"
+    },
+    "bonaire": {
+      "candidate_positive": 354,
+      "native_positive_named_rows": 159,
+      "native_profiles": 24,
+      "classified_named_edges": 46,
+      "new_named_edges": 42,
+      "islands": 1,
+      "scope": "bee_only"
+    },
+    "life4pollinators": {
+      "candidate_positive": 0,
+      "native_positive_named_rows": 0,
+      "native_profiles": 0,
+      "classified_named_edges": 0,
+      "new_named_edges": 0,
+      "islands": 0,
+      "scope": "photo_presence"
+    },
+    "dopi20_whole": {
+      "candidate_positive": 3787,
+      "native_positive_named_rows": 3298,
+      "native_profiles": 85,
+      "classified_named_edges": 688,
+      "new_named_edges": 201,
+      "islands": 7,
+      "scope": "whole"
+    },
+    "dopi20_restricted": {
+      "candidate_positive": 481,
+      "native_positive_named_rows": 335,
+      "native_profiles": 66,
+      "classified_named_edges": 259,
+      "new_named_edges": 161,
+      "islands": 7,
+      "scope": "restricted_visits"
+    },
+    "total": {
+      "whole_new_named": 201,
+      "restricted_new_named": 203,
+      "whole_new_profiles": 14,
+      "whole_total": 20695,
+      "original_scope": "Terceira archive byte-identical to v212, excluded as duplicate"
+    }
+  },
+  "dopi_source": {
+    "rows": 676900,
+    "candidates": 5149,
+    "md5": "d1c76fc0fd4df6a6828550c5866e4af1",
+    "sha256": "b95d3084399ed2c0978af2485801108a27d14e843b9fed2611934ea582b745c8",
+    "lat": "latitude",
+    "lon": "longitude",
+    "geographic_metadata": [
+      "country"
+    ],
+    "columns": [
+      "publication",
+      "doi",
+      "methodology",
+      "pollinator_survey",
+      "plant_survey",
+      "nbn_pollinator_code",
+      "col_pollinator_code",
+      "pollinator_species",
+      "pollinator_family",
+      "pollinator_order",
+      "pollinator_verbatim_name",
+      "pollinator_sex",
+      "nbn_plant_code",
+      "col_plant_code",
+      "plant_species",
+      "plant_family",
+      "plant_verbatim_name",
+      "interactions",
+      "date",
+      "month",
+      "year",
+      "grid_letter",
+      "grid_code",
+      "latitude",
+      "longitude",
+      "country",
+      "habitat",
+      "pollination",
+      "resource_collected",
+      "record",
+      "article_url"
+    ]
+  },
+  "dopi_join": {
+    "candidates": 5149,
+    "exact_named_direct_island_rows": 4268,
+    "islands": 15,
+    "source_publications": 36,
+    "scope": {
+      "whole": 3787,
+      "restricted": 481
+    },
+    "missing_count_reported_presences": 419
+  },
+  "conditional_audit": {
+    "m2/all/within/congener": {
+      "support": {
+        "pairs": 200,
+        "units": 103,
+        "island_pairs": 28,
+        "islands": 28,
+        "genera": 75,
+        "blocks": 17,
+        "strict_pairs": 17
+      },
+      "archipelago_balanced": {
+        "guild": 0.1901517187418832,
+        "identity": 0.7909702367456992,
+        "null_guild": 0.2968811386329903,
+        "preservation": 0.10672941989110717,
+        "conditional_null": 0.2418711364226354,
+        "conditional_preservation": 0.051719417680752236,
+        "fd": 0.6754308883231911
+      },
+      "positive_archipelagos": 11,
+      "loo_range": [
+        0.02548175626184216,
+        0.06106800920925862
+      ]
+    },
+    "m2/oceanic/within/congener": {
+      "support": {
+        "pairs": 37,
+        "units": 24,
+        "island_pairs": 11,
+        "islands": 11,
+        "genera": 17,
+        "blocks": 6,
+        "strict_pairs": 13
+      },
+      "archipelago_balanced": {
+        "guild": 0.1487550004175766,
+        "identity": 0.8121020956332735,
+        "null_guild": 0.2677886493792329,
+        "preservation": 0.1190336489616563,
+        "conditional_null": 0.24468366938897335,
+        "conditional_preservation": 0.0959286689713967,
+        "fd": 0.7184268892189113
+      },
+      "positive_archipelagos": 4,
+      "loo_range": [
+        0.020810002689013365,
+        0.13468601212074605
+      ]
+    },
+    "m2/oceanic/within/strict": {
+      "support": {
+        "pairs": 13,
+        "units": 8,
+        "island_pairs": 2,
+        "islands": 2,
+        "genera": 8,
+        "blocks": 2,
+        "strict_pairs": 13
+      },
+      "archipelago_balanced": {
+        "guild": 0.28030609213685387,
+        "identity": 0.8209474728072288,
+        "null_guild": 0.3516549319073937,
+        "preservation": 0.07134883977053981,
+        "conditional_null": 0.2973586937842477,
+        "conditional_preservation": 0.01705260164739377,
+        "fd": 0.7220194950896542
+      },
+      "positive_archipelagos": 1,
+      "loo_range": [
+        -0.09785804677535,
+        0.13196325007013754
+      ]
+    },
+    "m2/oceanic/between/congener": {
+      "support": {
+        "pairs": 84,
+        "units": 38,
+        "island_pairs": 22,
+        "islands": 14,
+        "genera": 14,
+        "blocks": 4,
+        "strict_pairs": 14
+      },
+      "archipelago_balanced": {
+        "guild": 0.4003546481428967,
+        "identity": 0.9812010458499871,
+        "null_guild": 0.45082067201359105,
+        "preservation": 0.05046602387069437,
+        "conditional_null": 0.44870614022709515,
+        "conditional_preservation": 0.048351492084198436,
+        "fd": 0.7270576942637735
+      },
+      "positive_archipelagos": 3,
+      "loo_range": [
+        -0.08704226796743686,
+        0.20724470221177302
+      ]
+    },
+    "m2/oceanic/between/strict": {
+      "support": {
+        "pairs": 14,
+        "units": 8,
+        "island_pairs": 6,
+        "islands": 7,
+        "genera": 6,
+        "blocks": 2,
+        "strict_pairs": 14
+      },
+      "archipelago_balanced": {
+        "guild": 0.6412533869308865,
+        "identity": 0.9897341031414307,
+        "null_guild": 0.49950531975526735,
+        "preservation": -0.1417480671756191,
+        "conditional_null": 0.5066360453778799,
+        "conditional_preservation": -0.13461734155300661,
+        "fd": 0.7777569626793417
+      },
+      "positive_archipelagos": 1,
+      "loo_range": [
+        -0.4283281382985253,
+        0.15909345519251206
+      ]
+    },
+    "m2/oceanic/between/disjoint": {
+      "support": {
+        "pairs": 29,
+        "units": 14,
+        "island_pairs": 9,
+        "islands": 8,
+        "genera": 8,
+        "blocks": 2,
+        "strict_pairs": 14
+      },
+      "archipelago_balanced": {
+        "guild": 0.7045903819746151,
+        "identity": 0.9757514378444535,
+        "null_guild": 0.5107475248733019,
+        "preservation": -0.19384285710131322,
+        "conditional_null": 0.5084100318088769,
+        "conditional_preservation": -0.19618035016573812,
+        "fd": 0.7822705979377378
+      },
+      "positive_archipelagos": 1,
+      "loo_range": [
+        -0.4283281382985253,
+        0.035967437967049064
+      ]
+    },
+    "m2/oceanic/between/conspecific": {
+      "support": {
+        "pairs": 106,
+        "units": 103,
+        "island_pairs": 37,
+        "islands": 21,
+        "genera": 29,
+        "blocks": 5,
+        "strict_pairs": 0
+      },
+      "archipelago_balanced": {
+        "guild": 0.2819090906351582,
+        "identity": 0.8916900202451854,
+        "null_guild": 0.385563401705846,
+        "preservation": 0.10365431107068786,
+        "conditional_null": 0.3526442952724894,
+        "conditional_preservation": 0.07073520463733123,
+        "fd": 0.7278042769110202
+      },
+      "positive_archipelagos": 4,
+      "loo_range": [
+        0.024142884485809916,
+        0.093175317581566
+      ]
+    }
+  },
+  "opportunity_audit": {
+    "m2/all/within/congener": {
+      "support": {
+        "pairs": 200,
+        "units": 103,
+        "island_pairs": 28,
+        "islands": 28,
+        "genera": 75,
+        "blocks": 17,
+        "strict_pairs": 17
+      },
+      "archipelago_balanced": {
+        "guild": 0.1901517187418832,
+        "identity": 0.7909702367456992,
+        "null_guild": 0.2968811386329903,
+        "preservation": 0.10672941989110717,
+        "fd": 0.6754308883231911
+      },
+      "positive_archipelagos": 15,
+      "loo_range": [
+        0.0840859107823477,
+        0.11445092280723396
+      ]
+    },
+    "m2/oceanic/within/congener": {
+      "support": {
+        "pairs": 37,
+        "units": 24,
+        "island_pairs": 11,
+        "islands": 11,
+        "genera": 17,
+        "blocks": 6,
+        "strict_pairs": 13
+      },
+      "archipelago_balanced": {
+        "guild": 0.1487550004175766,
+        "identity": 0.8121020956332735,
+        "null_guild": 0.2677886493792329,
+        "preservation": 0.1190336489616563,
+        "fd": 0.7184268892189113
+      },
+      "positive_archipelagos": 6,
+      "loo_range": [
+        0.049035265627735844,
+        0.14277915215629391
+      ]
+    },
+    "m2/oceanic/within/strict": {
+      "support": {
+        "pairs": 13,
+        "units": 8,
+        "island_pairs": 2,
+        "islands": 2,
+        "genera": 8,
+        "blocks": 2,
+        "strict_pairs": 13
+      },
+      "archipelago_balanced": {
+        "guild": 0.28030609213685387,
+        "identity": 0.8209474728072288,
+        "null_guild": 0.3516549319073937,
+        "preservation": 0.07134883977053981,
+        "fd": 0.7220194950896542
+      },
+      "positive_archipelagos": 2,
+      "loo_range": [
+        0.0003061329884682847,
+        0.14239154655261133
+      ]
+    },
+    "m2/oceanic/between/congener": {
+      "support": {
+        "pairs": 84,
+        "units": 38,
+        "island_pairs": 22,
+        "islands": 14,
+        "genera": 14,
+        "blocks": 4,
+        "strict_pairs": 14
+      },
+      "archipelago_balanced": {
+        "guild": 0.4003546481428967,
+        "identity": 0.9812010458499871,
+        "null_guild": 0.45082067201359105,
+        "preservation": 0.05046602387069437,
+        "fd": 0.7270576942637735
+      },
+      "positive_archipelagos": 3,
+      "loo_range": [
+        -0.08214848372280216,
+        0.2178155785855376
+      ]
+    },
+    "m2/oceanic/between/strict": {
+      "support": {
+        "pairs": 14,
+        "units": 8,
+        "island_pairs": 6,
+        "islands": 7,
+        "genera": 6,
+        "blocks": 2,
+        "strict_pairs": 14
+      },
+      "archipelago_balanced": {
+        "guild": 0.6412533869308865,
+        "identity": 0.9897341031414307,
+        "null_guild": 0.49950531975526735,
+        "preservation": -0.1417480671756191,
+        "fd": 0.7777569626793417
+      },
+      "positive_archipelagos": 1,
+      "loo_range": [
+        -0.4515826402738354,
+        0.16808650592259713
+      ]
+    },
+    "m2/oceanic/between/disjoint": {
+      "support": {
+        "pairs": 29,
+        "units": 14,
+        "island_pairs": 9,
+        "islands": 8,
+        "genera": 8,
+        "blocks": 2,
+        "strict_pairs": 14
+      },
+      "archipelago_balanced": {
+        "guild": 0.7045903819746151,
+        "identity": 0.9757514378444535,
+        "null_guild": 0.5107475248733019,
+        "preservation": -0.19384285710131322,
+        "fd": 0.7822705979377378
+      },
+      "positive_archipelagos": 1,
+      "loo_range": [
+        -0.4515826402738354,
+        0.06389692607120898
+      ]
+    },
+    "m2/oceanic/between/conspecific": {
+      "support": {
+        "pairs": 106,
+        "units": 103,
+        "island_pairs": 37,
+        "islands": 21,
+        "genera": 29,
+        "blocks": 5,
+        "strict_pairs": 0
+      },
+      "archipelago_balanced": {
+        "guild": 0.2819090906351582,
+        "identity": 0.8916900202451854,
+        "null_guild": 0.385563401705846,
+        "preservation": 0.10365431107068786,
+        "fd": 0.7278042769110202
+      },
+      "positive_archipelagos": 5,
+      "loo_range": [
+        0.057262294255064336,
+        0.12735425272667872
+      ]
+    }
+  }
+}
