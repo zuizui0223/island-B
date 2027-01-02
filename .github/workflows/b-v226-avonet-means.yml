@@ -1,0 +1,31 @@
+name: B v226 AVONET species means
+on:
+  push:
+    branches: [research/b-v226-sunbird-honeyeater-stages-20270102]
+    paths: ['.github/workflows/b-v226-avonet-means.yml']
+permissions:
+  contents: read
+jobs:
+  traits:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+    - run: |
+        curl -fsSL --max-time 180 'https://ndownloader.figshare.com/files/30833695' -o ELEData.zip
+        echo 'efae3148576d49c0c9671ebea7b0e38f  ELEData.zip' | md5sum -c
+        unzip -l ELEData.zip
+        mkdir -p public_avonet
+        python - <<'PY'
+        import zipfile,pathlib
+        with zipfile.ZipFile('ELEData.zip') as z:
+          for n in z.namelist():
+            if n.lower().endswith(('.csv','.txt','.xlsx')) and ('species' in n.lower() or 'avonet' in n.lower()): 
+              if z.getinfo(n).file_size < 12000000:
+                pathlib.Path('public_avonet',pathlib.Path(n).name).write_bytes(z.read(n))
+        PY
+        ls -lh public_avonet
+    - uses: actions/upload-artifact@v4
+      with:
+        name: b-v226-avonet-means
+        path: public_avonet/
+        retention-days: 7
