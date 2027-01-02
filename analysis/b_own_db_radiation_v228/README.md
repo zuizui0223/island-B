@@ -69,3 +69,36 @@ Complete raw pair and model tables stay encrypted in owner checkpoint.
 Actions verifies selected anonymous sufficient moments, not reruns private joins.
 Public source retrieval runs separately; a metadata/API hit does not count as
 an integrated interaction.
+
+## v228.1 — Recovered original brood-pollination matrices (new data)
+Hembry et al. (2018), "Does biological intimacy shape ecological network
+structure? A test using a brood pollination mutualism on continental and oceanic
+islands", original CC0 data DOI 10.5061/dryad.1224pr2 (Zenodo 4978435).
+Seven source island matrices actually downloaded, metadata-verified
+plant synonyms and within-region moth identities. In the Society Islands moth
+taxa are molecular clades, not formally identified species; Japanese moth names
+are given by the source metadata. Not a census of all pollinators.
+- Society Islands: 3 islands, 11 host-island profiles (10 host species),
+  3 moth clades, 15 nonzero interactions, 85 recorded individuals in matrices.
+  Between distinct plant species on different islands mean moth-clade squared
+  Hellinger disparity 0.433 (38 comparisons); within islands 0.408 (16).
+  Entire module has one broad moth guild, hence guild disparity exactly zero.
+  Mean within-network host x moth mutual information 0.462 vs fixed-marginal
+  null 0.060 (9,999 Monte Carlo random tables; p=0.0001).
+- Ryukyu: 4 islands, 14 host-island profiles, 5 moth taxa, 16 positive links,
+  70 recorded individuals. Between distinct hosts 0.931 (58), same host on
+  different islands 0.120 (15); within islands 1.000 (18).
+  These islands do not pass both oceanic-origin classifications; no pooling
+  with true-oceanic inference.
+- Owner integration: exact island and synonym matches 22 profiles / 26 positive
+  links / 6 islands, 4 strictly endemic profiles. Huahine not in current owner
+  crosswalk: retain separately, do not nearest-assign. Climate + dated tree
+  overlap is three profiles from Ryukyu, none in Society; do not add this module
+  to whole-community FD or claim it changes the v228 joint coefficients.
+This is a useful resolution distinction: low broad-guild diversity does not
+preclude highly partitioned interactions or host specialization within a guild.
+The module was selected because it is brood pollination, so cannot establish a
+global association with oceanic isolation. Conditional random-table simulations
+control sampled host and moth marginals but not all sampling dependence.
+Original matrices and statistical replay are public CC0; private owner matches
+and source acquisition archive are saved in the sealed owner checkpoint.

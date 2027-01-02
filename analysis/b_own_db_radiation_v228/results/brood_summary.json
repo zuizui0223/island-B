@@ -1,0 +1,79 @@
+{
+  "source": "10.5061/dryad.1224pr2 / Zenodo 4978435",
+  "results": {
+    "Ryukyu Islands": {
+      "islands": 4,
+      "profiles": 14,
+      "plants": 5,
+      "moth_taxa": 5,
+      "positive_links": 16,
+      "individual_records": 70,
+      "mean_MI": 0.9590671830614327,
+      "null_MI": 0.28891480615747694,
+      "p": 0.0001,
+      "pairs": {
+        "between_distinct": {
+          "size": 58,
+          "mean": 0.9310344827586207
+        },
+        "between_same": {
+          "size": 15,
+          "mean": 0.12010626649356163
+        },
+        "within": {
+          "size": 18,
+          "mean": 1.0
+        }
+      }
+    },
+    "Society Islands": {
+      "islands": 3,
+      "profiles": 11,
+      "plants": 10,
+      "moth_taxa": 3,
+      "positive_links": 15,
+      "individual_records": 85,
+      "mean_MI": 0.4616415613171994,
+      "null_MI": 0.059831380368202326,
+      "p": 0.0001,
+      "pairs": {
+        "between_distinct": {
+          "size": 38,
+          "mean": 0.4330226633937551
+        },
+        "between_same": {
+          "size": 1,
+          "mean": 1.0
+        },
+        "within": {
+          "size": 16,
+          "mean": 0.4078830285186348
+        }
+      }
+    }
+  },
+  "owner_overlap": {
+    "Ryukyu Islands": {
+      "source_islands": 4,
+      "source_profiles": 14,
+      "ledger_profiles": 14,
+      "ledger_islands": 4,
+      "ledger_positive_links": 16,
+      "strict_profiles": 0,
+      "matched_climate_tree_profiles": 3,
+      "matched_climate_tree_islands": 2,
+      "matched_climate_tree_species": 2
+    },
+    "Society Islands": {
+      "source_islands": 3,
+      "source_profiles": 11,
+      "ledger_profiles": 8,
+      "ledger_islands": 2,
+      "ledger_positive_links": 10,
+      "strict_profiles": 4,
+      "matched_climate_tree_profiles": 0,
+      "matched_climate_tree_islands": 0,
+      "matched_climate_tree_species": 0
+    }
+  }
+}

@@ -1,0 +1,254 @@
+[
+  {
+    "island": "Amami",
+    "region": "Ryukyu Islands",
+    "plants": [
+      "Glochidion acuminatum",
+      "Glochidion obovatum",
+      "Glochidion lanceolatum",
+      "Glochidion zeylanicum"
+    ],
+    "moths": [
+      "Epicephala anthophilia",
+      "Epicephala corruptrix",
+      "Epicephala lanceolatella",
+      "Epicephala bipollenella"
+    ],
+    "counts": [
+      [
+        12,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3
+      ]
+    ],
+    "source_sha256": "34d616ad2e931df8d2debd7d33f6a19c4b2529081e201e5566bca2ad649622e4"
+  },
+  {
+    "island": "Huahine",
+    "region": "Society Islands",
+    "plants": [
+      "Glochidion huahineense",
+      "Glochidion societatis",
+      "Glochidion temehaniense"
+    ],
+    "moths": [
+      "clade_z",
+      "clade_y2"
+    ],
+    "counts": [
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        8,
+        0
+      ]
+    ],
+    "source_sha256": "a907c03156dd8c4f4cae67376d60724cdac9717526b8e3888a08dc55c961fb6a"
+  },
+  {
+    "island": "Iriomote",
+    "region": "Ryukyu Islands",
+    "plants": [
+      "Glochidion lanceolatum",
+      "Glochidion rubrum",
+      "Glochidion zeylanicum"
+    ],
+    "moths": [
+      "Epicephala perplexa",
+      "Epicephala corruptrix",
+      "Epicephala lanceolatella",
+      "Epicephala bipollenella"
+    ],
+    "counts": [
+      [
+        3,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "source_sha256": "cc7ae9726ebdef494ebc712db73e9b22870a28c84a1dc89b5ff403dced339475"
+  },
+  {
+    "island": "Ishigaki",
+    "region": "Ryukyu Islands",
+    "plants": [
+      "Glochidion lanceolatum",
+      "Glochidion rubrum",
+      "Glochidion zeylanicum"
+    ],
+    "moths": [
+      "Epicephala perplexa",
+      "Epicephala corruptrix",
+      "Epicephala lanceolatella",
+      "Epicephala bipollenella"
+    ],
+    "counts": [
+      [
+        14,
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "source_sha256": "8f52085a197ef610e525a2b02b868009ab0332b599cb56821b25818068c75011"
+  },
+  {
+    "island": "Moorea",
+    "region": "Society Islands",
+    "plants": [
+      "Glochidion manono",
+      "Glochidion myrtifolium",
+      "Glochidion nadeaudii"
+    ],
+    "moths": [
+      "clade_z",
+      "clade_y1"
+    ],
+    "counts": [
+      [
+        9,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        16
+      ]
+    ],
+    "source_sha256": "9eed8dafaf278eb1e1481a7fa55fbfcdeb4e12467bdaaecc56ad4e66ce29ab4b"
+  },
+  {
+    "island": "Okinawa",
+    "region": "Ryukyu Islands",
+    "plants": [
+      "Glochidion acuminatum",
+      "Glochidion obovatum",
+      "Glochidion lanceolatum",
+      "Glochidion zeylanicum"
+    ],
+    "moths": [
+      "Epicephala anthophilia",
+      "Epicephala corruptrix",
+      "Epicephala lanceolatella",
+      "Epicephala bipollenella"
+    ],
+    "counts": [
+      [
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "source_sha256": "feae4e47bd7f1e6c0e61e482b02b84ddc96704f131e410871eeafeba75ca418a"
+  },
+  {
+    "island": "Tahiti",
+    "region": "Society Islands",
+    "plants": [
+      "Glochidion grayanum",
+      "Glochidion manono",
+      "Glochidion orohenense",
+      "Glochidion papenooense",
+      "Glochidion taitense"
+    ],
+    "moths": [
+      "clade_z",
+      "clade_y1"
+    ],
+    "counts": [
+      [
+        6,
+        1
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    "source_sha256": "38f964e3447bc38686b9ed4ddd4123f89279c47417f4484a703af05c2c66a809"
+  }
+]
