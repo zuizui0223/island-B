@@ -1,0 +1,60 @@
+name: B v229 direct public experimental sources
+on:
+  push:
+    branches: [research/b-v229-direct-measurements-20270102]
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Recover public source files
+        shell: bash
+        run: |
+          mkdir -p sources
+          python - <<'PY'
+          import requests,concurrent.futures,json,pathlib,zipfile,io
+          p=pathlib.Path('sources')
+          u={
+            'raz18.csv':'https://datadryad.org/stash/downloads/file_stream/35807',
+            'raz18_readme.txt':'https://datadryad.org/stash/downloads/file_stream/35808',
+            'raz18_zip':'https://datadryad.org/stash/downloads/download/7624',
+            'raz16_supp.zip':'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5095580/supplementaryFiles',
+            'raz16_supp_alt.xlsx':'https://pmc.ncbi.nlm.nih.gov/articles/instance/5095580/bin/ncomms13313-s4.xlsx',
+            'raz16_xml':'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5095580/fullTextXML',
+            'foldesi.csv':'https://datadryad.org/stash/downloads/file_stream/478779',
+            'page_sve.csv':'https://figshare.com/ndownloader/files/30155367',
+            'page_mep.csv':'https://figshare.com/ndownloader/files/29793918',
+            'page_meta.docx':'https://figshare.com/ndownloader/files/30332925',
+            'orchid.json':'https://zenodo.org/api/records/14601785',
+            'zenodo18.json':'https://zenodo.org/api/records?q=doi%3A10.5061%2Fdryad.89pd54f',
+            'yamawo_supp.xlsx':'https://nph.onlinelibrary.wiley.com/doi/suppl/10.1111/nph.19783/supinfo/nph19783-sup-0001-DataS1.xlsx',
+            'yamawo_supp.pdf':'https://nph.onlinelibrary.wiley.com/doi/suppl/10.1111/nph.19783/supinfo/nph19783-sup-0001-Supinfo.pdf'
+          }
+          def get(x):
+            k,v=x
+            try:
+              r=requests.get(v,timeout=50,headers={'User-Agent':'Mozilla/5.0'})
+              (p/k).write_bytes(r.content)
+              return dict(file=k,url=v,status=r.status_code,size=len(r.content),mime=r.headers.get('Content-Type'))
+            except Exception as e:return dict(file=k,url=v,error=str(e))
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool: receipt=list(pool.map(get,u.items()))
+          try:
+            j=json.loads((p/'orchid.json').read_bytes())
+            for f in j['files']:
+              if f['key'].endswith(('.xlsx','.csv','.zip','.txt','.tsv')): receipt.append(get(('orchid_'+f['key'],f['links']['self'])))
+          except Exception as e: receipt.append(dict(orchid_error=str(e)))
+          try:
+            j=json.loads((p/'zenodo18.json').read_bytes())
+            for record in j['hits']['hits'][:3]:
+              if 'autofertility' in record['metadata']['title'].lower():
+                for f in record['files']:
+                  if f['key'].endswith(('.xlsx','.csv','.zip','.txt','.tsv')): receipt.append(get(('raz18_zenodo_'+f['key'],f['links']['self'])))
+          except Exception as e: receipt.append(dict(zenodo_error=str(e)))
+          (p/'receipt.json').write_text(json.dumps(receipt,indent=2))
+          print(json.dumps(receipt,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v229-public-experiments
+          path: sources/
+          retention-days: 14
