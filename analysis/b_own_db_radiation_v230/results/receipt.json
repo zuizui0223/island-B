@@ -1,0 +1,652 @@
+{
+  "receipt": {
+    "trait_sources": {
+      "bee_itd/Borges2020_female_specimens": {
+        "species": 263,
+        "matched_visitor_species": 2,
+        "matched_edges": 2,
+        "islands": 2
+      },
+      "bee_itd/EuPollTrait2026_female_measured": {
+        "species": 1755,
+        "matched_visitor_species": 200,
+        "matched_edges": 1892,
+        "islands": 57
+      },
+      "bee_itd/prior_bee_itd": {
+        "species": 2671,
+        "matched_visitor_species": 232,
+        "matched_edges": 2182,
+        "islands": 62
+      },
+      "bee_itd/prior_bee_pollimetry_itd": {
+        "species": 352,
+        "matched_visitor_species": 61,
+        "matched_edges": 1231,
+        "islands": 60
+      },
+      "bee_move_max/Kendall2022_realised_female": {
+        "species": 47,
+        "matched_visitor_species": 20,
+        "matched_edges": 1109,
+        "islands": 55
+      },
+      "bee_move_typical/Kendall2022_realised_female": {
+        "species": 30,
+        "matched_visitor_species": 17,
+        "matched_edges": 1010,
+        "islands": 55
+      },
+      "bee_tongue/prior_bee_tongue": {
+        "species": 104,
+        "matched_visitor_species": 29,
+        "matched_edges": 756,
+        "islands": 51
+      },
+      "bird_bill/prior_bird_culmen": {
+        "species": 10141,
+        "matched_visitor_species": 68,
+        "matched_edges": 366,
+        "islands": 34
+      },
+      "bird_hwi/prior_bird_hwi": {
+        "species": 10141,
+        "matched_visitor_species": 68,
+        "matched_edges": 366,
+        "islands": 34
+      },
+      "bird_mass/AVONET_direct_mass": {
+        "species": 10141,
+        "matched_visitor_species": 68,
+        "matched_edges": 366,
+        "islands": 34
+      },
+      "fly_itd/prior_hoverfly_itd": {
+        "species": 91,
+        "matched_visitor_species": 46,
+        "matched_edges": 750,
+        "islands": 27
+      },
+      "fly_length/EuPollTrait2026_literature_bodylength": {
+        "species": 912,
+        "matched_visitor_species": 107,
+        "matched_edges": 979,
+        "islands": 28
+      },
+      "fly_mobility_class/EuPollTrait_expert_literature_flight_class": {
+        "species": 912,
+        "matched_visitor_species": 107,
+        "matched_edges": 979,
+        "islands": 28
+      },
+      "fly_proboscis/prior_hoverfly_proboscis": {
+        "species": 13,
+        "matched_visitor_species": 11,
+        "matched_edges": 444,
+        "islands": 25
+      },
+      "lep_mobility_class/Hausharter_literature_class": {
+        "species": 285,
+        "matched_visitor_species": 17,
+        "matched_edges": 93,
+        "islands": 21
+      },
+      "lep_proboscis/prior_hawkmoth_tongue": {
+        "species": 300,
+        "matched_visitor_species": 10,
+        "matched_edges": 19,
+        "islands": 10
+      },
+      "lep_wingspan/LepTraits2022_reported_wingspan": {
+        "species": 8194,
+        "matched_visitor_species": 202,
+        "matched_edges": 947,
+        "islands": 67
+      },
+      "bee_itd": {
+        "species": 2907,
+        "matched_visitor_species": 236,
+        "matched_edges": 2192,
+        "islands": 63
+      },
+      "bee_move_max": {
+        "species": 47,
+        "matched_visitor_species": 20,
+        "matched_edges": 1109,
+        "islands": 55
+      },
+      "bee_move_typical": {
+        "species": 30,
+        "matched_visitor_species": 17,
+        "matched_edges": 1010,
+        "islands": 55
+      },
+      "bee_tongue": {
+        "species": 104,
+        "matched_visitor_species": 29,
+        "matched_edges": 756,
+        "islands": 51
+      },
+      "bird_bill": {
+        "species": 10141,
+        "matched_visitor_species": 68,
+        "matched_edges": 366,
+        "islands": 34
+      },
+      "bird_hwi": {
+        "species": 10141,
+        "matched_visitor_species": 68,
+        "matched_edges": 366,
+        "islands": 34
+      },
+      "bird_mass": {
+        "species": 10141,
+        "matched_visitor_species": 68,
+        "matched_edges": 366,
+        "islands": 34
+      },
+      "fly_itd": {
+        "species": 91,
+        "matched_visitor_species": 46,
+        "matched_edges": 750,
+        "islands": 27
+      },
+      "fly_length": {
+        "species": 912,
+        "matched_visitor_species": 107,
+        "matched_edges": 979,
+        "islands": 28
+      },
+      "fly_mobility_class": {
+        "species": 912,
+        "matched_visitor_species": 107,
+        "matched_edges": 979,
+        "islands": 28
+      },
+      "fly_proboscis": {
+        "species": 13,
+        "matched_visitor_species": 11,
+        "matched_edges": 444,
+        "islands": 25
+      },
+      "lep_mobility_class": {
+        "species": 285,
+        "matched_visitor_species": 17,
+        "matched_edges": 93,
+        "islands": 21
+      },
+      "lep_proboscis": {
+        "species": 300,
+        "matched_visitor_species": 10,
+        "matched_edges": 19,
+        "islands": 10
+      },
+      "lep_wingspan": {
+        "species": 8194,
+        "matched_visitor_species": 202,
+        "matched_edges": 947,
+        "islands": 67
+      }
+    },
+    "base": {
+      "pooled": {
+        "eligible_pairs": 1092,
+        "profiles": 2236,
+        "islands": 101,
+        "studies": 1
+      },
+      "study": {
+        "eligible_pairs": 350,
+        "profiles": 4117,
+        "islands": 98,
+        "studies": 2143
+      }
+    },
+    "families": {
+      "pooled/bee_itd": {
+        "rows": 814,
+        "distinct_pairs": 814,
+        "plants": 258,
+        "islands": 46,
+        "blocks": 17,
+        "oceanic_rows": 359,
+        "within": 297,
+        "between": 517,
+        "same_between": 160,
+        "separate": 19,
+        "strict": 31
+      },
+      "pooled/bee_tongue": {
+        "rows": 216,
+        "distinct_pairs": 216,
+        "plants": 112,
+        "islands": 24,
+        "blocks": 11,
+        "oceanic_rows": 18,
+        "within": 93,
+        "between": 123,
+        "same_between": 36,
+        "separate": 0,
+        "strict": 1
+      },
+      "pooled/bird_bill": {
+        "rows": 65,
+        "distinct_pairs": 65,
+        "plants": 45,
+        "islands": 20,
+        "blocks": 7,
+        "oceanic_rows": 32,
+        "within": 13,
+        "between": 52,
+        "same_between": 34,
+        "separate": 3,
+        "strict": 4
+      },
+      "pooled/bird_hwi": {
+        "rows": 65,
+        "distinct_pairs": 65,
+        "plants": 45,
+        "islands": 20,
+        "blocks": 7,
+        "oceanic_rows": 32,
+        "within": 13,
+        "between": 52,
+        "same_between": 34,
+        "separate": 3,
+        "strict": 4
+      },
+      "pooled/body": {
+        "rows": 842,
+        "distinct_pairs": 842,
+        "plants": 327,
+        "islands": 54,
+        "blocks": 18,
+        "oceanic_rows": 347,
+        "within": 315,
+        "between": 527,
+        "same_between": 180,
+        "separate": 22,
+        "strict": 33
+      },
+      "pooled/body_wing": {
+        "rows": 983,
+        "distinct_pairs": 983,
+        "plants": 371,
+        "islands": 64,
+        "blocks": 19,
+        "oceanic_rows": 446,
+        "within": 350,
+        "between": 633,
+        "same_between": 230,
+        "separate": 21,
+        "strict": 32
+      },
+      "pooled/direct_move_max": {
+        "rows": 359,
+        "distinct_pairs": 359,
+        "plants": 151,
+        "islands": 35,
+        "blocks": 13,
+        "oceanic_rows": 53,
+        "within": 140,
+        "between": 219,
+        "same_between": 71,
+        "separate": 5,
+        "strict": 7
+      },
+      "pooled/direct_move_typical": {
+        "rows": 294,
+        "distinct_pairs": 294,
+        "plants": 140,
+        "islands": 35,
+        "blocks": 13,
+        "oceanic_rows": 53,
+        "within": 112,
+        "between": 182,
+        "same_between": 58,
+        "separate": 5,
+        "strict": 7
+      },
+      "pooled/fly_length": {
+        "rows": 143,
+        "distinct_pairs": 143,
+        "plants": 115,
+        "islands": 17,
+        "blocks": 8,
+        "oceanic_rows": 28,
+        "within": 106,
+        "between": 37,
+        "same_between": 11,
+        "separate": 0,
+        "strict": 0
+      },
+      "pooled/fly_proboscis": {
+        "rows": 26,
+        "distinct_pairs": 26,
+        "plants": 36,
+        "islands": 7,
+        "blocks": 5,
+        "oceanic_rows": 5,
+        "within": 17,
+        "between": 9,
+        "same_between": 2,
+        "separate": 0,
+        "strict": 0
+      },
+      "pooled/lep_wingspan": {
+        "rows": 243,
+        "distinct_pairs": 243,
+        "plants": 126,
+        "islands": 41,
+        "blocks": 12,
+        "oceanic_rows": 159,
+        "within": 91,
+        "between": 152,
+        "same_between": 75,
+        "separate": 3,
+        "strict": 6
+      },
+      "pooled/mobility_class": {
+        "rows": 136,
+        "distinct_pairs": 136,
+        "plants": 112,
+        "islands": 17,
+        "blocks": 8,
+        "oceanic_rows": 25,
+        "within": 103,
+        "between": 33,
+        "same_between": 11,
+        "separate": 0,
+        "strict": 0
+      },
+      "pooled/mouth": {
+        "rows": 261,
+        "distinct_pairs": 261,
+        "plants": 142,
+        "islands": 35,
+        "blocks": 13,
+        "oceanic_rows": 39,
+        "within": 90,
+        "between": 171,
+        "same_between": 69,
+        "separate": 3,
+        "strict": 3
+      },
+      "study/bee_itd": {
+        "rows": 257,
+        "distinct_pairs": 231,
+        "plants": 134,
+        "islands": 19,
+        "blocks": 7,
+        "oceanic_rows": 42,
+        "within": 190,
+        "between": 67,
+        "same_between": 44,
+        "separate": 0,
+        "strict": 0
+      },
+      "study/bee_tongue": {
+        "rows": 89,
+        "distinct_pairs": 85,
+        "plants": 65,
+        "islands": 9,
+        "blocks": 4,
+        "oceanic_rows": 10,
+        "within": 57,
+        "between": 32,
+        "same_between": 16,
+        "separate": 0,
+        "strict": 0
+      },
+      "study/bird_bill": {
+        "rows": 31,
+        "distinct_pairs": 31,
+        "plants": 24,
+        "islands": 8,
+        "blocks": 4,
+        "oceanic_rows": 15,
+        "within": 7,
+        "between": 24,
+        "same_between": 11,
+        "separate": 3,
+        "strict": 3
+      },
+      "study/bird_hwi": {
+        "rows": 31,
+        "distinct_pairs": 31,
+        "plants": 24,
+        "islands": 8,
+        "blocks": 4,
+        "oceanic_rows": 15,
+        "within": 7,
+        "between": 24,
+        "same_between": 11,
+        "separate": 3,
+        "strict": 3
+      },
+      "study/body": {
+        "rows": 309,
+        "distinct_pairs": 270,
+        "plants": 166,
+        "islands": 27,
+        "blocks": 11,
+        "oceanic_rows": 46,
+        "within": 230,
+        "between": 79,
+        "same_between": 43,
+        "separate": 3,
+        "strict": 3
+      },
+      "study/body_wing": {
+        "rows": 317,
+        "distinct_pairs": 277,
+        "plants": 166,
+        "islands": 28,
+        "blocks": 11,
+        "oceanic_rows": 54,
+        "within": 234,
+        "between": 83,
+        "same_between": 47,
+        "separate": 3,
+        "strict": 3
+      },
+      "study/direct_move_max": {
+        "rows": 140,
+        "distinct_pairs": 126,
+        "plants": 81,
+        "islands": 10,
+        "blocks": 5,
+        "oceanic_rows": 10,
+        "within": 100,
+        "between": 40,
+        "same_between": 20,
+        "separate": 0,
+        "strict": 0
+      },
+      "study/direct_move_typical": {
+        "rows": 108,
+        "distinct_pairs": 101,
+        "plants": 67,
+        "islands": 10,
+        "blocks": 5,
+        "oceanic_rows": 10,
+        "within": 70,
+        "between": 38,
+        "same_between": 19,
+        "separate": 0,
+        "strict": 0
+      },
+      "study/fly_length": {
+        "rows": 102,
+        "distinct_pairs": 81,
+        "plants": 71,
+        "islands": 6,
+        "blocks": 5,
+        "oceanic_rows": 2,
+        "within": 102,
+        "between": 0,
+        "same_between": 0,
+        "separate": 0,
+        "strict": 0
+      },
+      "study/fly_proboscis": {
+        "rows": 25,
+        "distinct_pairs": 24,
+        "plants": 28,
+        "islands": 3,
+        "blocks": 3,
+        "oceanic_rows": 0,
+        "within": 25,
+        "between": 0,
+        "same_between": 0,
+        "separate": 0,
+        "strict": 0
+      },
+      "study/lep_wingspan": {
+        "rows": 43,
+        "distinct_pairs": 42,
+        "plants": 40,
+        "islands": 12,
+        "blocks": 6,
+        "oceanic_rows": 17,
+        "within": 37,
+        "between": 6,
+        "same_between": 6,
+        "separate": 0,
+        "strict": 0
+      },
+      "study/mobility_class": {
+        "rows": 100,
+        "distinct_pairs": 79,
+        "plants": 69,
+        "islands": 6,
+        "blocks": 5,
+        "oceanic_rows": 2,
+        "within": 100,
+        "between": 0,
+        "same_between": 0,
+        "separate": 0,
+        "strict": 0
+      },
+      "study/mouth": {
+        "rows": 125,
+        "distinct_pairs": 120,
+        "plants": 89,
+        "islands": 17,
+        "blocks": 9,
+        "oceanic_rows": 23,
+        "within": 69,
+        "between": 56,
+        "same_between": 27,
+        "separate": 3,
+        "strict": 3
+      }
+    },
+    "fit_models": 271,
+    "attempts": 4070,
+    "descriptive_panels": 1387,
+    "movement": {
+      "pooled/direct_move_max": {
+        "rows": 359,
+        "context_rows": 296,
+        "direct_movement_ge2_both": 154,
+        "context_islands": 8,
+        "context_archipelagos": 4
+      },
+      "pooled/direct_move_typical": {
+        "rows": 294,
+        "context_rows": 231,
+        "direct_movement_ge2_both": 82,
+        "context_islands": 8,
+        "context_archipelagos": 4
+      },
+      "study/direct_move_max": {
+        "rows": 140,
+        "context_rows": 128,
+        "direct_movement_ge2_both": 42,
+        "context_islands": 6,
+        "context_archipelagos": 3
+      },
+      "study/direct_move_typical": {
+        "rows": 108,
+        "context_rows": 96,
+        "direct_movement_ge2_both": 27,
+        "context_islands": 6,
+        "context_archipelagos": 3
+      }
+    }
+  },
+  "fits": 271,
+  "attempts": 4070,
+  "replay_models": [
+    "pooled/bee_itd/all/congener/within/degree2/endemic_reduced",
+    "pooled/bee_itd/all/congener/between/degree2/endemic_reduced",
+    "pooled/body/all/congener/within/degree2/endemic_reduced",
+    "pooled/body/all/congener/between/degree2/endemic_reduced",
+    "pooled/body/all/near20/within/degree2/endemic",
+    "pooled/body/all/near20/within/degree2/endemic_within_arch",
+    "pooled/body/all/near20/within/degree2/endemic_full",
+    "pooled/body/all/near20/within/degree2/tree2",
+    "pooled/body/all/near20/between/degree2/endemic",
+    "pooled/body/all/near20/between/degree2/endemic_within_arch",
+    "pooled/body/all/near20/between/degree2/endemic_full",
+    "pooled/body/all/near20/between/degree2/tree2",
+    "scale/pooled/body/all/near20/interaction",
+    "scale/pooled/body/all/near20/within_arch",
+    "pooled/body_wing/all/congener/within/degree2/endemic_reduced",
+    "pooled/body_wing/all/congener/between/degree2/endemic_reduced",
+    "pooled/body_wing/all/near20/within/degree2/endemic",
+    "pooled/body_wing/all/near20/within/degree2/endemic_within_arch",
+    "pooled/body_wing/all/near20/within/degree2/endemic_full",
+    "pooled/body_wing/all/near20/within/degree2/tree2",
+    "pooled/body_wing/all/near20/between/degree2/endemic",
+    "pooled/body_wing/all/near20/between/degree2/endemic_within_arch",
+    "pooled/body_wing/all/near20/between/degree2/endemic_full",
+    "pooled/body_wing/all/near20/between/degree2/tree2",
+    "scale/pooled/body_wing/all/near20/interaction",
+    "scale/pooled/body_wing/all/near20/within_arch",
+    "null_decomp/body/all/within/degree2/joint",
+    "null_decomp/body/all/within/degree2/arch",
+    "null_decomp/body/all/between/degree2/joint",
+    "null_decomp/body/all/between/degree2/arch",
+    "null_decomp/body/oceanic/within/degree1/joint",
+    "null_decomp/body/oceanic/within/degree1/arch",
+    "null_decomp/body_wing/all/within/degree2/joint",
+    "null_decomp/body_wing/all/within/degree2/arch",
+    "null_decomp/body_wing/all/between/degree2/joint",
+    "null_decomp/body_wing/all/between/degree2/arch",
+    "null_decomp/body_wing/oceanic/within/degree1/joint",
+    "null_decomp/body_wing/oceanic/within/degree1/arch",
+    "null_decomp/body_wing/oceanic/between/degree1/joint",
+    "null_decomp/body_wing/oceanic/between/degree1/arch",
+    "move_near20/pooled/direct_move_max/all/within/degree2/mean_move/geo_status/False",
+    "move_near20/pooled/direct_move_typical/all/within/degree2/mean_move/geo_status/False",
+    "move_near20/pooled/direct_move_max/all/within/degree2/mean_move/within_excess/False",
+    "move_near20/pooled/direct_move_max/all/between/degree2/mean_move/within_excess/False",
+    "move_near20/pooled/direct_move_typical/all/within/degree2/mean_move/within_excess/False",
+    "move_near20/pooled/direct_move_typical/all/between/degree2/mean_move/within_excess/False"
+  ],
+  "descriptive_panels": [
+    "matched_between/pooled/bee_itd/all/degree2/distinct/delta",
+    "matched_between/pooled/bee_itd/all/degree2/distinct/different",
+    "matched_between/pooled/bee_itd/all/degree2/distinct/same",
+    "matched_between/pooled/bee_itd/all/degree2/distinct/difference_of_differences",
+    "matched_between/pooled/body/all/degree2/distinct/delta",
+    "matched_between/pooled/body/all/degree2/distinct/different",
+    "matched_between/pooled/body/all/degree2/distinct/same",
+    "matched_between/pooled/body/all/degree2/distinct/difference_of_differences",
+    "matched_between/pooled/body/oceanic/degree2/distinct/delta",
+    "matched_between/pooled/body/oceanic/degree2/distinct/different",
+    "matched_between/pooled/body/oceanic/degree2/distinct/same",
+    "matched_between/pooled/body/oceanic/degree2/distinct/difference_of_differences",
+    "matched_between/pooled/body_wing/all/degree2/distinct/delta",
+    "matched_between/pooled/body_wing/all/degree2/distinct/different",
+    "matched_between/pooled/body_wing/all/degree2/distinct/same",
+    "matched_between/pooled/body_wing/all/degree2/distinct/difference_of_differences",
+    "matched_between/pooled/body_wing/oceanic/degree2/distinct/delta",
+    "matched_between/pooled/body_wing/oceanic/degree2/distinct/different",
+    "matched_between/pooled/body_wing/oceanic/degree2/distinct/same",
+    "matched_between/pooled/body_wing/oceanic/degree2/distinct/difference_of_differences"
+  ],
+  "replay_sha256": "fae586ace9d7b929a2b02f9280f9bea33a4360976c837c61f0768b774317c136"
+}
