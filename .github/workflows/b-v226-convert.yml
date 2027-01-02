@@ -22,7 +22,7 @@ jobs:
           path: b_v226_traits
           run-id: 53254554443
           github-token: ${{ github.token }}
-      - run: pip install pyreadr
+      - run: pip install pyreadr pandas
       - run: python analysis/b_own_db_radiation_v226/convert226.py
       - uses: actions/upload-artifact@v4
         with:
