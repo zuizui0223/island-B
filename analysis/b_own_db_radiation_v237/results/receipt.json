@@ -1,0 +1,57 @@
+{
+  "receipt": {
+    "raz_rows": 1890,
+    "additional_island_fruit_species": 20,
+    "pohnpei_native_seed_species": 4,
+    "endpoint_species": {
+      "af_fruit": 854,
+      "af_seed": 285,
+      "sc_fruit": 1125,
+      "sc_seed": 414,
+      "zell_sc_fruit": 1528,
+      "zell_sc_seed": 185
+    },
+    "local_species_island": {
+      "local_fruit": 62,
+      "local_seed": 23
+    },
+    "native_assay_species": {
+      "af_fruit": 281,
+      "af_seed": 110,
+      "sc_fruit": 365,
+      "sc_seed": 163,
+      "zell_sc_fruit": 406,
+      "zell_sc_seed": 56
+    },
+    "strict_assay_species": {
+      "af_fruit": 23,
+      "af_seed": 5,
+      "sc_fruit": 18,
+      "sc_seed": 8,
+      "zell_sc_fruit": 16,
+      "zell_sc_seed": 2
+    },
+    "local_native_assay_species": {
+      "local_fruit": 62,
+      "local_seed": 22
+    },
+    "native": {
+      "islands": 440,
+      "species": 52438,
+      "incidences": 159138,
+      "strict_incidences": 17534,
+      "geo_islands": 317,
+      "assay_species": {
+        "fruit": 978,
+        "seed": 368,
+        "mode": 3585,
+        "capacity": 3989
+      },
+      "niche_rows": 17253
+    }
+  },
+  "fits": 45,
+  "attempts": 127,
+  "stage_panels": 192,
+  "replay_sha256": "4d006cb36c57e8410a5b384b9a3a7664c3b50297fe2b977672120cd7de33d757"
+}

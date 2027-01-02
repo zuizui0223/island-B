@@ -1,0 +1,23 @@
+name: B v237 reproductive assays and direct niche contrast replay
+on:
+  push:
+    branches: [analysis/b-v236-dependence-lineage-stages]
+    paths: ['analysis/b_own_db_radiation_v237/**','.github/workflows/b-v237-assay-replay.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 scipy==1.17.0
+      - run: python analysis/b_own_db_radiation_v237/verify237.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b-v237-verified
+          path: b_v237_verified.json
