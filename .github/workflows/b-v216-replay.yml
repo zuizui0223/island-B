@@ -1,0 +1,23 @@
+name: B v216 global flora and measured pollination niche
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths: ['analysis/b_own_db_radiation_v216/verify216.py','analysis/b_own_db_radiation_v216/results/**','.github/workflows/b-v216-replay.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy scipy
+      - run: python analysis/b_own_db_radiation_v216/verify216.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b-v216-global-flora-niche-recomputed
+          path: b_v216_replay.json

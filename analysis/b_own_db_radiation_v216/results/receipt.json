@@ -1,0 +1,243 @@
+{
+  "receipt": {
+    "fits": 117,
+    "attempts": 184,
+    "traits": {
+      "digest": "bae2673ea4ce9b7d812f3b29ae84bd299efffe1b121181359b0ffd08549c4a01",
+      "file": "island_DB2_v17_reviewed_expansion_checkpoint_20270102.zip",
+      "direct_records": 183652,
+      "by_axis": {
+        "flower_primary_color": 41042,
+        "floral_symmetry": 77992,
+        "floral_form": 9042,
+        "tube_depth_class": 6060,
+        "flower_size_class": 7862,
+        "inflorescence_display": 24612
+      },
+      "continuous_axes": {
+        "canary_max_flower_length": 892,
+        "canary_non_alien_max_flower_length": 653,
+        "flores_corolla_depth": 82,
+        "flores_nectar_volume": 16,
+        "flores_pollen_mass": 40,
+        "flores_sugar_per_flower": 191,
+        "hummingbird_effective_corolla": 817,
+        "own_explicit_flower_diameter": 59,
+        "own_explicit_flower_length": 42,
+        "own_explicit_tube": 92
+      }
+    },
+    "direct_carrier": {
+      "pairs": 1148,
+      "units": 558,
+      "island_pairs": 94,
+      "islands": 48,
+      "genera": 229,
+      "blocks": 21,
+      "strict_pairs": 93
+    },
+    "broad_carrier": {
+      "pairs": 97330,
+      "units": 8801,
+      "island_pairs": 425,
+      "islands": 159,
+      "genera": 1306,
+      "blocks": 38,
+      "strict_pairs": 23102
+    },
+    "expanded_carrier": {
+      "pairs": 2804,
+      "units": 1138,
+      "island_pairs": 138,
+      "islands": 60,
+      "genera": 342,
+      "blocks": 23,
+      "strict_pairs": 93
+    },
+    "all_fits": 1384,
+    "all_attempts": 4188,
+    "scope": "All primary strict/disjoint geographic and guild-vs-flower models for fixed color+symmetry or any two axes on named, expanded and broad_updated carriers; all origins, gates, within/between, full/light. No selection by result."
+  },
+  "integration": {
+    "gift_lists": 148,
+    "gift_islands": 116,
+    "gift_native_rows_unique": 21191,
+    "new_native_positive": 8596,
+    "new_native_within_existing_roster": 1999,
+    "new_native_outside_island_roster": 6597,
+    "conflicting_old_non_native": 3,
+    "strict_old": 17203,
+    "strict_revised": 17534,
+    "strict_conflicting_positive": 110,
+    "strict_old_removed": 15,
+    "strict_new": 346,
+    "named_core_before": 20695,
+    "named_core_after": 20793,
+    "new_named_links": 98,
+    "new_link_islands": 11,
+    "new_profiles": 33,
+    "new_bonin_rows": 712,
+    "bonin_profiles": 30,
+    "bonin_islands": 3,
+    "broad_updated": {
+      "pairs": 97330,
+      "units": 8801,
+      "island_pairs": 425,
+      "islands": 159,
+      "genera": 1306,
+      "blocks": 38,
+      "strict_pairs": 23016
+    },
+    "broad_updated_fd_pairs": 83743,
+    "new_carrier": {
+      "pairs": 2804,
+      "units": 1138,
+      "island_pairs": 138,
+      "islands": 60,
+      "genera": 342,
+      "blocks": 23,
+      "strict_pairs": 93
+    },
+    "source_local_carrier": {
+      "pairs": 35,
+      "units": 35,
+      "island_pairs": 10,
+      "islands": 8,
+      "genera": 15,
+      "blocks": 3,
+      "strict_pairs": 1
+    },
+    "new_oceanic_between": {
+      "1": {
+        "pairs": 371,
+        "units": 116,
+        "island_pairs": 37,
+        "islands": 22,
+        "genera": 36,
+        "blocks": 6,
+        "strict_pairs": 36
+      },
+      "2": {
+        "pairs": 160,
+        "units": 57,
+        "island_pairs": 26,
+        "islands": 17,
+        "genera": 22,
+        "blocks": 5,
+        "strict_pairs": 14
+      }
+    },
+    "source_local_by_block": {
+      "Bonin Islands": {
+        "pairs": 6,
+        "units": 6,
+        "island_pairs": 3,
+        "islands": 3,
+        "genera": 4,
+        "blocks": 1,
+        "strict_pairs": 0
+      },
+      "Gal\u00e1pagos Islands": {
+        "pairs": 28,
+        "units": 28,
+        "island_pairs": 6,
+        "islands": 4,
+        "genera": 10,
+        "blocks": 1,
+        "strict_pairs": 0
+      },
+      "Mascarene Islands": {
+        "pairs": 1,
+        "units": 1,
+        "island_pairs": 1,
+        "islands": 1,
+        "genera": 1,
+        "blocks": 1,
+        "strict_pairs": 1
+      }
+    }
+  },
+  "gift_status": {
+    "lists": 297,
+    "raw_rows": 117775,
+    "entities": 175,
+    "successful": 297,
+    "archive_sha256": "441a146b6bfe1ed679b4ad76eebdaa8261db9f8a69a2c66d30a72a1482361dcf",
+    "run_id": 53229465737
+  },
+  "sources": {
+    "bonin_checklist": {
+      "ok": true,
+      "files": [
+        {
+          "name": "checklist.pdf",
+          "bytes": 1262942,
+          "sha256": "b10d330542c4aebc02825eca4539cbd2e0421dc9b40f6c4215326480a6be9da4",
+          "url": "https://ogasawara-info.jp/pdf/isan/shulist.pdf"
+        }
+      ]
+    },
+    "gift_bonin": {
+      "ok": true,
+      "files": [
+        {
+          "name": "lists.json",
+          "bytes": 1074688,
+          "sha256": "344e2c4f4412ba08c9d315991b9f3820f8e1a9468459de558043382d744a4213",
+          "url": "https://gift.uni-goettingen.de/api/extended/index.php?query=lists"
+        },
+        {
+          "list_ID": 767,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "list_ID": 15735,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "list_ID": 15737,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "list_ID": 15739,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "list_ID": 16149,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        }
+      ]
+    },
+    "hawaii_lobelioids": {
+      "ok": false,
+      "error": "404 Client Error: Not Found for url: https://datadryad.org/api/v2/datasets/doi:10.5061/dryad.sj3tx96kr"
+    },
+    "hawaii_lobelioids_zen": {
+      "ok": true,
+      "files": [
+        {
+          "name": "search.json",
+          "bytes": 510,
+          "sha256": "e674d7e5e99d62f0f5605641c6e76f485b63ee72812c669487c24c4e125814a1",
+          "url": "https://zenodo.org/api/records?q=title%3A%22Bird+extinctions+shift+bill-flower+trait+matching+in+Hawaiian+lobelioids%22&size=10"
+        }
+      ]
+    },
+    "hawaii_2018": {
+      "ok": false,
+      "error": "404 Client Error: Not Found for url: https://datadryad.org/api/v2/datasets/doi:10.5061/dryad.436c0"
+    },
+    "galapagos_2015": {
+      "ok": true,
+      "files": [
+        {
+          "name": "metadata.json",
+          "bytes": 7829,
+          "sha256": "fdc060ec1e1fdac51363b222dc1faf1bb37015dd5f161bca8c0f4585c71d2093",
+          "url": "https://zenodo.org/api/records/18177380"
+        }
+      ]
+    }
+  },
+  "replay_sha256": "66ec350812251f407bc3c3bd187d916d251f56d7f4dd54fa87875dbafc4f6ad4"
+}
