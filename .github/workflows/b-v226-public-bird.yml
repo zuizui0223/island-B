@@ -1,0 +1,51 @@
+name: B v226 public bird data
+on:
+  push:
+    branches: [research/b-v226-sunbird-honeyeater-stages-20270102]
+permissions:
+  contents: read
+jobs:
+  obtain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+    - run: |
+        python -m pip install requests
+        cat > /tmp/fetch.py <<'PY'
+        import pathlib, requests, json, concurrent.futures, hashlib
+        p=pathlib.Path('public_source'); p.mkdir(exist_ok=True)
+        h={'User-Agent':'IslandB ecological research source acquisition'}
+        def get(url,dest,maxsize=30000000):
+         try:
+          r=requests.get(url,headers=h,timeout=75); print(dest,r.status_code,len(r.content),flush=True)
+          if r.ok and len(r.content)<maxsize:
+           (p/dest).write_bytes(r.content);return r
+         except Exception as e: print(dest,str(e),flush=True)
+        def zen(task):
+         name,doi,title=task
+         for idx,q in enumerate(['doi:"'+doi+'"','title:"'+title+'"']):
+          try:
+           r=requests.get('https://zenodo.org/api/records',params={'q':q,'size':10},headers=h,timeout=45)
+           print(name,q,r.status_code,flush=True)
+           if not r.ok:continue
+           obj=r.json();(p/(name+'_query_'+str(idx)+'.json')).write_text(json.dumps(obj))
+           for rec in obj.get('hits',{}).get('hits',[]):
+            meta=rec.get('metadata',{})
+            if rec.get('doi')!=doi and meta.get('doi')!=doi and meta.get('title','').casefold()!=title.casefold():continue
+            if meta.get('access_right') not in [None,'open']:continue
+            for f in rec.get('files',[]):
+             if f.get('size',0)>20000000:continue
+             get(f['links']['self'],name+'__'+pathlib.Path(f['key']).name)
+          except Exception as e: print(name,str(e),flush=True)
+        tasks=[('sunbird','10.5061/dryad.zpc866t5p','African sunbirds predominantly pollinate plants useful to humans'),('chmel','10.5061/dryad.xsj3tx9ff',''),('janecek','10.5061/dryad.qnk98sfbx',''),('banksia','10.5061/dryad.ncjsxksvk','Observational foraging behaviour of avian pollinators in restored and remnant Banksia woodlands')]
+        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as f:
+         jobs=[f.submit(zen,t) for t in tasks]+[f.submit(get,'https://ndownloader.figshare.com/files/30833701','avonet_species.xlsx'),f.submit(get,'https://newzealandecology.org/nzje/2025.pdf','castro_robertson.pdf'),f.submit(get,'https://api.figshare.com/v2/articles/16586228','avonet_metadata.json')]
+         for j in jobs:j.result()
+        
+        PY
+        python /tmp/fetch.py
+    - uses: actions/upload-artifact@v4
+      with:
+        name: b-v226-public-bird-data
+        path: public_source/
+        retention-days: 7
