@@ -1,0 +1,237 @@
+{
+  "receipt": {
+    "direct": {
+      "congener/all/within": {
+        "n": 137,
+        "blocks": 16,
+        "pairs": 26,
+        "islands": 26
+      },
+      "congener/all/between": {
+        "n": 155,
+        "blocks": 9,
+        "pairs": 33,
+        "islands": 28
+      },
+      "congener/consensus/within": {
+        "n": 29,
+        "blocks": 7,
+        "pairs": 12,
+        "islands": 12
+      },
+      "congener/consensus/between": {
+        "n": 78,
+        "blocks": 4,
+        "pairs": 22,
+        "islands": 14
+      },
+      "community": {
+        "rows": 10173,
+        "within": 9962,
+        "between": 211,
+        "studies": 55,
+        "islands": 29,
+        "archipelagos": 17,
+        "oceanic_consensus": 868,
+        "congeners": 88,
+        "near20": 255,
+        "near10": 84,
+        "network_axis_slopes": 162
+      }
+    },
+    "weighted": {
+      "wol_weighted_catalog": 123,
+      "wol_exact_island_networks": 55,
+      "wol_islands": 5,
+      "providers": {
+        "Jefferys": {
+          "links": 219,
+          "networks": 8,
+          "islands": 4,
+          "plants": 22
+        },
+        "Quitian2026": {
+          "links": 58,
+          "networks": 12,
+          "islands": 2,
+          "plants": 19
+        },
+        "Teide": {
+          "links": 186,
+          "networks": 4,
+          "islands": 1,
+          "plants": 8
+        },
+        "WOL": {
+          "links": 2258,
+          "networks": 54,
+          "islands": 5,
+          "plants": 249
+        }
+      },
+      "pairs": 2371,
+      "congeners": 15,
+      "within": 2300,
+      "between": 71,
+      "oceanic": 108
+    },
+    "local": {
+      "wol_weighted_catalog": 123,
+      "wol_exact_island_networks": 55,
+      "wol_islands": 5,
+      "providers": {
+        "Jefferys": {
+          "links": 1319,
+          "networks": 33,
+          "islands": 6,
+          "plants": 57
+        },
+        "Quitian2026": {
+          "links": 64,
+          "networks": 12,
+          "islands": 2,
+          "plants": 19
+        },
+        "Teide": {
+          "links": 228,
+          "networks": 4,
+          "islands": 1,
+          "plants": 8
+        },
+        "WOL": {
+          "links": 3769,
+          "networks": 54,
+          "islands": 5,
+          "plants": 263
+        }
+      },
+      "pairs": 2845,
+      "congeners": 22,
+      "within": 2845,
+      "between": 0,
+      "oceanic": 122
+    },
+    "traits": {
+      "digest": "bae2673ea4ce9b7d812f3b29ae84bd299efffe1b121181359b0ffd08549c4a01",
+      "file": "island_DB2_v17_reviewed_expansion_checkpoint_20270102.zip",
+      "direct_records": 183652,
+      "by_axis": {
+        "flower_primary_color": 41042,
+        "floral_symmetry": 77992,
+        "floral_form": 9042,
+        "tube_depth_class": 6060,
+        "flower_size_class": 7862,
+        "inflorescence_display": 24612
+      },
+      "continuous_axes": {
+        "canary_max_flower_length": 892,
+        "canary_non_alien_max_flower_length": 653,
+        "flores_corolla_depth": 82,
+        "flores_nectar_volume": 16,
+        "flores_pollen_mass": 40,
+        "flores_sugar_per_flower": 191,
+        "hummingbird_effective_corolla": 817,
+        "own_explicit_flower_diameter": 59,
+        "own_explicit_flower_length": 42,
+        "own_explicit_tube": 92
+      }
+    }
+  },
+  "fits": 17,
+  "attempts": 132,
+  "public_source_run": 53252976427,
+  "replay_models": [
+    "congener/all/within/color_symmetry/full",
+    "congener/all/within/color_symmetry/reduced",
+    "congener/all/within/color_symmetry/moderation",
+    "congener/all/within/floral_any/full",
+    "congener/all/within/floral_any/reduced",
+    "congener/all/within/v17_flower_primary_color/full",
+    "congener/all/within/v17_flower_primary_color/reduced",
+    "congener/all/within/v17_floral_symmetry/full",
+    "congener/all/within/v17_floral_symmetry/reduced",
+    "congener/all/within/v17_floral_form/reduced",
+    "congener/all/within/v17_inflorescence_display/reduced",
+    "congener/all/between/color_symmetry/reduced",
+    "congener/all/between/color_symmetry/moderation",
+    "congener/all/between/floral_any/reduced",
+    "congener/all/between/v17_flower_primary_color/reduced",
+    "congener/all/between/v17_floral_symmetry/reduced",
+    "congener/consensus/between/v17_flower_primary_color/reduced"
+  ],
+  "descriptive_panels": [
+    "direct/congener/all/within/color_symmetry/same",
+    "direct/congener/all/within/color_symmetry/different",
+    "direct/congener/all/within/morphology/same",
+    "direct/congener/all/within/morphology/different",
+    "direct/congener/all/within/floral_any/same",
+    "direct/congener/all/within/floral_any/different",
+    "direct/congener/all/within/v17_flower_primary_color/same",
+    "direct/congener/all/within/v17_flower_primary_color/different",
+    "direct/congener/all/within/v17_floral_symmetry/same",
+    "direct/congener/all/within/v17_floral_symmetry/different",
+    "direct/congener/all/within/v17_floral_form/same",
+    "direct/congener/all/within/v17_floral_form/different",
+    "direct/congener/all/within/v17_tube_depth_class/same",
+    "direct/congener/all/within/v17_tube_depth_class/different",
+    "direct/congener/all/within/v17_flower_size_class/same",
+    "direct/congener/all/within/v17_flower_size_class/different",
+    "direct/congener/all/within/v17_inflorescence_display/same",
+    "direct/congener/all/within/v17_inflorescence_display/different",
+    "direct/congener/all/between/color_symmetry/same",
+    "direct/congener/all/between/color_symmetry/different",
+    "direct/congener/all/between/morphology/different",
+    "direct/congener/all/between/floral_any/same",
+    "direct/congener/all/between/floral_any/different",
+    "direct/congener/all/between/v17_flower_primary_color/same",
+    "direct/congener/all/between/v17_flower_primary_color/different",
+    "direct/congener/all/between/v17_floral_symmetry/same",
+    "direct/congener/all/between/v17_floral_form/same",
+    "direct/congener/all/between/v17_floral_form/different",
+    "direct/congener/all/between/v17_tube_depth_class/same",
+    "direct/congener/all/between/v17_tube_depth_class/different",
+    "direct/congener/all/between/v17_flower_size_class/same",
+    "direct/congener/all/between/v17_inflorescence_display/same",
+    "direct/congener/all/between/v17_inflorescence_display/different",
+    "direct/congener/consensus/within/color_symmetry/different",
+    "direct/congener/consensus/within/floral_any/different",
+    "direct/congener/consensus/within/v17_flower_primary_color/same",
+    "direct/congener/consensus/within/v17_flower_primary_color/different",
+    "direct/congener/consensus/within/v17_floral_symmetry/same",
+    "direct/congener/consensus/between/color_symmetry/same",
+    "direct/congener/consensus/between/floral_any/different",
+    "direct/congener/consensus/between/v17_flower_primary_color/same",
+    "direct/congener/consensus/between/v17_floral_symmetry/same",
+    "direct/community/all/within/color_symmetry",
+    "direct/community/all/within/floral_any",
+    "direct/community/all/within/morphology",
+    "direct/community/all/within/v17_floral_form",
+    "direct/community/all/within/v17_floral_symmetry",
+    "direct/community/all/within/v17_flower_primary_color",
+    "direct/community/all/within/v17_flower_size_class",
+    "direct/community/all/within/v17_inflorescence_display",
+    "direct/community/all/within/v17_tube_depth_class",
+    "direct/community/consensus/within/v17_floral_symmetry",
+    "weighted/WOL/all/within/congeners",
+    "weighted/WOL/all/within/congeners/different",
+    "weighted/WOL/all/within/community",
+    "weighted/WOL/all/within/community/different",
+    "weighted/WOL_plus_independent/all/within/congeners",
+    "weighted/WOL_plus_independent/all/within/congeners/different",
+    "weighted/WOL_plus_independent/all/within/community",
+    "weighted/WOL_plus_independent/all/within/community/different",
+    "local/WOL/all/within/congeners",
+    "local/WOL/all/within/congeners/different",
+    "local/WOL/all/within/community",
+    "local/WOL/all/within/community/same",
+    "local/WOL/all/within/community/different",
+    "local/WOL_plus_independent/all/within/congeners",
+    "local/WOL_plus_independent/all/within/congeners/different",
+    "local/WOL_plus_independent/all/within/community",
+    "local/WOL_plus_independent/all/within/community/same",
+    "local/WOL_plus_independent/all/within/community/different",
+    "local/WOL/all/within/community/v17_floral_symmetry/slope",
+    "local/WOL_plus_independent/all/within/community/v17_floral_symmetry/slope"
+  ],
+  "replay_sha256": "77f7b506eefa6b81bc5fe9393720aa6dda7c81064367bdd45495ff8ba3db1d2c"
+}

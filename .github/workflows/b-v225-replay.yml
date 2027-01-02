@@ -1,0 +1,23 @@
+name: B v225 floral disparity and weighted visitation replay
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths: ['analysis/b_own_db_radiation_v225/results/**','analysis/b_own_db_radiation_v225/verify225.py','.github/workflows/b-v225-replay.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy scipy pandas cryptography
+      - run: python analysis/b_own_db_radiation_v225/verify225.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b-v225-verified
+          path: b_v225_verified.json
