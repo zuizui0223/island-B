@@ -1,0 +1,24 @@
+name: B v224 measured bee flight range acquisition
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths: ['analysis/b_own_db_radiation_v224/range_source224.py','.github/workflows/b-v224-range.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - run: python analysis/b_own_db_radiation_v224/range_source224.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b-v224-range
+          path: b_v224_range/
