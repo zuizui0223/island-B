@@ -1,0 +1,46 @@
+{
+  "receipt": {
+    "island/genus": {
+      "units": 79405,
+      "species_unit_incidences": 159138
+    },
+    "island/GBOTB": {
+      "units": 82813,
+      "species_unit_incidences": 87016
+    },
+    "island/GBMB": {
+      "units": 82807,
+      "species_unit_incidences": 87010
+    },
+    "arch/genus": {
+      "units": 28082,
+      "species_unit_incidences": 79320
+    },
+    "arch/GBOTB": {
+      "units": 32560,
+      "species_unit_incidences": 35725
+    },
+    "arch/GBMB": {
+      "units": 32556,
+      "species_unit_incidences": 35721
+    },
+    "native": {
+      "islands": 440,
+      "species": 52438,
+      "incidences": 159138,
+      "strict_incidences": 17534,
+      "geo_islands": 317,
+      "assay_species": {
+        "fruit": 978,
+        "seed": 368,
+        "mode": 3585,
+        "capacity": 3989
+      },
+      "niche_rows": 17253
+    }
+  },
+  "fits": 176,
+  "attempts": 376,
+  "stage_panels": 112,
+  "replay_sha256": "f7073c776d4a2bbf61a75db6ecf7d63a87a036b251b206eecc6a1cbcf612e904"
+}
