@@ -1,0 +1,54 @@
+{
+  "receipt": {
+    "new_manual_matched": 3,
+    "new_globi_matched": 927,
+    "new_candidate_links": 930,
+    "novel_keys_vs_all_old": 153,
+    "nc": {
+      "validated_native_rows": 71,
+      "native_taxa_positive": 56,
+      "matched_endemic_taxa": 46,
+      "strict_sister_pairs": 1,
+      "group_distances": [
+        0.0
+      ],
+      "count_weighted_distances": [
+        0.0
+      ]
+    },
+    "fixed_sisters_total": 171,
+    "fixed_sisters_noNC": 68,
+    "source": "v216 native & named, v221 dated trees & climate, Kato & Kawakita 2004 Table 2, direct source records"
+  },
+  "fits": 70,
+  "attempts": 192,
+  "public_sources": {
+    "first_run": 53248900694,
+    "retry_run": 53249477807,
+    "raw_globi_nonempty": 6980,
+    "epmc_searches": 9
+  },
+  "replay_models": [
+    "expanded/all/within/all/flower",
+    "expanded/all/within/both2/visitor",
+    "expanded/all/within/both2/flower",
+    "expanded/all/within/both2/BM",
+    "expanded/all/within/both2/OU10",
+    "expanded/all/between/all/flower",
+    "expanded/all/between/both2/visitor",
+    "expanded/all/between/both2/BM",
+    "expanded/all/between/both2/OU10",
+    "expanded/oceanic_noNC/between/all/visitor/light",
+    "expanded/oceanic_noNC/between/all/BM/light",
+    "expanded/oceanic_noNC/between/all/OU10/light",
+    "geo/GBOTB/500/arch/current/BM",
+    "geo/GBOTB/500/arch/current/OU10",
+    "geo/GBOTB/500/arch/noNC/BM",
+    "geo/GBOTB/500/arch/noNC/OU10",
+    "geo/GBOTB/500/island/current/BM",
+    "geo/GBOTB/500/island/current/OU10",
+    "geo/GBOTB/500/island/noNC/BM",
+    "geo/GBOTB/500/island/noNC/OU10"
+  ],
+  "replay_sha256": "2a042ea7831b55b78527a255002667d9679b3bc0bc0211018492e69866bf5c09"
+}
