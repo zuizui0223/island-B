@@ -1,8 +1,9 @@
 """Acquire two published sequence-bearing Smith & Brown 2018 backbones."""
-import urllib.request,json,pathlib,hashlib,time,gzip,zipfile,io,re,tarfile
+import functools,urllib.request,json,pathlib,hashlib,time,gzip,zipfile,io,re,tarfile
 P=pathlib.Path('v221_trees');P.mkdir(exist_ok=True)
 repo='FePhyFoFum/big_seed_plant_trees'
 api=f'https://api.github.com/repos/{repo}/releases/tags/v0.1'
+@functools.lru_cache(maxsize=4)
 def fetch(url):
  req=urllib.request.Request(url,headers={'User-Agent':'island-B-research','Accept':'*/*'})
  with urllib.request.urlopen(req,timeout=120) as f:return f.read(),f.geturl()
@@ -11,7 +12,7 @@ try:
 except Exception as e: assets={};print('release API',repr(e))
 receipt=[]
 for name in ['GBOTB.tre','GBMB.tre']:
- stem=name.split('.')[0];urls=[u for n,u in assets.items() if stem.lower() in n.lower()] + [f'https://raw.githubusercontent.com/franciscorichter/phylo-datasets/{br}/plants/{name}' for br in ['main','master']]+[f'https://github.com/{repo}/releases/download/v0.1/{name}.gz',f'https://github.com/{repo}/releases/download/v0.1/{name}.zip']
+ stem=name.split('.')[0];urls=[u for n,u in assets.items() if stem.lower() in n.lower() or n.lower()=='v0.1.zip'] + [f'https://raw.githubusercontent.com/franciscorichter/phylo-datasets/{br}/plants/{name}' for br in ['main','master']]+[f'https://github.com/{repo}/releases/download/v0.1/{name}.gz',f'https://github.com/{repo}/releases/download/v0.1/{name}.zip']
  for u in urls:
   try:
    b,final=fetch(u)
