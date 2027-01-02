@@ -1,0 +1,70 @@
+{
+  "receipt": {
+    "files": 60,
+    "raw": 14616,
+    "matched": 1223,
+    "matched_islands": 44,
+    "base_links": 10893,
+    "new_unique_keys": 140,
+    "links": 11033,
+    "plant_island_profiles": 2236,
+    "islands": 101,
+    "blocks": 36,
+    "conflicting_visitor_keys": 0,
+    "dated_pairs": 553,
+    "conspecific_rows": 306,
+    "fixed_sisters_both": 3,
+    "fixed_sisters_both2": 1,
+    "fixed_sisters": 171,
+    "itd_matched_links": 2182,
+    "itd_pairs": 191,
+    "raw_nonempty": 14556
+  },
+  "fits": 62,
+  "attempts": 208,
+  "public_sources": {
+    "regional_run": 53251462992,
+    "range_failed": 53251933441,
+    "range_success": 53252013061
+  },
+  "study": {
+    "raw_pairs": 70,
+    "studies": 20,
+    "study_islands": 20
+  },
+  "range": {
+    "source_rows": 425,
+    "realised_max_female_rows": 120,
+    "species": 47,
+    "matched_visitor_species": 20,
+    "matched_links": 1109,
+    "matched_plants": 738,
+    "matched_islands": 55,
+    "both_matched_pairs": 165,
+    "both_matched_oceanic": 64,
+    "both_matched2": 51
+  },
+  "replay_models": [
+    "all/within/both2/decomposition/full",
+    "all/within/both2/weighted/full",
+    "all/within/both2/identity/full",
+    "all/within/both2/flower/full",
+    "all/within/both2/BM/full",
+    "all/within/both2/OU10/full",
+    "all/between/both2/decomposition/full",
+    "all/between/both2/weighted/full",
+    "all/between/both2/identity/full",
+    "all/between/both2/BM/full",
+    "all/between/both2/OU10/full",
+    "consensus/between/all/decomposition/reduced",
+    "study/all/light"
+  ],
+  "descriptive_panels": [
+    "all/within/both2",
+    "all/between/both2",
+    "consensus/within/both2",
+    "consensus/between/both2",
+    "study/all"
+  ],
+  "replay_sha256": "a6422882385e819e2bfaab02b1cfefed99dc3c1b5bf5c9b0ddc0bd1ad18828fa"
+}
