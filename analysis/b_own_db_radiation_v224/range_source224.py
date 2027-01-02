@@ -6,5 +6,5 @@ r=requests.get(u,timeout=45);r.raise_for_status();j=r.json()
 for f in j['files']:
  n=pathlib.Path(f['name']).name
  if any(n.lower().endswith(e) for e in ['.csv','.xlsx','.zip','.rds','.txt','.r','.md']):
-  r=requests.get(f['downloadUrl'],timeout=90);r.raise_for_status();(P/n).write_bytes(r.content)
+  r=requests.get(f['download_url'],timeout=90);r.raise_for_status();assert hashlib.md5(r.content).hexdigest()==f['computed_md5'];(P/n).write_bytes(r.content)
   print(n,len(r.content),hashlib.sha256(r.content).hexdigest(),flush=True)
