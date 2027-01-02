@@ -1,0 +1,22 @@
+name: B v214 publication archive link rescue
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths: ['analysis/b_own_db_radiation_v214/retry214.py','.github/workflows/b-v214-retry.yml']
+permissions:
+  contents: read
+jobs:
+  get:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - run: python analysis/b_own_db_radiation_v214/retry214.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b-v214-retry
+          path: b_v214_retry/
