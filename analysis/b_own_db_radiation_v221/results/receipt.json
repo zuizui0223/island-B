@@ -1,0 +1,477 @@
+{
+  "receipt": {
+    "trees": {
+      "GBOTB": {
+        "file": "GBOTB.tre",
+        "sha256": "39ea18b8001df7cd23fecb38ee9be7da20940a77d8e958558d448a71e765c22a",
+        "tips": 79881,
+        "unique_binomials": 74902,
+        "duplicate_binomials_excluded": 0,
+        "root_height_median": 325.0500079999998,
+        "tip_depth_min": 325.0477139999999,
+        "tip_depth_max": 325.050028,
+        "sample_labels": [
+          "Humiriastrum_subcrenatum",
+          "Humiriastrum_dentatum",
+          "Sacoglottis_gabonensis",
+          "Sacoglottis_cydonioides",
+          "Humiria_balsamifera",
+          "Vantanea_guianensis",
+          "Vantanea_parviflora",
+          "Pogonophora_schomburgkiana"
+        ],
+        "full_native_matched_species": 16635,
+        "full_native_matched_incidences": 87016,
+        "crosswalk_matched_species": 16021
+      },
+      "GBMB": {
+        "file": "GBMB.tre",
+        "sha256": "cdb6b8c3589a83656bf8308693ecbb8ba9ca2c06b08ac5dd0cae10e15ed1e87d",
+        "tips": 79874,
+        "unique_binomials": 74895,
+        "duplicate_binomials_excluded": 0,
+        "root_height_median": 325.049999,
+        "tip_depth_min": 325.0477049999999,
+        "tip_depth_max": 325.05001799999997,
+        "sample_labels": [
+          "Humiriastrum_subcrenatum",
+          "Humiriastrum_dentatum",
+          "Sacoglottis_gabonensis",
+          "Sacoglottis_cydonioides",
+          "Humiria_balsamifera",
+          "Vantanea_guianensis",
+          "Vantanea_parviflora",
+          "Pogonophora_schomburgkiana"
+        ],
+        "full_native_matched_species": 16634,
+        "full_native_matched_incidences": 87010,
+        "crosswalk_matched_species": 16020
+      }
+    },
+    "crosswalk_islands": 317,
+    "crosswalk_species": 50199,
+    "climate_500_centroids_3cells": 170170,
+    "climate_1000_union_centroids_3cells": 203634,
+    "rate_rows": 12786,
+    "dated_pair_rows": 83400,
+    "source": "Smith & Brown 2018 GBOTB & GBMB authors v0.1.zip; v157 climate centroid; v216 native, visitor and floral carrier; v207 geo; v146.1 terrain"
+  },
+  "rates_attempted": 1120,
+  "rates_fitted": 284,
+  "pair_attempted": 192,
+  "pair_fitted": 130,
+  "pair_audit": {
+    "GBOTB/broad/all/within": {
+      "prior_dated_pairs_full_carrier": 1072,
+      "dated_rows": 15307,
+      "unique_pairs": 9822,
+      "tree_sister_rows": 432,
+      "median_age_Ma": 6.3523854999999685,
+      "archipelagos": 22,
+      "islands": 47,
+      "joint_climate_flower": 10944,
+      "strict": 255
+    },
+    "GBOTB/broad/all/between": {
+      "prior_dated_pairs_full_carrier": 1072,
+      "dated_rows": 25012,
+      "unique_pairs": 7594,
+      "tree_sister_rows": 687,
+      "median_age_Ma": 5.926536999999996,
+      "archipelagos": 30,
+      "islands": 137,
+      "joint_climate_flower": 19019,
+      "strict": 1259
+    },
+    "GBOTB/broad/oceanic/within": {
+      "prior_dated_pairs_full_carrier": 1072,
+      "dated_rows": 1145,
+      "unique_pairs": 875,
+      "tree_sister_rows": 32,
+      "median_age_Ma": 6.505675499999995,
+      "archipelagos": 8,
+      "islands": 22,
+      "joint_climate_flower": 891,
+      "strict": 49
+    },
+    "GBOTB/broad/oceanic/between": {
+      "prior_dated_pairs_full_carrier": 1072,
+      "dated_rows": 5715,
+      "unique_pairs": 1553,
+      "tree_sister_rows": 204,
+      "median_age_Ma": 6.35238499999997,
+      "archipelagos": 14,
+      "islands": 71,
+      "joint_climate_flower": 3816,
+      "strict": 756
+    },
+    "GBOTB/direct/all/within": {
+      "prior_dated_pairs_full_carrier": 12,
+      "dated_rows": 639,
+      "unique_pairs": 596,
+      "tree_sister_rows": 25,
+      "median_age_Ma": 7.15657600000003,
+      "archipelagos": 22,
+      "islands": 41,
+      "joint_climate_flower": 147,
+      "strict": 18
+    },
+    "GBOTB/direct/all/between": {
+      "prior_dated_pairs_full_carrier": 12,
+      "dated_rows": 742,
+      "unique_pairs": 425,
+      "tree_sister_rows": 27,
+      "median_age_Ma": 6.096372499999973,
+      "archipelagos": 11,
+      "islands": 42,
+      "joint_climate_flower": 150,
+      "strict": 27
+    },
+    "GBOTB/direct/oceanic/within": {
+      "prior_dated_pairs_full_carrier": 12,
+      "dated_rows": 97,
+      "unique_pairs": 93,
+      "tree_sister_rows": 8,
+      "median_age_Ma": 2.663545499999998,
+      "archipelagos": 9,
+      "islands": 16,
+      "joint_climate_flower": 25,
+      "strict": 13
+    },
+    "GBOTB/direct/oceanic/between": {
+      "prior_dated_pairs_full_carrier": 12,
+      "dated_rows": 271,
+      "unique_pairs": 112,
+      "tree_sister_rows": 11,
+      "median_age_Ma": 6.096372499999973,
+      "archipelagos": 5,
+      "islands": 18,
+      "joint_climate_flower": 62,
+      "strict": 24
+    },
+    "GBMB/broad/all/within": {
+      "prior_dated_pairs_full_carrier": 1072,
+      "dated_rows": 15307,
+      "unique_pairs": 9822,
+      "tree_sister_rows": 432,
+      "median_age_Ma": 6.3523854999999685,
+      "archipelagos": 22,
+      "islands": 47,
+      "joint_climate_flower": 10944,
+      "strict": 255
+    },
+    "GBMB/broad/all/between": {
+      "prior_dated_pairs_full_carrier": 1072,
+      "dated_rows": 25012,
+      "unique_pairs": 7594,
+      "tree_sister_rows": 687,
+      "median_age_Ma": 5.926536999999996,
+      "archipelagos": 30,
+      "islands": 137,
+      "joint_climate_flower": 19019,
+      "strict": 1259
+    },
+    "GBMB/broad/oceanic/within": {
+      "prior_dated_pairs_full_carrier": 1072,
+      "dated_rows": 1145,
+      "unique_pairs": 875,
+      "tree_sister_rows": 32,
+      "median_age_Ma": 6.505675499999995,
+      "archipelagos": 8,
+      "islands": 22,
+      "joint_climate_flower": 891,
+      "strict": 49
+    },
+    "GBMB/broad/oceanic/between": {
+      "prior_dated_pairs_full_carrier": 1072,
+      "dated_rows": 5715,
+      "unique_pairs": 1553,
+      "tree_sister_rows": 204,
+      "median_age_Ma": 6.35238499999997,
+      "archipelagos": 14,
+      "islands": 71,
+      "joint_climate_flower": 3816,
+      "strict": 756
+    },
+    "GBMB/direct/all/within": {
+      "prior_dated_pairs_full_carrier": 12,
+      "dated_rows": 639,
+      "unique_pairs": 596,
+      "tree_sister_rows": 25,
+      "median_age_Ma": 7.15657600000003,
+      "archipelagos": 22,
+      "islands": 41,
+      "joint_climate_flower": 147,
+      "strict": 18
+    },
+    "GBMB/direct/all/between": {
+      "prior_dated_pairs_full_carrier": 12,
+      "dated_rows": 742,
+      "unique_pairs": 425,
+      "tree_sister_rows": 27,
+      "median_age_Ma": 6.096372499999973,
+      "archipelagos": 11,
+      "islands": 42,
+      "joint_climate_flower": 150,
+      "strict": 27
+    },
+    "GBMB/direct/oceanic/within": {
+      "prior_dated_pairs_full_carrier": 12,
+      "dated_rows": 97,
+      "unique_pairs": 93,
+      "tree_sister_rows": 8,
+      "median_age_Ma": 2.663545499999998,
+      "archipelagos": 9,
+      "islands": 16,
+      "joint_climate_flower": 25,
+      "strict": 13
+    },
+    "GBMB/direct/oceanic/between": {
+      "prior_dated_pairs_full_carrier": 12,
+      "dated_rows": 271,
+      "unique_pairs": 112,
+      "tree_sister_rows": 11,
+      "median_age_Ma": 6.096372499999973,
+      "archipelagos": 5,
+      "islands": 18,
+      "joint_climate_flower": 62,
+      "strict": 24
+    }
+  },
+  "exclusive": [
+    {
+      "tree": "GBMB",
+      "scale": "arch",
+      "origin": "continental",
+      "nodes": 550,
+      "units": 8,
+      "genera": 169,
+      "known_age_nodes": 0,
+      "age_compatible_nodes": 0,
+      "median_node_age_Ma": 1.174391000000071
+    },
+    {
+      "tree": "GBMB",
+      "scale": "arch",
+      "origin": "oceanic",
+      "nodes": 266,
+      "units": 10,
+      "genera": 93,
+      "known_age_nodes": 266,
+      "age_compatible_nodes": 261,
+      "median_node_age_Ma": 0.9622820000000161
+    },
+    {
+      "tree": "GBMB",
+      "scale": "island",
+      "origin": "continental",
+      "nodes": 541,
+      "units": 13,
+      "genera": 164,
+      "known_age_nodes": 0,
+      "age_compatible_nodes": 0,
+      "median_node_age_Ma": 1.1528880000000186
+    },
+    {
+      "tree": "GBMB",
+      "scale": "island",
+      "origin": "oceanic",
+      "nodes": 234,
+      "units": 16,
+      "genera": 79,
+      "known_age_nodes": 234,
+      "age_compatible_nodes": 230,
+      "median_node_age_Ma": 1.1326810000000478
+    },
+    {
+      "tree": "GBOTB",
+      "scale": "arch",
+      "origin": "continental",
+      "nodes": 550,
+      "units": 8,
+      "genera": 169,
+      "known_age_nodes": 0,
+      "age_compatible_nodes": 0,
+      "median_node_age_Ma": 1.174390499999845
+    },
+    {
+      "tree": "GBOTB",
+      "scale": "arch",
+      "origin": "oceanic",
+      "nodes": 266,
+      "units": 10,
+      "genera": 93,
+      "known_age_nodes": 266,
+      "age_compatible_nodes": 261,
+      "median_node_age_Ma": 0.962285999999807
+    },
+    {
+      "tree": "GBOTB",
+      "scale": "island",
+      "origin": "continental",
+      "nodes": 541,
+      "units": 13,
+      "genera": 164,
+      "known_age_nodes": 0,
+      "age_compatible_nodes": 0,
+      "median_node_age_Ma": 1.1528879999997912
+    },
+    {
+      "tree": "GBOTB",
+      "scale": "island",
+      "origin": "oceanic",
+      "nodes": 234,
+      "units": 16,
+      "genera": 79,
+      "known_age_nodes": 234,
+      "age_compatible_nodes": 230,
+      "median_node_age_Ma": 1.1326799999998514
+    }
+  ],
+  "exclusive_sisters": {
+    "GBMB/within": {
+      "pairs": 150,
+      "archipelagos": 10,
+      "islands": 16,
+      "genera": 79,
+      "complete": {
+        "age": 150,
+        "climate_raw": 11,
+        "climate_res": 11,
+        "climate_BM_contrast": 11,
+        "flower_gap": 22,
+        "guild_gap": 0
+      },
+      "median": {
+        "age": 0.8188070000000778,
+        "climate_raw": 0.030019970332900683,
+        "climate_res": 0.0300199703329007,
+        "climate_BM_contrast": 0.012348639944958734,
+        "flower_gap": 0.0,
+        "guild_gap": null
+      }
+    },
+    "GBMB/between": {
+      "pairs": 21,
+      "archipelagos": 4,
+      "islands": 13,
+      "genera": 17,
+      "complete": {
+        "age": 21,
+        "climate_raw": 8,
+        "climate_res": 8,
+        "climate_BM_contrast": 8,
+        "flower_gap": 3,
+        "guild_gap": 1
+      },
+      "median": {
+        "age": 0.1932130000000143,
+        "climate_raw": 0.06168124896474278,
+        "climate_res": 0.0653542975564525,
+        "climate_BM_contrast": 2.356318370488025,
+        "flower_gap": 0.5,
+        "guild_gap": 0.29289321881345254
+      }
+    },
+    "GBOTB/within": {
+      "pairs": 150,
+      "archipelagos": 10,
+      "islands": 16,
+      "genera": 79,
+      "complete": {
+        "age": 150,
+        "climate_raw": 11,
+        "climate_res": 11,
+        "climate_BM_contrast": 11,
+        "flower_gap": 22,
+        "guild_gap": 0
+      },
+      "median": {
+        "age": 0.8188064999998801,
+        "climate_raw": 0.030019970332900683,
+        "climate_res": 0.0300199703329007,
+        "climate_BM_contrast": 0.012348790775184467,
+        "flower_gap": 0.0,
+        "guild_gap": null
+      }
+    },
+    "GBOTB/between": {
+      "pairs": 21,
+      "archipelagos": 4,
+      "islands": 13,
+      "genera": 17,
+      "complete": {
+        "age": 21,
+        "climate_raw": 8,
+        "climate_res": 8,
+        "climate_BM_contrast": 8,
+        "flower_gap": 3,
+        "guild_gap": 1
+      },
+      "median": {
+        "age": 0.1932119999997894,
+        "climate_raw": 0.06168124896474278,
+        "climate_res": 0.0653542975564525,
+        "climate_BM_contrast": 2.353999917377903,
+        "flower_gap": 0.5,
+        "guild_gap": 0.29289321881345254
+      }
+    }
+  },
+  "sources": [
+    {
+      "name": "GBOTB.tre",
+      "url": "https://github.com/FePhyFoFum/big_seed_plant_trees/releases/download/v0.1/v0.1.zip",
+      "bytes": 3278114,
+      "sha256": "39ea18b8001df7cd23fecb38ee9be7da20940a77d8e958558d448a71e765c22a",
+      "ok": true
+    },
+    {
+      "name": "GBMB.tre",
+      "url": "https://github.com/FePhyFoFum/big_seed_plant_trees/releases/download/v0.1/v0.1.zip",
+      "bytes": 3277755,
+      "sha256": "cdb6b8c3589a83656bf8308693ecbb8ba9ca2c06b08ac5dd0cae10e15ed1e87d",
+      "ok": true
+    }
+  ],
+  "replay_models": [
+    "rate/GBMB/500/arch/climate/oceanic/BM/geo",
+    "rate/GBMB/500/arch/climate/oceanic/OU10/geo",
+    "rate/GBMB/500/island/climate/oceanic/BM/geo",
+    "rate/GBMB/500/island/climate/oceanic/OU10/geo",
+    "rate/GBOTB/500/arch/climate/oceanic/BM/geo",
+    "rate/GBOTB/500/arch/climate/oceanic/OU10/geo",
+    "rate/GBOTB/500/arch/climate/oceanic/OU3/geo",
+    "rate/GBOTB/500/arch/climate/oceanic/OU30/geo",
+    "rate/GBOTB/500/island/climate/oceanic/BM/geo",
+    "rate/GBOTB/500/island/climate/oceanic/BM/FD",
+    "rate/GBOTB/500/island/climate/oceanic/BM/geo_within_arch",
+    "rate/GBOTB/500/island/climate/oceanic/OU10/geo",
+    "rate/GBOTB/500/island/climate/oceanic/OU10/FD",
+    "rate/GBOTB/500/island/climate/oceanic/OU10/geo_within_arch",
+    "rate/GBOTB/500/island/climate/oceanic/OU3/geo",
+    "rate/GBOTB/500/island/climate/oceanic/OU30/geo",
+    "rate/GBOTB/1000/arch/climate/oceanic/BM/geo",
+    "rate/GBOTB/1000/arch/climate/oceanic/OU10/geo",
+    "rate/GBOTB/1000/island/climate/oceanic/BM/geo",
+    "rate/GBOTB/1000/island/climate/oceanic/OU10/geo",
+    "age/GBOTB/broad/all/within/allpairs/joint/FD",
+    "age/GBOTB/broad/all/between/allpairs/joint/FD",
+    "age/GBOTB/broad/oceanic/within/allpairs/joint/FD",
+    "age/GBOTB/broad/oceanic/between/allpairs/joint/FD",
+    "age/GBOTB/direct/all/within/allpairs/visitor/FD",
+    "age/GBOTB/direct/all/within/allpairs/visitor/age_FD",
+    "age/GBOTB/direct/all/within/allpairs/visitor/FD_within_arch",
+    "age/GBOTB/direct/all/between/allpairs/joint/FD",
+    "age/GBOTB/direct/all/between/allpairs/visitor/FD",
+    "age/GBOTB/direct/all/between/allpairs/visitor/age_FD",
+    "age/GBOTB/direct/all/between/allpairs/visitor/FD_within_arch",
+    "age/GBOTB/direct/oceanic/within/allpairs/visitor/FD",
+    "age/GBOTB/direct/oceanic/within/allpairs/visitor/age_FD",
+    "age/GBOTB/direct/oceanic/within/allpairs/visitor/FD_within_arch",
+    "age/GBOTB/direct/oceanic/between/allpairs/visitor/FD",
+    "age/GBOTB/direct/oceanic/between/allpairs/visitor/age_FD",
+    "age/GBOTB/direct/oceanic/between/allpairs/visitor/FD_within_arch"
+  ],
+  "replay_sha256": "c918c6a43677403c1e14edf2ef1420ba50e994aae83f4f0c0514276baf7fdff7"
+}

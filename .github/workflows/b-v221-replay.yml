@@ -1,0 +1,24 @@
+name: B v221 dated phylogeny and BM-OU replay
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths: ['analysis/b_own_db_radiation_v221/results/**','analysis/b_own_db_radiation_v221/verify221.py','.github/workflows/b-v221-replay.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy scipy pandas cryptography
+      - run: python analysis/b_own_db_radiation_v221/test221.py
+      - run: python analysis/b_own_db_radiation_v221/verify221.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b-v221-verified
+          path: b_v221_verified.json
