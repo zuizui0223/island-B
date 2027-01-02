@@ -29,9 +29,9 @@ def globi(x):
             try:
                 args=[('sourceTaxon','Animalia'),('targetTaxon','Plantae'),('interactionType',rel),('bbox',','.join(map(str,box))),('includeObservations','true'),('type','csv'),('limit',10000),('skip',skip)]+[('field',f) for f in FIELDS]
                 r=get('https://api.globalbioticinteractions.org/interaction',args,75)
-                d=list(csv.DictReader(io.StringIO(r.text)))
-                if not set(FIELDS).issubset(set(d[0]) if d else set(next(csv.reader(io.StringIO(r.text)),[]))):raise ValueError('unexpected response '+r.text[:200])
-                d0=save(f'globi/{region}_{rel}_{skip}.csv',r);d0.update(rows=len(d),region=region,relation=rel,skip=skip,complete=len(d)<10000,ok=True);out.append(d0)
+                rd=csv.DictReader(io.StringIO(r.text.lstrip("\ufeff")));d=list(rd)
+                if not {"source_taxon_name","interaction_type","target_taxon_name","latitude","longitude"}.issubset(set(rd.fieldnames or [])):raise ValueError("unexpected header "+str(rd.fieldnames))
+                d0=save(f'globi/{region}_{rel}_{skip}.csv',r);d0.update(rows=len(d),region=region,relation=rel,skip=skip,complete=len(d)<10000,ok=True);d0["columns"]=rd.fieldnames;out.append(d0)
                 print('globi',region,rel,skip,len(d),flush=True)
                 if len(d)<10000:break
                 if skip and out[-2]['sha256']==d0['sha256']:raise ValueError('pagination repeated')
@@ -81,7 +81,7 @@ def article():
 def main():
     datasets={'hawaii2018':'10.5061/dryad.436c0','canary2014':'10.5061/dryad.76173','canary2017':'10.5061/dryad.c45cd','sardinia2025':'10.5061/dryad.t76hdr8bj','hawaii2021':'10.5061/dryad.02v6wwq40'}
     with cf.ThreadPoolExecutor(max_workers=5) as e:
-        tasks=[e.submit(globi,x) for x in BOX.items()]+[e.submit(fields),e.submit(literature),e.submit(article)]+[e.submit(dryad,x) for x in datasets.items()]
+        tasks=[e.submit(globi,x) for x in BOX.items()]
         for f in cf.as_completed(tasks):
             try:R.extend(f.result())
             except Exception as ex:R.append(dict(ok=False,error=str(ex)))
