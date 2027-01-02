@@ -2,7 +2,20 @@
 
 **One paper, one repository.** Article B now develops the question of why taxonomic accumulation, lineage splitting and ecological differentiation need not respond to the same island conditions. It is an active research workspace, not a submitted manuscript.
 
-## Current research direction — 30 December 2026
+## Current author-review manuscript — 2 January 2027 (v234)
+
+**Terrain and the dual role of biotic interactions in island plant differentiation.**
+
+The v234 integrated draft distinguishes geographic endemic accumulation from climatic and interaction-niche differentiation. It links topographic fragmentation and environmental opportunity to the two roles of biotic interactions: structural reproductive backup and opportunities for ecological differentiation. It consolidates 52 tracked result entries (43 v233 entries and nine additional entries, not independent discoveries), including matched terrain/climate comparisons, observed visitor portfolios, measured visitor morphology, within-guild partitioning and autonomous fertility.
+
+- [Version overview and scope](manuscript/v234/README.md)
+- [Manuscript (PDF)](manuscript/v234/documents/B_v234_Manuscript.pdf) · [Word](manuscript/v234/documents/B_v234_Manuscript.docx) · [Markdown](manuscript/v234/manuscript.md)
+- [Supporting Information (PDF)](manuscript/v234/documents/B_v234_Supporting_Information.pdf) · [Word](manuscript/v234/documents/B_v234_Supporting_Information.docx) · [Markdown](manuscript/v234/SI.md)
+- [Five main figures and Fig. S1](manuscript/v234/documents/B_v234_Figures.pdf) · [Figure data](manuscript/v234/figure_data.csv) · [Evidence audit](manuscript/v234/audit/v233_evidence_audit_JA.md)
+
+Author-review draft; no new model fit, journal submission or author approval. The direct endemic autonomous fertility × measured pollen mobility × terrain test remains unresolved. Existing analysis files and previous manuscript versions are preserved.
+
+## Earlier integrated research baseline — 30 December 2026
 
 **Working question:** Do island isolation, topographic fragmentation, environmental heterogeneity and biotic interaction structure have different associations with the accumulation of endemic species and the evolution of climatic and functional niches?
 
@@ -36,4 +49,4 @@ The 7–10 December repertoire-focused manuscript, *Joint trait structure and th
 - [Prior figure captions](manuscript/FIGURE_CAPTIONS_JOINT_REPERTOIRE_20261207.md)
 - [Complete historical README and submission preparation records](README_REPERTOIRE_ARCHIVE.md)
 
-The previous editorial target and EOI preparation remain documented for the previous manuscript; this merge neither submits an EOI nor changes a journal/author decision. The new manuscript has not yet been drafted, approved or sent.
+The previous editorial target and EOI preparation remain documented for the previous manuscript; this merge neither submits an EOI nor changes a journal/author decision. The v234 manuscript above is the new author-review draft; it has not been approved or sent.

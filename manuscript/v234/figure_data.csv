@@ -1,0 +1,48 @@
+figure,panel,version,label,estimate,lower,upper,kind,note
+1,A,v211,Strict endemic count,0.217,0.122,0.312,standardized slope,22 oceanic islands; 388 genus-island groups; 8 archipelagos
+1,A,v211,Climate disparity,-0.037,-0.135,0.061,standardized slope,same species
+1,A,v211,Endemic - climate,0.254,0.119,0.389,paired slope contrast,same species
+1,B,v211,Strict endemic count,0.360,0.207,0.514,standardized slope,22 oceanic islands
+1,B,v211,Climate disparity,0.849,0.728,0.970,standardized slope,same species
+1,B,v211,Endemic - climate,-0.489,-0.600,-0.377,paired slope contrast,same species
+1,C,v228,Within island,0.32,0.05,0.59,paired slope contrast,34 units; six archipelagos; climate minus guild
+1,C,v228,Between islands,0.53,0.46,0.59,paired slope contrast,58 units; four archipelagos; within same archipelago comparison
+2,A,v185,Same-guild backup,-0.632,-0.784,-0.481,standardized slope,33 islands; 18 geographic blocks; raw structural metrics
+2,A,v185,Worst-guild retention,0.797,0.736,0.859,standardized slope,raw structural metrics
+2,A,v185,Half-identity guild retention,-0.755,-0.872,-0.637,standardized slope,raw structural metrics
+2,B,v191,Endemic count,0.237,0.088,0.386,standardized slope,29 islands; 987 genus-island groups; strict
+2,B,v191,Climate disparity,-0.046,-0.174,0.081,standardized slope,same matched species
+2,B,v191,Endemic - climate,0.283,0.144,0.422,paired slope contrast,same matched species
+2,C,v195,Measured ITD diversity,0.083,0.023,0.144,standardized slope,23 islands; 5743 groups; geography extended
+2,C,v195,Narrow size backup,-0.056,-0.097,-0.015,standardized slope,same joint model; 0.5 SD
+2,D,v207,Endemic count,0.260,0.034,0.486,standardized slope,29 high-coverage all-origin islands; oceanic simple slopes
+2,D,v207,Nonendemic native count,-0.391,-0.578,-0.205,standardized slope,same full-flora panel
+2,D,v207,Endemic - nonendemic,0.651,0.309,0.994,paired slope contrast,same panel
+3,A,v224,Within island observed,0.204,,,Hellinger squared,equal archipelago mean; 26 islands 16 archipelagos
+3,A,v224,Independent pool expectation,0.316,,,Hellinger squared,degree fixed
+3,A,v224,Within island excess,-0.112,-0.170,-0.053,raw excess,observed minus expected
+3,A,v224,Same study excess,-0.067,-0.116,-0.018,raw excess,70 rows; 8 archipelagos
+3,A,v224,Shared identity fixed,-0.029,-0.078,0.020,raw excess,conditional expectation
+3,B,v226,Within island named TV,0.676,,,mean TV,29 congener incidences; 7 archipelagos
+3,B,v226,Within island guild TV,0.282,,,mean TV,same pairs
+3,B,v226,Between islands named TV,0.884,,,mean TV,78 congener incidences; 4 archipelagos
+3,B,v226,Between islands guild TV,0.366,,,mean TV,same pairs
+3,C,v226,Oceanic within-island backup excess,0.052,0.010,0.093,raw excess,observed 0.321 minus 0.269 expected
+3,C,v226,All-origin within,0.049,0.032,0.066,raw excess,all-origin
+3,C,v226,All-origin between,0.043,0.025,0.062,raw excess,all-origin
+4,A,v230,Guild TV,0.04,-0.03,0.10,standardized slope,all origins; 105 units 8 archipelagos; both plants degree >=2
+4,A,v230,Within-guild size disparity,-0.17,-0.29,-0.05,standardized slope,body and wing measurements
+4,A,v230,Identity-fixed null excess,-0.25,-0.37,-0.13,standardized slope,same measured guilds
+4,B,v228.1,Observed MI,0.462,,,mutual information,Society Islands; three islands 11 host-island profiles
+4,B,v228.1,Fixed-marginal null mean,0.060,,,mutual information,9999 Monte Carlo random tables
+4,C,v225,Within island,0.8636363636,,,raw proportion,57 of 66 different color/symmetry pair incidences
+4,C,v225,Between islands,0.6666666667,,,raw proportion,40 of 60 different color/symmetry pair incidences
+5,A,v205,Moderate coverage,0.167,0.038,0.296,paired interaction contrast,31 islands; 1127 units
+5,A,v205,Strict coverage,0.274,0.163,0.386,paired interaction contrast,24 islands; 877 units
+5,A,v205,Moderate common FD support,0.326,0.208,0.444,paired interaction contrast,23 islands 781 units; reduced
+5,A,v205,Strict common FD support,0.507,0.116,0.897,paired interaction contrast,18 islands 654 units; reduced
+5,B,v227,Common archipelagos,0.359,0.065,0.654,standardized interaction,107 units; 21 islands; 8 archipelagos
+5,B,v227,Common archipelago x genus,0.370,0.194,0.547,standardized interaction,77 units; 19 islands; 7 archipelagos
+5,B,v227,Razanajatovo source only,0.525,0.068,0.982,standardized interaction,source sensitivity
+5,B,v227,Seed endpoint only,0.343,0.164,0.521,standardized interaction,source sensitivity
+5,B,v227,Fruit endpoint only,0.233,-0.230,0.697,standardized interaction,source sensitivity
