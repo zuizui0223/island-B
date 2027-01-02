@@ -1,0 +1,57 @@
+{
+  "fits": 231,
+  "attempted": 676,
+  "integration": {
+    "raw_rows": 9432,
+    "raw_networks": 194,
+    "island_networks": 80,
+    "positive_island_rows": 4639,
+    "native_positive_rows": 2752,
+    "native_profiles": 96,
+    "native_named_edges": 251,
+    "new_named_edges": 5,
+    "named_base_v213": 20489,
+    "named_after": 20494,
+    "named_islands": 127,
+    "named_profiles": 2895,
+    "per_country": {
+      "Ecuador(Galapagos)": {
+        "networks": 8,
+        "native_positive_rows": 453,
+        "native_plant_island_profiles": 42,
+        "unique_local_pairs": 408,
+        "named": 259,
+        "islands": 4
+      },
+      "Mauritius": {
+        "networks": 24,
+        "native_positive_rows": 1138,
+        "native_plant_island_profiles": 36,
+        "unique_local_pairs": 566,
+        "named": 0,
+        "islands": 1
+      },
+      "Seychelles": {
+        "networks": 48,
+        "native_positive_rows": 1161,
+        "native_plant_island_profiles": 18,
+        "unique_local_pairs": 324,
+        "named": 0,
+        "islands": 1
+      }
+    },
+    "ant_only_positive": 123,
+    "ant_only_native_positive": 74,
+    "ant_only_native_islands": 5
+  },
+  "carrier": {
+    "pairs": 97330,
+    "units": 8801,
+    "island_pairs": 425,
+    "islands": 159,
+    "genera": 1306,
+    "blocks": 38,
+    "strict_pairs": 23102
+  },
+  "source_sha256": "d2a547248380aa4e3358fa78071e172fe27061ffc042a2377051ce6006b45fa0"
+}
