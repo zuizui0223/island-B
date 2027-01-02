@@ -1,0 +1,33 @@
+name: B v227 public global endemism source
+on:
+  push:
+    branches: [research/b-v227-flora-carrier-expansion-20270102]
+    paths: ['.github/workflows/b-v227-global-endemism.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+    - run: |
+        python -m pip install requests
+        mkdir -p public_endemism
+        python - <<'PY'
+        import requests,pathlib,json,hashlib
+        p=pathlib.Path('public_endemism')
+        r=requests.get('https://api.figshare.com/v2/articles/24448108',timeout=60);r.raise_for_status()
+        a=r.json();(p/'metadata.json').write_text(json.dumps(a));print(a['title'],a.get('doi'),flush=True)
+        for f in a.get('files',[]):
+          print(f['name'],f['size'],flush=True)
+          if f['size']>120000000:print('oversize',f['name']);continue
+          r=requests.get(f['download_url'],timeout=180);r.raise_for_status()
+          b=r.content
+          if f.get('computed_md5'):assert hashlib.md5(b).hexdigest()==f['computed_md5']
+          (p/pathlib.Path(f['name']).name).write_bytes(b)
+        PY
+    - uses: actions/upload-artifact@v4
+      with:
+        name: b-v227-global-endemism
+        path: public_endemism/
+        retention-days: 7
