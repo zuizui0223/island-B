@@ -1,0 +1,23 @@
+name: B v228 paired climate and visitation contrasts
+on:
+  push:
+    branches: [analysis/b-endemic-niche-v192]
+    paths: ['analysis/b_own_db_radiation_v228/model228.py','analysis/b_own_db_radiation_v228/scale228.py','analysis/b_own_db_radiation_v228/results/**','.github/workflows/b-v228-replay.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy scipy
+      - run: python analysis/b_own_db_radiation_v228/verify228.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b-v228-verified
+          path: b_v228_verified.json
