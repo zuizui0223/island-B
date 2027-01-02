@@ -2,7 +2,7 @@ name: B v226 functional replacement and backup replay
 on:
   push:
     branches: [analysis/b-endemic-niche-v192]
-    paths: ['analysis/b_own_db_radiation_v226/results/**','analysis/b_own_db_radiation_v226/verify225.py','.github/workflows/b-v226-replay.yml']
+    paths: ['analysis/b_own_db_radiation_v226/results/**','analysis/b_own_db_radiation_v226/verify226.py','.github/workflows/b-v226-replay.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,7 +16,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install numpy scipy pandas cryptography
-      - run: python analysis/b_own_db_radiation_v226/verify225.py
+      - run: python analysis/b_own_db_radiation_v226/test226.py
+      - run: python analysis/b_own_db_radiation_v226/verify226.py
       - uses: actions/upload-artifact@v4
         with:
           name: b-v226-verified
